@@ -1,0 +1,54 @@
+# Drafting Conventions
+
+This document explains the core design principles behind the Libertarian Legal Framework. For the full style guide governing individual clauses, see `AGENTS.md`.
+
+## 1. Minimalist Codified Approach
+
+The framework uses a small set of objective, precisely drafted provisions rather than comprehensive legislation. Each provision addresses one rule, one reading, no ambiguity. The goal is a legal code that any person can read and understand without legal training.
+
+Broad grants of power are avoided. Where the state acts, the specific authority, scope, and limits of that action are spelled out. Where the state is prohibited from acting, the prohibition is absolute and unqualified.
+
+## 2. Draft-for-Precision Principle
+
+When a choice exists between a vague general rule and a specific detailed rule, the framework chooses the specific rule. Vague language invites discretionary interpretation. Specific language constrains it.
+
+Every threshold is a number. Every timeline has a deadline. Every penalty has a defined range. Every procedure has numbered steps. Where a provision cannot be made specific without losing its meaning, it is marked for further refinement rather than left open.
+
+## 3. Public Law Minimal, Private Law Free
+
+Public law (the rules binding the state) is kept to the minimum necessary to protect persons and property. The constitution defines what the state must do and must not do. Statutes fill in the procedural details for those mandatory functions.
+
+Private law (the rules governing voluntary interactions between persons) is left as free as possible. The framework provides default rules for disputes and fraud, but does not prescribe how persons must organize their affairs. Contracts, associations, and private arrangements are governed by the consent of the parties, not by legislative mandate.
+
+## 4. Floor-but-No-Ceiling
+
+The legal hierarchy works in one direction. Each superior level sets a floor that subordinate levels must meet. Subordinate levels may provide greater protections, stricter standards, or additional rights, but they must not fall below the floor set above them.
+
+The Constitution sets the highest floor. Statutes may expand on constitutional protections but may not narrow them. Regional laws may exceed statutory minimums but must not undercut them. Local ordinances follow the same rule.
+
+This principle does not apply in the other direction. A superior level may not impose restrictions on subordinate levels beyond what the constitution itself requires. Each level governs its own domain.
+
+## 5. Two Governance Configurations
+
+The framework supports two configurations:
+
+- **Standard three-level:** national government, regional councils, local councils. The full framework applies with all statutory and regulatory instruments.
+- **Compact two-level:** national government, local councils. Regional instruments are absent. Local councils exercise the powers that regional councils would have held, reporting directly to the national level.
+
+The adopting country selects its configuration through the transition provisions. Once adopted, changing the configuration follows the amendment procedure.
+
+## 6. Volume-to-Category Cross-Reference
+
+Statutes are organized into numbered volumes by subject area. Each volume groups related statutes to make navigation straightforward. The following table maps volume ranges to categories.
+
+| Statute Range | Category | Description |
+|---------------|----------|-------------|
+| 1001 to 1999 | Foundations | Core government structure, electoral machinery, and public finance |
+| 2001 to 2999 | Rights and Obligations | Civil rights enforcement, due process, and public accountability |
+| 3001 to 3999 | Criminal Law | Offenses, procedure, evidence, sentencing, and corrections |
+| 4001 to 4999 | Commerce and Property | Contracts, corporate forms, intellectual property, and land |
+| 5001 to 5999 | Infrastructure and Environment | Transport, energy, water, spectrum, and environmental standards |
+| 6001 to 6999 | Social Services | Education delivery, health delivery, and social insurance |
+| 7001 to 7999 | Security and Defense | National defense, intelligence oversight, and emergency powers |
+| 8000 to 8999 | Reserved | Reserved for future volumes |
+| 9000 to 9999 | Emergency | Emergency-only instruments, subject to strict sunset and renewal |

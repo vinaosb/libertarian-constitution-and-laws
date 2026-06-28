@@ -4,15 +4,15 @@ This is a **legal drafting repository**, not a codebase. The deliverables are se
 
 ## Deliverables
 
-| File | Contents |
+| Directory / File | Contents |
 |---|---|
-| `constitution-draft.md` | Preamble + Articles I-XIII (Foundational Principles, Rights, Age of Majority, Government, Collective Functions, Economy, Criminal Justice, Citizenship, Emergency, Secession, Amendment, Transition, Supremacy) |
-| `annexes-draft.md` | Annexes A-L (detailed frameworks cross-referenced to the constitution, including Regional Governance Framework) |
-| `statutes-draft.md` | Statutes 1-68 (some marked `(Organic)` = require supermajority / higher amendment threshold) |
-| `treaties-draft.md` | Treaty implementation guide (27 international conventions, 3 priority tiers, roadmap) |
-| `regional-draft.md` | Model regional legislation (education delivery, healthcare delivery, transport coordination, watershed management, fire response) |
-| `regulations-draft.md` | Executive regulations implementing statutes (tax procedures, water quality standards, air quality thresholds, food labeling, spectrum parameters, customs valuation) |
-| `local-draft.md` | Model local authority ordinances (governance, waste collection, streets, fire coordination, zoning, privatization transition) |
+| `en/national/constitution/` (8 files) | Preamble + Articles I-XIII split into 7 modular files + 00-full-constitution.md consolidated copy |
+| `en/national/annexes/` (3 files) | Annexes A-L (detailed frameworks cross-referenced to the constitution, including Regional Governance Framework) |
+| `en/national/statutes/` (7 volumes) | Statutes 1-68 (some marked `(Organic)` = require supermajority / higher amendment threshold) |
+| `en/national/treaties/` (3 files) | Treaty implementation guide (27 international conventions, 3 priority tiers, roadmap) |
+| `en/national/regulations.md` | Executive regulations implementing statutes (tax procedures, water quality standards, air quality thresholds, food labeling, spectrum parameters, customs valuation) |
+| `en/regional/model-statutes/` (5 files) | Model regional legislation (education delivery, healthcare delivery, transport coordination, watershed management, fire response) |
+| `en/local/model-ordinances/` (9 files) | Model local authority ordinances (governance, waste collection, streets, fire coordination, zoning, privatization transition) |
 
 Legal hierarchy (Annex J, Section 2): Constitution and Annexes are supreme. Below them, in descending order: treaties, organic statutes, ordinary statutes, regional legislation, regulations, and local ordinances.
 
@@ -25,7 +25,7 @@ Legal hierarchy (Annex J, Section 2): Constitution and Annexes are supreme. Belo
 
 ## Drafting conventions (MANDATORY — easy to violate silently)
 
-These are repo-specific style rules, enforced across all seven documents. Violations have been caught and fixed in every prior wave.
+These are repo-specific style rules, enforced across all seven document groups. Violations have been caught and fixed in every prior wave.
 
 ### Language rules
 - **No acronyms.** Spell out on every use: "non-aggression principle" (never "NAP"), "build-operate-transfer" (never "BOT"), "United Nations Convention on the Law of the Sea" (never "UNCLOS"). International frameworks, act names, and tests are all spelled in full.
@@ -40,7 +40,7 @@ These are repo-specific style rules, enforced across all seven documents. Violat
 - Every clause has exactly one possible reading.
 
 ### Readability target (Flesch-Kincaid)
-- **Target: Grade 12 or below** across all seven documents (Flesch-Kincaid Grade Level).
+- **Target: Grade 12 or below** across all seven document groups (Flesch-Kincaid Grade Level).
 - This target is a goal, not an absolute ceiling. Single clauses may exceed it where legal precision demands long conditional sentences with multiple conditions, exceptions, or thresholds.
 - Strategies to hit the target (in priority order): (1) split long sentences at natural clause boundaries into shorter separate sentences; (2) replace multi-syllable words with shorter synonyms where precision is preserved; (3) prefer active voice over passive; (4) remove redundant qualifiers ("shall be required to" becomes "shall"); (5) move lists of conditions into lettered or numbered subsections rather than inline chains.
 - Do NOT achieve the target by: removing defined terms, dropping precision qualifiers, merging distinct rules into vague single sentences, or introducing ambiguity.
@@ -66,17 +66,23 @@ These are repo-specific style rules, enforced across all seven documents. Violat
 ### Placeholders
 - `[TO BE DETERMINED BY ADOPTING COUNTRY]` is the standard placeholder for country-specific blanks (preamble, land borders, official language, national capital, ratification procedure). Preserve this exact string; do not invent values.
 
-## Operational gotchas (Windows / PowerShell)
+## Operational notes
 
-These have cost real time in prior sessions.
-
-- **Files are CRLF-encoded.** The `grep`/`rg` tool can return **zero matches** on these files even when the content exists. If a search comes back empty unexpectedly, re-run with PowerShell `Select-String` (e.g. `Select-String -Path .\*-draft.md -Pattern "..."`) which handles CRLF correctly.
+- **Files are LF-encoded** (Unix line endings). All tools work normally; no CRLF workarounds needed.
 - **PowerShell `Set-Content -Encoding UTF8` adds a BOM**, which breaks downstream tooling. To write/rewrite a draft while preserving BOM-less UTF-8, use:
   ```powershell
   [System.IO.File]::WriteAllText($path, $content, [System.Text.UTF8Encoding]::new($false))
   ```
 - Prefer the `edit` tool over full rewrites whenever possible to avoid touching encoding.
-- When inserting a new Statute or Annex between existing ones, also verify renumbering and cross-references in the other two documents.
+- When inserting a new Statute or Annex between existing ones, also verify renumbering and cross-references across all affected documents.
+
+### Legal Code System
+
+The legal code uses a digit-count hierarchy: each digit position represents a level in the legal order. See `docs/LEGAL-NUMBERING.md` for the full specification.
+
+### Modular Framework
+
+The repository uses a modular framework architecture where parameterized content modules (in `en/modules/`) can be composed with base legal texts. See `docs/FRAMEWORK-ARCHITECTURE.md` for the architecture overview and composition rules.
 
 ## Working on this repo
 
