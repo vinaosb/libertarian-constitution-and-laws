@@ -1,14 +1,14 @@
 # Local Law Framework
 
-This document contains Model Local Ordinances under Annex J. Local Authorities created under Annex J may adopt these provisions as Local ordinances. They may adapt them locally.
+This document contains Model Local Ordinances under Annex 10. Local Authorities created under Annex 10 may adopt these provisions as Local ordinances. They may adapt them locally.
 
-Annex J, Section 2, sets the legal hierarchy. The Constitution and Annexes are supreme. Next come treaties. Then come organic statutes, ordinary statutes, regional legislation, regulations, and Local ordinances. Local ordinances are the lowest level of law. They may not conflict with any higher level.
+Annex 10, Section 2, sets the legal hierarchy. The Constitution and Annexes are supreme. Next come treaties. Then come organic statutes, ordinary statutes, regional legislation, regulations, and Local ordinances. Local ordinances are the lowest level of law. They may not conflict with any higher level.
 
-All Local powers are subject to the safeguards of Annex J, Section 6. Those safeguards include the ban on single-employer dominance of Local governance.
+All Local powers are subject to the safeguards of Annex 10, Section 6. Those safeguards include the ban on single-employer dominance of Local governance.
 
 ---
 
-## Model Local Ordinance 1: Local Governance
+## Local Ordinance 01001: Local Governance
 
 ### Section 1: Local Council
 
@@ -18,7 +18,7 @@ All Local powers are subject to the safeguards of Annex J, Section 6. Those safe
 
 (c) Elections shall be held concurrently with national elections. The Electoral Commission shall administer Local elections under the same rules that govern national elections.
 
-(d) No officer, director, or shareholder holding more than ten percent of any single employer within the Local Authority may hold elected Local office during that employment or ownership. The same rule shall continue for two years after that employment or ownership ends. This is required by Annex J, Section 6, item 3.
+(d) No officer, director, or shareholder holding more than ten percent of any single employer within the Local Authority may hold elected Local office during that employment or ownership. The same rule shall continue for two years after that employment or ownership ends. This is required by Annex 10, Section 6, item 3.
 
 ### Section 2: Local Executive
 
@@ -32,17 +32,17 @@ All Local powers are subject to the safeguards of Annex J, Section 6. Those safe
 
 (b) The Local Authority shall publish an annual budget. It shall also publish an annual report on expenditure and service delivery. Both shall be subject to audit by the national Audit Office.
 
-(c) All Local contracts shall comply with the Procurement and Public Administration Act (Statute 8). This includes the national electronic procurement system. It also includes mandatory publication and electronic auctions for standardized goods and services.
+(c) All Local contracts shall comply with the Procurement and Public Administration Act (Statute 7001). This includes the national electronic procurement system. It also includes mandatory publication and electronic auctions for standardized goods and services.
 
 ---
 
-## Model Local Ordinance 2: Waste Collection
+## Local Ordinance 01002: Waste Collection
 
 ### Section 1: Private Collection
 
 (a) Waste collection within the Local Authority shall be provided by private haulers under contract with households and businesses. No Local monopoly on waste collection shall be established.
 
-(b) The Local Authority shall not require any Person to use a designated hauler. Households and businesses are free to choose any hauler. They may also transport their own waste. This may be done to a licensed facility under the Waste Management and Circular Economy Act (Statute 47).
+(b) The Local Authority shall not require any Person to use a designated hauler. Households and businesses are free to choose any hauler. They may also transport their own waste. This may be done to a licensed facility under the Waste Management and Circular Economy Act (Statute 6006).
 
 (c) The Local Authority may designate a default hauler for properties that have not arranged collection. This may be done to prevent the accumulation of waste. The property owner shall be billed at the hauler's published rate. The owner may switch to any other hauler at any time.
 
@@ -52,24 +52,24 @@ All Local powers are subject to the safeguards of Annex J, Section 6. Those safe
 |---|---|
 | routing | the Local Authority shall coordinate the routing of waste collection vehicles to minimize disruption |
 | collection days | the Local Authority may designate collection days for each street |
-| facility registry | the Local Authority shall maintain a public registry of licensed waste facilities within reasonable distance, as licensed under Statute 47 |
+| facility registry | the Local Authority shall maintain a public registry of licensed waste facilities within reasonable distance, as licensed under Statute 6006 |
 
 ### Section 3: Transitional Subsidy
 
-During the transitional period established by Statute 47, Section 3(c), the Local Authority may subsidize waste collection for indigent households. The subsidy shall be funded from the Local share of the national tax revenue. It shall be means-tested. It shall not exceed the cost of basic collection service.
+During the transitional period established by Statute 6006, Section 3(c), the Local Authority may subsidize waste collection for indigent households. The subsidy shall be funded from the Local share of the national tax revenue. It shall be means-tested. It shall not exceed the cost of basic collection service.
 
 ---
 
-## Model Local Ordinance 3: Local Streets and Right-of-Way
+## Local Ordinance 01003: Local Streets and Right-of-Way
 
 ### Section 1: Street Management
 
 | Matter | Rule |
 |---|---|
-| inventory | the Local Authority shall maintain an inventory of local streets, sidewalks, and access roads within Local boundaries, as established by Annex J, Section 3, item (b) |
+| inventory | the Local Authority shall maintain an inventory of local streets, sidewalks, and access roads within Local boundaries, as established by Annex 10, Section 3, item (b) |
 | maintenance model | local streets shall be maintained by private operators under contract with the Local Authority |
 | funding | user fees, parking charges where applicable, and the Local share of national tax revenue |
-| inter-city roads and highways | these are subject to mandatory privatization under Article V of the Constitution and are not the responsibility of the Local Authority |
+| inter-city roads and highways | these are subject to mandatory privatization under Article 5 of the Constitution and are not the responsibility of the Local Authority |
 
 ### Section 2: Right-of-Way Management
 
@@ -89,13 +89,13 @@ During the transitional period established by Statute 47, Section 3(c), the Loca
 
 ---
 
-## Model Local Ordinance 4: Fire and Emergency Coordination
+## Local Ordinance 01004: Fire and Emergency Coordination
 
 ### Section 1: Private Fire Companies
 
 | Matter | Rule |
 |---|---|
-| fire protection model | fire protection shall be provided on a market basis through private fire companies and insurance, as established by Constitution, Article V, Section 7 |
+| fire protection model | fire protection shall be provided on a market basis through private fire companies and insurance, as established by Constitution, Article 5, Section 7 |
 | Local department limit | the Local Authority shall not operate a fire department except during the transitional period |
 | registry | the Local Authority shall maintain a registry of private fire companies serving the Local area and their service boundaries |
 
@@ -104,7 +104,7 @@ During the transitional period established by Statute 47, Section 3(c), the Loca
 | Matter | Rule |
 |---|---|
 | local mutual aid | the Local Authority shall facilitate mutual aid agreements among private fire companies serving the Local area |
-| forest fire coordination | the Local Authority shall also facilitate agreements between local fire companies and regional forest fire companies under Statute 44, Section 8 |
+| forest fire coordination | the Local Authority shall also facilitate agreements between local fire companies and regional forest fire companies under Statute 6003, Section 8 |
 | voluntariness | mutual aid shall be voluntary |
 | no compulsion | the Local Authority shall not compel any fire company to respond outside its service area |
 
@@ -112,14 +112,14 @@ During the transitional period established by Statute 47, Section 3(c), the Loca
 
 | Matter | Rule |
 |---|---|
-| authority | during the transitional period under Constitution, Article V, Section 7, the Local Authority may run a transitional Local fire service |
+| authority | during the transitional period under Constitution, Article 5, Section 7, the Local Authority may run a transitional Local fire service |
 | end point | this authority ends when private coverage reaches eighty percent of the population |
-| funding | the transitional fire service shall be funded from the Local land value fee authorized by Annex J, Section 5 |
+| funding | the transitional fire service shall be funded from the Local land value fee authorized by Annex 10, Section 5 |
 | scale-down | the service shall be reduced annually as private coverage expands |
 | operations | operational services shall be contracted to private providers where feasible |
 | public report | the Local Authority shall publish an annual report on the percentage of the population covered by private fire companies |
 | Audit Office report | the Local Authority shall also report that percentage to the Audit Office |
-| purpose of report | the report shall support the certification required by Constitution, Article V, Section 7 |
+| purpose of report | the report shall support the certification required by Constitution, Article 5, Section 7 |
 
 ### Section 4: Emergency Dispatch
 
@@ -131,17 +131,17 @@ During the transitional period established by Statute 47, Section 3(c), the Loca
 
 ---
 
-## Model Local Ordinance 5: Local Services Transition
+## Local Ordinance 01005: Local Services Transition
 
 ### Section 1: Privatization Schedule
 
-(a) The Local Authority shall implement the transition of government services to private provision. The transition shall be consistent with Article V of the Constitution and with Article VI, Section 9. The following rules apply.
+(a) The Local Authority shall implement the transition of government services to private provision. The transition shall be consistent with Article 5 of the Constitution and with Article 6, Section 9. The following rules apply.
 
 | Service group | Governing rule |
 |---|---|
-| waste management | the timelines and procedures established by the Waste Management and Circular Economy Act (Statute 47) |
-| fire protection | the timelines and procedures established by Constitution, Article V, Section 7 |
-| other services that the private sector can provide | Constitution, Article V, Section 1 and Constitution, Article XII, Section 8 |
+| waste management | the timelines and procedures established by the Waste Management and Circular Economy Act (Statute 6006) |
+| fire protection | the timelines and procedures established by Constitution, Article 5, Section 7 |
+| other services that the private sector can provide | Constitution, Article 5, Section 1 and Constitution, Article 12, Section 8 |
 
 (b) The Local Authority shall publish an annual privatization progress report. The report shall identify each service, its current status, and the timeline for completion.
 
@@ -164,17 +164,17 @@ During the transitional period established by Statute 47, Section 3(c), the Loca
 
 | Matter | Rule |
 |---|---|
-| governing rule | public school assets shall be disposed of in accordance with Constitution, Article V, Section 10 |
+| governing rule | public school assets shall be disposed of in accordance with Constitution, Article 5, Section 10 |
 | no delay | no Local Authority shall delay disposition pending regional creation |
 | proceeds | all proceeds shall be deposited in the general fund of the national government |
 
 ---
 
-## Model Local Ordinance 6: Voluntary Zoning
+## Local Ordinance 01006: Voluntary Zoning
 
 ### Section 1: Zoning Optional
 
-(a) The Local Authority may adopt zoning ordinances regulating the use of land within Local boundaries, as authorized by Annex J, Section 3, item (c). No national mandate shall require the Local Authority to adopt zoning.
+(a) The Local Authority may adopt zoning ordinances regulating the use of land within Local boundaries, as authorized by Annex 10, Section 3, item (c). No national mandate shall require the Local Authority to adopt zoning.
 
 (b) If adopted, zoning shall be based on the principle of nuisance prevention, not social engineering. Zoning shall restrict only uses that cause Quantifiable Harm to neighboring properties.
 
@@ -207,7 +207,7 @@ During the transitional period established by Statute 47, Section 3(c), the Loca
 
 ---
 
-## Model Local Ordinance 7: Drinking Water Supply
+## Local Ordinance 01007: Drinking Water Supply
 
 ### Section 1: Private Franchise
 
@@ -226,14 +226,14 @@ During the transitional period established by Statute 47, Section 3(c), the Loca
 
 | Matter | Rule |
 |---|---|
-| delivery standard | the franchise operator shall deliver water meeting the drinking water quality standards published by the Scientific Authority under the Water Rights, Watershed, and Wetlands Act (Statute 43) |
+| delivery standard | the franchise operator shall deliver water meeting the drinking water quality standards published by the Scientific Authority under the Water Rights, Watershed, and Wetlands Act (Statute 6002) |
 | testing locations | the operator shall test water quality at the treatment plant and at representative points in the distribution network |
 | testing frequency | testing shall occur not less than monthly |
 | publication | the operator shall publish the results in a public registry |
 | basic liability rule | the operator shall be strictly liable for any Quantifiable Harm caused by delivery of water that does not meet the drinking water quality standards |
 | causation rule | liability shall apply regardless of the cause of non-compliance |
 | exception | liability does not apply where the non-compliance results entirely from events outside the operator's control after the water leaves the treatment plant and before it reaches the consumer's Property boundary |
-| certification | the operator may obtain voluntary certification of its water safety management system from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 39) |
+| certification | the operator may obtain voluntary certification of its water safety management system from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010) |
 
 ### Section 3: Rates and Connection
 
@@ -258,7 +258,7 @@ During the transitional period established by Statute 47, Section 3(c), the Loca
 
 ---
 
-## Model Local Ordinance 8: Wastewater and Sewer
+## Local Ordinance 01008: Wastewater and Sewer
 
 ### Section 1: Private Franchise
 
@@ -278,17 +278,17 @@ During the transitional period established by Statute 47, Section 3(c), the Loca
 | basic duty | where a centralized wastewater collection system exists and is operational, a property owner whose Property is served by the system shall connect to it within twelve months after receiving notice from the operator |
 | justification | this requirement is justified as prevention of aggression |
 | harm statement | untreated wastewater discharged to shared water or ground constitutes Quantifiable Harm to downstream Persons and to the environment |
-| exemption | a property owner is exempt where the owner installs and maintains an individual wastewater treatment system that meets the effluent standards of the Water Rights, Watershed, and Wetlands Act (Statute 43) |
-| certification for exemption | the individual system shall be certified by a body accredited under the Conformity Assessment and Accreditation Act (Statute 39) |
+| exemption | a property owner is exempt where the owner installs and maintains an individual wastewater treatment system that meets the effluent standards of the Water Rights, Watershed, and Wetlands Act (Statute 6002) |
+| certification for exemption | the individual system shall be certified by a body accredited under the Conformity Assessment and Accreditation Act (Statute 3010) |
 | connection fee cap | the connection fee shall be reasonable and shall not exceed the actual cost of connecting the Property to the nearest available point on the network |
 
 ### Section 3: Effluent Standards
 
-(a) The franchise operator shall treat wastewater to meet the effluent standards established under Regulation 43.3 issued under the Water Rights, Watershed, and Wetlands Act (Statute 43). It shall do so before discharge to any surface water or groundwater.
+(a) The franchise operator shall treat wastewater to meet the effluent standards established under Regulation 600203 issued under the Water Rights, Watershed, and Wetlands Act (Statute 6002). It shall do so before discharge to any surface water or groundwater.
 
 (b) The operator shall monitor effluent quality continuously for key parameters. It shall publish the results monthly.
 
-(c) The operator shall be strictly liable for any Quantifiable Harm caused by discharge of effluent that does not meet the applicable standards. This liability is in addition to any liability under Statute 43.
+(c) The operator shall be strictly liable for any Quantifiable Harm caused by discharge of effluent that does not meet the applicable standards. This liability is in addition to any liability under Statute 6002.
 
 ### Section 4: Rates
 
@@ -298,7 +298,7 @@ During the transitional period established by Statute 47, Section 3(c), the Loca
 
 ---
 
-## Model Local Ordinance 9: District Heating (Optional)
+## Local Ordinance 01009: District Heating (Optional)
 
 ### Section 1: Voluntary Framework
 
@@ -322,7 +322,7 @@ No law shall prohibit or restrict the installation of individual heating systems
 
 | Matter | Rule |
 |---|---|
-| safety compliance | the franchise operator shall comply with the safety standards of the Energy Act (Statute 61) for pipeline operation and for heat generation facilities |
+| safety compliance | the franchise operator shall comply with the safety standards of the Energy Act (Statute 7008) for pipeline operation and for heat generation facilities |
 | annual publication | the operator shall publish the thermal efficiency of the system annually |
 | efficiency measure | the publication shall include the ratio of useful heat delivered to fuel energy consumed |
 | liability rule | the operator shall be strictly liable for any Quantifiable Harm caused by pipeline failure |

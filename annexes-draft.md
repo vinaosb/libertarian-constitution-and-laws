@@ -1,10 +1,10 @@
 # Constitutional Annexes
 
-These annexes form part of this Constitution and have the same legal force. They may be amended only by the constitutional amendment process prescribed in Article XI.
+These annexes form part of this Constitution and have the same legal force. They may be amended only by the constitutional amendment process prescribed in Article 11.
 
 ---
 
-## Annex A: Organized Crime Framework.
+## Annex 1: Organized Crime Framework.
 
 ### Section 1: Definitions.
 
@@ -16,7 +16,7 @@ These annexes form part of this Constitution and have the same legal force. They
 
    (c) For a duration showing continuity rather than a one-time arrangement.
 
-   (d) For the purpose of committing two or more crimes falling within the categories of Aggression defined in Article I.
+   (d) For the purpose of committing two or more crimes falling within the categories of Aggression defined in Article 1.
 
    (e) With access to weapons as part of the organizational operations.
 
@@ -26,7 +26,7 @@ These annexes form part of this Constitution and have the same legal force. They
 
 ### Section 2: Supplementary Civil Proceeding for Asset Origin.
 
-1. The state may initiate a supplementary civil proceeding under the following conditions. First, there must be a criminal conviction under Article VII for an offense committed as part of an organized criminal organization. Second, there must be a judicial finding based on verifiable and objectively documented indicators that the convicted person held a position of membership in the organization. The proceeding shall determine the lawful origin of specific assets connected to the convicted person.
+1. The state may initiate a supplementary civil proceeding under the following conditions. First, there must be a criminal conviction under Article 7 for an offense committed as part of an organized criminal organization. Second, there must be a judicial finding based on verifiable and objectively documented indicators that the convicted person held a position of membership in the organization. The proceeding shall determine the lawful origin of specific assets connected to the convicted person.
 
 2. The prosecution in the supplementary proceeding shall bear the initial burden of proof. The prosecution must prove two facts by clear and convincing evidence. These are the criminal conviction and objective indicators of organizational membership. Once the prosecution meets this burden, the burden shifts. The convicted person shall then bear the burden of proving the lawful origin of each specific asset identified in the proceeding. The prosecution shall also bear the burden of proving by clear and convincing evidence that each specific asset is more likely than not derived from criminal activity. The convicted person's failure to prove lawful origin may be considered as evidence. This failure shall not alone satisfy the prosecution's burden.
 
@@ -50,23 +50,23 @@ These annexes form part of this Constitution and have the same legal force. They
 
 1. In criminal proceedings against persons charged with offenses committed as part of an organized criminal organization, the following procedural modifications shall apply.
 
-   (a) The accused shall be arraigned within twenty-four hours of arrest. This replaces the arraignment period established in Section 3 of the Criminal Procedure Act (Statute 2).
+   (a) The accused shall be arraigned within twenty-four hours of arrest. This replaces the arraignment period established in Section 3 of the Criminal Procedure Act (Organic Statute 701).
 
    (b) Co-defendants charged with offenses arising from the same organized criminal organization may be tried together in a collective trial. This is permitted only if the court determines on the record that individual participation can be established separately for each defendant. The court must also find that individual culpability can be established separately. Each defendant retains all individual rights. This includes the right to separate counsel. It includes the right to present an individual defense. It includes the right to individual verdict and sentencing.
 
-2. A person charged with an armed offense committed as part of an organized criminal organization shall be detained prior to trial only after a judicial hearing. The hearing shall be held within forty-eight hours of arrest. At this hearing, the court must make the individualized findings required by Article VII, Section 7(i). The court shall make specific findings of flight risk, witness intimidation, or danger to identified persons.
+2. A person charged with an armed offense committed as part of an organized criminal organization shall be detained prior to trial only after a judicial hearing. The hearing shall be held within forty-eight hours of arrest. At this hearing, the court must make the individualized findings required by Article 7, Section 7(i). The court shall make specific findings of flight risk, witness intimidation, or danger to identified persons.
 
-   The court shall conduct an individual judicial review of the detention every ninety days after that. At each review, the court shall determine whether continued detention is justified. The court shall base this determination on specific findings of flight risk, witness intimidation, or danger to the community. This ninety-day review period is an exception to the general thirty-day review period established in Article VII. This exception applies only to charges under this Annex.
+   The court shall conduct an individual judicial review of the detention every ninety days after that. At each review, the court shall determine whether continued detention is justified. The court shall base this determination on specific findings of flight risk, witness intimidation, or danger to the community. This ninety-day review period is an exception to the general thirty-day review period established in Article 7. This exception applies only to charges under this Annex.
 
 3. A person incarcerated for one hundred eighty or more days while awaiting trial or during trial on charges under this Annex shall have the right to file an individual appeal. The appeal shall concern the continuation of incarceration. The Court of Appeal shall hear the appeal. Nothing in this subsection guarantees a specific timeline for the resolution of such appeal.
 
 4. The court shall apply an enhanced sentencing multiplier to any person convicted of an offense committed as part of an organized criminal organization. The multiplier for organized crime involvement shall be one and one-half times the base sentence. If the offense was committed while armed, an additional multiplier of two times the base sentence shall apply. These multipliers are cumulative. A person convicted of an armed organized crime offense may therefore receive a sentence of three times the base sentence.
 
-5. The expedited procedural rules established by this Section shall remain in effect for ten years from the date of ratification of this Constitution. The legislature shall reaffirm these rules by formal vote before the expiration of each ten-year period. If the legislature fails to reaffirm, the rules shall expire at the end of the current ten-year period. Criminal proceedings governed by this Section shall then revert to the standard procedures established in Article VII.
+5. The expedited procedural rules established by this Section shall remain in effect for ten years from the date of ratification of this Constitution. The legislature shall reaffirm these rules by formal vote before the expiration of each ten-year period. If the legislature fails to reaffirm, the rules shall expire at the end of the current ten-year period. Criminal proceedings governed by this Section shall then revert to the standard procedures established in Article 7.
 
 ### Section 4: Non-Derogable Rights.
 
-1. No provision of this Annex shall suspend, reduce, limit, or modify any right guaranteed by Article II. The expedited proceedings authorized by this Annex operate within the full framework of constitutional rights.
+1. No provision of this Annex shall suspend, reduce, limit, or modify any right guaranteed by Article 2. The expedited proceedings authorized by this Annex operate within the full framework of constitutional rights.
 
 2. In any proceeding under this Annex, the accused shall retain all of the following rights without exception or modification.
 
@@ -112,11 +112,11 @@ These annexes form part of this Constitution and have the same legal force. They
 
 ---
 
-## Annex B: Military and Defense Specifics.
+## Annex 2: Military and Defense Specifics.
 
 ### Section 1: Civilian Command and Deployment.
 
-1. The National Council shall serve as the civilian commander-in-chief of all armed forces. This is provided in Article IV.
+1. The National Council shall serve as the civilian commander-in-chief of all armed forces. This is provided in Article 4.
 
 2. Deployment of armed forces abroad shall require prior legislative approval. This requires a simple majority of the legislature.
 
@@ -130,13 +130,13 @@ These annexes form part of this Constitution and have the same legal force. They
 
 ### Section 3: Domestic Operations.
 
-1. The armed forces shall not perform domestic law enforcement functions. This prohibition has one exception. During a declared emergency under Article IX, the armed forces may perform domestic law enforcement functions. This applies only for the duration of such emergency.
+1. The armed forces shall not perform domestic law enforcement functions. This prohibition has one exception. During a declared emergency under Article 9, the armed forces may perform domestic law enforcement functions. This applies only for the duration of such emergency.
 
 ### Section 4: Rules of Engagement.
 
 1. The rules of engagement governing all use of force by the armed forces shall be published and available to the public.
 
-2. All use of force by the armed forces shall be governed by the non-aggression principle established in Article I. Use of force shall be.
+2. All use of force by the armed forces shall be governed by the non-aggression principle established in Article 1. Use of force shall be.
 
    (a) Proportional. Force shall not exceed the minimum degree and duration necessary to neutralize a specific threat. Lethal force shall be authorized only against an imminent threat of death or serious bodily injury.
 
@@ -193,7 +193,7 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
 2. The government may commit in advance to purchase a specified number of units of a product that meets published specifications at a set price. The first participant to deliver a conforming product shall receive the contract.
 
-3. Both mechanisms described in this Section shall operate under the principles of general application established in Article VI. No procurement mechanism shall constitute state aid. No procurement mechanism shall constitute a targeted subsidy. No procurement mechanism shall constitute preferential treatment of any specific enterprise.
+3. Both mechanisms described in this Section shall operate under the principles of general application established in Article 6. No procurement mechanism shall constitute state aid. No procurement mechanism shall constitute a targeted subsidy. No procurement mechanism shall constitute preferential treatment of any specific enterprise.
 
 4. The legislature shall authorize specific prize and advance market commitment programs by statute. The executive branch shall implement programs as authorized.
 
@@ -234,7 +234,7 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
    (a) "Personal defense arm" means a weapon designed and intended for individual use in personal defense, including handguns, rifles, shotguns, and individual melee weapons.
 
-   (b) "Military-system arm" means a weapon or weapons platform designed primarily for organized military or militia operation. It is not readily adaptable to individual personal defense. Examples include crew-served machine guns, mortars, artillery, armored fighting vehicles, and military aircraft. A military-system arm is Property protected under Article II, Section 3, of the Constitution. It may be owned, stored, and maintained without registration or permit. The operation of a military-system arm in a public place is an activity subject to authorization under Article VI, Section 11, of the Constitution.
+   (b) "Military-system arm" means a weapon or weapons platform designed primarily for organized military or militia operation. It is not readily adaptable to individual personal defense. Examples include crew-served machine guns, mortars, artillery, armored fighting vehicles, and military aircraft. A military-system arm is Property protected under Article 2, Section 3, of the Constitution. It may be owned, stored, and maintained without registration or permit. The operation of a military-system arm in a public place is an activity subject to authorization under Article 6, Section 11, of the Constitution.
 
    (c) "Explosive weapon" means a device designed primarily to cause mass casualty, destruction, or damage through blast, fragmentation, or overpressure. Examples include grenades, bombs, rocket-propelled munitions, and improvised explosive devices. "Explosive weapon" does not include pyrotechnic articles. It does not include industrial explosives used in mining, demolition, or construction under the applicable safety standard. It also does not include small-arms ammunition whose explosive component is limited to the propellant charge.
 
@@ -242,7 +242,7 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
    (e) "Carry" means to have a weapon on one's person or in a vehicle in a public place in a manner ready for immediate use. "Operate" means to activate, fire, drive, or otherwise put into functional action a military-system arm in a public place.
 
-10. The ownership, storage, and maintenance of military-system arms shall not be restricted, registered, or licensed. The carrying or operation of a military-system arm in a public place is subject to authorization under Article VI, Section 11, of the Constitution, as an activity presenting a measurable risk of physical harm to others. Authorization may include published standards for safe operation, mandatory insurance, and designation of operation areas. No authorization regime shall prohibit the private ownership, storage, or possession of military-system arms on private property with the consent of the property owner.
+10. The ownership, storage, and maintenance of military-system arms shall not be restricted, registered, or licensed. The carrying or operation of a military-system arm in a public place is subject to authorization under Article 6, Section 11, of the Constitution, as an activity presenting a measurable risk of physical harm to others. Authorization may include published standards for safe operation, mandatory insurance, and designation of operation areas. No authorization regime shall prohibit the private ownership, storage, or possession of military-system arms on private property with the consent of the property owner.
 
 ### Section 10: Transition from Predecessor Armed Forces.
 
@@ -274,7 +274,7 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
 ---
 
-## Annex C: Intelligence and Surveillance Oversight.
+## Annex 3: Intelligence and Surveillance Oversight.
 
 ### Section 1: Judicial Warrant System.
 
@@ -364,7 +364,7 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
 ---
 
-## Annex D: Succession and Continuity.
+## Annex 4: Succession and Continuity.
 
 ### Section 1: Executive Succession.
 
@@ -378,7 +378,7 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
 4. Medical incapacity for purposes of this Section shall be established by a written certification. The certification shall come from no fewer than two qualified medical professionals. It shall be based on an examination of the Council member. The National Council shall by statute establish the criteria and procedures for determining medical incapacity. This shall include the right of the affected Council member to challenge a determination of incapacity before the Constitutional Court.
 
-5. An acting officeholder under this Section shall serve until a permanent replacement is appointed. The replacement shall be appointed in accordance with the procedures established in Article IV. The acting officeholder shall also serve until the original Council member is able to resume duties. The National Council shall nominate a permanent replacement within thirty days of the vacancy. The Constitutional Court shall confirm the replacement. If the National Council fails to nominate within the deadline, the Constitutional Court may initiate the appointment process.
+5. An acting officeholder under this Section shall serve until a permanent replacement is appointed. The replacement shall be appointed in accordance with the procedures established in Article 4. The acting officeholder shall also serve until the original Council member is able to resume duties. The National Council shall nominate a permanent replacement within thirty days of the vacancy. The Constitutional Court shall confirm the replacement. If the National Council fails to nominate within the deadline, the Constitutional Court may initiate the appointment process.
 
 ### Section 2: Legislative Continuity.
 
@@ -430,7 +430,7 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
 ---
 
-## Annex E: Treaty Ratification.
+## Annex 5: Treaty Ratification.
 
 ### Section 1: Ratification Tiers.
 
@@ -440,7 +440,7 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
 3. Tier Two treaties are those that affect constitutional rights, national sovereignty, defense commitments, or fiscal obligations above a threshold established by statute. A Tier Two treaty shall require the approval of two-thirds vote of the National Assembly. The legislature shall determine the applicable tier based on the actual provisions of the treaty. It shall not use the treaty's title. It shall not use the treaty's stated purpose.
 
-4. Tier Three treaties are those that transfer sovereign authority to an international body. This includes the power to legislate, adjudicate, or enforce laws within the jurisdiction of this Constitution. A Tier Three treaty shall require ratification by a mandatory referendum of the citizens. The referendum shall be conducted in accordance with the referendum procedures established in Article IV. The referendum shall present the full text or a comprehensive summary of the treaty to the voters.
+4. Tier Three treaties are those that transfer sovereign authority to an international body. This includes the power to legislate, adjudicate, or enforce laws within the jurisdiction of this Constitution. A Tier Three treaty shall require ratification by a mandatory referendum of the citizens. The referendum shall be conducted in accordance with the referendum procedures established in Article 4. The referendum shall present the full text or a comprehensive summary of the treaty to the voters.
 
 5. A treaty that contains provisions falling under more than one tier shall be ratified at the highest applicable tier. A treaty that transfers sovereign authority and also affects constitutional rights shall be treated as a Tier Three treaty.
 
@@ -452,7 +452,7 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
 3. Before a legislative vote on withdrawal, public notice of the intent to withdraw shall be published for a minimum of ninety days. The notice shall identify the treaty. It shall state the reasons for the proposed withdrawal. It shall describe the anticipated consequences of withdrawal.
 
-4. Citizens may trigger a referendum on the withdrawal of any treaty by gathering the number of signatures required by the direct democracy provisions of Article IV. The referendum shall be held within one hundred eighty days of certification of the petition. The ballot shall present the question of withdrawal in clear and neutral language. It shall include a summary of the arguments for and against withdrawal prepared by the Electoral Commission.
+4. Citizens may trigger a referendum on the withdrawal of any treaty by gathering the number of signatures required by the direct democracy provisions of Article 4. The referendum shall be held within one hundred eighty days of certification of the petition. The ballot shall present the question of withdrawal in clear and neutral language. It shall include a summary of the arguments for and against withdrawal prepared by the Electoral Commission.
 
 ### Section 3: Pre-Ratification Classification Review.
 
@@ -470,7 +470,7 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
 1. No provision of any treaty shall override, modify, limit, or suspend any constitutional right or entrenched clause. This applies regardless of the ratification threshold applicable to that treaty. This prohibition is absolute. It shall not be waived by any provision of the treaty itself.
 
-2. Before ratification of any Tier Two or Tier Three treaty, the Constitutional Court shall issue a binding pre-ratification review. The review shall determine whether the treaty is compatible with the rights and provisions of this Constitution. The review shall be completed within forty-five days of the request. If the Court finds incompatibility, ratification shall be prohibited. The treaty must be amended to achieve compatibility. Alternatively, the Constitution must be amended pursuant to Article XI.
+2. Before ratification of any Tier Two or Tier Three treaty, the Constitutional Court shall issue a binding pre-ratification review. The review shall determine whether the treaty is compatible with the rights and provisions of this Constitution. The review shall be completed within forty-five days of the request. If the Court finds incompatibility, ratification shall be prohibited. The treaty must be amended to achieve compatibility. Alternatively, the Constitution must be amended pursuant to Article 11.
 
 3. All treaties shall be non-self-executing. A treaty shall create no domestic legal effect until the legislature enacts implementing legislation. The legislation must comply with all constitutional constraints. No person shall invoke the provisions of an unimplemented treaty as a basis for any legal right or obligation in domestic law.
 
@@ -480,7 +480,7 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
 ---
 
-## Annex F: Election Rules and Anti-Backsliding.
+## Annex 6: Election Rules and Anti-Backsliding.
 
 ### Section 1: Entrenched Election Rules.
 
@@ -494,13 +494,13 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
    (d) Campaign finance rules. This includes contribution limits. It also includes disclosure requirements. It also includes prohibition on public funding of political parties.
 
-2. No provision of this Section shall be suspended, waived, or set aside during any emergency. This includes an emergency declared under Article IX of the Constitution.
+2. No provision of this Section shall be suspended, waived, or set aside during any emergency. This includes an emergency declared under Article 9 of the Constitution.
 
 ### Section 2: Twelve-Month Legislative Freeze.
 
 1. No law that affects electoral procedures shall be enacted or take effect within twelve months before a scheduled election. This applies to laws affecting district boundaries, voting methods, campaign finance rules, or the administration of elections.
 
-2. For purposes of this Section, a "scheduled election" means an election whose date has been fixed by law. It may also be fixed by the Electoral Commission. The fixing shall be in accordance with the procedures established in Article IV of the Constitution.
+2. For purposes of this Section, a "scheduled election" means an election whose date has been fixed by law. It may also be fixed by the Electoral Commission. The fixing shall be in accordance with the procedures established in Article 4 of the Constitution.
 
 3. Exception. where a natural disaster affects the physical logistics of conducting an election, the legislature may enact emergency electoral procedures. This requires a vote of three-fourths of its members. The natural disaster must affect the logistics of conducting the election. This includes damage to polling places, disruption of transportation, or displacement of voters. Such emergency procedures shall apply only to the election affected by the natural disaster. They shall expire upon the certification of the election results.
 
@@ -526,23 +526,23 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
    (c) Investigation of electoral fraud upon complaint or upon the Commission's own initiative.
 
-   (d) Administration of referenda and initiatives in accordance with Article IV of the Constitution.
+   (d) Administration of referenda and initiatives in accordance with Article 4 of the Constitution.
 
    (e) Publication of all election data, including voter turnout, results by district, and any irregularities identified.
 
 ### Section 4: Spectrum and Broadcasting.
 
-1. No media regulator or content regulator shall be established. Broadcast spectrum is a finite natural resource. It shall not be treated as permanent property. Spectrum shall be allocated through periodic auction as a time-limited concession. This is established in the Authorization and Market Access Act (Statute 15), Section 6(a). The concession holder pays an annual spectrum rent to the public fund. The concession reverts for re-auction at the end of the term. No content regulation, speech condition, or editorial requirement shall be imposed as a condition of any spectrum concession.
+1. No media regulator or content regulator shall be established. Broadcast spectrum is a finite natural resource. It shall not be treated as permanent property. Spectrum shall be allocated through periodic auction as a time-limited concession. This is established in the Authorization and Market Access Act (Organic Statute 707), Section 6(a). The concession holder pays an annual spectrum rent to the public fund. The concession reverts for re-auction at the end of the term. No content regulation, speech condition, or editorial requirement shall be imposed as a condition of any spectrum concession.
 
 2. No Person or entity holding spectrum rights shall be subject to content regulation by any government authority. They shall not be subject to licensing conditions on speech. They shall not be subject to regulatory oversight of publication or broadcast content.
 
-3. Disputes arising from speech, publication, or broadcast shall be resolved through the ordinary courts. This is in accordance with Article II of the Constitution and the non-aggression principle established in Article I of the Constitution. No specialized media tribunal or regulatory body shall be established for this purpose.
+3. Disputes arising from speech, publication, or broadcast shall be resolved through the ordinary courts. This is in accordance with Article 2 of the Constitution and the non-aggression principle established in Article 1 of the Constitution. No specialized media tribunal or regulatory body shall be established for this purpose.
 
-4. Technical matters related to spectrum interference, frequency coordination, and signal standards shall be governed by the Telecommunications and Spectrum Act (Statute 58). They shall also be governed by voluntary industry standards accredited under the National Accreditation Body.
+4. Technical matters related to spectrum interference, frequency coordination, and signal standards shall be governed by the Telecommunications and Spectrum Act (Statute 4006). They shall also be governed by voluntary industry standards accredited under the National Accreditation Body.
 
 ---
 
-## Annex G: Experimental Governance Zones.
+## Annex 7: Experimental Governance Zones.
 
 ### Section 1: Authorization.
 
@@ -560,7 +560,7 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
 2. If fewer than twenty percent of registered voters residing within the proposed zone boundaries participate in the establishment referendum, the establishment shall fail. This failure is for insufficient engagement. It applies regardless of the vote outcome.
 
-3. The referendum required by this Section shall be administered by the Electoral Commission in accordance with the election procedures established in Article IV of the Constitution.
+3. The referendum required by this Section shall be administered by the Electoral Commission in accordance with the election procedures established in Article 4 of the Constitution.
 
 ### Section 3: Operational Requirements.
 
@@ -600,7 +600,7 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
 ### Section 6: Revenue Sharing.
 
-1. An experimental governance zone remains subject only to the generally applicable national tax system established in Article VI of the Constitution. Any administrative fees retained by a zone shall be published. They shall be cost-based. They shall be limited to zone administrative revenue. No separate zone revenue-sharing charge shall be imposed unless an organic statute defines it with precision.
+1. An experimental governance zone remains subject only to the generally applicable national tax system established in Article 6 of the Constitution. Any administrative fees retained by a zone shall be published. They shall be cost-based. They shall be limited to zone administrative revenue. No separate zone revenue-sharing charge shall be imposed unless an organic statute defines it with precision.
 
 ### Section 7: Dispute Resolution.
 
@@ -630,7 +630,7 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
 ---
 
-## Annex H: Sortition Advisory Bodies.
+## Annex 8: Sortition Advisory Bodies.
 
 ### Section 1: Authorization and Establishment.
 
@@ -668,7 +668,7 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
 ---
 
-## Annex I: Space Resource Rights.
+## Annex 9: Space Resource Rights.
 
 ### Section 1: No Territorial Sovereignty.
 
@@ -704,19 +704,19 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
 ---
 
-## Annex J: Territorial Organization and Local Autonomy.
+## Annex 10: Territorial Organization and Local Autonomy.
 
 ### Section 1: Constitutional Principle and Subsidiarity.
 
 1. All governmental powers not exclusively vested in the national government by this Constitution are reserved first to Local Authorities. A region may exercise a power only where a matter demonstrably exceeds the capacity of a single Local Authority. A region may also exercise a power only where the matter exceeds the territorial reach of a single Local Authority. Regions and Local Authorities are autonomous in their respective spheres of competence.
 
-2. The national government shall exercise only those powers expressly granted to it by the Constitution. All other powers shall be exercised at the lowest level capable of effective performance. The level may be regional. It may also be Local. This follows the principle of subsidiarity established in Article I of the Constitution.
+2. The national government shall exercise only those powers expressly granted to it by the Constitution. All other powers shall be exercised at the lowest level capable of effective performance. The level may be regional. It may also be Local. This follows the principle of subsidiarity established in Article 1 of the Constitution.
 
 3. Regions and Local Authorities coordinate with national government agencies at the local and regional level. However, they shall not direct national functions. They shall not control national functions. They shall not supervise national functions.
 
 ### Section 2: Structure and Regional Governance.
 
-1. A regional tier of government may exist between the national government and Local Authorities. This is established in Annex L of this Constitution. Regions are created by organic statute. They are based on geographic coherence, population, and the principle of subsidiarity. A region shall comprise not fewer than three Local Authorities. A region shall serve as an intermediate level for matters that exceed the capacity of a single Local Authority. Such matters must not require national uniformity.
+1. A regional tier of government may exist between the national government and Local Authorities. This is established in Annex 12 of this Constitution. Regions are created by organic statute. They are based on geographic coherence, population, and the principle of subsidiarity. A region shall comprise not fewer than three Local Authorities. A region shall serve as an intermediate level for matters that exceed the capacity of a single Local Authority. Such matters must not require national uniformity.
 
 2. Local Authorities shall be created by statute. The statute shall establish minimum population and geographic thresholds for the creation of a Local Authority.
 
@@ -728,9 +728,9 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
 1. Local Authorities shall have competence over the following matters. This list is illustrative, not exhaustive.
 
-   (a) Local police liaison. This means coordination with national police and private security providers. Operational policing shall remain a national function in accordance with Article V of the Constitution.
+   (a) Local police liaison. This means coordination with national police and private security providers. Operational policing shall remain a national function in accordance with Article 5 of the Constitution.
 
-   (b) Local infrastructure. This includes roads, sidewalks, public lighting, and drainage within Local boundaries. Local Authorities may maintain urban roads directly or contract with private operators. Inter-city roads and highways shall be subject to mandatory privatization in accordance with Article V of the Constitution.
+   (b) Local infrastructure. This includes roads, sidewalks, public lighting, and drainage within Local boundaries. Local Authorities may maintain urban roads directly or contract with private operators. Inter-city roads and highways shall be subject to mandatory privatization in accordance with Article 5 of the Constitution.
 
    (c) Zoning, if the Local Authority chooses to implement zoning. No national mandate shall require Local Authorities to adopt zoning.
 
@@ -770,7 +770,7 @@ The weapon shall be reissued upon resumption of refresher obligations or upon ac
 
 ### Section 5: Local Taxation.
 
-1. Local Authorities may levy taxes. They are subject to the same constitutional constraints that apply to national taxation under Article VI of the Constitution. These constraints include uniformity, general application, and sunset.
+1. Local Authorities may levy taxes. They are subject to the same constitutional constraints that apply to national taxation under Article 6 of the Constitution. These constraints include uniformity, general application, and sunset.
 
 2. Local taxation shall be limited to the following categories.
 
@@ -828,7 +828,7 @@ The following matrix allocates each governmental function to the tier responsibl
 (l) Intellectual property registration and protection.
 (m) Competition law and market access authorization.
 
-**Regional Competence.** The following functions shall be performed by regional legislatures and councils where a region has been created under Annex L:
+**Regional Competence.** The following functions shall be performed by regional legislatures and councils where a region has been created under Annex 12:
 
 (a) Education delivery. This includes administration of the education voucher system. It also includes coordination of private schools. It also includes management of transitional public school privatization. All of this is under national minimum standards.
 (b) Healthcare delivery. This includes administration of healthcare savings accounts. It also includes coordination of private hospitals and clinics. It also includes emergency medical services coordination. All of this is under national minimum standards.
@@ -845,8 +845,8 @@ The following matrix allocates each governmental function to the tier responsibl
 (d) Voluntary zoning, if the local authority chooses to adopt it. Any such zoning shall be limited to nuisance prevention.
 (e) Local emergency dispatch, operated by private contractors.
 (f) Utility service franchise coordination. A local authority may award, by competitive tender, a franchise to a private operator within the local authority area. The franchise may cover the supply of drinking water. It may also cover the collection and treatment of wastewater. It may also cover the operation of a district heating network. A franchise shall be awarded for a term not exceeding twenty-five years. A franchise shall be non-exclusive where more than one operator can physically compete. The local authority shall not operate any utility service directly except during a transitional period. This transitional period shall not exceed ten years from the effective date. During this period, a private operator is being procured.
-(g) Sewer connection requirement. Where a centralized wastewater collection and treatment system exists and is operational, a property owner whose Property is served by the system shall connect to it. This applies provided that the connection fee is reasonable. The system must also meet the effluent standards of the Water Rights, Watershed, and Wetlands Act (Statute 43). This requirement is justified as prevention of aggression. Untreated wastewater discharged to shared water constitutes Quantifiable Harm to downstream Persons. A property owner who installs and maintains an individual treatment system that meets the effluent standards of Statute 43 is exempt from the connection requirement.
-(h) Building permit registration. a local authority shall register building permits issued by private certified inspectors. The registration shall occur within fourteen days of application. A permit is deemed issued if the local authority does not respond within fourteen days. Where a local authority lacks the technical capacity to maintain a permit registry, the regional authority shall serve as the default registry. The technical review of building plans shall be performed exclusively by private inspectors. These inspectors must be accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 39). No government body shall perform technical review. For large-scale projects exceeding thresholds set by regulation, additional requirements apply. These projects include high-rise buildings, industrial facilities, hospitals, and major infrastructure. The technical review shall require certification by an inspector holding advanced structural accreditation. The project sponsor shall obtain an independent second review by a different accredited firm. The thresholds and the advanced accreditation categories shall be published by the National Accreditation Body. The cost of all reviews shall be borne by the project sponsor.
+(g) Sewer connection requirement. Where a centralized wastewater collection and treatment system exists and is operational, a property owner whose Property is served by the system shall connect to it. This applies provided that the connection fee is reasonable. The system must also meet the effluent standards of the Water Rights, Watershed, and Wetlands Act (Statute 6002). This requirement is justified as prevention of aggression. Untreated wastewater discharged to shared water constitutes Quantifiable Harm to downstream Persons. A property owner who installs and maintains an individual treatment system that meets the effluent standards of Statute 6002 is exempt from the connection requirement.
+(h) Building permit registration. a local authority shall register building permits issued by private certified inspectors. The registration shall occur within fourteen days of application. A permit is deemed issued if the local authority does not respond within fourteen days. Where a local authority lacks the technical capacity to maintain a permit registry, the regional authority shall serve as the default registry. The technical review of building plans shall be performed exclusively by private inspectors. These inspectors must be accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010). No government body shall perform technical review. For large-scale projects exceeding thresholds set by regulation, additional requirements apply. These projects include high-rise buildings, industrial facilities, hospitals, and major infrastructure. The technical review shall require certification by an inspector holding advanced structural accreditation. The project sponsor shall obtain an independent second review by a different accredited firm. The thresholds and the advanced accreditation categories shall be published by the National Accreditation Body. The cost of all reviews shall be borne by the project sponsor.
 
 **Shared Competence with Standards Floor.** The following functions have national minimum standards that regional and local authorities may exceed but not fall below:
 
@@ -860,11 +860,11 @@ The following matrix allocates each governmental function to the tier responsibl
 
 ---
 
-## Annex K: Environmental Non-Aggression Principle Framework.
+## Annex 11: Environmental Non-Aggression Principle Framework.
 
 ### Section 1: Core Principle.
 
-1. Pollution constitutes aggression under the non-aggression principle. This is established in Article I of the Constitution. Environmental harm crossing property boundaries is trespass. It is also nuisance. It is also strict liability tort. Such harm shall be remedied through private legal action. It shall not be remedied through centralized regulatory command.
+1. Pollution constitutes aggression under the non-aggression principle. This is established in Article 1 of the Constitution. Environmental harm crossing property boundaries is trespass. It is also nuisance. It is also strict liability tort. Such harm shall be remedied through private legal action. It shall not be remedied through centralized regulatory command.
 
 2. No centralized environmental regulatory agency shall be established. No government body shall have the authority to issue preemptive environmental permits for routine emissions. No government body shall impose command-and-control regulation of lawful economic activity. Where required, environmental and social impact assessment shall be conducted exclusively by private accredited assessors. This shall operate under Section 10 of this Annex.
 
@@ -910,7 +910,7 @@ The following matrix allocates each governmental function to the tier responsibl
 
 2. Class actions shall be permitted for widespread contamination that affects multiple persons. The requirements for class certification shall be established by statute.
 
-3. Nothing in this Annex shall limit the standing provisions established in Article VII of the Constitution. Those provisions allow challenging government action regarding environmental regulation or enforcement.
+3. Nothing in this Annex shall limit the standing provisions established in Article 7 of the Constitution. Those provisions allow challenging government action regarding environmental regulation or enforcement.
 
 ### Section 8: Causation and Multi-Source Pollution.
 
@@ -938,7 +938,7 @@ The following matrix allocates each governmental function to the tier responsibl
 
 ### Section 10: Environmental and Social Impact Assessment.
 
-1. For projects subject to Tier 2 or Tier 3 authorization under the Authorization and Market Access Act (Statute 15), an environmental and social impact assessment shall be mandatory. The assessment shall form part of the authorization application. For all other projects, assessments are voluntary private instruments. They are prepared at the discretion of the project sponsor. Such voluntary assessments are typically prepared to satisfy the environmental and social frameworks of multilateral financial institutions. They also satisfy frameworks of export credit agencies. They also satisfy frameworks of private lenders. The legislature may by statute establish the risk thresholds and criteria. These determine which projects require Tier 2 or Tier 3 authorization.
+1. For projects subject to Tier 2 or Tier 3 authorization under the Authorization and Market Access Act (Organic Statute 707), an environmental and social impact assessment shall be mandatory. The assessment shall form part of the authorization application. For all other projects, assessments are voluntary private instruments. They are prepared at the discretion of the project sponsor. Such voluntary assessments are typically prepared to satisfy the environmental and social frameworks of multilateral financial institutions. They also satisfy frameworks of export credit agencies. They also satisfy frameworks of private lenders. The legislature may by statute establish the risk thresholds and criteria. These determine which projects require Tier 2 or Tier 3 authorization.
 
 2. Any assessment required under this Section shall be prepared exclusively by a private assessor. The assessor must be accredited by the national accreditation body established by statute. The government shall not conduct assessments itself. The government shall not employ a salaried assessing cadre.
 
@@ -946,7 +946,7 @@ The following matrix allocates each governmental function to the tier responsibl
 
 4. The primary mechanism for environmental enforcement remains the tort framework of this Annex. It also remains the private insurance market. Operators in high-risk sectors designated by statute shall maintain environmental liability insurance. They may also post a reclamation bond. These sectors include mining, oil and gas extraction, chemical manufacturing, and large-scale infrastructure. The insurance or bond shall be in an amount sufficient to cover the verified reasonable cost of remediation. It shall also cover third-party damages. The sufficiency of the insurance or bond shall be assessed by an assessor. The assessor must be accredited by the national accreditation body. The sufficiency shall be reviewed annually.
 
-5. The authorization framework established in Article VI of the Constitution shall apply where demonstrable public health or safety risk exists. This includes standards-based licensing for high-risk activities. In such cases, the government bears the burden of proof.
+5. The authorization framework established in Article 6 of the Constitution shall apply where demonstrable public health or safety risk exists. This includes standards-based licensing for high-risk activities. In such cases, the government bears the burden of proof.
 
 6. Private environmental auditing and certification by independent bodies shall operate as market signals. Certification shall not be required as a condition of lawful activity. This is except where this Annex or an organic statute expressly provides.
 
@@ -960,25 +960,25 @@ The following matrix allocates each governmental function to the tier responsibl
 
 ---
 
-## Annex L: Regional Governance Framework.
+## Annex 12: Regional Governance Framework.
 
 ### Section 1: Principle of Subsidiarity and Regional Competence.
 
 1. Governmental functions shall be exercised at the lowest level capable of effective performance. The national government shall exercise only those powers expressly granted to it by this Constitution. Remaining powers are reserved to regional legislatures. They are also reserved to Local Authorities. This reservation applies in descending order.
 
-2. A regional legislature may exercise competence in the following matters. This applies only where the matters are not reserved to the national government under Annex J, Section 4. It also applies only where the matters are not more appropriately handled by a Local Authority.
+2. A regional legislature may exercise competence in the following matters. This applies only where the matters are not reserved to the national government under Annex 10, Section 4. It also applies only where the matters are not more appropriately handled by a Local Authority.
 
-   (a) Education delivery. This includes administration of the education voucher system under the Education Standards and Certification Act (Statute 14). It also includes coordination of private schools within the region. It further includes management of transitional public school privatization under Article V, Section 10 of the Constitution.
+   (a) Education delivery. This includes administration of the education voucher system under the Education Standards and Certification Act (Statute 5003). It also includes coordination of private schools within the region. It further includes management of transitional public school privatization under Article 5, Section 10 of the Constitution.
 
-   (b) Healthcare delivery. This includes administration of healthcare savings accounts and the safety net under the Healthcare Act (Statute 4). It also includes coordination of private hospitals and clinics within the region. It further includes emergency medical services coordination.
+   (b) Healthcare delivery. This includes administration of healthcare savings accounts and the safety net under the Healthcare Act (Organic Statute 703). It also includes coordination of private hospitals and clinics within the region. It further includes emergency medical services coordination.
 
    (c) Regional transport infrastructure. This includes regional roads not designated as national infrastructure. It also includes regional public transit. It further includes ports of regional significance. It also includes regional airport coordination.
 
    (d) Regional land-use planning. This includes voluntary regional development frameworks. Local Authorities may adopt them by choice. It also includes coordination of infrastructure corridors crossing Local boundaries.
 
-   (e) Regional environmental coordination. This includes coordination of water resource management under Statute 43 across Local boundaries within a watershed. It also includes coordination of fire response under Statute 44 across Local boundaries.
+   (e) Regional environmental coordination. This includes coordination of water resource management under Statute 6002 across Local boundaries within a watershed. It also includes coordination of fire response under Statute 6003 across Local boundaries.
 
-   (f) Regional economic development. This includes promotion of investment in the region. It also includes coordination with the Investor Dispute Chamber under Statute 41.
+   (f) Regional economic development. This includes promotion of investment in the region. It also includes coordination with the Investor Dispute Chamber under Statute 2003.
 
 3. A matter is more appropriately handled by a Local Authority where the effects of the matter are confined to a single Local area. A matter is more appropriately handled by the national government where uniformity across all regions is required.
 
@@ -1014,7 +1014,7 @@ The following matrix allocates each governmental function to the tier responsibl
 
    (d) Revenue from regional concessions and spectrum rents. This applies where a spectrum concession or other concession is located within the region.
 
-2. The total combined national, regional, and Local tax burden on any individual income stream shall not exceed twenty percent. This is established in Annex J, Section 5, item 4. Regional revenue derived from the national tax share and user fees shall be accounted for within this cap.
+2. The total combined national, regional, and Local tax burden on any individual income stream shall not exceed twenty percent. This is established in Annex 10, Section 5, item 4. Regional revenue derived from the national tax share and user fees shall be accounted for within this cap.
 
 3. A region shall publish annual audited accounts, subject to audit by the national Audit Office.
 
@@ -1022,9 +1022,9 @@ The following matrix allocates each governmental function to the tier responsibl
 
 1. National statutes prevail over regional legislation within national competence. Regional legislation prevails over Local ordinances within regional competence.
 
-2. A regional legislature may not legislate on a matter reserved to the exclusive competence of the national government. This is established in Annex J, Section 4.
+2. A regional legislature may not legislate on a matter reserved to the exclusive competence of the national government. This is established in Annex 10, Section 4.
 
-3. A region may not preempt Local action on a matter within Local competence under Annex J, Section 3. The only exception is where the matter has demonstrable cross-boundary effects. A single Local Authority must be unable to address those effects.
+3. A region may not preempt Local action on a matter within Local competence under Annex 10, Section 3. The only exception is where the matter has demonstrable cross-boundary effects. A single Local Authority must be unable to address those effects.
 
 4. The Constitutional Court has exclusive jurisdiction over disputes between tiers. These disputes concern the allocation of powers between the national government, regions, and Local Authorities. In any such dispute, the principle of subsidiarity creates a presumption in favor of the lower tier.
 

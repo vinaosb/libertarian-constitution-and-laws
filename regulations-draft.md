@@ -2,15 +2,15 @@
 
 This document contains the rules that implement the statutes of the Republic. The National Council may issue a regulation only when a statute delegates that power. A regulation is subordinate to the statute it implements. It may not expand the statute. It may not contradict the statute. It may not override the statute.
 
-Annex J, Section 2 sets the legal hierarchy. The Constitution and Annexes are supreme. Below them are treaties, organic statutes, ordinary statutes, regional legislation, regulations, and Local ordinances.
+Annex 10, Section 2 sets the legal hierarchy. The Constitution and Annexes are supreme. Below them are treaties, organic statutes, ordinary statutes, regional legislation, regulations, and Local ordinances.
 
 The regulations in this document are organized by the statute each regulation implements.
 
 ---
 
-## Regulations under the Revenue and Funding Act (Statute 3)
+## Regulations under the Revenue and Funding Act (Organic Statute 702)
 
-### Regulation 3.1: Tax Assessment and Audit Procedures
+### Regulation 070201: Tax Assessment and Audit Procedures
 
 (a) Audit selection. The Tax Authority shall select returns for audit by using a risk-based algorithm.
 
@@ -62,7 +62,7 @@ The regulations in this document are organized by the statute each regulation im
 
 (v) Interest shall run from the original due date of payment to the date of actual payment.
 
-### Regulation 3.2: Tax Collection and Credit Verification Procedures
+### Regulation 070202: Tax Collection and Credit Verification Procedures
 
 (a) Consumption tax collection. Every registered seller shall remit the net consumption tax liability monthly by using the standardized application programming interface prescribed by the Tax Authority.
 
@@ -115,7 +115,7 @@ The regulations in this document are organized by the statute each regulation im
 
 (x) The ruling shall be binding on the Tax Authority for the transaction described.
 
-### Regulation 3.3: Land Value Assessment
+### Regulation 070203: Land Value Assessment
 
 (a) The land value fee shall be assessed on the unimproved value of land.
 
@@ -127,13 +127,13 @@ The regulations in this document are organized by the statute each regulation im
 
 (e) Assessments shall be updated annually.
 
-(f) A landowner may challenge an assessment by filing a valuation from an independent appraiser accredited by the National Accreditation Body under Statute 39.
+(f) A landowner may challenge an assessment by filing a valuation from an independent appraiser accredited by the National Accreditation Body under Statute 3010.
 
 ---
 
-## Regulations under the Water Rights, Watershed, and Wetlands Act (Statute 43)
+## Regulations under the Water Rights, Watershed, and Wetlands Act (Statute 6002)
 
-### Regulation 43.1: Water Quality Standards
+### Regulation 600201: Water Quality Standards
 
 (a) Ambient water quality standards for each managed water body shall be expressed by parameter.
 
@@ -159,7 +159,7 @@ The regulations in this document are organized by the statute each regulation im
 
 (g) It shall update the registry annually based on monitoring data.
 
-### Regulation 43.2: Drinking Water Quality Standards
+### Regulation 600202: Drinking Water Quality Standards
 
 (a) This Section applies to drinking water delivered through a piped supply system.
 
@@ -212,7 +212,7 @@ The regulations in this document are organized by the statute each regulation im
 
 (p) Results shall be published in a public registry within seven days after testing.
 
-### Regulation 43.3: Wastewater Effluent Standards
+### Regulation 600203: Wastewater Effluent Standards
 
 (a) Wastewater discharged from a treatment facility to any surface water shall meet the following minimum standards.
 
@@ -232,9 +232,9 @@ The regulations in this document are organized by the statute each regulation im
 
 (i) For those facilities, fecal coliform shall not exceed one thousand colony-forming units per one hundred milliliters.
 
-(j) The Scientific Authority may publish more or stricter parameters based on the class of the receiving water body under Regulation 43.1.
+(j) The Scientific Authority may publish more or stricter parameters based on the class of the receiving water body under Regulation 600201.
 
-### Regulation 43.4: Environmental Flow Determination
+### Regulation 600204: Environmental Flow Determination
 
 (a) The Scientific Authority shall determine the environmental flow regime for each managed watercourse.
 
@@ -248,11 +248,11 @@ The regulations in this document are organized by the statute each regulation im
 
 ---
 
-## Regulations under the Environmental Non-Aggression Principle Framework (Annex K)
+## Regulations under the Environmental Non-Aggression Principle Framework (Annex 11)
 
-These regulations are issued under Section 11 of the Carbon Cap-and-Trade Act (Statute 52). That Section authorizes the National Council to establish specific numeric limits for noise, odor, light, and ambient air quality. Those limits shall comply with Annex K, Sections 2 and 4 of the Constitution.
+These regulations are issued under Section 11 of the Carbon Cap-and-Trade Act (Statute 6011). That Section authorizes the National Council to establish specific numeric limits for noise, odor, light, and ambient air quality. Those limits shall comply with Annex 11, Sections 2 and 4 of the Constitution.
 
-### Regulation K.1: Noise, Odor, and Light Thresholds
+### Regulation 110001: Noise, Odor, and Light Thresholds
 
 (a) Noise thresholds:
 
@@ -275,7 +275,7 @@ These regulations are issued under Section 11 of the Carbon Cap-and-Trade Act (S
 
 (g) Light measurement shall be in the vertical plane facing the source.
 
-### Regulation K.3: Ambient Air Quality Standards
+### Regulation 110003: Ambient Air Quality Standards
 
 (a) The Scientific Authority shall establish ambient air quality standards for these pollutants.
 
@@ -312,11 +312,11 @@ These regulations are issued under Section 11 of the Carbon Cap-and-Trade Act (S
 
 (m) It shall publish monitoring results monthly in a public registry.
 
-(n) A Person whose emissions contribute to an exceedance of any standard shall be strictly liable under Annex K, Section 5, for Quantifiable Harm to persons in the affected area.
+(n) A Person whose emissions contribute to an exceedance of any standard shall be strictly liable under Annex 11, Section 5, for Quantifiable Harm to persons in the affected area.
 
-### Regulation K.2: Environmental and Social Impact Assessment Scope
+### Regulation 110002: Environmental and Social Impact Assessment Scope
 
-(a) An assessment under Annex K, Section 10, is required for an activity that exceeds any threshold in this Section.
+(a) An assessment under Annex 11, Section 10, is required for an activity that exceeds any threshold in this Section.
 
 1. capital investment exceeding one hundred thousand times the median daily national income.
 2. land disturbance exceeding five hectares.
@@ -329,9 +329,9 @@ These regulations are issued under Section 11 of the Carbon Cap-and-Trade Act (S
 
 ---
 
-## Regulations under the Food Safety Act (Statute 60)
+## Regulations under the Food Safety Act (Statute 5007)
 
-### Regulation 60.1: Food Labeling Requirements
+### Regulation 500701: Food Labeling Requirements
 
 (a) Mandatory label content shall include the following:
 
@@ -351,9 +351,9 @@ These regulations are issued under Section 11 of the Carbon Cap-and-Trade Act (S
 
 (e) At minimum, the list shall include cereals containing gluten, crustaceans, eggs, fish, peanuts, soybeans, milk, and tree nuts.
 
-### Regulation 60.2: Food Safety Certification Standards
+### Regulation 500702: Food Safety Certification Standards
 
-(a) Hazard Analysis and Critical Control Points certification shall be issued by certifiers accredited by the National Accreditation Body under Statute 39.
+(a) Hazard Analysis and Critical Control Points certification shall be issued by certifiers accredited by the National Accreditation Body under Statute 3010.
 
 (b) The certification shall verify the following matters:
 
@@ -369,9 +369,9 @@ These regulations are issued under Section 11 of the Carbon Cap-and-Trade Act (S
 
 ---
 
-## Regulations under the Telecommunications and Spectrum Act (Statute 58)
+## Regulations under the Telecommunications and Spectrum Act (Statute 4006)
 
-### Regulation 58.1: Spectrum Concession Technical Parameters
+### Regulation 400601: Spectrum Concession Technical Parameters
 
 (a) The National Council shall publish the frequency bands available for concession.
 
@@ -393,9 +393,9 @@ These regulations are issued under Section 11 of the Carbon Cap-and-Trade Act (S
 
 ---
 
-## Regulations under the Customs Documentation and Trade Facilitation Act (Statute 40)
+## Regulations under the Customs Documentation and Trade Facilitation Act (Statute 4002)
 
-### Regulation 40.1: Customs Valuation Procedure
+### Regulation 400201: Customs Valuation Procedure
 
 (a) The customs value of imported goods shall be determined in accordance with the following hierarchy of methods.
 
@@ -412,7 +412,7 @@ These regulations are issued under Section 11 of the Carbon Cap-and-Trade Act (S
 
 (c) The importer shall justify in writing the use of any other method.
 
-### Regulation 40.2: Rules of Origin
+### Regulation 400202: Rules of Origin
 
 (a) Goods shall be considered originating in a country if one of the following conditions applies.
 

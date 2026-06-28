@@ -1,18 +1,18 @@
 # Regional Legislation Framework
 
-This document contains model regional laws under Annex L. A Region created under Annex L may adopt these rules, with changes for regional conditions. Once adopted, they become regional law.
+This document contains model regional laws under Annex 12. A Region created under Annex 12 may adopt these rules, with changes for regional conditions. Once adopted, they become regional law.
 
-Annex J, Section 2 sets the legal hierarchy. The Constitution and Annexes are supreme. Next come treaties, organic statutes, ordinary statutes, regional legislation, regulations, and Local ordinances.
+Annex 10, Section 2 sets the legal hierarchy. The Constitution and Annexes are supreme. Next come treaties, organic statutes, ordinary statutes, regional legislation, regulations, and Local ordinances.
 
 Regional legislation may not conflict with a national organic statute or ordinary statute. It may not fall below national minimum standards. A Region may adopt higher standards when regional conditions require them.
 
 ---
 
-## Regional Act 1: Regional Education Implementation Act
+## Regional Act 01001: Regional Education Implementation Act
 
 ### Section 1: Purpose
 
-This Act applies Statute 14 within the region. It administers the education voucher system. It administers the transition of public schools to private operation under Constitution, Article V, Section 10. It coordinates education services for residents of the region.
+This Act applies Statute 5003 within the region. It administers the education voucher system. It administers the transition of public schools to private operation under Constitution, Article 5, Section 10. It coordinates education services for residents of the region.
 
 ### Section 2: Voucher Administration
 
@@ -22,15 +22,15 @@ This Act applies Statute 14 within the region. It administers the education vouc
 
 (c) A parent or guardian may use the education voucher at any accredited private school within the region. The voucher shall be portable across Local boundaries within the region.
 
-(d) The Regional Council shall not operate a school. It shall not fund a school. It shall not manage a school. Each school shall be a private entity operating under the standards of Statute 14.
+(d) The Regional Council shall not operate a school. It shall not fund a school. It shall not manage a school. Each school shall be a private entity operating under the standards of Statute 5003.
 
 ### Section 3: Transitional Privatization
 
-(a) The Regional Council shall carry out the transfer of public schools to private operation within the region. It shall meet the deadline established by Constitution, Article V, Section 10.
+(a) The Regional Council shall carry out the transfer of public schools to private operation within the region. It shall meet the deadline established by Constitution, Article 5, Section 10.
 
 (b) The Regional Council shall publish a transition plan within one year of the establishment of the region. The plan shall identify each public school. It shall state the proposed disposition of each school, whether by sale, lease, or conversion. It shall state the timeline.
 
-(c) Proceeds from the sale or lease of public school assets shall be deposited in the general fund of the national government, in accordance with Constitution, Article V, Section 10.
+(c) Proceeds from the sale or lease of public school assets shall be deposited in the general fund of the national government, in accordance with Constitution, Article 5, Section 10.
 
 ### Section 4: Special Needs
 
@@ -42,11 +42,11 @@ This Act applies Statute 14 within the region. It administers the education vouc
 
 ---
 
-## Regional Act 2: Regional Healthcare Delivery Act
+## Regional Act 01002: Regional Healthcare Delivery Act
 
 ### Section 1: Purpose
 
-This Act applies Statute 4 within the region. It administers the healthcare savings account system. It coordinates the safety net for indigent persons. It coordinates emergency medical services.
+This Act applies Organic Statute 703 within the region. It administers the healthcare savings account system. It coordinates the safety net for indigent persons. It coordinates emergency medical services.
 
 ### Section 2: Healthcare Savings Account Administration
 
@@ -58,7 +58,7 @@ This Act applies Statute 4 within the region. It administers the healthcare savi
 
 ### Section 3: Safety Net
 
-(a) The Regional Council shall administer the safety net for indigent persons who qualify under the criteria established by Statute 4.
+(a) The Regional Council shall administer the safety net for indigent persons who qualify under the criteria established by Organic Statute 703.
 
 (b) The Regional Council may contract with private hospitals, clinics, and physicians to provide safety net services. The contract may use a fee-for-service basis. The contract may use a capitated basis.
 
@@ -74,15 +74,15 @@ This Act applies Statute 4 within the region. It administers the healthcare savi
 
 ---
 
-## Regional Act 3: Regional Transport Coordination Act
+## Regional Act 01003: Regional Transport Coordination Act
 
 ### Section 1: Purpose
 
-This Act coordinates regional transport infrastructure. It covers regional roads. It covers regional public transit. It covers ports of regional significance. It complements the national transport framework established by the Transport, Maritime and Aviation Act (Statute 22).
+This Act coordinates regional transport infrastructure. It covers regional roads. It covers regional public transit. It covers ports of regional significance. It complements the national transport framework established by the Transport, Maritime and Aviation Act (Statute 7005).
 
 ### Section 2: Regional Roads
 
-(a) The Regional Council shall maintain an inventory of regional roads. For this Act, a regional road is a road that connects two or more Local Authorities within the region and is not designated as national infrastructure under Annex J, Section 4.
+(a) The Regional Council shall maintain an inventory of regional roads. For this Act, a regional road is a road that connects two or more Local Authorities within the region and is not designated as national infrastructure under Annex 10, Section 4.
 
 (b) Regional roads shall be maintained by private operators under contract with the Regional Council. Funding shall come from regional user fees, including tolls, and from the regional share of national tax revenue.
 
@@ -118,15 +118,15 @@ This Act coordinates regional transport infrastructure. It covers regional roads
 
 ---
 
-## Regional Act 4: Regional Watershed Management Act
+## Regional Act 01004: Regional Watershed Management Act
 
 ### Section 1: Purpose
 
-This Act coordinates water management across Local boundaries within a single watershed. It complements the Water Rights, Watershed, and Wetlands Act (Statute 43).
+This Act coordinates water management across Local boundaries within a single watershed. It complements the Water Rights, Watershed, and Wetlands Act (Statute 6002).
 
 ### Section 2: Watershed Coordination
 
-(a) The Regional Council shall coordinate the application of Statute 43 across Local boundaries within the region.
+(a) The Regional Council shall coordinate the application of Statute 6002 across Local boundaries within the region.
 
 (b) This coordination includes the identification of aquifer recharge areas.
 
@@ -134,7 +134,7 @@ This Act coordinates water management across Local boundaries within a single wa
 
 (d) This coordination includes the coordination of inter-basin transfer permits.
 
-(e) The Scientific Authority under Statute 42, Section 5, shall provide the science for regional water management decisions.
+(e) The Scientific Authority under Statute 6001, Section 5, shall provide the science for regional water management decisions.
 
 (f) The Regional Council shall not override a finding of no detriment by the Scientific Authority. It shall not override an environmental flow decision of the Scientific Authority.
 
@@ -144,15 +144,15 @@ This Act coordinates water management across Local boundaries within a single wa
 
 (b) The Regional Council shall publish quarterly water quality reports for each managed water body in the region.
 
-(c) Monitoring data shall be admissible as evidence in any tort action under Statute 43 or Article I of the Constitution.
+(c) Monitoring data shall be admissible as evidence in any tort action under Statute 6002 or Article 1 of the Constitution.
 
 ---
 
-## Regional Act 5: Regional Fire Response Coordination Act
+## Regional Act 01005: Regional Fire Response Coordination Act
 
 ### Section 1: Purpose
 
-This Act coordinates fire response and wildfire management across Local boundaries within the region. It complements the Forest Stewardship and Wildfire Act (Statute 44). It also complements the transition rules for fire service in Constitution, Article V, Section 7.
+This Act coordinates fire response and wildfire management across Local boundaries within the region. It complements the Forest Stewardship and Wildfire Act (Statute 6003). It also complements the transition rules for fire service in Constitution, Article 5, Section 7.
 
 ### Section 2: Mutual Aid
 
@@ -164,14 +164,14 @@ This Act coordinates fire response and wildfire management across Local boundari
 
 (a) The Regional Council shall coordinate the regional response to wildfires that cross Local boundaries.
 
-(b) This response includes the deployment of forest fire companies under Statute 44, Section 8.
+(b) This response includes the deployment of forest fire companies under Statute 6003, Section 8.
 
 (c) The Regional Council shall maintain a regional wildfire risk map. It shall update the map annually. The map shall identify areas at elevated risk of wildfire crossing Local boundaries.
 
 ### Section 4: Transitional Fire Service
 
-(a) The Regional Council shall monitor the transition from Local fire service to private fire companies under Constitution, Article V, Section 7.
+(a) The Regional Council shall monitor the transition from Local fire service to private fire companies under Constitution, Article 5, Section 7.
 
 (b) The Council shall report to the Audit Office on the status of private coverage within each Local Authority of the region.
 
-(c) This report is for the certification required by Constitution, Article V, Section 7.
+(c) This report is for the certification required by Constitution, Article 5, Section 7.

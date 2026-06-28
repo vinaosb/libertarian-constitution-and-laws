@@ -1,10 +1,10 @@
 # Statutes
 ---
-## Statute 1: Referendum and Election Procedure Act (Organic)
+## Organic Statute 700: Referendum and Election Procedure Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted under Article IV of the Constitution. Article IV establishes the framework for direct democracy, elections, and the Electoral Commission.
+This Act is enacted under Article 4 of the Constitution. Article 4 establishes the framework for direct democracy, elections, and the Electoral Commission.
 
 This Act governs all national elections, referenda, and recall elections. It also governs the operational procedures of the Electoral Commission.
 
@@ -12,7 +12,7 @@ This Act governs all national elections, referenda, and recall elections. It als
 
 (a) "Ballot" means the official document or digital interface through which a voter records choices in an election or referendum.
 
-(b) "Electoral Commission" means the independent body established under Article IV, Section 8 of the Constitution.
+(b) "Electoral Commission" means the independent body established under Article 4, Section 8 of the Constitution.
 
 (c) "Initiative" means a citizen-proposed measure placed on the ballot through signature collection.
 
@@ -97,7 +97,7 @@ This Act governs all national elections, referenda, and recall elections. It als
 
 ### Section 9: Campaign Rules
 
-(a) No limit shall be imposed on campaign spending by a candidate or campaign committee. Spending on political expression is protected under Article II of the Constitution.
+(a) No limit shall be imposed on campaign spending by a candidate or campaign committee. Spending on political expression is protected under Article 2 of the Constitution.
 
 (b) All campaign contributions exceeding one percent of the median annual national income shall be disclosed to the Electoral Commission within forty-eight hours of receipt. The Electoral Commission shall publish contributions in a public registry within seventy-two hours of receipt.
 
@@ -105,7 +105,7 @@ This Act governs all national elections, referenda, and recall elections. It als
 
 (d) For each referendum, the Electoral Commission shall publish a balanced information document. The document shall present arguments for and against the proposed measure. It shall be compiled from submissions by qualified parties.
 
-(e) No campaign shall publish false statements about a candidate's personal character. This prohibition applies when the campaign acts with the specific intent to cause Quantifiable Harm, as defined in Article I of the Constitution.
+(e) No campaign shall publish false statements about a candidate's personal character. This prohibition applies when the campaign acts with the specific intent to cause Quantifiable Harm, as defined in Article 1 of the Constitution.
 
 ### Section 10: Electoral Commission Operations
 
@@ -125,7 +125,7 @@ If the legislature fails to confirm a replacement within the holdover period, th
 
 ### Section 11: Recall Procedures
 
-(a) A legislator may be subject to recall upon presentation of signatures equal to at least ten percent of the registered electorate in the legislator's district, as provided in Article IV of the Constitution. Any other elected official may be subject to recall upon presentation of signatures equal to at least fifteen percent of the registered electorate in the official's district.
+(a) A legislator may be subject to recall upon presentation of signatures equal to at least ten percent of the registered electorate in the legislator's district, as provided in Article 4 of the Constitution. Any other elected official may be subject to recall upon presentation of signatures equal to at least fifteen percent of the registered electorate in the official's district.
 
 (b) No recall petition shall be accepted within the first twelve months of an official's term.
 
@@ -143,15 +143,15 @@ If the legislature fails to confirm a replacement within the holdover period, th
 
 (c) Any person who obstructs or intimidates a voter at a polling place shall be subject to imprisonment for a term of up to three years.
 ---
-## Statute 2: Criminal Procedure Act (Organic)
+## Organic Statute 701: Criminal Procedure Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article VII of the Constitution and Annex A (Organized Crime Framework). This Act governs the procedures for the investigation, prosecution, adjudication, and sentencing of criminal offenses. It also governs the regulation of private security and private investigation services. It also governs the enforcement of restitution and restorative justice.
+This Act is enacted pursuant to the authority of Article 7 of the Constitution and Annex 1 (Organized Crime Framework). This Act governs the procedures for the investigation, prosecution, adjudication, and sentencing of criminal offenses. It also governs the regulation of private security and private investigation services. It also governs the enforcement of restitution and restorative justice.
 
 ### Section 2: Definitions
 
-(a) "Armed aggravation" means the commission of a criminal offense while in possession of a weapon, as defined in Article VII and Annex B.
+(a) "Armed aggravation" means the commission of a criminal offense while in possession of a weapon, as defined in Article 7 and Annex 2.
 
 (b) "Citizen's arrest" means the temporary detention of a person caught in the act of committing a criminal offense, for the purpose of immediate transfer to state police.
 
@@ -175,7 +175,7 @@ This Act is enacted pursuant to the authority of Article VII of the Constitution
 
 (c) Any person arrested shall be informed of the reason for arrest at the time of arrest.
 
-(d) No person shall be held in custody longer than forty-eight hours without being brought before a judge for arraignment. In cases governed by Annex A, the period is twenty-four hours.
+(d) No person shall be held in custody longer than forty-eight hours without being brought before a judge for arraignment. In cases governed by Annex 1, the period is twenty-four hours.
 
 ### Section 4: Arraignment and Charging
 
@@ -187,7 +187,7 @@ This Act is enacted pursuant to the authority of Article VII of the Constitution
 
 (d) If the accused pleads not guilty, the court shall set a trial date no later than ninety days from arraignment. This does not apply if the accused waives this right.
 
-(e) In cases under Annex A, the court may extend pretrial detention for periods of up to ninety days upon judicial review, as provided in that Annex.
+(e) In cases under Annex 1, the court may extend pretrial detention for periods of up to ninety days upon judicial review, as provided in that Annex.
 
 ### Section 5: Discovery
 
@@ -219,7 +219,7 @@ This Act is enacted pursuant to the authority of Article VII of the Constitution
 
 (d) The accused shall not be compelled to testify against himself or herself.
 
-(e) Conviction shall require the affirmative vote of the number of jurors prescribed by Article VII, Section 6(b) of the Constitution for the category of offense charged. Where the jury convicts with fewer than twelve affirmative votes, the maximum permissible sentence shall be reduced proportionally as provided in Section 21 of this Act. If the jury does not reach the minimum affirmative votes required for the offense charged, but does reach the minimum required for a lesser included offense, the verdict shall be guilty of the lesser included offense. The penalty shall then be determined in accordance with the proportional reduction rule of Section 21. If the jury does not reach the minimum affirmative votes for any offense on which it was instructed, the verdict shall be acquittal. The accused shall not be retried for the same offense. A mistrial may be declared only for procedural inability to complete deliberation. Examples include juror illness, misconduct, or death. A mistrial shall not be declared for failure to reach a verdict threshold.
+(e) Conviction shall require the affirmative vote of the number of jurors prescribed by Article 7, Section 6(b) of the Constitution for the category of offense charged. Where the jury convicts with fewer than twelve affirmative votes, the maximum permissible sentence shall be reduced proportionally as provided in Section 21 of this Act. If the jury does not reach the minimum affirmative votes required for the offense charged, but does reach the minimum required for a lesser included offense, the verdict shall be guilty of the lesser included offense. The penalty shall then be determined in accordance with the proportional reduction rule of Section 21. If the jury does not reach the minimum affirmative votes for any offense on which it was instructed, the verdict shall be acquittal. The accused shall not be retried for the same offense. A mistrial may be declared only for procedural inability to complete deliberation. Examples include juror illness, misconduct, or death. A mistrial shall not be declared for failure to reach a verdict threshold.
 
 ### Section 8: Sentencing
 
@@ -255,7 +255,7 @@ This Act is enacted pursuant to the authority of Article VII of the Constitution
 
 (a) No license is required to operate a private investigation firm. Any Person may provide investigation services subject to this Section.
 
-(b) A private investigation firm may obtain voluntary certification from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 39). The certification shall demonstrate competence in evidence collection and legal procedure. A certified firm may use a certification mark.
+(b) A private investigation firm may obtain voluntary certification from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010). The certification shall demonstrate competence in evidence collection and legal procedure. A certified firm may use a certification mark.
 
 (c) Evidence gathered by a private investigation firm using lawful methods shall be admissible in criminal proceedings.
 
@@ -265,21 +265,21 @@ This Act is enacted pursuant to the authority of Article VII of the Constitution
 
 ### Section 11: Organized Crime Proceedings
 
-(a) Proceedings governed by Annex A shall follow the expedited procedures set forth in that Annex.
+(a) Proceedings governed by Annex 1 shall follow the expedited procedures set forth in that Annex.
 
-(b) Jurors in Annex A proceedings shall be identified by number only in all court records. Juror names shall be sealed and accessible only to the court clerk.
+(b) Jurors in Annex 1 proceedings shall be identified by number only in all court records. Juror names shall be sealed and accessible only to the court clerk.
 
-(c) Upon motion of either party or on the court's own initiative, jurors in Annex A proceedings may be sequestered for the duration of the trial.
+(c) Upon motion of either party or on the court's own initiative, jurors in Annex 1 proceedings may be sequestered for the duration of the trial.
 
-(d) A statutory fund administered by the judiciary shall provide for juror protection in Annex A proceedings, including relocation assistance and identity change where necessary.
+(d) A statutory fund administered by the judiciary shall provide for juror protection in Annex 1 proceedings, including relocation assistance and identity change where necessary.
 
-(e) Any person who intimidates or retaliates against a juror in an Annex A proceeding shall be subject to a sentencing multiplier of two times the maximum term otherwise applicable to the offense.
+(e) Any person who intimidates or retaliates against a juror in an Annex 1 proceeding shall be subject to a sentencing multiplier of two times the maximum term otherwise applicable to the offense.
 
-(f) Juror identities in Annex A proceedings shall remain sealed for ten years following the verdict.
+(f) Juror identities in Annex 1 proceedings shall remain sealed for ten years following the verdict.
 
 ### Section 12: Administrative Inspection Warrants
 
-(a) For any licensed activity subject to Tier 2 authorization under Article VI, the Administrative Court may issue an inspection warrant upon a showing of reasonable suspicion. The suspicion must be that a regulatory violation has occurred.
+(a) For any licensed activity subject to Tier 2 authorization under Article 6, the Administrative Court may issue an inspection warrant upon a showing of reasonable suspicion. The suspicion must be that a regulatory violation has occurred.
 
 (b) An administrative inspection warrant shall specify certain things. These are listed below. First, the premises to be inspected. Alternatively, the activity to be inspected. Second, the scope of the inspection. Third, the regulatory standard being verified.
 
@@ -311,7 +311,7 @@ This Act is enacted pursuant to the authority of Article VII of the Constitution
 
 (b) An application for recognition or enforcement shall be accompanied by certain documents. The application must include the duly authenticated original award. It must include the duly authenticated arbitration agreement. It must also include certified copies of those documents. A certified translation shall be provided under one condition. The condition is that either document is not in an official language.
 
-(c) Recognition or enforcement of a foreign arbitral award may be refused only on certain grounds. The grounds must be substantially equivalent to those set forth in Article V of the Convention on the Recognition and Enforcement of Foreign Arbitral Awards. Those grounds are:
+(c) Recognition or enforcement of a foreign arbitral award may be refused only on certain grounds. The grounds must be substantially equivalent to those set forth in Article 5 of the Convention on the Recognition and Enforcement of Foreign Arbitral Awards. Those grounds are:
 (a) incapacity of a party or invalidity of the arbitration agreement;
 (b) lack of proper notice or inability to present a case;
 (c) the award deals with matters beyond the scope of the submission to arbitration;
@@ -338,19 +338,19 @@ This Act is enacted pursuant to the authority of Article VII of the Constitution
 
 (b) A person who, without the informed and specific consent of the data subject, collects, records, accesses, intercepts, or decodes neural data shall be guilty of a criminal offense. The offense is punishable by imprisonment for up to ten years.
 
-(c) Enhanced penalty under the Data Protection and Privacy Act (Statute 20). Where the unauthorized neural data access or collection also constitutes a breach under Statute 20, the penalty prescribed by that Act shall be multiplied by ten. This enhancement shall apply in addition to any penalty imposed under subsection (b) of this section.
+(c) Enhanced penalty under the Data Protection and Privacy Act (Statute 3004). Where the unauthorized neural data access or collection also constitutes a breach under Statute 3004, the penalty prescribed by that Act shall be multiplied by ten. This enhancement shall apply in addition to any penalty imposed under subsection (b) of this section.
 
 (d) Informed and specific consent for neural data collection shall require a written agreement. The agreement shall describe with particularity: the neural data to be collected; the purpose of collection; the duration of retention; and the right to withdraw consent at any time. Consent obtained through coercion or deception shall be void. Consent obtained as a condition of employment or access to a public benefit shall also be void.
 
 ### Section 18: Computer Offenses
 
-(a) Unauthorized access to a computer system without the owner's consent constitutes trespass under Article VII, Section 1(a).
+(a) Unauthorized access to a computer system without the owner's consent constitutes trespass under Article 7, Section 1(a).
 
-(b) Ransomware constitutes coercion under Article VII, Section 1(c). Ransomware means certain conduct. The conduct is encrypting or locking another's data. The conduct also includes demanding payment for its release.
+(b) Ransomware constitutes coercion under Article 7, Section 1(c). Ransomware means certain conduct. The conduct is encrypting or locking another's data. The conduct also includes demanding payment for its release.
 
 (c) Denial-of-service attacks constitute vandalism. The attacks must impair another's computer system. The conduct is subject to civil liability for Quantifiable Harm.
 
-(d) Identity theft constitutes fraud under Article VII, Section 1(a). Identity theft means certain conduct. The conduct is using another person's identifying information without consent. The use must be for financial gain.
+(d) Identity theft constitutes fraud under Article 7, Section 1(a). Identity theft means certain conduct. The conduct is using another person's identifying information without consent. The use must be for financial gain.
 
 (e) Each offense under this Section requires proof of one thing. That is proof of Quantifiable Harm. Alternatively, for attempted offenses, the requirement is different. The requirement is proof of imminent and substantial risk of Quantifiable Harm.
 
@@ -364,7 +364,7 @@ This Act is enacted pursuant to the authority of Article VII of the Constitution
    1. Seize substitute assets of equivalent value.
    2. Impose additional imprisonment for contempt of court up to one year.
 
-(c) No court may compel disclosure of encryption keys or passwords protected by Article II, Section 6 of the Constitution.
+(c) No court may compel disclosure of encryption keys or passwords protected by Article 2, Section 6 of the Constitution.
 
 (d) The state may not decrypt or access encrypted wallets without the owner's consent. If digital assets are inaccessible due to encryption, the court shall treat this as restitution evasion. The court may then extend the sentence. The court may also impose additional fines.
 
@@ -372,7 +372,7 @@ This Act is enacted pursuant to the authority of Article VII of the Constitution
 
 ### Section 20: Coercive Control
 
-(a) A course of conduct may constitute coercion under Article VII, Section 1(c) of the Constitution. The conduct must be directed at a person with whom the perpetrator has or has had a domestic, family, or dependency relationship. The conduct must do one or more of four things. First, isolate the person from support. Second, exploit the person's resources. Third, deprive the person of liberty or autonomy. Fourth, control the person's daily activities. The course of conduct must also cause a deprivation of the person's liberty. The deprivation must be measurable in duration. It must restrict the person's freedom of movement, association, or access to resources. The prosecution must also prove an additional element. A reasonable person in the victim's position would have feared physical harm or unlawful confinement absent compliance with the perpetrator's demands.
+(a) A course of conduct may constitute coercion under Article 7, Section 1(c) of the Constitution. The conduct must be directed at a person with whom the perpetrator has or has had a domestic, family, or dependency relationship. The conduct must do one or more of four things. First, isolate the person from support. Second, exploit the person's resources. Third, deprive the person of liberty or autonomy. Fourth, control the person's daily activities. The course of conduct must also cause a deprivation of the person's liberty. The deprivation must be measurable in duration. It must restrict the person's freedom of movement, association, or access to resources. The prosecution must also prove an additional element. A reasonable person in the victim's position would have feared physical harm or unlawful confinement absent compliance with the perpetrator's demands.
 
 (b) A course of conduct under this Section means two or more acts occurring on at least two occasions. Such acts include several behaviors. They include isolating the person from friends or family. They include monitoring the person's communications or movements. They include controlling the person's access to financial resources. They include threatening harm to a person, animal, or property the victim cares about. They include preventing the person from seeking employment or education. The list is not exhaustive.
 
@@ -384,7 +384,7 @@ This Act is enacted pursuant to the authority of Article VII of the Constitution
 
 (a) Maximum sentences by offense category. The maximum sentences for criminal offenses shall be established according to the following categories:
 
-(1) For offenses carrying a potential sentence of death under Article II, Section 1 of the Constitution, where the dangerousness determination under Section 26 of this Act results in a sentence of death: death. Where the dangerousness determination does not result in a sentence of death, the maximum sentence shall be imprisonment for life with forced labor under Section 24.
+(1) For offenses carrying a potential sentence of death under Article 2, Section 1 of the Constitution, where the dangerousness determination under Section 26 of this Act results in a sentence of death: death. Where the dangerousness determination does not result in a sentence of death, the maximum sentence shall be imprisonment for life with forced labor under Section 24.
 
 (2) For serious felonies, including homicide, kidnapping, armed robbery, and other offenses categorized by statute: imprisonment for a term not to exceed thirty years, or a monetary penalty calculated under Section 22, or both.
 
@@ -392,7 +392,7 @@ This Act is enacted pursuant to the authority of Article VII of the Constitution
 
 (4) For misdemeanors: imprisonment for a term not to exceed one year, or a monetary penalty calculated under Section 22, or both.
 
-(b) Proportional reduction based on jury vote count. Where a jury convicts by fewer than twelve affirmative votes as provided in Article VII, Section 6(b) of the Constitution, the maximum permissible sentence shall be reduced proportionally to the ratio of conviction votes to the total number of jurors. The reduction shall be calculated as follows:
+(b) Proportional reduction based on jury vote count. Where a jury convicts by fewer than twelve affirmative votes as provided in Article 7, Section 6(b) of the Constitution, the maximum permissible sentence shall be reduced proportionally to the ratio of conviction votes to the total number of jurors. The reduction shall be calculated as follows:
 
 (1) The proportional reduction factor is the number of affirmative conviction votes divided by twelve.
 
@@ -400,21 +400,21 @@ This Act is enacted pursuant to the authority of Article VII of the Constitution
 
 (3) The maximum permissible monetary penalty equals the statutory maximum multiplied by the proportional reduction factor, rounded down to the nearest whole unit of currency.
 
-(4) Restitution orders under Article VII, Section 5(a) of the Constitution are not subject to proportional reduction. Restitution shall be ordered in full regardless of the jury vote count. This rule reflects the principle that restitution repairs actual Quantifiable Harm caused by the offense. It is not a penal sanction.
+(4) Restitution orders under Article 7, Section 5(a) of the Constitution are not subject to proportional reduction. Restitution shall be ordered in full regardless of the jury vote count. This rule reflects the principle that restitution repairs actual Quantifiable Harm caused by the offense. It is not a penal sanction.
 
-(c) Armed aggravation multiplier. Where armed aggravation under Article VII, Section 3 of the Constitution and Section 8(e) of this Act applies, the maximum sentence calculated under subsection (b) shall be multiplied by the armed aggravation multiplier prescribed by Section 8(e). The result shall not exceed double the unarmed maximum.
+(c) Armed aggravation multiplier. Where armed aggravation under Article 7, Section 3 of the Constitution and Section 8(e) of this Act applies, the maximum sentence calculated under subsection (b) shall be multiplied by the armed aggravation multiplier prescribed by Section 8(e). The result shall not exceed double the unarmed maximum.
 
-(d) Organized crime multiplier. Where the organized crime multiplier under Annex A, Section 3 applies, the maximum sentence calculated under subsection (b) shall be adjusted by subsection (c) if applicable. The adjusted maximum shall then be multiplied by the organized crime multiplier prescribed in Annex A. The cumulative maximum for an armed organized crime offense may not exceed three times the base sentence as provided in Annex A.
+(d) Organized crime multiplier. Where the organized crime multiplier under Annex 1, Section 3 applies, the maximum sentence calculated under subsection (b) shall be adjusted by subsection (c) if applicable. The adjusted maximum shall then be multiplied by the organized crime multiplier prescribed in Annex 1. The cumulative maximum for an armed organized crime offense may not exceed three times the base sentence as provided in Annex 1.
 
-(e) Cumulative application. The proportional reduction factor under subsection (b) is applied before any armed aggravation multiplier under subsection (c) or organized crime multiplier under subsection (d). The cumulative maximum may not exceed the constitutional limits prescribed by Article VII, Section 3 of the Constitution for armed aggravation. It also may not exceed the constitutional limits prescribed by Annex A, Section 3 for organized crime.
+(e) Cumulative application. The proportional reduction factor under subsection (b) is applied before any armed aggravation multiplier under subsection (c) or organized crime multiplier under subsection (d). The cumulative maximum may not exceed the constitutional limits prescribed by Article 7, Section 3 of the Constitution for armed aggravation. It also may not exceed the constitutional limits prescribed by Annex 1, Section 3 for organized crime.
 
 (f) Concurrent and consecutive sentences. Where a convicted person is sentenced for multiple offenses arising from the same course of conduct, the court shall impose concurrent sentences unless the court makes written findings that consecutive sentences are necessary. The findings must show a need to reflect the gravity of the conduct or to ensure adequate restitution. The aggregate of consecutive terms may not exceed the maximum term applicable to the most serious offense multiplied by the number of offenses for which consecutive sentences are imposed.
 
-(g) Restitution paramount. In every sentence, the court shall first determine and impose restitution under Article VII, Section 5(a) of the Constitution and Section 8(b) of this Act. Only after restitution is fully ordered may the court impose additional imprisonment, monetary penalties, or other sanctions.
+(g) Restitution paramount. In every sentence, the court shall first determine and impose restitution under Article 7, Section 5(a) of the Constitution and Section 8(b) of this Act. Only after restitution is fully ordered may the court impose additional imprisonment, monetary penalties, or other sanctions.
 
 ### Section 22: Monetary Penalties
 
-(a) Default sanction. Monetary penalties are the default criminal sanction for all offenses that do not require imprisonment under Article VII, Section 5(b) of the Constitution.
+(a) Default sanction. Monetary penalties are the default criminal sanction for all offenses that do not require imprisonment under Article 7, Section 5(b) of the Constitution.
 
 (b) Day-fine structure. Monetary penalties shall be imposed as day-fines. They shall be calculated by multiplying the gravity units assigned to the offense by the daily income of the convicted person. The legislature shall establish by regulation the gravity units assigned to each offense category. It shall also establish the methodology for determining the daily income of the convicted person. It shall also establish the maximum number of gravity units for each offense.
 
@@ -426,7 +426,7 @@ This Act is enacted pursuant to the authority of Article VII of the Constitution
    1. Wage garnishment under Section 23.
    2. Extension of the payment plan.
    3. Conversion of the unpaid amount to community labor at a rate calculated using the daily income figure used for the original penalty. One day of community labor shall be credited for each daily income unit owed.
-   4. Where the offense would otherwise be imprisonable under Article VII, Section 5(b) of the Constitution, imprisonment with forced labor under Section 24.
+   4. Where the offense would otherwise be imprisonable under Article 7, Section 5(b) of the Constitution, imprisonment with forced labor under Section 24.
 
 No person shall be imprisoned for inability to pay without a court finding that the person has the verified ability to pay and has willfully refused to do so.
 
@@ -436,7 +436,7 @@ No person shall be imprisoned for inability to pay without a court finding that 
 
 (a) Wage garnishment. Restitution orders and unpaid monetary penalties shall be enforceable through wage garnishment of up to twenty-five percent of the convicted person's income from all sources. Income from all sources includes wages, salary, commissions, independent contractor earnings, royalty payments, and other recurring income. The garnishment order shall be issued by the court and served on the payer. The payer shall remit the garnished amounts directly to the court or to the victim as the court directs. The payer shall be liable for the garnished amounts if the payer fails to remit them after service of the order.
 
-(b) Lien priority. A restitution order shall operate as a lien on all real and personal Property of the convicted person from the date of the order. The lien has priority over all subsequently recorded claims. The lien shall be recorded in the property registry under the Property Registration Act (Statute 18). This recording provides constructive notice to subsequent purchasers and lenders.
+(b) Lien priority. A restitution order shall operate as a lien on all real and personal Property of the convicted person from the date of the order. The lien has priority over all subsequently recorded claims. The lien shall be recorded in the property registry under the Property Registration Act (Statute 7004). This recording provides constructive notice to subsequent purchasers and lenders.
 
 (c) Asset tracing. Upon motion by the prosecution or by the victim, the court may order the convicted person to submit to a comprehensive asset disclosure under oath. The court may appoint a tracing officer with authority to examine financial records. These records include bank accounts, investment accounts, real property holdings, business interests, and digital asset holdings. Asset tracing orders shall be enforceable against third parties in possession of assets traceable to the convicted person, subject to the protections for innocent transferees prescribed by regulation. False statements in an asset disclosure under this subsection constitute a separate criminal offense punishable by imprisonment for up to two years.
 
@@ -446,11 +446,11 @@ No person shall be imprisoned for inability to pay without a court finding that 
 
 (f) Discharge. Upon expiration of the applicable enforcement period, any unpaid portion of a restitution order or monetary penalty shall be discharged. The convicted person shall then have no further obligation to pay the discharged amount. Discharge under this subsection does not affect the validity of payments already made or property already transferred. It also does not relieve the convicted person of any continuing obligation imposed as a condition of probation or parole.
 
-(g) Willful nonpayment. A convicted person who, after a court finding of verified ability to pay, willfully fails to pay restitution as ordered shall be subject to imprisonment under Article VII, Section 5(b)(4) of the Constitution. The court shall make specific written findings as to the convicted person's ability to pay, the willfulness of the failure, and the period of imprisonment required to compel payment or to reflect the seriousness of the willful default. Imprisonment under this subsection shall be with forced labor under Section 24. The prisoner's earnings under Section 24(g)(2) shall be applied to the unpaid restitution.
+(g) Willful nonpayment. A convicted person who, after a court finding of verified ability to pay, willfully fails to pay restitution as ordered shall be subject to imprisonment under Article 7, Section 5(b)(4) of the Constitution. The court shall make specific written findings as to the convicted person's ability to pay, the willfulness of the failure, and the period of imprisonment required to compel payment or to reflect the seriousness of the willful default. Imprisonment under this subsection shall be with forced labor under Section 24. The prisoner's earnings under Section 24(g)(2) shall be applied to the unpaid restitution.
 
 ### Section 24: Prison Labor Framework
 
-(a) Mandatory labor. Every person sentenced to imprisonment under this Act shall perform productive labor during the period of confinement. This subsection does not apply to a prisoner whom the facility medical authority has certified as medically incapable of labor, nor to a prisoner during a period of temporary medical incapacity. A prisoner who is medically incapable of labor shall be housed at state expense as provided in Article II, Section 1(g) of the Constitution.
+(a) Mandatory labor. Every person sentenced to imprisonment under this Act shall perform productive labor during the period of confinement. This subsection does not apply to a prisoner whom the facility medical authority has certified as medically incapable of labor, nor to a prisoner during a period of temporary medical incapacity. A prisoner who is medically incapable of labor shall be housed at state expense as provided in Article 2, Section 1(g) of the Constitution.
 
 (b) Voluntary assignment. Prison administrators shall offer voluntary work assignments to all prisoners eligible for labor. Voluntary assignments shall be matched to the skills, aptitudes, and rehabilitation goals of the prisoner wherever practicable. Where the number of prisoners eligible for voluntary labor exceeds the number of voluntary assignments available, the administrator shall offer the available assignments to prisoners on a rotating basis, with priority given to prisoners whose restitution obligations are largest and to prisoners nearest to release.
 
@@ -471,7 +471,7 @@ No person shall be imprisoned for inability to pay without a court finding that 
    2. Nonprofit partnerships, including the production of goods and services for charitable, educational, or humanitarian organizations.
    3. Agricultural production for consumption within the facility or for distribution through food assistance programs.
    4. Repair, refurbishment, and recycling operations.
-   5. Skill training and certification programs operated in partnership with private certification bodies under the Vocational Training and Certification Act (Statute 13) and the Education Standards and Certification Act (Statute 14).
+   5. Skill training and certification programs operated in partnership with private certification bodies under the Vocational Training and Certification Act (Statute 5002) and the Education Standards and Certification Act (Statute 5003).
 
 (f) Anti-competition safeguards. Prison industries shall comply with the following anti-competition safeguards:
 
@@ -479,7 +479,7 @@ No person shall be imprisoned for inability to pay without a court finding that 
 
 (2) No prison industry shall enter into a contract with a private entity for the production of goods or services for resale in domestic private retail markets.
 
-(3) No prison industry shall produce goods or services in a category that would displace more than five percent of the annual gross revenue of any private firm in the same product or service category, as determined by the Competition Office under the Competition Act (Statute 21). The Competition Office shall publish an annual report listing all prison industry activities and any displacement findings.
+(3) No prison industry shall produce goods or services in a category that would displace more than five percent of the annual gross revenue of any private firm in the same product or service category, as determined by the Competition Office under the Competition Act (Statute 3005). The Competition Office shall publish an annual report listing all prison industry activities and any displacement findings.
 
 (4) All prison industries shall publish annually a complete list of products produced, services performed, contract counterparties, and total revenue. Publication shall be in the official legal database.
 
@@ -493,7 +493,7 @@ No person shall be imprisoned for inability to pay without a court finding that 
 
 (h) Skill training. Every facility shall offer skill training programs designed to prepare prisoners for gainful employment upon release. Skill training shall include literacy education, vocational training, certification in marketable skills, and assistance with job placement prior to release. The legislature shall allocate funds for skill training from the operating budget of the facility. Such funds shall not be counted against the prisoner earnings account under subsection (g)(3). Prisoners who complete skill training and obtain certification shall be eligible for advancement in the wage structure under subsection (d). They shall also be eligible for advancement in the graduated confinement framework under Section 25.
 
-(i) Working conditions. Prison labor shall comply with workplace safety standards equivalent to those applicable to private employment under the Labor and Unemployment Act (Statute 11). Prisoners shall not be required to work more than eight hours per day or forty-eight hours per week. Prisoners shall be entitled to rest periods, meal breaks, and at least one rest day per week. A prisoner who is injured in the course of prison labor shall receive medical care at facility expense and shall be compensated for the injury at the rate applicable to private employees under Statute 11.
+(i) Working conditions. Prison labor shall comply with workplace safety standards equivalent to those applicable to private employment under the Labor and Unemployment Act (Statute 5001). Prisoners shall not be required to work more than eight hours per day or forty-eight hours per week. Prisoners shall be entitled to rest periods, meal breaks, and at least one rest day per week. A prisoner who is injured in the course of prison labor shall receive medical care at facility expense and shall be compensated for the injury at the rate applicable to private employees under Statute 5001.
 
 (j) Earnings account. The prisoner earnings account under subsection (g)(3) shall be held in an interest-bearing account at the facility. The prisoner shall receive a statement of the account balance not less than quarterly. Upon release, the full balance of the account, including accrued interest, shall be transferred to the prisoner. A prisoner who is resentenced upon appeal or whose conviction is overturned shall receive the full balance of the account upon release.
 
@@ -529,11 +529,11 @@ No person shall be imprisoned for inability to pay without a court finding that 
 
 ### Section 26: Dangerousness Determination
 
-(a) Hearing required. No person shall be sentenced to death unless, after the determination of guilt, a separate dangerousness hearing is held in accordance with Article II, Section 1(c) and (d) of the Constitution and this Section.
+(a) Hearing required. No person shall be sentenced to death unless, after the determination of guilt, a separate dangerousness hearing is held in accordance with Article 2, Section 1(c) and (d) of the Constitution and this Section.
 
 (b) Timing. The dangerousness hearing shall commence not earlier than thirty days and not later than ninety days after the determination of guilt. The court may extend this period upon motion of either party for good cause shown.
 
-(c) Burden of proof. The prosecution shall prove beyond a reasonable doubt that the convicted person poses a continuing danger under the conditions set forth in Article II, Section 1(c) of the Constitution. The prosecution shall also prove beyond a reasonable doubt that no containment mechanism available to the state can neutralize the threat, as required by Article II, Section 1(d)(2) of the Constitution.
+(c) Burden of proof. The prosecution shall prove beyond a reasonable doubt that the convicted person poses a continuing danger under the conditions set forth in Article 2, Section 1(c) of the Constitution. The prosecution shall also prove beyond a reasonable doubt that no containment mechanism available to the state can neutralize the threat, as required by Article 2, Section 1(d)(2) of the Constitution.
 
 (d) Expert testimony. The court shall receive expert testimony on the following subjects:
 
@@ -563,7 +563,7 @@ Expert witnesses shall be qualified by knowledge, skill, experience, training, o
 
 For each mechanism, the prosecution shall explain why the mechanism is insufficient to neutralize the threat. This requirement applies whether the mechanism is considered alone or in combination with other mechanisms.
 
-(f) Verdict. The court shall issue written findings of fact and conclusions of law. The court shall sentence the convicted person to death only if it finds beyond a reasonable doubt that the conditions of Article II, Section 1(c) of the Constitution are met and that the prosecution has satisfied the burden under subsection (e) of this Section. If the court does not so find, it shall sentence the convicted person to imprisonment with forced labor under Section 24.
+(f) Verdict. The court shall issue written findings of fact and conclusions of law. The court shall sentence the convicted person to death only if it finds beyond a reasonable doubt that the conditions of Article 2, Section 1(c) of the Constitution are met and that the prosecution has satisfied the burden under subsection (e) of this Section. If the court does not so find, it shall sentence the convicted person to imprisonment with forced labor under Section 24.
 
 (g) Automatic appellate review. A sentence of death shall be automatically reviewed by the Court of Appeal. The review shall consider the following questions:
    1. Whether the evidence supports the findings of fact.
@@ -573,17 +573,17 @@ For each mechanism, the prosecution shall explain why the mechanism is insuffici
 
 The Court of Appeal shall issue written findings. If the Court of Appeal finds that the prosecution has not met its burden, it shall vacate the sentence of death and remand for resentencing to imprisonment with forced labor under Section 24.
 
-(h) Constitutional Court review. Upon granting of discretionary review, the Constitutional Court may review a sentence of death for compliance with Article II, Section 1 of the Constitution, and Article VII.
+(h) Constitutional Court review. Upon granting of discretionary review, the Constitutional Court may review a sentence of death for compliance with Article 2, Section 1 of the Constitution, and Article 7.
 
 (i) Periodic reassessment. A person sentenced to death shall have the sentence reviewed by the court that imposed it, or by a successor court of competent jurisdiction, at intervals of not more than three years from the date of sentence, and at any time upon petition presenting newly discovered evidence relevant to continuing danger. The reassessment proceeding shall follow the procedural safeguards of this Section. If the reviewing court finds that the prosecution no longer meets the burden required by subsection (c), the sentence of death shall be vacated and the convicted person shall be resentenced to imprisonment with forced labor under Section 24.
 
 (j) Stay of execution. No sentence of death shall be carried out until all appellate and reassessment proceedings available to the convicted person have been completed or waived.
 
-(k) Prohibition on expedited procedures. No provision of Annex A authorizing expedited criminal proceedings shall apply to the dangerousness hearing. The dangerousness hearing shall follow the full procedural safeguards of this Section in every case, including cases arising under Annex A.
+(k) Prohibition on expedited procedures. No provision of Annex 1 authorizing expedited criminal proceedings shall apply to the dangerousness hearing. The dangerousness hearing shall follow the full procedural safeguards of this Section in every case, including cases arising under Annex 1.
 
 ### Section 27: Prohibition of Private Prisons
 
-(a) State operation. No prison may be owned, operated, managed, or administered by any private person, private entity, or private organization. The same applies to a jail. The same applies to a detention facility. The same applies to a work camp. The same applies to any other facility used for the confinement of persons convicted of criminal offenses under this Act. All such facilities shall be owned, operated, managed, and administered exclusively by the state. This is required by Article II, Section 1(h) of the Constitution.
+(a) State operation. No prison may be owned, operated, managed, or administered by any private person, private entity, or private organization. The same applies to a jail. The same applies to a detention facility. The same applies to a work camp. The same applies to any other facility used for the confinement of persons convicted of criminal offenses under this Act. All such facilities shall be owned, operated, managed, and administered exclusively by the state. This is required by Article 2, Section 1(h) of the Constitution.
 
 (b) Prohibited contracts. No government authority shall enter into a contract with any private person or private entity for the design, construction, financing, operation, management, or administration of a confinement facility. There is one exception. The exception is for contracts limited to architectural, engineering, or construction services. Such services must not extend to operation, management, or administration. Any contract that purports to delegate operation, management, or administration to a private entity is void from inception.
 
@@ -593,14 +593,14 @@ The Court of Appeal shall issue written findings. If the Court of Appeal finds t
 
 (e) Medical and ancillary services. The prohibition in subsection (a) does not extend to certain contracts. These are contracts for medical, mental health, educational, or vocational services. The services must be provided within a state-operated facility. The security, custody, and discipline of prisoners must remain exclusively under state authority. A contractor that provides such services within a state-operated facility shall not exercise any custodial or disciplinary function.
 
-(f) Audit. The National Audit Office under the Procurement and Public Administration Act (Statute 8) shall conduct an annual audit of all confinement facilities. The purpose is to verify compliance with this Section. The audit shall examine certain matters. These are the ownership, operation, management, and administration of each facility. They also include the contracts for medical, mental health, educational, and vocational services. They also include the procedures for the security, custody, and discipline of prisoners. The audit report shall be published in the official legal database within sixty days of completion.
+(f) Audit. The National Audit Office under the Procurement and Public Administration Act (Statute 7001) shall conduct an annual audit of all confinement facilities. The purpose is to verify compliance with this Section. The audit shall examine certain matters. These are the ownership, operation, management, and administration of each facility. They also include the contracts for medical, mental health, educational, and vocational services. They also include the procedures for the security, custody, and discipline of prisoners. The audit report shall be published in the official legal database within sixty days of completion.
 
 ---
-## Statute 3: Revenue and Funding Act (Organic)
+## Organic Statute 702: Revenue and Funding Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to certain constitutional authorities. These are Article V (Collective Functions). They also include Article VI (Economic Framework), including Section 13 (Taxation), of the Constitution. This Act establishes certain things. These are the rates of the consumption tax. They also include the administration of the consumption tax. They also include the collection of the consumption tax. They also include the enforcement of the consumption tax. The same applies to the flat income tax. The same applies to the consumption tax credit. The same applies to all fees and charges authorized by the Constitution. The Act also provides for fiscal discipline mechanisms. These include the debt brake. They also include the spending cap.
+This Act is enacted pursuant to certain constitutional authorities. These are Article 5 (Collective Functions). They also include Article 6 (Economic Framework), including Section 13 (Taxation), of the Constitution. This Act establishes certain things. These are the rates of the consumption tax. They also include the administration of the consumption tax. They also include the collection of the consumption tax. They also include the enforcement of the consumption tax. The same applies to the flat income tax. The same applies to the consumption tax credit. The same applies to all fees and charges authorized by the Constitution. The Act also provides for fiscal discipline mechanisms. These include the debt brake. They also include the spending cap.
 
 ### Section 2: Definitions
 
@@ -632,7 +632,7 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 (b) The flat income tax rate shall be fifteen percent of taxable income. It applies identically to natural persons and to legal entities. No exception, deduction, credit, or preferential rate shall be enacted for any person, industry, region, or category of income, except the consumption tax credit established by Section 7.
 
-(c) Neither the consumption tax rate nor the flat income tax rate may exceed twenty percent, as prescribed by Article VI, Section 13(c) of the Constitution.
+(c) Neither the consumption tax rate nor the flat income tax rate may exceed twenty percent, as prescribed by Article 6, Section 13(c) of the Constitution.
 
 (d) The legislature may lower either rate by ordinary statute at any time. An increase to either rate requires a three-fifths vote of the National Assembly.
 
@@ -709,7 +709,7 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 (c) The Tax Authority shall bear the burden of proof on two matters. First, that the retained earnings exceed the threshold. Second, that the retained earnings are not the subject of demonstrable reinvestment.
 
-(d) This Section shall not apply to certain entities. First, entities whose principal activity is the holding of securities on behalf of unrelated investors. The holding must be pursuant to a license under the Authorization and Market Access Act (Statute 15). Second, entities in their first five fiscal years of operation.
+(d) This Section shall not apply to certain entities. First, entities whose principal activity is the holding of securities on behalf of unrelated investors. The holding must be pursuant to a license under the Authorization and Market Access Act (Organic Statute 707). Second, entities in their first five fiscal years of operation.
 
 ### Section 10: General Anti-Avoidance Rule and Transfer Pricing
 
@@ -814,7 +814,7 @@ For related-party transactions, the Tax Authority shall bear the burden of provi
 
 (a) Total government spending shall not exceed fifteen percent of gross domestic product in peacetime. Transfers to individual accounts are excluded from this cap.
 
-(b) The spending cap may bind. In that case, reductions shall follow a priority order. The order is listed below. First, discretionary spending and general administration. Second, other constitutional functions. These include digital state infrastructure. They also include police. Third, statutory programs. Fourth, safety net programs. Fifth, currency board operations. Sixth, defense. Seventh, debt service. The seventh item also includes courts and judiciary. Items listed first shall be reduced before items listed later. Courts, judiciary, and debt service receive first-priority protection. The protection is under Article VI, Section 21(g). They shall be reduced only after all other categories have been reduced to zero.
+(b) The spending cap may bind. In that case, reductions shall follow a priority order. The order is listed below. First, discretionary spending and general administration. Second, other constitutional functions. These include digital state infrastructure. They also include police. Third, statutory programs. Fourth, safety net programs. Fifth, currency board operations. Sixth, defense. Seventh, debt service. The seventh item also includes courts and judiciary. Items listed first shall be reduced before items listed later. Courts, judiciary, and debt service receive first-priority protection. The protection is under Article 6, Section 21(g). They shall be reduced only after all other categories have been reduced to zero.
 
 (c) Any reclassification of expenditure may affect spending cap compliance. In that case, the reclassification shall require three things. First, a three-fifths vote of the National Assembly. The vote must include published justification. Second, Fiscal Council certification. The certification must state that the reclassification reflects economic substance. Third, Audit Office concurrence.
 
@@ -836,21 +836,21 @@ For related-party transactions, the Tax Authority shall bear the burden of provi
 
 (c) Beneficial owners shall bear shared liability, meaning each party is individually responsible for the full amount, for consumption tax carousel fraud.
 
-(d) No person shall issue a false certified digital receipt. A false receipt is one that misrepresents the transaction amount, the consumption tax charged, or the identity of the parties. Issuance of a false receipt constitutes fraud under Article VII, Section 1(a) of the Constitution.
+(d) No person shall issue a false certified digital receipt. A false receipt is one that misrepresents the transaction amount, the consumption tax charged, or the identity of the parties. Issuance of a false receipt constitutes fraud under Article 7, Section 1(a) of the Constitution.
 
-(e) No person shall claim a consumption tax credit based on a transaction that did not occur or for consumption tax that was not paid. A false credit claim constitutes fraud under Article VII, Section 1(a) of the Constitution.
+(e) No person shall claim a consumption tax credit based on a transaction that did not occur or for consumption tax that was not paid. A false credit claim constitutes fraud under Article 7, Section 1(a) of the Constitution.
 
 ### Section 21: Minimum Revenue Requirement
 
 (a) The legislature shall set tax rates sufficient to fund the obligations of government under this Constitution.
 
-(b) If projected revenues are insufficient to cover constitutionally mandated expenditures, the legislature shall adjust rates within the limits established by Article VI, Section 13.
+(b) If projected revenues are insufficient to cover constitutionally mandated expenditures, the legislature shall adjust rates within the limits established by Article 6, Section 13.
 
 (c) For the first five years after adoption, certain minimum rates shall apply. The consumption tax rate shall not be set below twelve percent. The flat income tax rate shall not be set below twelve percent. After the first five years, the legislature may adjust the rates. Adjustment is permitted only under one condition. Total projected revenue must cover all constitutionally mandated spending obligations.
 
 ### Section 22: Tax Evasion and Enforcement
 
-(a) Willful failure to file a required tax return or willful filing of a materially false return constitutes fraud under Article VII, Section 1(a) of the Constitution.
+(a) Willful failure to file a required tax return or willful filing of a materially false return constitutes fraud under Article 7, Section 1(a) of the Constitution.
 
 (b) The Tax Authority may issue assessments based on available information when a taxpayer fails to file. The taxpayer bears the burden of proving the assessment is incorrect.
 
@@ -874,11 +874,11 @@ For related-party transactions, the Tax Authority shall bear the burden of provi
 
 (g) Any dispute as to whether an instrument qualifies for treatment under this Section shall be determined by the Tax Authority. The determination shall be based on published objective criteria. A person aggrieved by the determination may appeal to the Administrative Court.
 ---
-## Statute 4: Healthcare Act (Organic)
+## Organic Statute 703: Healthcare Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article V of the Constitution. Article V authorizes statutory programs for healthcare. Healthcare is not a constitutional right. This Act establishes several things. These are individual medical savings accounts. They also include catastrophic health insurance. They also include a means-tested last-resort assistance fund. They also include a regulatory framework for private healthcare providers.
+This Act is enacted pursuant to the authority of Article 5 of the Constitution. Article 5 authorizes statutory programs for healthcare. Healthcare is not a constitutional right. This Act establishes several things. These are individual medical savings accounts. They also include catastrophic health insurance. They also include a means-tested last-resort assistance fund. They also include a regulatory framework for private healthcare providers.
 
 ### Section 2: Definitions
 
@@ -959,7 +959,7 @@ This Act is enacted pursuant to the authority of Article V of the Constitution. 
 
 ### Section 8: Spending Target
 
-(a) Total public spending on healthcare, including last-resort assistance, shall not exceed six percent of gross domestic product. For the avoidance of doubt, the six percent ceiling encompasses individual-account healthcare programs excluded from the constitutional spending cap under Article V, Section 11(e). It also encompasses last-resort assistance funded from general revenue. The portion of healthcare spending that constitutes safety-net expenditure, including last-resort assistance, is separately subject to the constitutional cap of one percent of gross domestic product for healthcare safety-net spending. It is also subject to the general safety-net expenditure ceiling of two percent of gross domestic product under Article V, Section 11(h).
+(a) Total public spending on healthcare, including last-resort assistance, shall not exceed six percent of gross domestic product. For the avoidance of doubt, the six percent ceiling encompasses individual-account healthcare programs excluded from the constitutional spending cap under Article 5, Section 11(e). It also encompasses last-resort assistance funded from general revenue. The portion of healthcare spending that constitutes safety-net expenditure, including last-resort assistance, is separately subject to the constitutional cap of one percent of gross domestic product for healthcare safety-net spending. It is also subject to the general safety-net expenditure ceiling of two percent of gross domestic product under Article 5, Section 11(h).
 
 (b) The Fiscal Council shall monitor healthcare spending annually and report any projected breach of this target.
 
@@ -969,11 +969,11 @@ This Act is enacted pursuant to the authority of Article V of the Constitution. 
 
 (e) Failure of legislative action. If the legislature fails to enact a corrective action plan within the ninety-day period, the automatic proportional reduction prescribed by subsection (c) shall take effect immediately and shall remain in force until the legislature enacts a corrective action plan. No expenditure exceeding the reduced amount shall be authorized or disbursed.
 ---
-## Statute 5: Pension Act (Organic)
+## Organic Statute 704: Pension Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article V of the Constitution. Article V authorizes statutory programs for retirement income. A pension is not a constitutional right. This Act establishes a three-pillar retirement income framework. The framework consists of three things. First, means-tested destitute assistance. Second, default-enrollment individual savings accounts. Third, voluntary tax-advantaged savings.
+This Act is enacted pursuant to the authority of Article 5 of the Constitution. Article 5 authorizes statutory programs for retirement income. A pension is not a constitutional right. This Act establishes a three-pillar retirement income framework. The framework consists of three things. First, means-tested destitute assistance. Second, default-enrollment individual savings accounts. Third, voluntary tax-advantaged savings.
 
 ### Section 2: Definitions
 
@@ -1051,11 +1051,11 @@ This Act is enacted pursuant to the authority of Article V of the Constitution. 
 
 (f) All Pillar B and Pillar C accounts are the individual property of the account holder. No government entity may seize, redirect, or place a lien on any such account.
 ---
-## Statute 6: Citizenship and Naturalization Act (Organic)
+## Organic Statute 705: Citizenship and Naturalization Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article VIII of the Constitution. Article VIII governs citizenship, immigration, and borders. This Act establishes the criteria and procedures for naturalization. It also establishes digital registration of immigrants. It also covers corporate beneficial ownership disclosure. Finally, it establishes asylum adjudication, deportation, and employer verification of registration status.
+This Act is enacted pursuant to the authority of Article 8 of the Constitution. Article 8 governs citizenship, immigration, and borders. This Act establishes the criteria and procedures for naturalization. It also establishes digital registration of immigrants. It also covers corporate beneficial ownership disclosure. Finally, it establishes asylum adjudication, deportation, and employer verification of registration status.
 
 ### Section 2: Definitions
 
@@ -1097,7 +1097,7 @@ This Act is enacted pursuant to the authority of Article VIII of the Constitutio
 
 (c) Registration shall produce a unique identifier that may be used for employment verification, property recording, and statutory program access.
 
-(d) Registration shall not be mandatory for entry or movement. A person who remains in the territory for more than ninety days shall register as required by Article VIII, Section 3(c)(1) of the Constitution, subject to the tolling provisions of that subsection. Registration is a prerequisite for employment verification, property recording, and access to statutory programs.
+(d) Registration shall not be mandatory for entry or movement. A person who remains in the territory for more than ninety days shall register as required by Article 8, Section 3(c)(1) of the Constitution, subject to the tolling provisions of that subsection. Registration is a prerequisite for employment verification, property recording, and access to statutory programs.
 
 (e) The registration authority shall process a complete application within forty-eight hours.
 
@@ -1150,7 +1150,7 @@ The registration authority shall not collect information beyond what is necessar
    1. A criminal conviction for a violation of the non-aggression principle carrying a sentence of more than one year.
    2. Fraud in the registration or naturalization process.
    3. A judicially determined threat to national security, established by warrant issued by a court of competent jurisdiction.
-   4. Continued presence in the territory for more than ninety days without registration, as authorized by Article VIII, Section 3(c)(1) of the Constitution.
+   4. Continued presence in the territory for more than ninety days without registration, as authorized by Article 8, Section 3(c)(1) of the Constitution.
 
 The ninety-day period shall be tolled under three circumstances. First, during the pendency of an asylum claim under Section 6 of this Act. Second, during the pendency of a registration application. The application must be filed in good faith. Third, while the person holds a provisional registration under Section 4(f). No person shall be subject to deportation under this ground. This applies to three categories of persons. First, asylum seekers. Second, applicants with a pending registration. Third, holders of a valid provisional registration.
 
@@ -1178,11 +1178,11 @@ The ninety-day period shall be tolled under three circumstances. First, during t
 
 (c) No registration record shall be used as a basis for certain actions. These are surveillance. They also include investigation. They also include enforcement action. The action must be unrelated to the purposes specified in this Act.
 ---
-## Statute 7: Defense Act (Organic)
+## Organic Statute 706: Defense Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article V (Collective Functions) of the Constitution. It is also enacted pursuant to Annex B (Military and Defense Specifics) of the Constitution. This Act establishes the force structure, procurement rules, and veterans support. It also establishes intelligence coordination, reserve and volunteer forces, and military justice. It also establishes rules of engagement and deployment authorization for the armed forces.
+This Act is enacted pursuant to the authority of Article 5 (Collective Functions) of the Constitution. It is also enacted pursuant to Annex 2 (Military and Defense Specifics) of the Constitution. This Act establishes the force structure, procurement rules, and veterans support. It also establishes intelligence coordination, reserve and volunteer forces, and military justice. It also establishes rules of engagement and deployment authorization for the armed forces.
 
 ### Section 2: Definitions
 
@@ -1198,9 +1198,9 @@ This Act is enacted pursuant to the authority of Article V (Collective Functions
 
 ### Section 3: Force Structure and Organization
 
-(a) The armed forces shall consist of regular forces maintained under Article V and the universal militia established under Article V and Annex B.
+(a) The armed forces shall consist of regular forces maintained under Article 5 and the universal militia established under Article 5 and Annex 2.
 
-(b) The National Council shall exercise civilian command over all armed forces, as provided in the Constitution and Annex B.
+(b) The National Council shall exercise civilian command over all armed forces, as provided in the Constitution and Annex 2.
 
 (c) The regular forces shall be organized into units appropriate to the defensive mission of the state, with a total active strength set by ordinary statute based on threat assessment and fiscal capacity.
 
@@ -1232,9 +1232,9 @@ This Act is enacted pursuant to the authority of Article V (Collective Functions
 
 ### Section 6: Intelligence Coordination
 
-(a) Intelligence gathering shall be governed by Annex C (Intelligence and Surveillance Oversight) of the Constitution.
+(a) Intelligence gathering shall be governed by Annex 3 (Intelligence and Surveillance Oversight) of the Constitution.
 
-(b) All intelligence activities shall be subject to certain requirements. These are judicial warrant requirements. They also include independent inspector-general oversight. They also include annual public reporting. These are provided in Annex C.
+(b) All intelligence activities shall be subject to certain requirements. These are judicial warrant requirements. They also include independent inspector-general oversight. They also include annual public reporting. These are provided in Annex 3.
 
 (c) The National Council shall designate a single coordinator for intelligence activities. The coordinator shall ensure compliance with constitutional oversight requirements. The coordinator shall report quarterly. The report goes to the legislature's intelligence committee.
 
@@ -1245,11 +1245,11 @@ This Act is enacted pursuant to the authority of Article V (Collective Functions
 (a) Persons who have completed mandatory militia service shall be assigned to reserve forces for a period of ten years following completion of service.
 
 (b) Reserve forces may be called to active duty only in one of the following circumstances:
-   1. Upon a declaration of emergency or war under Article IX.
+   1. Upon a declaration of emergency or war under Article 9.
    2. By a two-thirds vote of the National Assembly in a non-emergency context.
    3. For annual training not exceeding thirty days per year.
 
-(c) Volunteer militia forces shall operate under the framework established in Article V and Annex B.
+(c) Volunteer militia forces shall operate under the framework established in Article 5 and Annex 2.
 
 (d) Reserve and volunteer personnel shall be compensated at the same rate as regular forces of equivalent rank during any period of active duty.
 
@@ -1281,19 +1281,19 @@ This Act is enacted pursuant to the authority of Article V (Collective Functions
 
 ### Section 10: Deployment Authorization
 
-(a) Deployment of armed forces outside the territory shall require authorization as provided in Annex B.
+(a) Deployment of armed forces outside the territory shall require authorization as provided in Annex 2.
 
-(b) Deployment for domestic operations shall require National Council authorization. The operations include disaster response. They also include emergency support. The authorization must be ratified by the legislature within forty-eight hours. This is provided in Article IX.
+(b) Deployment for domestic operations shall require National Council authorization. The operations include disaster response. They also include emergency support. The authorization must be ratified by the legislature within forty-eight hours. This is provided in Article 9.
 
 (c) No deployment shall continue beyond a certain period. The period is the one authorized by the legislature. Continuation requires a renewal vote.
 
 (d) The National Council shall report to the legislature within seven days of any deployment. The report must cover certain matters. These are the scope of the deployment. They also include the duration. They also include the objectives. They also include the rules of engagement. The rules must be applicable to the deployed forces.
 ---
-## Statute 8: Procurement and Public Administration Act
+## Statute 7001: Procurement and Public Administration Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article IV (Government Structure) of the Constitution. It is also enacted pursuant to Article V (Collective Functions) of the Constitution. This Act establishes a single electronic procurement system. It also establishes civil service rules and anti-corruption measures. Finally, it establishes regulatory quality procedures. It also establishes open standards requirements, digital state obligations, and freedom of information procedures.
+This Act is enacted pursuant to the authority of Article 4 (Government Structure) of the Constitution. It is also enacted pursuant to Article 5 (Collective Functions) of the Constitution. This Act establishes a single electronic procurement system. It also establishes civil service rules and anti-corruption measures. Finally, it establishes regulatory quality procedures. It also establishes open standards requirements, digital state obligations, and freedom of information procedures.
 
 ### Section 2: Definitions
 
@@ -1321,7 +1321,7 @@ This Act is enacted pursuant to the authority of Article IV (Government Structur
 
 (e) Any corporation convicted of corruption, fraud, or bid-rigging shall be automatically excluded from government procurement for a period of ten years following the date of conviction.
 
-(f) Non-discrimination. No distinction shall be made between domestic and foreign suppliers in government procurement. A foreign supplier shall be eligible to participate in procurement on the same terms as a domestic supplier. No domestic registration, domestic presence, or domestic partnership shall be required. A supplier from a Reciprocal Jurisdiction designated under Section 6 of the Cross-Border Enforcement and Dispute Resolution Act (Statute 63) shall be entitled to participate without any additional requirements. A supplier from a non-reciprocal jurisdiction may participate. However, such a supplier shall not be entitled to preferential treatment. Such a supplier also shall not be entitled to challenge procurement decisions before domestic tribunals, unless a bilateral agreement provides otherwise.
+(f) Non-discrimination. No distinction shall be made between domestic and foreign suppliers in government procurement. A foreign supplier shall be eligible to participate in procurement on the same terms as a domestic supplier. No domestic registration, domestic presence, or domestic partnership shall be required. A supplier from a Reciprocal Jurisdiction designated under Section 6 of the Cross-Border Enforcement and Dispute Resolution Act (Statute 2004) shall be entitled to participate without any additional requirements. A supplier from a non-reciprocal jurisdiction may participate. However, such a supplier shall not be entitled to preferential treatment. Such a supplier also shall not be entitled to challenge procurement decisions before domestic tribunals, unless a bilateral agreement provides otherwise.
 
 ### Section 4: Civil Service
 
@@ -1343,7 +1343,7 @@ This Act is enacted pursuant to the authority of Article IV (Government Structur
 
 (c) All meetings between government officials and certain persons shall be recorded. The persons are those seeking to influence government policy. They also include those seeking to influence legislation. They also include those seeking to influence procurement decisions. The recording is in the lobby meeting registry. The registry shall include certain things. These are the names of participants. They also include the date of the meeting. They also include the duration of the meeting. They also include the subject matter discussed. They also include any documents exchanged.
 
-(d) Political party finances shall be disclosed within ten days of receipt. The same period applies to disclosure of expenditure. The requirement is in Article IV, Section 2(d) of the Constitution. The disclosure shall include certain things. First, all contributions exceeding a certain amount. The amount equals one percent of the median annual national income. Second, all expenditures. Third, the identity of all donors.
+(d) Political party finances shall be disclosed within ten days of receipt. The same period applies to disclosure of expenditure. The requirement is in Article 4, Section 2(d) of the Constitution. The disclosure shall include certain things. First, all contributions exceeding a certain amount. The amount equals one percent of the median annual national income. Second, all expenditures. Third, the identity of all donors.
 
 (e) An independent anti-corruption investigator shall receive and investigate complaints. The complaints must be of corruption involving government officials. The investigator is appointed by the legislature. The appointment requires a two-thirds majority. The term is seven years. The term is non-renewable. The investigator shall publish an annual report.
 
@@ -1373,7 +1373,7 @@ This Act is enacted pursuant to the authority of Article IV (Government Structur
 
 (a) Any person may request access to government information. The government shall respond within twenty business days of receipt of a request.
 
-(b) Certain categories of information are exempt from disclosure. These are listed below. First, ongoing criminal investigations. Second, proprietary trade secrets. The secrets must be submitted by private parties in confidence. Third, classified national security information. The classification is as determined under Annex C.
+(b) Certain categories of information are exempt from disclosure. These are listed below. First, ongoing criminal investigations. Second, proprietary trade secrets. The secrets must be submitted by private parties in confidence. Third, classified national security information. The classification is as determined under Annex 3.
 
 (c) The government may extend the response period for complex requests. The extension is to forty business days. The extension requires one thing. The government must deliver written justification to the requester. The delivery must be before the initial deadline expires.
 
@@ -1421,19 +1421,19 @@ This Act is enacted pursuant to the authority of Article IV (Government Structur
 
 ### Section 12: Ombudsman Recommendations and Follow-Up
 
-(a) The Ombudsman may issue recommendations to government agencies. Recommendations are not binding and do not constitute veto power, consistent with Article IV, Section 6(f) of the Constitution.
+(a) The Ombudsman may issue recommendations to government agencies. Recommendations are not binding and do not constitute veto power, consistent with Article 4, Section 6(f) of the Constitution.
 
 (b) An agency that receives a recommendation shall respond in writing within thirty days, stating either its plan for corrective action or its reasons for declining to act.
 
 (c) The Ombudsman shall publish all recommendations and agency responses. The Ombudsman may also publish a special report to the legislature when an agency declines to act on a recommendation. This applies when, in the Ombudsman's judgment, the refusal raises a systemic issue of administrative compliance with constitutional or statutory requirements.
 
-(d) Systemic issues identified by the Ombudsman shall be reported to the legislature. The legislature may hold hearings and direct corrective action. The Ombudsman may not petition the Administrative Court for enforcement of a recommendation, as enforcement is through publication and recommendation only, as provided in Article IV, Section 6(f).
+(d) Systemic issues identified by the Ombudsman shall be reported to the legislature. The legislature may hold hearings and direct corrective action. The Ombudsman may not petition the Administrative Court for enforcement of a recommendation, as enforcement is through publication and recommendation only, as provided in Article 4, Section 6(f).
 ---
-## Statute 9: Intellectual Property Act
+## Statute 3001: Intellectual Property Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article VI (Economic Framework) of the Constitution. This Act establishes the standards for patents, copyrights, trade secrets, and emergency compulsory licensing. It shall be applied consistently with minimum international standards. It shall also be applied consistently with the constitutional preference for broad exceptions and limited protection terms.
+This Act is enacted pursuant to the authority of Article 6 (Economic Framework) of the Constitution. This Act establishes the standards for patents, copyrights, trade secrets, and emergency compulsory licensing. It shall be applied consistently with minimum international standards. It shall also be applied consistently with the constitutional preference for broad exceptions and limited protection terms.
 
 ### Section 2: Definitions
 
@@ -1495,7 +1495,7 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 ### Section 6: Compulsory Licensing
 
-(a) A compulsory license may be granted only in the following circumstance: a declared public health emergency, as determined by the health authority under the Healthcare Act (Statute 4), where the patented invention is necessary to address the emergency and the patent holder has refused to supply on reasonable terms. Anti-competitive practices involving a patent shall be addressed through the Competition Act (Statute 21), not through compulsory licensing.
+(a) A compulsory license may be granted only in the following circumstance: a declared public health emergency, as determined by the health authority under the Healthcare Act (Organic Statute 703), where the patented invention is necessary to address the emergency and the patent holder has refused to supply on reasonable terms. Anti-competitive practices involving a patent shall be addressed through the Competition Act (Statute 3005), not through compulsory licensing.
 
 (b) A compulsory license shall be granted by the Administrative Court upon application by an interested party.
 
@@ -1564,11 +1564,11 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 (e) The statute of limitations for intellectual property infringement shall be five years from the date the infringement was discovered or reasonably should have been discovered.
 ---
-## Statute 10: Transitional and Miscellaneous Provisions Act
+## Statute 7002: Transitional and Miscellaneous Provisions Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article XII (Transition) of the Constitution. This Act establishes several things. It establishes the privatization schedule, currency board timeline, and fire service framework. It also establishes government claims procedures and pre-privatization safeguards. It also establishes age of majority implementation. Finally, it establishes voluntary public goods financing, sortition advisory body rules, and stabilization registration procedures.
+This Act is enacted pursuant to the authority of Article 12 (Transition) of the Constitution. This Act establishes several things. It establishes the privatization schedule, currency board timeline, and fire service framework. It also establishes government claims procedures and pre-privatization safeguards. It also establishes age of majority implementation. Finally, it establishes voluntary public goods financing, sortition advisory body rules, and stabilization registration procedures.
 
 ### Section 2: Definitions
 
@@ -1600,7 +1600,7 @@ This Act is enacted pursuant to the authority of Article XII (Transition) of the
 
 ### Section 4: Currency Board Establishment
 
-(a) The currency board authorized by Article V shall be established within one year of the effective date of the Constitution.
+(a) The currency board authorized by Article 5 shall be established within one year of the effective date of the Constitution.
 
 (b) During the establishment period, the existing monetary authority shall continue to operate under a transition mandate that preserves the value of the currency and accumulates foreign reserves sufficient to back the monetary base.
 
@@ -1662,7 +1662,7 @@ This Act is enacted pursuant to the authority of Article XII (Transition) of the
 
 ### Section 7: Constitutional Court Procedures - Cross-Reference
 
-(a) Constitutional Court procedures are governed exclusively by the Constitutional Court Procedures Act (Statute 37). These procedures include panel composition. They also cover filing and standing. Other topics are timelines, fee-shifting, and discretionary review standards.
+(a) Constitutional Court procedures are governed exclusively by the Constitutional Court Procedures Act (Organic Statute 714). These procedures include panel composition. They also cover filing and standing. Other topics are timelines, fee-shifting, and discretionary review standards.
 
 ### Section 8: Pre-Privatization Safeguards
 
@@ -1681,7 +1681,7 @@ This Act is enacted pursuant to the authority of Article XII (Transition) of the
 
 ### Section 9: Age of Majority Implementation
 
-(a) The graduated age of majority system established in Article III shall be implemented over a period of five years following the effective date of the Constitution.
+(a) The graduated age of majority system established in Article 3 shall be implemented over a period of five years following the effective date of the Constitution.
 
 (b) The legislature shall enact a statutory framework within two years of the effective date. The framework must cover certain matters. These are graduated capacity in contracting. They also include graduated capacity in employment. They also include graduated capacity in criminal liability.
 
@@ -1699,13 +1699,13 @@ This Act is enacted pursuant to the authority of Article XII (Transition) of the
 
 ### Section 11: Sortition Advisory Body
 
-(a) The sortition advisory body authorized by Annex H shall be established within one year of the effective date of the Constitution.
+(a) The sortition advisory body authorized by Annex 8 shall be established within one year of the effective date of the Constitution.
 
 (b) Members shall be selected by stratified random sampling from the electoral roll. The sampling methodology shall ensure representation across geographic regions, age groups, and economic categories.
 
 (c) Service on the sortition advisory body shall be voluntary. Members shall receive compensation equal to the median daily wage for each day of service.
 
-(d) The sortition advisory body shall have advisory authority only. It shall publish recommendations on matters referred to it by the legislature, the National Council, or by citizen petition meeting the signature threshold established in Annex H.
+(d) The sortition advisory body shall have advisory authority only. It shall publish recommendations on matters referred to it by the legislature, the National Council, or by citizen petition meeting the signature threshold established in Annex 8.
 
 (e) The legislature shall respond in writing to any recommendation of the sortition advisory body within ninety days.
 
@@ -1725,24 +1725,24 @@ This Act is enacted pursuant to the authority of Article XII (Transition) of the
 
 ### Section 13: Experimental Governance Zones
 
-(a) The legislature may designate specific geographic areas as experimental governance zones for the purpose of testing regulatory procedures and administrative processes on a time-limited basis, as authorized by Annex G of the Constitution.
+(a) The legislature may designate specific geographic areas as experimental governance zones for the purpose of testing regulatory procedures and administrative processes on a time-limited basis, as authorized by Annex 7 of the Constitution.
 
 (b) An experimental governance zone shall be established by ordinary statute. The statute shall specify the geographic boundaries of the zone, the regulatory procedures to be varied, the duration of the experiment, the measurable success criteria, and the mechanism for evaluating results.
 
-(c) The duration of any experimental governance zone shall not exceed ten years, as provided in Annex G. Upon expiration, the experimental zone shall terminate. The legislature may reestablish the zone by a new statute after evaluation of the prior experiment.
+(c) The duration of any experimental governance zone shall not exceed ten years, as provided in Annex 7. Upon expiration, the experimental zone shall terminate. The legislature may reestablish the zone by a new statute after evaluation of the prior experiment.
 
 (d) No experimental governance zone may vary any of the following: 
    1. Financial regulations, including banking, securities, and insurance regulation. 
-   2. Tax rates or tax base definitions established under the Revenue and Funding Act (Statute 3). 
+   2. Tax rates or tax base definitions established under the Revenue and Funding Act (Organic Statute 702). 
    3. Individual rights protections guaranteed by the Constitution, including freedom of speech, property rights, due process, and the equal application of law. 
-   4. Criminal law or criminal procedure as established by the Criminal Procedure Act (Statute 2). 
+   4. Criminal law or criminal procedure as established by the Criminal Procedure Act (Organic Statute 701). 
    5. The jurisdiction of the Constitutional Court.
 
 (e) Any regulation issued by an experimental governance zone that conflicts with the guardrails in subsection (d) is void from inception.
 
 ### Section 14: Effective Date
 
-(a) This Act shall take effect on the date established by Article XII of the Constitution as the effective date of the Constitution.
+(a) This Act shall take effect on the date established by Article 12 of the Constitution as the effective date of the Constitution.
 
 (b) Where this Act provides for a specific timeline measured from the effective date, the timeline shall commence on the date established in subsection (a).
 
@@ -1772,11 +1772,11 @@ This Act is enacted pursuant to the authority of Article XII (Transition) of the
 
 (d) This Section does not apply to votes on constitutional amendments, treaty ratification, or any other matter where the Constitution prescribes the voting threshold.
 ---
-## Statute 11: Labor & Unemployment Act
+## Statute 5001: Labor & Unemployment Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to certain constitutional authorities. These are Article V (Collective Functions). They also include Article VI (Economic Framework) of the Constitution. Employment is not a constitutional right. Unemployment support is not a constitutional right. This Act establishes a statutory framework. The framework governs certain matters. These are employment relationships. They also include worker classification. They also include workplace safety. The Act also governs other matters. These are private unemployment insurance. They also include employment discrimination. They also include child labor. They also include portable benefits.
+This Act is enacted pursuant to certain constitutional authorities. These are Article 5 (Collective Functions). They also include Article 6 (Economic Framework) of the Constitution. Employment is not a constitutional right. Unemployment support is not a constitutional right. This Act establishes a statutory framework. The framework governs certain matters. These are employment relationships. They also include worker classification. They also include workplace safety. The Act also governs other matters. These are private unemployment insurance. They also include employment discrimination. They also include child labor. They also include portable benefits.
 
 ### Section 2: Definitions
 
@@ -1818,15 +1818,15 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 (c) Individual unemployment accounts shall be the property of the account holder, shall be portable across employers, and shall carry forward with investment returns.
 
-(d) Multiple competing private unemployment mutuals may operate without a license. No mutual shall be granted an exclusive mandate or territorial monopoly. A mutual may obtain voluntary certification of its governance and solvency from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 39).
+(d) Multiple competing private unemployment mutuals may operate without a license. No mutual shall be granted an exclusive mandate or territorial monopoly. A mutual may obtain voluntary certification of its governance and solvency from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010).
 
-(e) Each mutual shall maintain a counter-cyclical reserve fund sufficient to cover projected claims for a period of six months at peak projected unemployment. This shall be determined by an actuarial model published by the mutual and verified by an independent actuary accredited under Statute 39.
+(e) Each mutual shall maintain a counter-cyclical reserve fund sufficient to cover projected claims for a period of six months at peak projected unemployment. This shall be determined by an actuarial model published by the mutual and verified by an independent actuary accredited under Statute 3010.
 
 (f) During a recession certified by the Fiscal Council, a mutual may access a time-limited interest-bearing credit line from a resolution fund maintained from mutual contributions. Any credit drawn shall be repaid within five years of the date the recession certification is lifted.
 
 (g) A mutual may alternatively purchase reinsurance from private international reinsurers to meet the reserve requirement of subsection (e).
 
-(h) A person may opt out of the private unemployment insurance system. Opting out waives access to any last-resort unemployment assistance under the collective function exception in Article V.
+(h) A person may opt out of the private unemployment insurance system. Opting out waives access to any last-resort unemployment assistance under the collective function exception in Article 5.
 
 ### Section 6: Worker Classification
 
@@ -1836,7 +1836,7 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 (c) No statute, regulation, or administrative rule shall create an automatic presumption that any worker is an employee. Classification shall be determined case by case based on the factual circumstances of the working relationship.
 
-(d) Misclassification for the purpose of avoiding statutory obligations shall constitute fraud actionable under Article VII of the Constitution.
+(d) Misclassification for the purpose of avoiding statutory obligations shall constitute fraud actionable under Article 7 of the Constitution.
 
 ### Section 7: Workplace Safety
 
@@ -1862,7 +1862,7 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 ### Section 9: Anti-Discrimination
 
-(a) Employment discrimination claims shall be brought as fraud actions under Article VII of the Constitution. No separate statutory cause of action for employment discrimination shall be created.
+(a) Employment discrimination claims shall be brought as fraud actions under Article 7 of the Constitution. No separate statutory cause of action for employment discrimination shall be created.
 
 (b) A complainant bringing an employment discrimination claim as a fraud action shall bear the burden of proving all of the following elements:
    1. The employer made a specific, verifiable representation of non-discriminatory hiring or employment practices, such as a published equal opportunity policy or a job posting stating open competition.
@@ -1871,7 +1871,7 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 (c) No disparate impact liability shall be recognized. Only disparate treatment with evidence of knowing misrepresentation shall give rise to liability.
 
-(d) Government employment discrimination shall be prohibited directly as the unequal application of law, in accordance with Article II of the Constitution. Government employers shall treat all persons equally before the law.
+(d) Government employment discrimination shall be prohibited directly as the unequal application of law, in accordance with Article 2 of the Constitution. Government employers shall treat all persons equally before the law.
 
 (e) Genetic discrimination enforcement. A person who suffers adverse employment action based on the employer's access to, acquisition of, or use of the person's genetic data shall have a private right of action in the appropriate court. Genetic data includes DNA sequence, genetic test results, family medical history, or carrier status.
    1. Where the plaintiff demonstrates that the employer accessed, acquired, or possessed the plaintiff's genetic data prior to the adverse employment action, the burden of proof shall shift to the defendant. The defendant shall then demonstrate by a preponderance of evidence that the adverse action was not motivated in whole or in part by the genetic data.
@@ -1879,11 +1879,11 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 ### Section 10: Child Labor
 
-(a) No person under the age of fourteen shall be employed in any capacity. This prohibition is consistent with the graduated employment capacity established in Article III, Section 2 of the Constitution.
+(a) No person under the age of fourteen shall be employed in any capacity. This prohibition is consistent with the graduated employment capacity established in Article 3, Section 2 of the Constitution.
 
-(b) Persons aged fourteen or fifteen may be employed in light work only, as provided by Article III, Section 2 of the Constitution. Light work means work that does not threaten the health, safety, or schooling of the individual and that does not interfere with compulsory education requirements.
+(b) Persons aged fourteen or fifteen may be employed in light work only, as provided by Article 3, Section 2 of the Constitution. Light work means work that does not threaten the health, safety, or schooling of the individual and that does not interfere with compulsory education requirements.
 
-(c) Persons aged sixteen or older may engage in unrestricted employment on the same terms as adults, consistent with Article III, Section 2(c) of the Constitution. However, persons aged sixteen or seventeen who are employed in occupations classified as hazardous by the National Council shall be subject to additional protections. The classification shall be based on workplace injury and fatality data compiled by accredited private safety certification bodies under the Accreditations, Conformity Assessment, and Metrology Act (Statute 39). Those persons shall receive enhanced safety training and mandatory supervision by a qualified adult. They also shall be prohibited from operating heavy machinery or working in confined spaces, at heights exceeding three meters, or with toxic substances without additional certification.
+(c) Persons aged sixteen or older may engage in unrestricted employment on the same terms as adults, consistent with Article 3, Section 2(c) of the Constitution. However, persons aged sixteen or seventeen who are employed in occupations classified as hazardous by the National Council shall be subject to additional protections. The classification shall be based on workplace injury and fatality data compiled by accredited private safety certification bodies under the Accreditations, Conformity Assessment, and Metrology Act (Statute 3010). Those persons shall receive enhanced safety training and mandatory supervision by a qualified adult. They also shall be prohibited from operating heavy machinery or working in confined spaces, at heights exceeding three meters, or with toxic substances without additional certification.
 
 (d) A labor inspectorate shall be established to enforce the provisions of this Section. Inspectors shall have the authority to issue compliance orders and to refer violations to the Administrative Court.
 
@@ -1895,11 +1895,11 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 (c) Upon termination of employment for any reason, the employer shall transfer the worker's benefit account to the designated account manager selected by the worker within five business days.
 ---
-## Statute 12: Defense Innovation Act
+## Statute 7003: Defense Innovation Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to several constitutional authorities. These are Article V (Collective Functions, Military). They also include Article VI (Economic Framework, Anti-Cronyism). They also include Annex B (Military and Defense Specifics) of the Constitution. This Act establishes mechanisms for defense procurement innovation. These include prize competitions. They also include advance market commitments. They also include anti-corruption safeguards. No lending, subsidy, or state aid to any entity is authorized under this Act.
+This Act is enacted pursuant to several constitutional authorities. These are Article 5 (Collective Functions, Military). They also include Article 6 (Economic Framework, Anti-Cronyism). They also include Annex 2 (Military and Defense Specifics) of the Constitution. This Act establishes mechanisms for defense procurement innovation. These include prize competitions. They also include advance market commitments. They also include anti-corruption safeguards. No lending, subsidy, or state aid to any entity is authorized under this Act.
 
 ### Section 2: Definitions
 
@@ -1974,11 +1974,11 @@ This Act is enacted pursuant to several constitutional authorities. These are Ar
 
 (c) If fewer than three bidders can technically meet the specifications, the specification review panel shall take action. The panel shall either broaden the specifications. Alternatively, the panel shall publish a written justification. The justification must explain why narrower specifications are necessary. The panel must show that safety or operational reasons require the narrower specifications.
 ---
-## Statute 13: Vocational Training & Certification Act
+## Statute 5002: Vocational Training & Certification Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article V (Collective Functions, Education) and Article VI (Economic Framework, Private Certification) of the Constitution. This Act establishes a statutory framework for private vocational training. It also covers industry-designed competency standards, private certification, and apprenticeship contracts. The government shall not operate any vocational training program.
+This Act is enacted pursuant to the authority of Article 5 (Collective Functions, Education) and Article 6 (Economic Framework, Private Certification) of the Constitution. This Act establishes a statutory framework for private vocational training. It also covers industry-designed competency standards, private certification, and apprenticeship contracts. The government shall not operate any vocational training program.
 
 ### Section 2: Definitions
 
@@ -2004,7 +2004,7 @@ This Act is enacted pursuant to the authority of Article V (Collective Functions
 
 (b) The government shall not operate a certification body. All vocational certifications shall be issued by private entities.
 
-(c) A private certification body may seek recognition. The recognition is from the National Accreditation Body. The basis is the Conformity Assessment and Accreditation Act (Statute 39). The body must demonstrate certain things to obtain recognition. These are governance and quality standards. Those standards include several things. These are an independent governing board. They also include a published code of ethics. They also include a conflict-of-interest policy. They also include a process for appeal of certification decisions. No license is required to operate as a certification body. However, certain consequences apply to a body that is not recognized. Such a body may not use the accreditation mark.
+(c) A private certification body may seek recognition. The recognition is from the National Accreditation Body. The basis is the Conformity Assessment and Accreditation Act (Statute 3010). The body must demonstrate certain things to obtain recognition. These are governance and quality standards. Those standards include several things. These are an independent governing board. They also include a published code of ethics. They also include a conflict-of-interest policy. They also include a process for appeal of certification decisions. No license is required to operate as a certification body. However, certain consequences apply to a body that is not recognized. Such a body may not use the accreditation mark.
 
 (d) Multiple private certification bodies may mutually recognize certifications of equivalent competency standards, subject to published equivalency criteria.
 
@@ -2026,11 +2026,11 @@ This Act is enacted pursuant to the authority of Article V (Collective Functions
 
 (b) Training expenses incurred by an employer for the vocational education or certification of employees shall be deductible from the employer's taxable income. This is subject to the limits and conditions prescribed by the Revenue and Funding Act.
 ---
-## Statute 14: Education Standards & Certification Act
+## Statute 5003: Education Standards & Certification Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article V (Collective Functions, Education) of the Constitution. Education is not a constitutional right. It is not a government function. This Act establishes minimum competency benchmarks. It also establishes a two-tier examination system. The system is administered by voluntary accredited private exam boards. The Act also establishes a tax-credit-funded education voucher system. It also includes provisions for foreign credential recognition. No government school shall be established. No government school shall be funded. No government school shall be operated.
+This Act is enacted pursuant to the authority of Article 5 (Collective Functions, Education) of the Constitution. Education is not a constitutional right. It is not a government function. This Act establishes minimum competency benchmarks. It also establishes a two-tier examination system. The system is administered by voluntary accredited private exam boards. The Act also establishes a tax-credit-funded education voucher system. It also includes provisions for foreign credential recognition. No government school shall be established. No government school shall be funded. No government school shall be operated.
 
 ### Section 2: Definitions
 
@@ -2127,11 +2127,11 @@ This Act is enacted pursuant to the authority of Article V (Collective Functions
 
 (g) No government authority shall close a school except for criminal activity constituting a violation of the non-aggression principle.
 ---
-## Statute 15: Authorization & Market Access Act (Organic)
+## Organic Statute 707: Authorization & Market Access Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article VI (Economic Framework) of the Constitution. This Act replaces all concession frameworks. It also replaces all licensing regimes. The replacement is with a three-tier authorization system. The Act establishes several things. These are same-day digital incorporation. They also include an Infrastructure Trust for critical assets. They also include anti-cronyism enforcement.
+This Act is enacted pursuant to the authority of Article 6 (Economic Framework) of the Constitution. This Act replaces all concession frameworks. It also replaces all licensing regimes. The replacement is with a three-tier authorization system. The Act establishes several things. These are same-day digital incorporation. They also include an Infrastructure Trust for critical assets. They also include anti-cronyism enforcement.
 
 ### Section 2: Definitions
 
@@ -2145,11 +2145,11 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 (e) "Tier 3 authorization" means a competitive authorization. The authorization is required for certain things. These are scarce natural resources. They also include rights-of-way. They also include natural monopoly infrastructure.
 
-(f) "Entity" means certain bodies recognized as having legal personality. Recognition is under the Business Entities and Registration Act (Statute 27). The bodies include a Company. They also include a Commercial Partnership. They also include a Trust. They also include a Nonprofit Association. They also include a Cooperative. They also include other recognized bodies.
+(f) "Entity" means certain bodies recognized as having legal personality. Recognition is under the Business Entities and Registration Act (Organic Statute 711). The bodies include a Company. They also include a Commercial Partnership. They also include a Trust. They also include a Nonprofit Association. They also include a Cooperative. They also include other recognized bodies.
 
-(g) "Shareholder" has the meaning given in the Business Entities and Registration Act (Statute 27).
+(g) "Shareholder" has the meaning given in the Business Entities and Registration Act (Organic Statute 711).
 
-(h) "Director" has the meaning given in the Business Entities and Registration Act (Statute 27).
+(h) "Director" has the meaning given in the Business Entities and Registration Act (Organic Statute 711).
 
 ### Section 3: Digital Incorporation
 
@@ -2189,7 +2189,7 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 (a) Spectrum is a finite natural resource that shall not be treated as permanent property. Spectrum concessions shall be allocated through simultaneous multiple-round auction for a term of ten years. The concession holder shall pay an annual spectrum rent to the public fund. The amount shall be determined by the auction price amortized over the term plus an annual adjustment reflecting the scarcity value of the frequency band. At the end of the term, the concession shall revert for re-auction. The incumbent concession holder may participate in the re-auction but shall have no preferential right to renewal. A concession shall be transferable during its term, in whole or in part, with notice to the National Council. A concession shall be forfeited for non-use. Non-use means failure to commence broadcasting or telecommunications operation within two years of the concession award, or cessation of operations for a continuous period of twelve months. A minimum of twenty percent of spectrum shall be reserved for unlicensed use. Revenue from spectrum rents and auction proceeds shall be directed to the public fund. They shall offset other taxation.
 
-(b) Rights-of-way for utilities shall be allocated through auction for fixed terms. The term shall be twenty years for underground installations and fifteen years for overhead installations. An authorized entity shall provide non-discriminatory access to competitors at mutually negotiated rates. If the parties cannot agree on a rate within thirty days of a written request, either party may submit the dispute to binding arbitration under the Civil Procedure Act (Statute 32). Compensation to affected landowners for wayleave shall be at market rate.
+(b) Rights-of-way for utilities shall be allocated through auction for fixed terms. The term shall be twenty years for underground installations and fifteen years for overhead installations. An authorized entity shall provide non-discriminatory access to competitors at mutually negotiated rates. If the parties cannot agree on a rate within thirty days of a written request, either party may submit the dispute to binding arbitration under the Civil Procedure Act (Statute 2001). Compensation to affected landowners for wayleave shall be at market rate.
 
 (c) Road construction shall require conduit installation for all authorized utilities.
 
@@ -2255,11 +2255,11 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 (g) Whistleblower protection shall be afforded to employees of any authorization authority who report misconduct, corruption, or abuse of power.
 
-(h) Anti-cronyism standing and judicial enforcement. This subsection furthers Article VI, Section 16 of the Constitution. That section requires that all laws be of general application.
+(h) Anti-cronyism standing and judicial enforcement. This subsection furthers Article 6, Section 16 of the Constitution. That section requires that all laws be of general application.
     1. Certain persons shall have automatic standing. These are any taxpayer. They also include any competitor of an entity. The entity must benefit from a law. Alternatively, it must benefit from an authorization. The standing is to challenge that law or authorization as non-general. A law or authorization is non-general under two conditions. First, it confers a benefit or imposes a burden on a class. The class must be narrower than its stated purpose justifies. Second, it singles out a specific person or entity. The singling out must be for favorable treatment. Alternatively, it must be for unfavorable treatment.
     2. A challenge brought under this subsection shall be entitled to expedited review. The review is in the Constitutional Court. The court shall set a hearing date within sixty days of filing. The court shall issue a decision within ninety days of the hearing.
-    3. Personal liability for legislators. A legislator may introduce or sponsor a bill. The bill may be subsequently found by the Constitutional Court to violate a requirement. The requirement is the requirement of general application under Article VI, Section 16. In that case, the legislator shall be jointly and severally liable. The liability is for the legal costs incurred by the successful challenger. The liability is up to a certain amount. The amount equals one year of the legislator's salary.
-    4. A law, authorization, or exclusivity may be found under this subsection to violate Article VI, Section 16. This includes any exclusivity granted under subsection (c). In that case, the law, authorization, or exclusivity shall be void and unenforceable. The court may issue injunctive relief. The court may also order rescission of benefits conferred under it.
+    3. Personal liability for legislators. A legislator may introduce or sponsor a bill. The bill may be subsequently found by the Constitutional Court to violate a requirement. The requirement is the requirement of general application under Article 6, Section 16. In that case, the legislator shall be jointly and severally liable. The liability is for the legal costs incurred by the successful challenger. The liability is up to a certain amount. The amount equals one year of the legislator's salary.
+    4. A law, authorization, or exclusivity may be found under this subsection to violate Article 6, Section 16. This includes any exclusivity granted under subsection (c). In that case, the law, authorization, or exclusivity shall be void and unenforceable. The court may issue injunctive relief. The court may also order rescission of benefits conferred under it.
 
 (i) Financial-interest enforcement. An authorization decision may be voidable. The voiding is by the Administrative Court. The voiding occurs upon petition by any adversely affected party. The decision must be one in which an official participated. The official must have a financial interest in an applicant. The court shall void the authorization. The exception is one condition. The authority must demonstrate certain facts. The facts must be by clear and convincing evidence. The facts must show that the official's participation did not affect the outcome. An official may violate subsection (e). In that case, the official shall be subject to certain consequences. First, removal from office. Second, a civil penalty. The penalty must not exceed five times the median annual national income.
 
@@ -2296,11 +2296,11 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 (b) The National Council shall maintain a published list of jurisdictions. The jurisdictions must be designated as having equivalent regulatory systems for each Tier 2 activity. The list shall be updated annually. The list shall be based on an assessment. The assessment must consider whether the foreign regulatory system provides substantially equivalent standards of protection. Those standards must protect public health, safety, and financial stability.
 
 (c) A Person whose foreign regulatory approval is recognized under this Section shall remain subject to the same operational obligations as a Person holding a domestic authorization. The Person is also subject to the same liability standards. The Person is also subject to the same enforcement mechanisms. These apply to the equivalent activity.
-## Statute 16: Bankruptcy and Insolvency Act
+## Statute 3002: Bankruptcy and Insolvency Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article VI and Article VII of the Constitution. Article VI establishes the economic framework protecting freedom of contract and property rights. Article VII defines the criminal categories arising from violations of the non-aggression principle, including fraud.
+This Act is enacted pursuant to the authority of Article 6 and Article 7 of the Constitution. Article 6 establishes the economic framework protecting freedom of contract and property rights. Article 7 defines the criminal categories arising from violations of the non-aggression principle, including fraud.
 
 This Act governs several matters. These are individual bankruptcy and corporate insolvency. They also include creditor rights. They also include anti-fraud clawback provisions. They also include cross-border insolvency recognition. They also include simplified procedures for small debts. They also include the prohibition on imprisonment for debt.
 
@@ -2421,28 +2421,28 @@ This Act governs several matters. These are individual bankruptcy and corporate 
 
 ### Section 9: Entity Insolvency
 
-(a) A Limited-Liability Company may be placed into insolvency proceedings under this Act. The Company must be one defined in the Business Entities and Registration Act (Statute 27). The Company must be unable to pay its debts as they fall due. The entity shall continue to exist as a legal entity during insolvency proceedings. Any voluntary dissolution under Statute 27 shall be suspended during insolvency proceedings.
+(a) A Limited-Liability Company may be placed into insolvency proceedings under this Act. The Company must be one defined in the Business Entities and Registration Act (Organic Statute 711). The Company must be unable to pay its debts as they fall due. The entity shall continue to exist as a legal entity during insolvency proceedings. Any voluntary dissolution under Organic Statute 711 shall be suspended during insolvency proceedings.
 
 (b) A Limited-Liability Company may be unable to pay its debts as they fall due. In that case, every Director of the Company shall take three actions.
    1. The Director shall act in the best interests of creditors as a whole.
    2. The Director shall not incur obligations under certain conditions. The Director must know or ought to know the Company cannot discharge those obligations.
    3. The Director shall call a meeting of creditors within thirty days. The period runs from becoming aware of the Company's insolvency.
 
-   A Director may fail to comply with this subsection. In that case, the Director shall be personally liable. The liability is for debts incurred by the Company during the period of non-compliance. This subsection applies in addition to any liability under Statute 27. It does not replace such liability. This includes any Veil Piercing order.
+   A Director may fail to comply with this subsection. In that case, the Director shall be personally liable. The liability is for debts incurred by the Company during the period of non-compliance. This subsection applies in addition to any liability under Organic Statute 711. It does not replace such liability. This includes any Veil Piercing order.
 
-(c) A court may impose personal liability on a Shareholder in insolvency proceedings. The same applies to a Director. This is in addition to the veil piercing grounds in Statute 27. The court may act under three conditions. First, the entity was used to defraud creditors. Second, the entity's assets were transferred to related persons at undervalue before insolvency. Third, the entity commingled its assets with those of its Shareholders or Directors.
+(c) A court may impose personal liability on a Shareholder in insolvency proceedings. The same applies to a Director. This is in addition to the veil piercing grounds in Organic Statute 711. The court may act under three conditions. First, the entity was used to defraud creditors. Second, the entity's assets were transferred to related persons at undervalue before insolvency. Third, the entity commingled its assets with those of its Shareholders or Directors.
 
 (d) Two or more entities in a common group may be placed into insolvency. This may occur simultaneously. It may also occur successively. In that case, the court may coordinate the proceedings for efficiency. Coordination may include joint creditor meetings. It may also include consolidated reporting. It may also include coordinated asset realization. Procedural coordination does not constitute substantive consolidation. Each entity's assets and liabilities remain separate. This applies unless the court orders consolidation. Consolidation requires a showing. The showing must be that the entities operated as a single economic unit. The showing must also be that separation would materially prejudice creditors.
 
-(e) Perfected Security Interests in entity assets are governed by the Secured Transactions Act (Statute 31). The priority of secured creditors follows one thing in insolvency proceedings. That is the creditor priority waterfall in Section 5 of this Act. An unperfected Security Interest under Statute 31 is void against the insolvency practitioner. It ranks as an unsecured claim.
+(e) Perfected Security Interests in entity assets are governed by the Secured Transactions Act (Statute 3009). The priority of secured creditors follows one thing in insolvency proceedings. That is the creditor priority waterfall in Section 5 of this Act. An unperfected Security Interest under Statute 3009 is void against the insolvency practitioner. It ranks as an unsecured claim.
 
-(f) For purposes of this Section, certain terms have certain meanings. "Company", "Limited-Liability Company", "Shareholder", "Director", and "Veil Piercing" have the meanings given in the Business Entities and Registration Act (Statute 27). "Security Interest" and "Perfected Security Interest" have the meanings given in the Secured Transactions Act (Statute 31).
+(f) For purposes of this Section, certain terms have certain meanings. "Company", "Limited-Liability Company", "Shareholder", "Director", and "Veil Piercing" have the meanings given in the Business Entities and Registration Act (Organic Statute 711). "Security Interest" and "Perfected Security Interest" have the meanings given in the Secured Transactions Act (Statute 3009).
 ---
-## Statute 17: Family Law Act
+## Statute 5004: Family Law Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article II and Article VI of the Constitution. Article II protects individual liberty, property rights, and privacy. Article VI establishes freedom of contract and the economic framework within which private relationships operate.
+This Act is enacted pursuant to the authority of Article 2 and Article 6 of the Constitution. Article 2 protects individual liberty, property rights, and privacy. Article 6 establishes freedom of contract and the economic framework within which private relationships operate.
 
 This Act governs the formation and dissolution of registered partnerships, parental rights and obligations, child custody and support, adoption, wills and intestacy, and protections against domestic violence. This Act does not define the concept of family. Government recognition under this Act extends only to registered contracts and parental obligations arising from biological or adoptive parenthood.
 
@@ -2587,17 +2587,17 @@ This Act governs the formation and dissolution of registered partnerships, paren
 
 ### Section 12: Medical Decisions for Minor Children
 
-(a) A parent or guardian who refuses medical treatment for a minor child shall be presumed to be neglecting the duty of care. The duty is set out in Article V, Section 11(i) of the Constitution. This presumption applies under one condition. The condition is that a qualified medical professional certifies certain facts. The professional must certify that the child faces imminent risk of death without treatment. Alternatively, the professional must certify that the child faces imminent risk of permanent physical disability without treatment.
+(a) A parent or guardian who refuses medical treatment for a minor child shall be presumed to be neglecting the duty of care. The duty is set out in Article 5, Section 11(i) of the Constitution. This presumption applies under one condition. The condition is that a qualified medical professional certifies certain facts. The professional must certify that the child faces imminent risk of death without treatment. Alternatively, the professional must certify that the child faces imminent risk of permanent physical disability without treatment.
 
 (b) The Administrative Court may order treatment. The order requires a finding by clear and convincing evidence. The finding must establish three things. First, the treatment is medically necessary to prevent death or permanent disability. Second, no less intrusive alternative exists. Third, the child is incapable of making an informed decision.
 
-(c) This Section does not apply to certain treatment decisions. It does not apply to decisions for minors aged sixteen or older. These minors must have capacity to consent under Article III of the Constitution.
+(c) This Section does not apply to certain treatment decisions. It does not apply to decisions for minors aged sixteen or older. These minors must have capacity to consent under Article 3 of the Constitution.
 ---
-## Statute 18: Property Registration Act
+## Statute 7004: Property Registration Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article II, Article V, and Article VI of the Constitution. Article II protects property rights and requires compensation for any taking of property. Article V authorizes the government to maintain infrastructure and roads. Article VI establishes the economic framework and provides for eminent domain under limited circumstances.
+This Act is enacted pursuant to the authority of Article 2, Article 5, and Article 6 of the Constitution. Article 2 protects property rights and requires compensation for any taking of property. Article 5 authorizes the government to maintain infrastructure and roads. Article 6 establishes the economic framework and provides for eminent domain under limited circumstances.
 
 This Act establishes a Torrens-style system of land title registration and provides for the registration of mortgages and liens. It replaces the common law doctrine of adverse possession with a compensated quiet-title procedure. It also sets rules for boundary disputes, establishes a regulatory takings compensation threshold, defines the vertical extent of property rights, and governs the recognition of foreign property interests.
 
@@ -2731,7 +2731,7 @@ This Act establishes a Torrens-style system of land title registration and provi
 
 (b) Duration. The default term shall be the period stated in the lease. If no term is stated, the lease shall be terminable by either party on three months written notice.
 
-(c) Rent review. Where the lease provides for periodic rent review, the review shall be by agreement between the parties. If the parties cannot agree, either party may refer the review to an independent valuer accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 39). The valuer's determination shall be binding.
+(c) Rent review. Where the lease provides for periodic rent review, the review shall be by agreement between the parties. If the parties cannot agree, either party may refer the review to an independent valuer accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010). The valuer's determination shall be binding.
 
 (d) Repair. The tenant shall maintain the Property in the condition in which it was received, reasonable wear and tear excepted. The landlord shall maintain the structure and exterior.
 
@@ -2742,11 +2742,11 @@ This Act establishes a Torrens-style system of land title registration and provi
 (g) No rent control. No law shall impose rent control on commercial leases. The rent shall be determined by agreement between the parties.
 
 ---
-## Statute 19: Consumer Protection Act
+## Statute 3003: Consumer Protection Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article VI and Article VII of the Constitution. Article VI protects freedom of contract and the right of individuals to engage in voluntary exchange. Article VII establishes fraud as a criminal offense and defines the elements of criminal liability.
+This Act is enacted pursuant to the authority of Article 6 and Article 7 of the Constitution. Article 6 protects freedom of contract and the right of individuals to engage in voluntary exchange. Article 7 establishes fraud as a criminal offense and defines the elements of criminal liability.
 
 This Act provides several things. It provides remedies for consumer fraud. It mandates disclosure of material facts. It establishes strict liability for defective products causing physical harm. It enforces warranties. It permits class actions for widespread fraud. It establishes a tiered dispute resolution system. It also affirms one point. The government shall not impose price controls.
 
@@ -2860,13 +2860,13 @@ This Act provides several things. It provides remedies for consumer fraud. It ma
 
 (c) The court may issue injunctive relief to prevent imminent environmental harm.
 
-(d) This Section does not limit criminal prosecution under Statute 2.
+(d) This Section does not limit criminal prosecution under Organic Statute 701.
 ---
-## Statute 20: Data Protection and Privacy Act
+## Statute 3004: Data Protection and Privacy Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article II and Annex C of the Constitution. Article II protects individual liberty, privacy, digital rights, data portability, and encryption. Annex C establishes the framework for intelligence oversight, including the requirement for judicial warrants for government access to private data.
+This Act is enacted pursuant to the authority of Article 2 and Annex 3 of the Constitution. Article 2 protects individual liberty, privacy, digital rights, data portability, and encryption. Annex 3 establishes the framework for intelligence oversight, including the requirement for judicial warrants for government access to private data.
 
 This Act establishes individual rights over personal data held by government and government-licensed entities. It imposes data minimization obligations on government. It sets consent requirements for the private sector. It mandates breach notification. It restricts government access to private data. It permits unrestricted cross-border data flows. It establishes individual ownership of digital identity.
 
@@ -2943,7 +2943,7 @@ This Act establishes individual rights over personal data held by government and
 
 ### Section 7: Government Access to Private Data
 
-(a) No government entity shall access personal data held by a private entity except pursuant to a judicial warrant issued by a court of competent jurisdiction in accordance with the requirements of Annex C of the Constitution.
+(a) No government entity shall access personal data held by a private entity except pursuant to a judicial warrant issued by a court of competent jurisdiction in accordance with the requirements of Annex 3 of the Constitution.
 
 (b) The warrant shall describe with particularity the data to be accessed. It shall also describe the persons whose data is to be accessed. It shall also describe the purpose for which the data is sought. A general warrant shall be void. A warrant that does not specify the data or persons with particularity shall also be void.
 
@@ -2981,13 +2981,13 @@ This Act establishes individual rights over personal data held by government and
 
 (c) The Administrative Court shall have original and exclusive jurisdiction. The jurisdiction is to issue injunctions. The injunctions are against any backdoor mandate. They also cover any threatened mandate. The jurisdiction is exercised upon petition. The petition must be by any affected private entity. The court shall issue an automatic temporary restraining order. The order must be issued within forty-eight hours of filing. The order is pending full hearing.
 ---
-## Statute 21: Competition Act
+## Statute 3005: Competition Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article VI (Economic Framework) of the Constitution. This Act prohibits specific forms of commercial aggression derived from the non-aggression principle. It establishes merger review for transactions creating excessive market concentration. The review uses a specific harm mechanism. The Act provides a private right of action for cartel harm. It also creates a government competition office. The office prosecutes violations in court.
+This Act is enacted pursuant to the authority of Article 6 (Economic Framework) of the Constitution. This Act prohibits specific forms of commercial aggression derived from the non-aggression principle. It establishes merger review for transactions creating excessive market concentration. The review uses a specific harm mechanism. The Act provides a private right of action for cartel harm. It also creates a government competition office. The office prosecutes violations in court.
 
-This Act does not authorize price regulation. It does not authorize structural breakup based on market share attained through organic growth. It does not authorize administrative enforcement by any regulatory body. Where the anti-cronyism provisions of the Authorization and Market Access Act (Statute 15) apply, those provisions shall take precedence over this Act.
+This Act does not authorize price regulation. It does not authorize structural breakup based on market share attained through organic growth. It does not authorize administrative enforcement by any regulatory body. Where the anti-cronyism provisions of the Authorization and Market Access Act (Organic Statute 707) apply, those provisions shall take precedence over this Act.
 
 ### Section 2: Definitions
 
@@ -3061,9 +3061,9 @@ This Act does not authorize price regulation. It does not authorize structural b
 
 ### Section 7: Relationship to Other Statutes
 
-(a) Where a violation of this Act also constitutes a violation of the Authorization and Market Access Act (Statute 15), the anti-cronyism provisions of Statute 15 shall take precedence.
+(a) Where a violation of this Act also constitutes a violation of the Authorization and Market Access Act (Organic Statute 707), the anti-cronyism provisions of Organic Statute 707 shall take precedence.
 
-(b) Government aid that distorts competition shall be governed by the state aid prohibition in Article VI and the anti-cronyism provisions of Statute 15. The Competition Office may challenge state aid measures in court as a violation of those provisions.
+(b) Government aid that distorts competition shall be governed by the state aid prohibition in Article 6 and the anti-cronyism provisions of Organic Statute 707. The Competition Office may challenge state aid measures in court as a violation of those provisions.
 
 ### Section 8: Penalties
 
@@ -3071,25 +3071,25 @@ This Act does not authorize price regulation. It does not authorize structural b
 
 (b) Any natural person who personally directed, participated in, or implemented a violation of Section 3 of this Act shall be subject to imprisonment for a term of one to five years and a fine proportional to the gain from the violation.
 ---
-## Statute 22: Transport, Maritime and Aviation Act
+## Statute 7005: Transport, Maritime and Aviation Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to several constitutional authorities. These are Article V (Collective Functions), Article VI (Economic Framework), and Article VII (Criminal Justice). They also include Annex K (Environmental Non-Aggression Principle Framework) of the Constitution. This Act establishes the regulatory framework for maritime transport and vessel registration. It also covers civil aviation and airport operation. It also covers road transport and road infrastructure. Finally, it covers rail transport, cross-border transport, and accident liability for all transport modes.
+This Act is enacted pursuant to several constitutional authorities. These are Article 5 (Collective Functions), Article 6 (Economic Framework), and Article 7 (Criminal Justice). They also include Annex 11 (Environmental Non-Aggression Principle Framework) of the Constitution. This Act establishes the regulatory framework for maritime transport and vessel registration. It also covers civil aviation and airport operation. It also covers road transport and road infrastructure. Finally, it covers rail transport, cross-border transport, and accident liability for all transport modes.
 
 ### Section 2: Definitions
 
 (a) "Common carrier" means any person or entity that offers transportation services to the general public for hire.
 
-(b) "Build-operate-transfer" means a contractual arrangement. Under the arrangement, a private entity does three things. First, the entity finances an infrastructure asset. Second, the entity constructs the asset. Third, the entity operates the asset. The arrangement lasts for a defined term. After that term, the asset transfers to an independent trust. The trust is as defined in the Authorization and Market Access Act (Statute 15).
+(b) "Build-operate-transfer" means a contractual arrangement. Under the arrangement, a private entity does three things. First, the entity finances an infrastructure asset. Second, the entity constructs the asset. Third, the entity operates the asset. The arrangement lasts for a defined term. After that term, the asset transfers to an independent trust. The trust is as defined in the Authorization and Market Access Act (Organic Statute 707).
 
 (c) "Open registry" means a vessel registration system. The system permits the registration of vessels. The vessels must be owned by persons or entities. The registration is permitted regardless of certain things. These are the domicile of the owner. They also include the citizenship of the owner.
 
 (d) "Safety certification" means a standards-based license. The license is issued upon verified compliance. The compliance must be with published objective standards. The standards are as defined in Tier 2 of the Authorization and Market Access Act.
 
-(e) "Region" means a geographic area. The area must be defined by statute. The definition must be solely for certain purposes. These are electoral diversity. They also include administrative diversity. The provision is Article IV, Section 3(d) of the Constitution. Regions do not constitute a governmental tier. No intermediate tier of government exists. This applies between the national government and Local Authorities. The provision is Annex J, Section 2.
+(e) "Region" means a geographic area. The area must be defined by statute. The definition must be solely for certain purposes. These are electoral diversity. They also include administrative diversity. The provision is Article 4, Section 3(d) of the Constitution. Regions do not constitute a governmental tier. No intermediate tier of government exists. This applies between the national government and Local Authorities. The provision is Annex 10, Section 2.
 
-(f) "Local Authority" means a local self-governing administrative unit established under Annex J, Section 2.
+(f) "Local Authority" means a local self-governing administrative unit established under Annex 10, Section 2.
 
 ### Section 3: Maritime Transport
 
@@ -3099,7 +3099,7 @@ This Act is enacted pursuant to several constitutional authorities. These are Ar
 
 (c) Port facilities shall be operated by private operators. Alternatively, they may be operated under build-operate-transfer arrangements. The arrangements must be consistent with the Authorization and Market Access Act. No port shall be operated as a government enterprise. Access to port facilities shall be provided to all vessels. The access must be on non-discriminatory terms.
 
-(d) Any discharge of oil into navigable waters may occur. The same applies to hazardous substances. The same applies to other pollutants. Such discharge violates Annex K. In that case, it constitutes a violation of the non-aggression principle. Strict liability shall apply to the vessel owner. The same applies to the operator. The liability is for all damage caused by such discharge. The liability applies without regard to fault. Mandatory liability insurance shall be required for all registered vessels.
+(d) Any discharge of oil into navigable waters may occur. The same applies to hazardous substances. The same applies to other pollutants. Such discharge violates Annex 11. In that case, it constitutes a violation of the non-aggression principle. Strict liability shall apply to the vessel owner. The same applies to the operator. The liability is for all damage caused by such discharge. The liability applies without regard to fault. Mandatory liability insurance shall be required for all registered vessels.
 
 (e) The general courts shall have admiralty jurisdiction over all maritime claims. The claims include several things. These are cargo damage. They also include collision. They also include salvage. They also include personal injury occurring on navigable waters.
 
@@ -3111,7 +3111,7 @@ This Act is enacted pursuant to several constitutional authorities. These are Ar
 
 (c) Air safety certification shall be issued automatically. The certification is for certain persons. These are pilots. They also include aircraft maintenance engineers. They also include air traffic controllers. The issuance occurs upon verified compliance with published competency standards. No numerical cap on certifications shall be imposed. The civil aviation authority shall have no discretion to refuse certification. This applies where the applicant meets the published standards.
 
-(d) Airports shall be operated under certain arrangements. These are build-operate-transfer arrangements. Alternatively, they may be operated by private operators. The arrangements must be consistent with the Authorization and Market Access Act. No airport shall be operated as a government enterprise. Airport operators shall set certain charges. These are charges for landing, parking, and terminal use. The charges must be on a commercial basis. The charges are subject to the non-discrimination requirements of Article VI.
+(d) Airports shall be operated under certain arrangements. These are build-operate-transfer arrangements. Alternatively, they may be operated by private operators. The arrangements must be consistent with the Authorization and Market Access Act. No airport shall be operated as a government enterprise. Airport operators shall set certain charges. These are charges for landing, parking, and terminal use. The charges must be on a commercial basis. The charges are subject to the non-discrimination requirements of Article 6.
 
 (e) Air traffic control shall be operated under a Tier 3 competitive authorization. The operation is as a natural monopoly infrastructure service. This is consistent with Section 7 of the Authorization and Market Access Act. The authorization shall be awarded through competitive tender. The tender must be on published criteria. The criteria include certain things. These are safety standards. They also include service quality. They also include investment plans.
 
@@ -3121,7 +3121,7 @@ This Act is enacted pursuant to several constitutional authorities. These are Ar
 
 (b) Any person who operates a motor vehicle on public roads shall hold a driver license issued upon successful completion of a competency test. The competency test shall assess knowledge of traffic rules, practical driving skill, and hazard recognition. No numerical cap on licenses shall be imposed.
 
-(c) Inter-city roads and highways shall be operated under build-operate-transfer arrangements or fully privatized, consistent with Article V. Mandatory privatization of inter-city roads shall be completed within the transition period established in Article XII.
+(c) Inter-city roads and highways shall be operated under build-operate-transfer arrangements or fully privatized, consistent with Article 5. Mandatory privatization of inter-city roads shall be completed within the transition period established in Article 12.
 
 (d) Urban and Local roads may be maintained directly by the Local Authority or contracted to private operators, funded from the Local land value fee and general revenue. No Local government shall impose tolls on urban or Local roads.
 
@@ -3157,13 +3157,13 @@ This Act is enacted pursuant to several constitutional authorities. These are Ar
 
 (b) Any operator of a common carrier whose negligence causes death or serious injury shall be subject to criminal prosecution in addition to civil liability.
 
-(c) All existing transport authorizations, concessions, and licenses shall be reviewed and reformed within five years of the effective date of this Act, consistent with the transition provisions of the Authorization and Market Access Act (Statute 15).
+(c) All existing transport authorizations, concessions, and licenses shall be reviewed and reformed within five years of the effective date of this Act, consistent with the transition provisions of the Authorization and Market Access Act (Organic Statute 707).
 ---
-## Statute 23: Judiciary Organization Act (Organic)
+## Organic Statute 708: Judiciary Organization Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is an organic statute enacted pursuant to Article IV (Government Structure) of the Constitution. This Act establishes the structure, jurisdiction, composition, and procedures of all courts established under the Constitution. The courts include the District Courts, the Court of Appeal, the Supreme Court, the Administrative Court, and the Small Claims Court. This Act also establishes the Judicial Council. It sets court administration standards and judgment publication requirements.
+This Act is an organic statute enacted pursuant to Article 4 (Government Structure) of the Constitution. This Act establishes the structure, jurisdiction, composition, and procedures of all courts established under the Constitution. The courts include the District Courts, the Court of Appeal, the Supreme Court, the Administrative Court, and the Small Claims Court. This Act also establishes the Judicial Council. It sets court administration standards and judgment publication requirements.
 
 ### Section 2: Definitions
 
@@ -3187,7 +3187,7 @@ This Act is an organic statute enacted pursuant to Article IV (Government Struct
 
 (d) The Administrative Court shall hear disputes between persons and government entities. This includes challenges to administrative decisions, government contracts, and claims against the government. The Administrative Court shall sit in regional divisions.
 
-(e) The Government Claims Division shall operate as provided in Statute 10, Section 6.
+(e) The Government Claims Division shall operate as provided in Statute 7002, Section 6.
 
 (f) The Small Claims Court shall resolve disputes. These disputes involve amounts not exceeding a threshold set by this Act. Proceedings in the Small Claims Court shall follow simplified rules. These rules enable parties to represent themselves without legal counsel.
 
@@ -3195,7 +3195,7 @@ This Act is an organic statute enacted pursuant to Article IV (Government Struct
 
 (a) Judges of the District Courts, the Court of Appeal, the Administrative Court, and the Small Claims Court shall be appointed by the National Council upon recommendation of the Judicial Council.
 
-(b) Justices of the Constitutional Court shall be nominated by the National Council and confirmed by a two-thirds vote of the National Assembly, as provided in Article IV of the Constitution.
+(b) Justices of the Constitutional Court shall be nominated by the National Council and confirmed by a two-thirds vote of the National Assembly, as provided in Article 4 of the Constitution.
 
 (c) Justices of the Supreme Court shall be nominated by the National Council upon recommendation of the Judicial Council and confirmed by a two-thirds vote of the National Assembly.
 
@@ -3248,7 +3248,7 @@ This Act is an organic statute enacted pursuant to Article IV (Government Struct
 
 (c) Dissenting opinions shall be published in full alongside majority opinions. No judge shall be penalized for authoring a dissenting opinion.
 
-(d) The legal database shall be searchable by keyword, case number, court, judge, and date. The database shall be maintained by the judiciary. It shall comply with open standards requirements under the Procurement and Public Administration Act (Statute 8).
+(d) The legal database shall be searchable by keyword, case number, court, judge, and date. The database shall be maintained by the judiciary. It shall comply with open standards requirements under the Procurement and Public Administration Act (Statute 7001).
 
 ### Section 9: Small Claims Court Procedure
 
@@ -3276,7 +3276,7 @@ This Act is an organic statute enacted pursuant to Article IV (Government Struct
 
 (f) An arbitrator appointed by the Arbitration Authority shall have the power to issue interim measures. These include preservation of property and injunctions. They apply pending final resolution of the dispute. Such interim measures shall be enforceable in the District Courts.
 
-(g) Algorithmic accountability enforcement. Where Article II, Section 7(e) of the Constitution guarantees the right to an explanation of algorithmic decisions affecting a person's rights or interests, any person affected by an algorithmic decision may submit a written request for explanation to the entity that made the decision. 
+(g) Algorithmic accountability enforcement. Where Article 2, Section 7(e) of the Constitution guarantees the right to an explanation of algorithmic decisions affecting a person's rights or interests, any person affected by an algorithmic decision may submit a written request for explanation to the entity that made the decision. 
     1. The entity shall provide a meaningful explanation of the decision within thirty days of receiving the request. The explanation shall describe the principal factors that determined the outcome. It shall also describe the data inputs used and the general logic of the algorithm. 
     2. If the entity fails to provide a compliant explanation within the thirty-day period, the algorithmic decision shall be automatically reversed. The matter shall be resolved in favor of the affected person. This applies unless the entity demonstrates extraordinary circumstances that prevented timely response. 
     3. The Administrative Court shall have jurisdiction to determine whether an explanation provided under this subsection is meaningful and sufficient. The Court shall also enforce the automatic reversal penalty for non-compliance.
@@ -3293,24 +3293,24 @@ This Act is an organic statute enacted pursuant to Article IV (Government Struct
    3. The Central Authority shall complete service or provide a certificate of non-service stating the reasons therefor within ninety days of receipt of the request.
    4. A certificate of service or non-service issued by the Central Authority shall be admissible in the proceeding that gave rise to the request.
 
-(d) Due process safeguard. No judgment by default shall be entered against a person who was served by means of this Section unless the court is satisfied that the document was served in sufficient time to enable the person to defend the proceeding. This must be in accordance with the due process protections of Article II of the Constitution. A person who demonstrates that service was not received in time to mount a defense shall be entitled to have a default judgment set aside.
+(d) Due process safeguard. No judgment by default shall be entered against a person who was served by means of this Section unless the court is satisfied that the document was served in sufficient time to enable the person to defend the proceeding. This must be in accordance with the due process protections of Article 2 of the Constitution. A person who demonstrates that service was not received in time to mount a defense shall be entitled to have a default judgment set aside.
 
 (e) Alternative methods of service. Where the Republic has no agreement with a foreign jurisdiction for the transmission of judicial documents, or where service through the Central Authority has failed, a party may petition the court for permission to effect service by an alternative method. Alternative methods include postal channels, diplomatic channels, or any other method the court deems appropriate. The method must be consistent with due process and with the law of the foreign jurisdiction where service is to be effected.
 
-(f) Foreign judgments and service proof. A foreign judgment shall not be recognized or enforced in the Republic if the defendant demonstrates that the judicial document commencing the proceeding was not served in a manner consistent with the due process protections of Article II of the Constitution. Where the foreign jurisdiction is a party to the Hague Convention on the Service Abroad of Judicial and Extrajudicial Documents in Civil or Commercial Matters, the judgment shall not be recognized if service was inconsistent with that Convention.
+(f) Foreign judgments and service proof. A foreign judgment shall not be recognized or enforced in the Republic if the defendant demonstrates that the judicial document commencing the proceeding was not served in a manner consistent with the due process protections of Article 2 of the Constitution. Where the foreign jurisdiction is a party to the Hague Convention on the Service Abroad of Judicial and Extrajudicial Documents in Civil or Commercial Matters, the judgment shall not be recognized if service was inconsistent with that Convention.
 
 (g) Letters rogatory and evidence taking. A court of the Republic may issue a letter rogatory to a foreign court requesting the taking of evidence or the performance of another judicial act in the foreign jurisdiction. Upon receipt of a letter rogatory from a foreign court, a District Court may order the taking of evidence or the performance of the requested judicial act. The District Court may do so only if all of the following conditions are met:
    1. The request does not require the performance of an act that would be contrary to the public policy of the Republic or the Constitution.
    2. The evidence or act requested is relevant to a proceeding pending before the foreign court.
-   3. The persons concerned are afforded the due process protections guaranteed by Article II of the Constitution. These protections include the right to be represented by counsel and the right to object to questions that would be objectionable under the law of the Republic.
+   3. The persons concerned are afforded the due process protections guaranteed by Article 2 of the Constitution. These protections include the right to be represented by counsel and the right to object to questions that would be objectionable under the law of the Republic.
 
 (h) No new institution. The Central Authority function under this Section shall be performed by the court registrar established under Section 6(b) of this Act. No separate government body, agency, or authority shall be created for the purpose of international service of process or judicial assistance.
 ---
-## Statute 24: Civic Service and Militia Utilization Act
+## Statute 1001: Civic Service and Militia Utilization Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article V (Collective Functions) and Annex B (Military and Defense Specifics) of the Constitution. This Act establishes the two-track universal service framework. The military track is the default. The civic track is for conscientious objectors and persons medically assessed as unfit for military service. This Act also establishes the shared assessment period, anti-nepotism rules, intake batching, cost structure, and labor market protections governing universal service.
+This Act is enacted pursuant to the authority of Article 5 (Collective Functions) and Annex 2 (Military and Defense Specifics) of the Constitution. This Act establishes the two-track universal service framework. The military track is the default. The civic track is for conscientious objectors and persons medically assessed as unfit for military service. This Act also establishes the shared assessment period, anti-nepotism rules, intake batching, cost structure, and labor market protections governing universal service.
 
 ### Section 2: Definitions
 
@@ -3409,13 +3409,13 @@ This Act is enacted pursuant to the authority of Article V (Collective Functions
 
 ### Section 11: International Humanitarian Law Compliance
 
-(a) All militia members shall receive training in the law of armed conflict, including the Geneva Conventions and their Additional Protocols, prior to deployment. Violations of international humanitarian law by militia members constitute offenses under military discipline. They are also subject to prosecution under the Criminal Procedure Act (Statute 2).
+(a) All militia members shall receive training in the law of armed conflict, including the Geneva Conventions and their Additional Protocols, prior to deployment. Violations of international humanitarian law by militia members constitute offenses under military discipline. They are also subject to prosecution under the Criminal Procedure Act (Organic Statute 701).
 ---
-## Statute 25: Financial Integrity and International Cooperation Act (Organic)
+## Organic Statute 709: Financial Integrity and International Cooperation Act
 
 ### Section 1: Constitutional Authorization and Purpose
 
-This Act is an organic statute. It is enacted pursuant to the authority of Article VI (Economic Framework) of the Constitution. It is also enacted pursuant to Article VII (Criminal Justice) of the Constitution.
+This Act is an organic statute. It is enacted pursuant to the authority of Article 6 (Economic Framework) of the Constitution. It is also enacted pursuant to Article 7 (Criminal Justice) of the Constitution.
 
 The purpose of this Act is to prevent the jurisdiction from being used as a conduit for fraud, coercion, theft, the financing of terrorism, money laundering, and proliferation financing.
 
@@ -3423,19 +3423,19 @@ The Act preserves individual financial sovereignty, privacy, and constitutional 
 
 This Act enables international financial cooperation. The cooperation removes barriers to foreign investment. It also removes barriers to cross-border commerce.
 
-This cooperation is subject to the constitutional constraints set forth in Section 2. It is also subject to Article VI, Section 25, of the Constitution.
+This cooperation is subject to the constitutional constraints set forth in Section 2. It is also subject to Article 6, Section 25, of the Constitution.
 
 ### Section 2: Constitutional Constraints
 
 All provisions of this Act shall be subject to certain mandatory constitutional constraints. The constraints are listed below. No provision of this Act shall be interpreted or applied inconsistently with any of these constraints. The constraints are:
 
-(a) Purpose limitation. Financial intelligence data collected under this Act may be used only for certain purposes. These are prevention and detection of fraud. They also include coercion. They also include theft. They also include terrorist financing. They also include money laundering. They also include proliferation financing. No data collected under this Act may be used for certain other purposes. These are tax evasion investigation. They also include political surveillance. They also include any other purpose not enumerated in this subsection. They also include any purpose not enumerated in Article VI, Section 25, of the Constitution.
+(a) Purpose limitation. Financial intelligence data collected under this Act may be used only for certain purposes. These are prevention and detection of fraud. They also include coercion. They also include theft. They also include terrorist financing. They also include money laundering. They also include proliferation financing. No data collected under this Act may be used for certain other purposes. These are tax evasion investigation. They also include political surveillance. They also include any other purpose not enumerated in this subsection. They also include any purpose not enumerated in Article 6, Section 25, of the Constitution.
 
 (b) No fishing expeditions. Certain things are not authorized. These are bulk data collection. They also include mass surveillance. They also include dragnet analysis of financial transactions. Every inquiry shall be predicated on a specific, articulable suspicion. The suspicion must be tied to an identified violation of the non-aggression principle.
 
 (c) Data minimization. Only certain data may be collected, retained, or transmitted. The data must be strictly necessary for the stated purpose. No data shall be collected for precautionary purposes.
 
-(d) No centralized database. No single government database shall be established. The database must not aggregate individual financial data across institutions. The Financial Intelligence Unit shall receive specific reports from institutions. The Unit shall not have direct access to institutional databases. Cross-institution queries shall require judicial authorization. A non-public beneficial ownership registry is authorized. The authorization is by Article VI, Section 25, of the Constitution. That registry shall not constitute a centralized database. This applies for purposes of this subsection. The registry must not aggregate individual financial data across institutions.
+(d) No centralized database. No single government database shall be established. The database must not aggregate individual financial data across institutions. The Financial Intelligence Unit shall receive specific reports from institutions. The Unit shall not have direct access to institutional databases. Cross-institution queries shall require judicial authorization. A non-public beneficial ownership registry is authorized. The authorization is by Article 6, Section 25, of the Constitution. That registry shall not constitute a centralized database. This applies for purposes of this subsection. The registry must not aggregate individual financial data across institutions.
 
 (e) Individual sovereignty: Individuals shall retain the right to hold cash, cryptocurrency, precious metals, and any store of value without reporting. No cash transaction limits shall be imposed. No prohibition on self-custody of cryptocurrency shall be enacted. Peer-to-peer cryptocurrency transactions shall be exempt from reporting requirements.
 
@@ -3457,7 +3457,7 @@ All provisions of this Act shall be subject to certain mandatory constitutional 
 
 (c) Verification shall require government-issued photo identification and proof of address, or digital identity verified by an accredited private identity provider. No mandatory biometric collection shall be required.
 
-(d) Every corporation, partnership, trust, or other legal entity registered or operating in the Republic shall disclose its beneficial owners to the Financial Intelligence Unit. Beneficial owners are natural persons who ultimately own or control ten percent or more of the entity. This information shall be maintained in a secure, non-public registry. Access to the registry shall be granted only to the Financial Intelligence Unit. Access requires a prior judicial warrant issued on a showing of probable cause. Access is permitted only for the prevention and detection of money laundering, terrorist financing, or proliferation financing. Every access shall be logged and subject to audit by the Audit Office. Information from the registry may be shared with a foreign financial intelligence unit pursuant to Section 10 only on the basis of reciprocity and a formal request. It shall never be shared by direct access to the registry. Failure to disclose or false disclosure constitutes fraud under Article VII, Section 1(a).
+(d) Every corporation, partnership, trust, or other legal entity registered or operating in the Republic shall disclose its beneficial owners to the Financial Intelligence Unit. Beneficial owners are natural persons who ultimately own or control ten percent or more of the entity. This information shall be maintained in a secure, non-public registry. Access to the registry shall be granted only to the Financial Intelligence Unit. Access requires a prior judicial warrant issued on a showing of probable cause. Access is permitted only for the prevention and detection of money laundering, terrorist financing, or proliferation financing. Every access shall be logged and subject to audit by the Audit Office. Information from the registry may be shared with a foreign financial intelligence unit pursuant to Section 10 only on the basis of reciprocity and a formal request. It shall never be shared by direct access to the registry. Failure to disclose or false disclosure constitutes fraud under Article 7, Section 1(a).
 
 ### Section 4: Suspicious Transaction Reporting
 
@@ -3532,8 +3532,8 @@ All provisions of this Act shall be subject to certain mandatory constitutional 
 (d) Treaty ratification authority. The National Council may negotiate and the legislature may ratify bilateral investment treaties that include the following protections, consistent with the Constitution.
    1. **Fair and equitable treatment**, including treatment in accordance with due process and the prohibition of arbitrary or discriminatory treatment.
    2. **Full protection and security**, meaning the obligation to provide the level of police protection required under domestic law.
-   3. **Protection against direct and indirect expropriation** without prompt, adequate, and effective compensation, subject to the constitutional expropriation standard in Article II, Section 3.
-   4. **Free transfer of investments and returns**, subject to the constitutional guarantee of capital movement in Article VI, Section 3.
+   3. **Protection against direct and indirect expropriation** without prompt, adequate, and effective compensation, subject to the constitutional expropriation standard in Article 2, Section 3.
+   4. **Free transfer of investments and returns**, subject to the constitutional guarantee of capital movement in Article 6, Section 3.
    5. **Access to investor-state dispute settlement** through international arbitration, provided that the Republic requires exhaustion of local remedies for a period of not less than six months before international arbitration may be initiated.
 
 (e) Umbrella clause. The Republic shall observe any obligation it has assumed with regard to a specific investment of a qualifying investor, whether under a treaty, a contract, or a specific commitment in writing to the investor. A breach of such obligation shall give rise to a claim under the applicable investment treaty.
@@ -3542,7 +3542,7 @@ All provisions of this Act shall be subject to certain mandatory constitutional 
 
 (g) Bilateral and multilateral investment treaties may provide for investor-state arbitration. This arbitration is an alternative to domestic judicial remedies. The following conditions apply.
 
-**(h)** First, the Constitutional Court must certify that the treaty does not diminish rights protected by Article II.
+**(h)** First, the Constitutional Court must certify that the treaty does not diminish rights protected by Article 2.
 
 **(i)** Second, arbitral awards must be enforceable through domestic courts. The enforcement standards must be the same as those for foreign judgments.
 
@@ -3552,11 +3552,11 @@ All provisions of this Act shall be subject to certain mandatory constitutional 
 
 (a) An independent panel of three members shall conduct a comprehensive review of this Act every five years. One member shall be appointed by the National Council. One member shall be appointed by the legislature. One member shall be appointed by the Audit Office. The review shall assess the effectiveness of the Act. It shall also assess constitutional compliance. The report shall be published. It shall be submitted to the legislature with recommendations.
 ---
-## Statute 26: National Prosperity Fund Act (Organic)
+## Organic Statute 710: National Prosperity Fund Act
 
 ### Section 1: Constitutional Authorization and Purpose
 
-This Act is an organic statute. It is enacted pursuant to the authority of Article VI, Section 24 (National Prosperity Fund) of the Constitution. The purpose of this Act is to establish operational rules for the National Prosperity Fund. The rules ensure certain things. These are principal inviolability. They also include professional investment management. They also include transparent governance. They also include exclusive use of fund earnings. The use must be for citizen tax reduction.
+This Act is an organic statute. It is enacted pursuant to the authority of Article 6, Section 24 (National Prosperity Fund) of the Constitution. The purpose of this Act is to establish operational rules for the National Prosperity Fund. The rules ensure certain things. These are principal inviolability. They also include professional investment management. They also include transparent governance. They also include exclusive use of fund earnings. The use must be for citizen tax reduction.
 
 ### Section 2: Definitions
 
@@ -3648,9 +3648,9 @@ This Act is an organic statute. It is enacted pursuant to the authority of Artic
 
 ### Section 11: Currency Board Reserve Discipline
 
-(a) The fund shall not lend to the currency board. The fund shall not guarantee obligations of the currency board. The fund shall not otherwise provide financial support to the currency board. The fund's exclusive purpose is citizen tax reduction through investment returns. This is mandated by Article VI, Section 24(d) of the Constitution. No provision of this Act authorizes the fund to act as a monetary backstop. No provision authorizes the fund to act as a lender of last resort.
+(a) The fund shall not lend to the currency board. The fund shall not guarantee obligations of the currency board. The fund shall not otherwise provide financial support to the currency board. The fund's exclusive purpose is citizen tax reduction through investment returns. This is mandated by Article 6, Section 24(d) of the Constitution. No provision of this Act authorizes the fund to act as a monetary backstop. No provision authorizes the fund to act as a lender of last resort.
 
-(b) The currency board's reserve adequacy is governed exclusively by certain provisions. These are Article V, Section 9 of the Constitution. They also include the Currency Board Establishment Act (Statute 10, Section 4). Currency board reserves may fall below one hundred five percent of the domestic monetary base. In that case, the currency board shall implement remedial measures. The measures are prescribed by its own governing statute. These measures include several things. They include suspension of non-essential operations. They include reduction of operating costs. They include appeal to the legislature for general-revenue capitalization. That capitalization is subject to the debt brake and spending cap. Any such capitalization shall come only from ordinary general revenue. It shall not be sourced from the National Prosperity Fund. It shall not be pledged against the National Prosperity Fund. It shall not otherwise be used to encumber the National Prosperity Fund.
+(b) The currency board's reserve adequacy is governed exclusively by certain provisions. These are Article 5, Section 9 of the Constitution. They also include the Currency Board Establishment Act (Statute 7002, Section 4). Currency board reserves may fall below one hundred five percent of the domestic monetary base. In that case, the currency board shall implement remedial measures. The measures are prescribed by its own governing statute. These measures include several things. They include suspension of non-essential operations. They include reduction of operating costs. They include appeal to the legislature for general-revenue capitalization. That capitalization is subject to the debt brake and spending cap. Any such capitalization shall come only from ordinary general revenue. It shall not be sourced from the National Prosperity Fund. It shall not be pledged against the National Prosperity Fund. It shall not otherwise be used to encumber the National Prosperity Fund.
 
 (c) The Fiscal Council shall include currency board reserve adequacy in its annual compliance review. Reserves may fall below one hundred ten percent of the domestic monetary base. In that case, the Fiscal Council shall publish a public advisory. The currency board shall also take action. It shall prioritize reserve replenishment over all non-essential operations. This priority applies until reserves exceed one hundred ten percent.
 
@@ -3674,19 +3674,19 @@ This Act is an organic statute. It is enacted pursuant to the authority of Artic
 
 (b) The Audit Office shall refer suspected criminal violations to the Attorney General. The purpose is prosecution.
 
-(c) Willful mismanagement of NPF assets constitutes fraud. The fraud is under Article VII, Section 1(a). It is punishable by imprisonment of up to ten years. It is also punishable by disqualification from holding public office.
+(c) Willful mismanagement of NPF assets constitutes fraud. The fraud is under Article 7, Section 1(a). It is punishable by imprisonment of up to ten years. It is also punishable by disqualification from holding public office.
 ---
-## Statute 27: Business Entities and Registration Act (Organic)
+## Organic Statute 711: Business Entities and Registration Act
 
 ### Section 1: Short Title and Constitutional Authorization
 
 This Act may be cited as the Business Entities and Registration Act.
 
-This Act is enacted pursuant to the authority of Article VI, Sections 9 and 11 of the Constitution.
+This Act is enacted pursuant to the authority of Article 6, Sections 9 and 11 of the Constitution.
 
-(a) Article VI, Section 11 establishes a three-tier system for government authorization of economic activity. Tier 1 is registration, requiring only notification without substantive review or approval. Entity formation under this Act constitutes Tier 1 registration as defined in Article VI, Section 11(a). No substantive government approval is required to form an entity that complies with the requirements of this Act.
+(a) Article 6, Section 11 establishes a three-tier system for government authorization of economic activity. Tier 1 is registration, requiring only notification without substantive review or approval. Entity formation under this Act constitutes Tier 1 registration as defined in Article 6, Section 11(a). No substantive government approval is required to form an entity that complies with the requirements of this Act.
 
-(b) Article VI, Section 9 guarantees freedom of contract and establishes private arbitration as the default mechanism for resolving civil disputes. The internal governance of entities registered under this Act is a matter of contract between the persons forming the entity. Operating Agreements and Articles of Formation shall be interpreted as contracts subject to the constitutional guarantee of freedom of contract.
+(b) Article 6, Section 9 guarantees freedom of contract and establishes private arbitration as the default mechanism for resolving civil disputes. The internal governance of entities registered under this Act is a matter of contract between the persons forming the entity. Operating Agreements and Articles of Formation shall be interpreted as contracts subject to the constitutional guarantee of freedom of contract.
 
 ### Section 2: Definitions
 
@@ -3731,19 +3731,19 @@ This Act is enacted pursuant to the authority of Article VI, Sections 9 and 11 o
    2. Date of birth.
    3. Citizenship status, including whether the individual is a citizen, a permanent resident, or a lawful temporary resident.
    4. Residential address.
-   5. A government-issued digital identity credential verified through the national authentication system established under Statute 20, Section 9.
+   5. A government-issued digital identity credential verified through the national authentication system established under Statute 3004, Section 9.
 
 (d) An individual shall notify the Population Registry of any change in the information required by subsection (c) within thirty days of the change. Notification shall be submitted digitally and shall be processed within five business days.
 
-(e) All personal data collected under this Section shall be subject to the data protection requirements of the Data Protection and Privacy Act (Statute 20). The Population Registry shall retain individual registration data only for the period necessary to fulfill the purposes of this Act and the tax statutes, and in no event longer than the statutory retention period prescribed by Statute 20, Section 4.
+(e) All personal data collected under this Section shall be subject to the data protection requirements of the Data Protection and Privacy Act (Statute 3004). The Population Registry shall retain individual registration data only for the period necessary to fulfill the purposes of this Act and the tax statutes, and in no event longer than the statutory retention period prescribed by Statute 3004, Section 4.
 
 (f) Registration under this Section shall be a condition for the following governmental functions only: 
    1. Holding public office. 
    2. Entering into government contracts. 
    3. Filing tax returns and receiving tax refunds. 
-   4. Participation in the civic service or military track under the Civic Service and Militia Utilization Act (Statute 24).
+   4. Participation in the civic service or military track under the Civic Service and Militia Utilization Act (Statute 1001).
 
-Voter registration and eligibility for elections and referenda are governed exclusively by the Referendum and Election Procedure Act (Statute 1) and the Electoral Commission. Population Registry registration under this Section shall not be a prerequisite for voting. The Electoral Commission and the Population Registry shall share data to the extent necessary to enable automatic voter registration as provided in Statute 1, Section 3(c).
+Voter registration and eligibility for elections and referenda are governed exclusively by the Referendum and Election Procedure Act (Organic Statute 700) and the Electoral Commission. Population Registry registration under this Section shall not be a prerequisite for voting. The Electoral Commission and the Population Registry shall share data to the extent necessary to enable automatic voter registration as provided in Organic Statute 700, Section 3(c).
 
 (g) Registration shall not be a condition for the exercise of any individual right guaranteed by the Constitution, including the rights to property, contract, speech, association, movement, and judicial access. No law shall impose registration as a prerequisite for the exercise of a constitutional right.
 
@@ -3757,7 +3757,7 @@ Voter registration and eligibility for elections and referenda are governed excl
 
 (l) An individual who fails to register within the period prescribed by subsection (a) may register at any time without penalty, provided that the individual shall not be permitted to exercise the governmental functions listed in subsection (f) until registration is complete.
 
-(m) A non-citizen who ceases to be a lawful resident shall be removed from the active registry within ninety days. The removed record shall be retained in an archival status for a period of five years after removal, after which it shall be permanently deleted in accordance with Statute 20, Section 4.
+(m) A non-citizen who ceases to be a lawful resident shall be removed from the active registry within ninety days. The removed record shall be retained in an archival status for a period of five years after removal, after which it shall be permanently deleted in accordance with Statute 3004, Section 4.
 
 (n) The Population Registry shall be operated by the civil service. No function of the Registry shall be delegated to any military, intelligence, or law enforcement entity.
 ---
@@ -3770,13 +3770,13 @@ Voter registration and eligibility for elections and referenda are governed excl
    4. Nonprofit Association.
    5. Cooperative.
 
-(b) Entity registration shall be conducted through the digital filing system established by the Authorization and Market Access Act (Statute 15), Section 3. The digital incorporation mechanics, automatic registration upon submission, and certificate issuance timelines set forth in that Section shall apply to all entity registrations under this Act. This Section shall not duplicate the procedures of Statute 15, Section 3, but shall supplement them with the additional requirements set forth below.
+(b) Entity registration shall be conducted through the digital filing system established by the Authorization and Market Access Act (Organic Statute 707), Section 3. The digital incorporation mechanics, automatic registration upon submission, and certificate issuance timelines set forth in that Section shall apply to all entity registrations under this Act. This Section shall not duplicate the procedures of Organic Statute 707, Section 3, but shall supplement them with the additional requirements set forth below.
 
-(c) In addition to the information required by Statute 15, Section 3(a), an entity registration filing shall contain the following:
+(c) In addition to the information required by Organic Statute 707, Section 3(a), an entity registration filing shall contain the following:
    1. The legal name of the entity, which shall not be identical or confusingly similar to the name of any existing registered entity.
    2. The registered office address within the Republic.
    3. The full legal name and residential address of each authorized representative, meaning each person authorized to bind the entity in transactions with third parties.
-   4. The beneficial owners of the entity, identified in accordance with the look-through requirements of the Financial Integrity and International Cooperation Act (Statute 25), Section 3(b). No corporate entity may be listed as its own beneficial owner. Ownership tracing must terminate at identified natural persons.
+   4. The beneficial owners of the entity, identified in accordance with the look-through requirements of the Financial Integrity and International Cooperation Act (Organic Statute 709), Section 3(b). No corporate entity may be listed as its own beneficial owner. Ownership tracing must terminate at identified natural persons.
    5. A statement of the business purpose or, in the case of a Nonprofit Association or Trust, a statement of the fiduciary or charitable purpose.
 
 (d) The Entity Registry shall verify the completeness and consistency of the filing within five business days of submission. If the filing is incomplete or inconsistent, the Registry shall notify the filer of the specific deficiency and shall allow the filer thirty days to correct the deficiency. A filing that is corrected within the thirty-day period is treated as filed on the original submission date.
@@ -3789,7 +3789,7 @@ Voter registration and eligibility for elections and referenda are governed excl
    5. Names of authorized representatives.
    6. Status, indicating whether the entity is active, pending correction, or deregistered.
 
-(f) Beneficial ownership information submitted under subsection (c)(4) shall not be published in the public register. Beneficial ownership information shall be accessible only to the Entity Registry, the Financial Intelligence Unit in connection with a suspicious transaction report or judicial authorization as provided by Statute 25, and courts pursuant to judicial order. The constitutional prohibition on mandatory beneficial ownership public registries in Article VI, Section 25 shall apply.
+(f) Beneficial ownership information submitted under subsection (c)(4) shall not be published in the public register. Beneficial ownership information shall be accessible only to the Entity Registry, the Financial Intelligence Unit in connection with a suspicious transaction report or judicial authorization as provided by Organic Statute 709, and courts pursuant to judicial order. The constitutional prohibition on mandatory beneficial ownership public registries in Article 6, Section 25 shall apply.
 
 (g) Each registered entity shall file an annual update with the Entity Registry within thirty days of the anniversary of its registration date. The annual update shall confirm or correct the entity's registered office address, authorized representatives, and beneficial ownership information. The update shall be filed digitally through the same system used for initial registration.
 
@@ -3799,13 +3799,13 @@ Voter registration and eligibility for elections and referenda are governed excl
 
 (j) An entity may voluntarily deregister by filing a notice of deregistration with the Entity Registry. The notice shall certify that the entity has settled or provided for all known liabilities and has distributed remaining assets in accordance with its governing documents and applicable law. The Entity Registry shall publish the deregistration in the public register within ten business days.
 
-(k) Registration of an entity under this Section constitutes Tier 1 registration as defined in the Authorization and Market Access Act (Statute 15), Section 2(c), and as authorized by Article VI, Section 11(a) of the Constitution. An entity that engages in an activity requiring a Tier 2 license or Tier 3 authorization under Statute 15 shall obtain the applicable license or authorization in addition to entity registration under this Section.
+(k) Registration of an entity under this Section constitutes Tier 1 registration as defined in the Authorization and Market Access Act (Organic Statute 707), Section 2(c), and as authorized by Article 6, Section 11(a) of the Constitution. An entity that engages in an activity requiring a Tier 2 license or Tier 3 authorization under Organic Statute 707 shall obtain the applicable license or authorization in addition to entity registration under this Section.
 
-(l) The registration fee for entity registration and for each annual update shall not exceed actual administrative cost, consistent with the user fee requirements of Article VI, Section 14 of the Constitution. No fee shall be scaled by the entity's revenue, assets, or number of employees.
+(l) The registration fee for entity registration and for each annual update shall not exceed actual administrative cost, consistent with the user fee requirements of Article 6, Section 14 of the Constitution. No fee shall be scaled by the entity's revenue, assets, or number of employees.
 
 (m) A Trust registered under this Section shall identify the settlor, the trustee, and the beneficiary or class of beneficiaries. If the Trust has revocable status, the settlor shall be listed as the beneficial owner. If the Trust is irrevocable, the trustee shall be listed as the beneficial owner for purposes of subsection (c)(4), unless the beneficiary holds a vested interest that constitutes ten percent or more of the Trust assets, in which case that beneficiary shall be identified as a beneficial owner.
 
-(n) No minimum capital shall be required for entity registration. No government approval of the business purpose shall be required. The Entity Registry shall have no discretion to refuse registration of an entity that complies with the requirements of this Section and of Statute 15, Section 3.
+(n) No minimum capital shall be required for entity registration. No government approval of the business purpose shall be required. The Entity Registry shall have no discretion to refuse registration of an entity that complies with the requirements of this Section and of Organic Statute 707, Section 3.
 
 (o) An entity registered under the law of a foreign jurisdiction may apply for recognition in the Entity Registry. Recognition shall entitle the foreign entity to conduct business in the Republic under the same conditions as a domestically registered entity, subject to the requirement that the foreign entity designate a registered agent for service of process within the Republic. Recognition shall not require re-registration or re-incorporation under the law of the Republic.
 
@@ -3819,7 +3819,7 @@ Voter registration and eligibility for elections and referenda are governed excl
    3. The capacity to sue and be sued in its own name.
    4. The capacity for perpetual succession, meaning that the Company continues to exist regardless of changes in its Shareholders, Directors, or Officers.
 
-(b) Corporate Personhood is procedural only. A Company shall hold property and contractual rights only, in accordance with Article I, Section 1(b) of the Constitution, which provides that legal entities hold property and contractual rights only.
+(b) Corporate Personhood is procedural only. A Company shall hold property and contractual rights only, in accordance with Article 1, Section 1(b) of the Constitution, which provides that legal entities hold property and contractual rights only.
 
 (c) A Company shall have no moral personhood, no political rights, no right to vote, no freedom of speech, and no natural rights of any kind. All rights of a Company are derived exclusively from the procedural capacities enumerated in subsection (a) and from the contractual agreements of its Shareholders.
 ---
@@ -3843,7 +3843,7 @@ Voter registration and eligibility for elections and referenda are governed excl
    3. Patronage dividends. The dividends are distributed to members. The distribution is in proportion to their use of the Cooperative's services. Alternatively, it is in proportion to their purchase of its output. The distribution is not in proportion to capital contribution.
    4. A member control requirement. This means a majority of the voting power shall at all times be held by certain persons. These are persons who use the Cooperative's services. Alternatively, they are persons who purchase its output.
 
-(d) Commercial Partnerships and Trusts are registerable entity types under this Act, but their formation, governance, and liability rules are governed by Statute 28 (Commercial Partnership and Sole Proprietorship Act) and Statute 29 (Trust Act), respectively. This Act provides only the registration mechanics for those entity types through the procedures set forth in Section 4.
+(d) Commercial Partnerships and Trusts are registerable entity types under this Act, but their formation, governance, and liability rules are governed by Statute 3006 (Commercial Partnership and Sole Proprietorship Act) and Statute 3007 (Trust Act), respectively. This Act provides only the registration mechanics for those entity types through the procedures set forth in Section 4.
 ---
 ### Section 7: Limited Liability
 
@@ -3882,7 +3882,7 @@ Voter registration and eligibility for elections and referenda are governed excl
    3. A register of Shareholders, identifying each Shareholder, the number and class of Shares held, and the date of acquisition.
    4. A register of Directors and Officers, identifying each Director and Officer, the date of appointment, and the date of resignation or removal, if applicable.
 
-(d) Directors and Officers of a Limited-Liability Company owe fiduciary duties to the Company and its Shareholders as defined in Statute 30 (Agency and Fiduciary Duties Act). This Act does not define or modify those duties but incorporates them by reference.
+(d) Directors and Officers of a Limited-Liability Company owe fiduciary duties to the Company and its Shareholders as defined in Statute 3008 (Agency and Fiduciary Duties Act). This Act does not define or modify those duties but incorporates them by reference.
 
 (e) A Shareholder shall have the right, upon written request to the Company stating a proper purpose, to inspect and copy the records listed in subsection (c) during normal business hours. The Company shall comply with such a request within ten business days. A proper purpose is one reasonably related to the Shareholder's interest as a Shareholder. A Shareholder who is denied inspection rights may petition the court for an order compelling inspection.
 ---
@@ -3897,7 +3897,7 @@ Voter registration and eligibility for elections and referenda are governed excl
    6. A statement of the business purpose of the Company.
    7. The authorized capital of the Company, if any.
 
-(b) The Operating Agreement shall be a contract among the Shareholders and may govern the following matters, subject to the constitutional guarantee of freedom of contract under Article VI, Section 9:
+(b) The Operating Agreement shall be a contract among the Shareholders and may govern the following matters, subject to the constitutional guarantee of freedom of contract under Article 6, Section 9:
    1. The internal management structure of the Company.
    2. The allocation of profits and losses among Shareholders.
    3. The rights and obligations of Directors and Officers.
@@ -3921,37 +3921,37 @@ Voter registration and eligibility for elections and referenda are governed excl
 ---
 ### Section 11: Relationship to Other Statutes
 
-(a) Statute 15 (Authorization and Market Access Act). Entity registration under this Act builds on the digital incorporation system established by Statute 15, Section 3. The registration mechanics set forth in Section 4 of this Act supplement but do not duplicate the digital filing procedures of Statute 15.
+(a) Organic Statute 707 (Authorization and Market Access Act). Entity registration under this Act builds on the digital incorporation system established by Organic Statute 707, Section 3. The registration mechanics set forth in Section 4 of this Act supplement but do not duplicate the digital filing procedures of Organic Statute 707.
 
-(b) Statute 16 (Bankruptcy and Insolvency Act). The insolvency of an entity registered under this Act shall be governed by Statute 16, including the corporate insolvency provisions of Statute 16, Section 4, the creditor priority scheme of Statute 16, Section 5, and the anti-fraud clawback provisions of Statute 16, Section 6. Nothing in this Act shall limit or modify the operation of Statute 16.
+(b) Statute 3002 (Bankruptcy and Insolvency Act). The insolvency of an entity registered under this Act shall be governed by Statute 3002, including the corporate insolvency provisions of Statute 3002, Section 4, the creditor priority scheme of Statute 3002, Section 5, and the anti-fraud clawback provisions of Statute 3002, Section 6. Nothing in this Act shall limit or modify the operation of Statute 3002.
 
-(c) Statute 24 (Civic Service and Militia Utilization Act) and Statute 25 (Financial Integrity and International Cooperation Act). Beneficial ownership reporting and verification for entities registered under this Act shall be governed by Statute 25, Section 3. This Act identifies Beneficial Owners in Section 2(h) and requires their disclosure at registration in Section 4(c)(4), but does not create separate reporting obligations beyond those established by Statute 25.
+(c) Statute 1001 (Civic Service and Militia Utilization Act) and Organic Statute 709 (Financial Integrity and International Cooperation Act). Beneficial ownership reporting and verification for entities registered under this Act shall be governed by Organic Statute 709, Section 3. This Act identifies Beneficial Owners in Section 2(h) and requires their disclosure at registration in Section 4(c)(4), but does not create separate reporting obligations beyond those established by Organic Statute 709.
 
-(d) Statute 26 (National Prosperity Fund Act). Members of the Board of the National Prosperity Fund owe fiduciary duties as referenced in Statute 26, Section 7(d). The content and enforcement of those duties shall be governed by Statute 30 (Agency and Fiduciary Duties Act), which must define fiduciary duty compatibly with the removal standard set forth in Statute 26.
+(d) Organic Statute 710 (National Prosperity Fund Act). Members of the Board of the National Prosperity Fund owe fiduciary duties as referenced in Organic Statute 710, Section 7(d). The content and enforcement of those duties shall be governed by Statute 3008 (Agency and Fiduciary Duties Act), which must define fiduciary duty compatibly with the removal standard set forth in Organic Statute 710.
 
-(e) Statute 28 (Commercial Partnership and Sole Proprietorship Act). Commercial Partnerships are a registerable entity type under this Act, but their formation, governance, partner liability, and dissolution are governed exclusively by Statute 28. This Act provides only the registration mechanics for Commercial Partnerships through the procedures of Section 4.
+(e) Statute 3006 (Commercial Partnership and Sole Proprietorship Act). Commercial Partnerships are a registerable entity type under this Act, but their formation, governance, partner liability, and dissolution are governed exclusively by Statute 3006. This Act provides only the registration mechanics for Commercial Partnerships through the procedures of Section 4.
 
-(f) Statute 29 (Trust Act). Trusts are a registerable entity type under this Act, but the creation, administration, duties of trustees, beneficiary rights, and termination of Trusts are governed exclusively by Statute 29. This Act provides only the registration mechanics for Trusts through the procedures of Section 4.
+(f) Statute 3007 (Trust Act). Trusts are a registerable entity type under this Act, but the creation, administration, duties of trustees, beneficiary rights, and termination of Trusts are governed exclusively by Statute 3007. This Act provides only the registration mechanics for Trusts through the procedures of Section 4.
 ---
 ### Section 12: Jurisdiction and Dispute Resolution
 
 (a) Certain disputes shall be governed first by the Operating Agreement and second by the Articles of Formation. These are disputes among Shareholders. They also include disputes between Shareholders and the Company. They also include disputes among Directors and Officers concerning the internal governance of the Company. The terms of the Operating Agreement and Articles of Formation shall be enforced as contracts.
 
-(b) Where the Operating Agreement and Articles of Formation do not resolve the dispute, the default mechanism shall be private arbitration. The arbitration shall be conducted in accordance with the constitutional guarantee of freedom of contract. It shall also be conducted in accordance with private arbitration under Article VI, Section 9.
+(b) Where the Operating Agreement and Articles of Formation do not resolve the dispute, the default mechanism shall be private arbitration. The arbitration shall be conducted in accordance with the constitutional guarantee of freedom of contract. It shall also be conducted in accordance with private arbitration under Article 6, Section 9.
 
 (c) Private arbitration may be unavailable. This occurs where the parties have not agreed to arbitrate. It also occurs where no applicable arbitration clause exists. In those cases, the courts of the Republic shall have jurisdiction over disputes arising under this Act. Court proceedings shall apply the provisions of this Act. They shall also apply the Operating Agreement and the Articles of Formation.
 
 (d) A court order issued under this Section shall be enforceable against the Company and its assets. The order is also enforceable against the personal assets of specified Shareholders. This applies where Veil Piercing is ordered under Section 7. The order must specify the Shareholder or Shareholders.
 ---
-## Statute 28: Commercial Partnership and Sole Proprietorship Act
+## Statute 3006: Commercial Partnership and Sole Proprietorship Act
 
 ### Section 1: Short Title and Constitutional Authorization
 
 This Act may be cited as the Commercial Partnership and Sole Proprietorship Act.
 
-This Act is enacted pursuant to the authority of Article VI of the Constitution. Article VI, Section 9 guarantees freedom of contract, pursuant to which all default rules established by this Act may be varied by agreement of the parties. Article VI, Section 11 establishes the three-tier authorization system, pursuant to which the formation of sole proprietorships and Commercial Partnerships requires Tier 1 Registration only.
+This Act is enacted pursuant to the authority of Article 6 of the Constitution. Article 6, Section 9 guarantees freedom of contract, pursuant to which all default rules established by this Act may be varied by agreement of the parties. Article 6, Section 11 establishes the three-tier authorization system, pursuant to which the formation of sole proprietorships and Commercial Partnerships requires Tier 1 Registration only.
 
-This Act governs the formation, operation, and dissolution of sole proprietorships, general Commercial Partnerships, and Limited Commercial Partnerships. This Act does not govern corporations, which are governed by the Business Entities and Registration Act (Statute 27).
+This Act governs the formation, operation, and dissolution of sole proprietorships, general Commercial Partnerships, and Limited Commercial Partnerships. This Act does not govern corporations, which are governed by the Business Entities and Registration Act (Organic Statute 711).
 
 ### Section 2: Definitions
 
@@ -3967,7 +3967,7 @@ This Act governs the formation, operation, and dissolution of sole proprietorshi
 
 (f) "Limited Commercial Partnership" means a Commercial Partnership. The partnership must be composed of one or more General Partners. It also must include one or more Limited Partners. The term is defined in Section 5.
 
-(g) "Partnership Agreement" means the written or oral agreement. It also includes any combination of it. The agreement governs the relationship among partners. It also governs the operation of the partnership business. Freedom of contract under Article VI, Section 9 of the Constitution permits partners to agree to any terms. The terms must not be prohibited by law.
+(g) "Partnership Agreement" means the written or oral agreement. It also includes any combination of it. The agreement governs the relationship among partners. It also governs the operation of the partnership business. Freedom of contract under Article 6, Section 9 of the Constitution permits partners to agree to any terms. The terms must not be prohibited by law.
 
 (h) "Partnership Property" means property contributed to the partnership by partners and property acquired by the partnership in the course of business, held by the partners collectively for partnership purposes.
 
@@ -3981,13 +3981,13 @@ This Act governs the formation, operation, and dissolution of sole proprietorshi
 
 (b) A Sole Proprietorship has no separate legal personality. The owner is personally liable for all obligations of the business.
 
-(c) A Sole Proprietor who operates under a Trade Name shall register that Trade Name pursuant to the registration procedures established under the Business Entities and Registration Act (Statute 27). A Sole Proprietor who operates under that person's own legal name is not required to register a Trade Name but shall complete Tier 1 Registration under Article VI, Section 11 of the Constitution.
+(c) A Sole Proprietor who operates under a Trade Name shall register that Trade Name pursuant to the registration procedures established under the Business Entities and Registration Act (Organic Statute 711). A Sole Proprietor who operates under that person's own legal name is not required to register a Trade Name but shall complete Tier 1 Registration under Article 6, Section 11 of the Constitution.
 
 (d) No minimum capital is required for a Sole Proprietorship.
 
-(e) No governance formalities apply to a Sole Proprietorship beyond the registration requirements of this Section and the Business Entities and Registration Act (Statute 27).
+(e) No governance formalities apply to a Sole Proprietorship beyond the registration requirements of this Section and the Business Entities and Registration Act (Organic Statute 711).
 
-(f) A Trade Name must not be confusingly similar to an existing registered name. The registration authority shall reject a Trade Name that is identical or confusingly similar to a name already registered in the registration system maintained under the Business Entities and Registration Act (Statute 27).
+(f) A Trade Name must not be confusingly similar to an existing registered name. The registration authority shall reject a Trade Name that is identical or confusingly similar to a name already registered in the registration system maintained under the Business Entities and Registration Act (Organic Statute 711).
 
 ### Section 4: Commercial Partnership (General)
 
@@ -3997,11 +3997,11 @@ This Act governs the formation, operation, and dissolution of sole proprietorshi
 
 (c) General Partners are jointly and severally liable for all obligations of the partnership incurred while they are partners.
 
-(d) General Partners owe one another fiduciary duties of loyalty, care, accounting, and disclosure. The comprehensive fiduciary framework governing these duties is established in the Agency and Fiduciary Duties Act (Statute 30). To the extent that Statute 30 provides specific standards for fiduciary duties among partners, those standards shall apply.
+(d) General Partners owe one another fiduciary duties of loyalty, care, accounting, and disclosure. The comprehensive fiduciary framework governing these duties is established in the Agency and Fiduciary Duties Act (Statute 3008). To the extent that Statute 3008 provides specific standards for fiduciary duties among partners, those standards shall apply.
 
 (e) Partnership Property is held by the partners collectively for partnership purposes. No partner may transfer, encumber, or assign Partnership Property for personal use without the consent of all other partners or as provided in the Partnership Agreement.
 
-(f) The following are default rules. Pursuant to Article VI, Section 9 of the Constitution, every default rule in this subsection may be varied by the Partnership Agreement:
+(f) The following are default rules. Pursuant to Article 6, Section 9 of the Constitution, every default rule in this subsection may be varied by the Partnership Agreement:
    1. Profits and losses are shared equally among partners regardless of capital contribution.
    2. Each General Partner has equal rights in the management of the partnership business.
    3. Admission of a new partner requires the unanimous consent of all existing partners.
@@ -4037,7 +4037,7 @@ This Act governs the formation, operation, and dissolution of sole proprietorshi
 
 (d) A Limited Partner may participate in the management of the partnership business. In that case, the Partner becomes liable as a General Partner. The liability is for all obligations of the partnership. The obligations must be incurred during the period of participation. Participation in management includes certain things. It includes any exercise of decision-making authority. The authority must be over the day-to-day operations. Alternatively, it must be over the strategic direction of the partnership business.
 
-(e) Registration of a Limited Commercial Partnership must disclose certain identities. These are the identities of all General Partners. They also include the identities of all Limited Partners. The registration shall be filed in accordance with certain procedures. These are the procedures established under the Business Entities and Registration Act (Statute 27). They also include the digital registration system established under the Authorization and Market Access Act (Statute 15).
+(e) Registration of a Limited Commercial Partnership must disclose certain identities. These are the identities of all General Partners. They also include the identities of all Limited Partners. The registration shall be filed in accordance with certain procedures. These are the procedures established under the Business Entities and Registration Act (Organic Statute 711). They also include the digital registration system established under the Authorization and Market Access Act (Organic Statute 707).
 
 (f) A Limited Partner may do certain things without loss of limited liability status. These are listed below.
    1. Inspect and copy partnership books and records.
@@ -4050,29 +4050,29 @@ This Act governs the formation, operation, and dissolution of sole proprietorshi
 
 ### Section 6: Relationship to Other Statutes
 
-(a) Authorization and Market Access Act (Statute 15). Registration of sole proprietorships and Commercial Partnerships under this Act uses the digital registration system established under Statute 15. No additional registration procedure is required beyond Tier 1 Registration as defined in Article VI, Section 11 of the Constitution.
+(a) Authorization and Market Access Act (Organic Statute 707). Registration of sole proprietorships and Commercial Partnerships under this Act uses the digital registration system established under Organic Statute 707. No additional registration procedure is required beyond Tier 1 Registration as defined in Article 6, Section 11 of the Constitution.
 
-(b) Family Law Act (Statute 17). The term "Commercial Partnership" as used in this Act is distinct from the term "Registered Partnership" as defined in Statute 17. A Registered Partnership under Statute 17 is a voluntary contract between two adults recorded in the civil registry governing family law matters. A Commercial Partnership under this Act is a business entity formed for the purpose of carrying on business for profit. The two concepts are entirely separate and neither confers the rights or obligations of the other.
+(b) Family Law Act (Statute 5004). The term "Commercial Partnership" as used in this Act is distinct from the term "Registered Partnership" as defined in Statute 5004. A Registered Partnership under Statute 5004 is a voluntary contract between two adults recorded in the civil registry governing family law matters. A Commercial Partnership under this Act is a business entity formed for the purpose of carrying on business for profit. The two concepts are entirely separate and neither confers the rights or obligations of the other.
 
-(c) Business Entities and Registration Act (Statute 27). Individual registration of Sole Proprietorships, Trade Names, and Commercial Partnerships is conducted pursuant to Statute 27. This Act governs the substantive legal relationships among partners and between partners and third parties, while Statute 27 governs the procedural requirements for registration and record-keeping.
+(c) Business Entities and Registration Act (Organic Statute 711). Individual registration of Sole Proprietorships, Trade Names, and Commercial Partnerships is conducted pursuant to Organic Statute 711. This Act governs the substantive legal relationships among partners and between partners and third parties, while Organic Statute 711 governs the procedural requirements for registration and record-keeping.
 
-(d) Agency and Fiduciary Duties Act (Statute 30). The fiduciary duties owed by partners to one another and to the partnership are governed by the comprehensive framework established in Statute 30. This Act identifies the categories of fiduciary duty applicable to partners, but the standards, remedies, and limitations governing those duties are as provided in Statute 30.
+(d) Agency and Fiduciary Duties Act (Statute 3008). The fiduciary duties owed by partners to one another and to the partnership are governed by the comprehensive framework established in Statute 3008. This Act identifies the categories of fiduciary duty applicable to partners, but the standards, remedies, and limitations governing those duties are as provided in Statute 3008.
 
 ### Section 7: Jurisdiction and Dispute Resolution
 
 (a) Disputes among partners shall be resolved in accordance with the dispute resolution mechanism specified in the Partnership Agreement. Such disputes include those regarding the partnership business. They also include disputes regarding the Partnership Agreement. They also include disputes regarding the rights and obligations of partners.
 
-(b) Where the Partnership Agreement does not specify a dispute resolution mechanism, disputes shall be resolved by private arbitration. The arbitration shall be conducted in accordance with Article VI, Section 9 of the Constitution.
+(b) Where the Partnership Agreement does not specify a dispute resolution mechanism, disputes shall be resolved by private arbitration. The arbitration shall be conducted in accordance with Article 6, Section 9 of the Constitution.
 
 (c) Where arbitration is unavailable, a court of competent jurisdiction shall have jurisdiction over disputes arising under this Act. Arbitration is unavailable in two cases. First, one party refuses to participate. Second, the Partnership Agreement expressly excludes arbitration.
 ---
-## Statute 29: Trust Act
+## Statute 3007: Trust Act
 
 ### Section 1: Short Title and Constitutional Authorization
 
 This Act may be cited as the Trust Act.
 
-This Act is enacted pursuant to Article VI, Section 9 of the Constitution, which guarantees freedom of contract. The freedom to create trust arrangements by voluntary contract is an exercise of freedom of contract and property rights. Common law trust principles received under Article XII, Section 7 of the Constitution remain in force to the extent consistent with this Act and the Constitution.
+This Act is enacted pursuant to Article 6, Section 9 of the Constitution, which guarantees freedom of contract. The freedom to create trust arrangements by voluntary contract is an exercise of freedom of contract and property rights. Common law trust principles received under Article 12, Section 7 of the Constitution remain in force to the extent consistent with this Act and the Constitution.
 
 ### Section 2: Definitions
 
@@ -4090,7 +4090,7 @@ This Act is enacted pursuant to Article VI, Section 9 of the Constitution, which
 
 (g) "Trust Instrument" means the written document executed by the settlor that establishes the trust, sets out its terms, identifies the trust property, names the trustee and beneficiaries, and specifies the governing law.
 
-(h) "Fiduciary Duty" means the obligations of loyalty, prudence, accounting, disclosure, and impartiality that a trustee owes to beneficiaries under this Act. Comprehensive fiduciary duties applicable to all fiduciary relationships, including but not limited to trustees, shall be governed by the Fiduciary Duties Act (Statute 30). To the extent that Statute 30 imposes additional or more specific obligations on trustees, those obligations supplement the duties set forth in Section 4 of this Act.
+(h) "Fiduciary Duty" means the obligations of loyalty, prudence, accounting, disclosure, and impartiality that a trustee owes to beneficiaries under this Act. Comprehensive fiduciary duties applicable to all fiduciary relationships, including but not limited to trustees, shall be governed by the Fiduciary Duties Act (Statute 3008). To the extent that Statute 3008 imposes additional or more specific obligations on trustees, those obligations supplement the duties set forth in Section 4 of this Act.
 
 ### Section 3: Trust Creation Requirements
 
@@ -4148,13 +4148,13 @@ This Act is enacted pursuant to Article VI, Section 9 of the Constitution, which
 
 (d) Substitute Purpose for Charitable Trusts. If a Charitable Purpose becomes impossible, impracticable, or unlawful, a court of competent jurisdiction shall modify the trust purpose to achieve a purpose as near as possible to the original intent of the settlor.
 
-### Section 8: Relationship to Statute 15
+### Section 8: Relationship to Organic Statute 707
 
-(a) The Infrastructure Trust established under the Authorization and Market Access Act (Statute 15), Section 9, is a distinct statutory arrangement governed exclusively by Statute 15. This Act does not apply to the Infrastructure Trust.
+(a) The Infrastructure Trust established under the Authorization and Market Access Act (Organic Statute 707), Section 9, is a distinct statutory arrangement governed exclusively by Organic Statute 707. This Act does not apply to the Infrastructure Trust.
 
-(b) Nothing in this Act shall be construed to modify the provisions of Statute 15. The same applies to limiting those provisions. The same also applies to superseding those provisions. The provisions govern the Infrastructure Trust. They include several matters. These are governance. They also include fiduciary obligations. They also include asset stewardship functions.
+(b) Nothing in this Act shall be construed to modify the provisions of Organic Statute 707. The same applies to limiting those provisions. The same also applies to superseding those provisions. The provisions govern the Infrastructure Trust. They include several matters. These are governance. They also include fiduciary obligations. They also include asset stewardship functions.
 
-(c) A trust created under this Act may hold certain interests. These are interests in infrastructure assets. They also include interests in entities subject to the Authorization and Market Access Act (Statute 15). The holding must comply with the requirements of Statute 15.
+(c) A trust created under this Act may hold certain interests. These are interests in infrastructure assets. They also include interests in entities subject to the Authorization and Market Access Act (Organic Statute 707). The holding must comply with the requirements of Organic Statute 707.
 
 ### Section 9: Foreign Trust Recognition
 
@@ -4175,15 +4175,15 @@ This Act is enacted pursuant to Article VI, Section 9 of the Constitution, which
 
 (a) Disputes arising under a trust shall be governed by the terms of the trust instrument. The same applies to disputes arising in connection with a trust. This includes any dispute resolution provisions contained in that agreement.
 
-(b) In the absence of a dispute resolution provision in the trust instrument, disputes shall be resolved by private arbitration. The arbitration shall be in accordance with Article VI, Section 9 of the Constitution.
+(b) In the absence of a dispute resolution provision in the trust instrument, disputes shall be resolved by private arbitration. The arbitration shall be in accordance with Article 6, Section 9 of the Constitution.
 
 (c) Arbitration may be unavailable. This occurs where the parties cannot agree on an arbitrator. It also occurs where the dispute involves a question of law requiring judicial determination. In those cases, a court of competent jurisdiction shall hear the matter.
 ---
-## Statute 30: Agency and Fiduciary Duties Act
+## Statute 3008: Agency and Fiduciary Duties Act
 
 ### Section 1: Short Title and Constitutional Authorization
 
-This Act may be cited as the "Agency and Fiduciary Duties Act." This Act is enacted pursuant to Article VI, Section 9 of the Constitution. That section guarantees freedom of contract. Fiduciary relationships arise from voluntary arrangements between parties. The duties recognized in this Act are relational obligations. These obligations flow from certain things. These are the consent of one party toward another. They also include reliance by one party toward another. They also include the voluntary acceptance of responsibility by one party toward another. This Act does not create positive obligations. This applies to persons who have not voluntarily entered into a fiduciary or agency relationship.
+This Act may be cited as the "Agency and Fiduciary Duties Act." This Act is enacted pursuant to Article 6, Section 9 of the Constitution. That section guarantees freedom of contract. Fiduciary relationships arise from voluntary arrangements between parties. The duties recognized in this Act are relational obligations. These obligations flow from certain things. These are the consent of one party toward another. They also include reliance by one party toward another. They also include the voluntary acceptance of responsibility by one party toward another. This Act does not create positive obligations. This applies to persons who have not voluntarily entered into a fiduciary or agency relationship.
 
 ### Section 2: Definitions
 
@@ -4199,9 +4199,9 @@ This Act may be cited as the "Agency and Fiduciary Duties Act." This Act is enac
 
 (f) "Fiduciary Relationship" means a relationship in which one party, called the fiduciary, owes duties of loyalty and care to another party, called the beneficiary, by virtue of one or more of the following.
    1. Agency, as defined in subsection (c).
-   2. Trusteeship, as governed by the Trust Act (Statute 29).
-   3. Corporate directorship or officership, as governed by the Business Entities and Registration Act (Statute 27).
-   4. Partnership, as governed by the Commercial Partnership Act (Statute 28).
+   2. Trusteeship, as governed by the Trust Act (Statute 3007).
+   3. Corporate directorship or officership, as governed by the Business Entities and Registration Act (Organic Statute 711).
+   4. Partnership, as governed by the Commercial Partnership Act (Statute 3006).
    5. Guardianship, as established by court order or by statute.
    6. Any relationship in which one party has superior knowledge or access to information or assets and the other party reasonably relies on the first party to act in the interest of the relying party, provided that the fiduciary has voluntarily accepted the role or the reliance is reasonably foreseeable.
 
@@ -4321,17 +4321,17 @@ This Section applies to all Fiduciary Relationships listed in Section 2(f), rega
 
 ### Section 12: Relationship to Other Statutes
 
-(a) Directors and officers of limited-liability companies registered under the Business Entities and Registration Act (Statute 27) owe fiduciary duties to the company and its members as set forth in this Act. Statute 27 may specify additional duties or clarifications applicable to the corporate context, but the general framework of this Act applies.
+(a) Directors and officers of limited-liability companies registered under the Business Entities and Registration Act (Organic Statute 711) owe fiduciary duties to the company and its members as set forth in this Act. Organic Statute 711 may specify additional duties or clarifications applicable to the corporate context, but the general framework of this Act applies.
 
-(b) Partners in a partnership governed by the Commercial Partnership Act (Statute 28) owe fiduciary duties to each other and to the partnership as set forth in this Act. Statute 28 may specify additional duties or clarifications applicable to the partnership context.
+(b) Partners in a partnership governed by the Commercial Partnership Act (Statute 3006) owe fiduciary duties to each other and to the partnership as set forth in this Act. Statute 3006 may specify additional duties or clarifications applicable to the partnership context.
 
-(c) Trustees under the Trust Act (Statute 29) owe fiduciary duties to the beneficiaries of the trust under both this Act and the Trust Act. In the event of conflict between this Act and the Trust Act on a matter specific to trusts, the Trust Act controls.
+(c) Trustees under the Trust Act (Statute 3007) owe fiduciary duties to the beneficiaries of the trust under both this Act and the Trust Act. In the event of conflict between this Act and the Trust Act on a matter specific to trusts, the Trust Act controls.
 
-(d) Insolvency practitioners, including bankruptcy trustees and liquidators appointed under the Bankruptcy and Insolvency Act (Statute 16), owe fiduciary duties to the creditors and the estate under this Act. Corporate officers and directors who caused insolvency through breach of fiduciary duty are subject to personal liability as provided in Statute 16.
+(d) Insolvency practitioners, including bankruptcy trustees and liquidators appointed under the Bankruptcy and Insolvency Act (Statute 3002), owe fiduciary duties to the creditors and the estate under this Act. Corporate officers and directors who caused insolvency through breach of fiduciary duty are subject to personal liability as provided in Statute 3002.
 
-(e) Board members of the National Prosperity Fund under the National Prosperity Fund Act (Statute 26) owe fiduciary duties to the Fund under this Act. Breach of fiduciary duty by a Board member is a ground for removal under Statute 26, Section 7(d).
+(e) Board members of the National Prosperity Fund under the National Prosperity Fund Act (Organic Statute 710) owe fiduciary duties to the Fund under this Act. Breach of fiduciary duty by a Board member is a ground for removal under Organic Statute 710, Section 7(d).
 
-(f) Board members of the Infrastructure Trust under the Authorization and Market Access Act (Statute 15) owe fiduciary duties to the Trust and its beneficiaries under this Act, including the duty to maintain assets at published standards as specified in Statute 15, Section 9(c).
+(f) Board members of the Infrastructure Trust under the Authorization and Market Access Act (Organic Statute 707) owe fiduciary duties to the Trust and its beneficiaries under this Act, including the duty to maintain assets at published standards as specified in Organic Statute 707, Section 9(c).
 
 (g) This Act provides the general fiduciary framework. Specific statutes may supplement but not contradict the non-waivable core established in Section 10(b).
 
@@ -4339,19 +4339,19 @@ This Section applies to all Fiduciary Relationships listed in Section 2(f), rega
 
 (a) Disputes arising from fiduciary relationships shall be resolved in accordance with the agreement between the parties. This applies if the agreement specifies a dispute resolution mechanism.
 
-(b) In the absence of a specified dispute resolution mechanism, disputes arising under this Act shall be resolved by private arbitration. This is in accordance with Article VI, Section 9 of the Constitution.
+(b) In the absence of a specified dispute resolution mechanism, disputes arising under this Act shall be resolved by private arbitration. This is in accordance with Article 6, Section 9 of the Constitution.
 
 (c) A court of competent jurisdiction may exercise jurisdiction over fiduciary duty disputes in the following cases. First, where arbitration is unavailable. Second, where the parties have not agreed to arbitration. Third, where injunctive relief is sought that requires immediate court intervention to prevent irreparable harm.
 
 (d) A court exercising jurisdiction over a fiduciary duty dispute may grant provisional relief, including temporary injunctions and asset freezes, pending final resolution of the dispute.
 ---
-## Statute 31: Secured Transactions Act
+## Statute 3009: Secured Transactions Act
 
 ### Section 1: Short Title and Constitutional Authorization
 
 This Act may be cited as the Secured Transactions Act.
 
-This Act is enacted pursuant to Article VI, Section 9 of the Constitution, which guarantees freedom of contract. The creation of security interests in personal property is an exercise of contractual freedom. This Act provides the legal framework for creating, perfecting, and enforcing security interests in personal property, establishing priority rules among competing interests, and prescribing remedies upon default.
+This Act is enacted pursuant to Article 6, Section 9 of the Constitution, which guarantees freedom of contract. The creation of security interests in personal property is an exercise of contractual freedom. This Act provides the legal framework for creating, perfecting, and enforcing security interests in personal property, establishing priority rules among competing interests, and prescribing remedies upon default.
 
 ### Section 2: Definitions
 
@@ -4359,13 +4359,13 @@ This Act is enacted pursuant to Article VI, Section 9 of the Constitution, which
 
 (b) "Collateral" means property subject to a Security Interest.
 
-(c) "Debtor" means a person who owes payment or other performance of an obligation secured by collateral, whether or not the person owns or has rights in the collateral. This definition is consistent with the definition of "Debtor" in the Bankruptcy and Insolvency Act (Statute 16), Section 2(b).
+(c) "Debtor" means a person who owes payment or other performance of an obligation secured by collateral, whether or not the person owns or has rights in the collateral. This definition is consistent with the definition of "Debtor" in the Bankruptcy and Insolvency Act (Statute 3002), Section 2(b).
 
 (d) "Secured Party" means a person in whose favor a Security Interest is created or provided for, whether or not the person owes payment on the obligation.
 
 (e) "Attachment" means the process by which a Security Interest becomes enforceable against the Debtor with respect to the collateral.
 
-(f) "Perfection" means the process by which a Security Interest becomes enforceable against third parties, including other creditors and purchasers. This definition supplements the definition of "Perfected security interest" in the Bankruptcy and Insolvency Act (Statute 16), Section 2(e), by specifying the methods and requirements for perfection under this Act.
+(f) "Perfection" means the process by which a Security Interest becomes enforceable against third parties, including other creditors and purchasers. This definition supplements the definition of "Perfected security interest" in the Bankruptcy and Insolvency Act (Statute 3002), Section 2(e), by specifying the methods and requirements for perfection under this Act.
 
 (g) "Financing Statement" means a record filed or registered to give public notice of a Security Interest.
 
@@ -4395,11 +4395,11 @@ This Act is enacted pursuant to Article VI, Section 9 of the Constitution, which
 
 (a) This Act applies to Security Interests in personal property only. Personal property includes goods, accounts, chattel paper, deposit accounts, investment property, money, general intangibles, and proceeds of any of the foregoing.
 
-(b) Mortgages, liens, and other encumbrances on real property, including land and improvements permanently affixed to land, remain governed exclusively by the Property Registration Act (Statute 18). This Act does not apply to real property interests.
+(b) Mortgages, liens, and other encumbrances on real property, including land and improvements permanently affixed to land, remain governed exclusively by the Property Registration Act (Statute 7004). This Act does not apply to real property interests.
 
-(c) Fixtures: where personal property becomes affixed to real property, the parties may agree in writing whether the Security Interest in the fixture is governed by this Act or by the Property Registration Act (Statute 18). In the absence of a written agreement, the Security Interest in the fixture is governed by the Property Registration Act (Statute 18).
+(c) Fixtures: where personal property becomes affixed to real property, the parties may agree in writing whether the Security Interest in the fixture is governed by this Act or by the Property Registration Act (Statute 7004). In the absence of a written agreement, the Security Interest in the fixture is governed by the Property Registration Act (Statute 7004).
 
-A Security Interest perfected under this Act before the goods became fixtures remains effective for a period of one year after the goods became fixtures. After this period, the Security Interest must be registered under the Property Registration Act (Statute 18) to remain effective against third parties.
+A Security Interest perfected under this Act before the goods became fixtures remains effective for a period of one year after the goods became fixtures. After this period, the Security Interest must be registered under the Property Registration Act (Statute 7004) to remain effective against third parties.
 
 (d) This Act applies to both commercial and consumer transactions involving personal property.
 
@@ -4423,7 +4423,7 @@ A Security Interest is enforceable against the Debtor from the moment of attachm
 
 (a) General rule. A Security Interest may be perfected by any method specified in this Section. A Security Interest that has attached is effective between the Debtor and the Secured Party regardless of whether it is perfected, but an unperfected Security Interest is subordinate to the rights of third parties as provided in Section 6.
 
-(b) Perfection by filing. A Security Interest may be perfected by filing a Financing Statement in the public registry established under the Authorization and Market Access Act (Statute 15). The Financing Statement shall contain:
+(b) Perfection by filing. A Security Interest may be perfected by filing a Financing Statement in the public registry established under the Authorization and Market Access Act (Organic Statute 707). The Financing Statement shall contain:
    1. The name of the Debtor.
    2. The name of the Secured Party or the representative of the Secured Party.
    3. A description of the collateral covered by the Financing Statement.
@@ -4464,7 +4464,7 @@ To qualify for super-priority under this subsection, the Purchase Money Security
 
 (e) Conflicting perfected Security Interests. Two rules apply. First, conflicting Security Interests may both be perfected by filing. In that case, the first to file has priority. Second, both may be perfected by possession or control. In that case, the first to perfect has priority. Third, one may be perfected by filing and another by possession or control. In that case, the first to file or perfect has priority. The earlier event controls.
 
-(f) Priority in insolvency. Perfected Security Interests are respected in insolvency proceedings. The respect is in accordance with the creditor priority waterfall. The waterfall is established in the Bankruptcy and Insolvency Act (Statute 16), Section 5. An unperfected Security Interest is void against a bankruptcy trustee. The trustee must be appointed under Statute 16.
+(f) Priority in insolvency. Perfected Security Interests are respected in insolvency proceedings. The respect is in accordance with the creditor priority waterfall. The waterfall is established in the Bankruptcy and Insolvency Act (Statute 3002), Section 5. An unperfected Security Interest is void against a bankruptcy trustee. The trustee must be appointed under Statute 3002.
 
 ### Section 7: Default and Remedies
 
@@ -4490,19 +4490,19 @@ The notification shall be sent at least ten days before the disposition. A dispo
 
 ### Section 8: Relationship to Other Statutes
 
-(a) Bankruptcy and Insolvency Act (Statute 16). In insolvency proceedings, perfected Security Interests are respected in accordance with the creditor priority waterfall in Statute 16, Section 5. The definition of "Perfected security interest" in Statute 16, Section 2(e) shall be interpreted to include Security Interests perfected under any method specified in Section 5 of this Act. An unperfected Security Interest is void against a bankruptcy trustee appointed under Statute 16.
+(a) Bankruptcy and Insolvency Act (Statute 3002). In insolvency proceedings, perfected Security Interests are respected in accordance with the creditor priority waterfall in Statute 3002, Section 5. The definition of "Perfected security interest" in Statute 3002, Section 2(e) shall be interpreted to include Security Interests perfected under any method specified in Section 5 of this Act. An unperfected Security Interest is void against a bankruptcy trustee appointed under Statute 3002.
 
-(b) Property Registration Act (Statute 18). Real property mortgages, liens, and other encumbrances on real property remain governed exclusively by Statute 18. This Act does not apply to real property. The registration and priority rules in Statute 18, Section 4, govern all encumbrances on real property. For the treatment of fixtures, see Section 3(c) of this Act.
+(b) Property Registration Act (Statute 7004). Real property mortgages, liens, and other encumbrances on real property remain governed exclusively by Statute 7004. This Act does not apply to real property. The registration and priority rules in Statute 7004, Section 4, govern all encumbrances on real property. For the treatment of fixtures, see Section 3(c) of this Act.
 
-(c) Authorization and Market Access Act (Statute 15). Financing Statements filed under this Act shall be filed in the digital public registry framework established under Statute 15. The technical standards for the registry, including machine-readable formats and public access requirements, are governed by Statute 15.
+(c) Authorization and Market Access Act (Organic Statute 707). Financing Statements filed under this Act shall be filed in the digital public registry framework established under Organic Statute 707. The technical standards for the registry, including machine-readable formats and public access requirements, are governed by Organic Statute 707.
 
-(d) Business Entities and Registration Act (Statute 27). Entity debtors are subject to this Act. The formation and registration of entities under Statute 27 do not affect the creation, perfection, or priority of Security Interests under this Act.
+(d) Business Entities and Registration Act (Organic Statute 711). Entity debtors are subject to this Act. The formation and registration of entities under Organic Statute 711 do not affect the creation, perfection, or priority of Security Interests under this Act.
 
 ### Section 9: Jurisdiction and Dispute Resolution
 
 (a) Disputes arising under a Security Agreement shall be resolved. The resolution is in accordance with the dispute resolution mechanism. The mechanism must be specified in the Security Agreement. Such disputes include several types. These are disputes concerning the existence of a Security Interest. They also include disputes concerning the validity of a Security Interest. They also include disputes concerning attachment, perfection, priority, or enforcement of a Security Interest.
 
-(b) Default. The Security Agreement may not specify a dispute resolution mechanism. In that case, disputes shall be resolved by private arbitration. The arbitration is in accordance with Article VI, Section 9 of the Constitution.
+(b) Default. The Security Agreement may not specify a dispute resolution mechanism. In that case, disputes shall be resolved by private arbitration. The arbitration is in accordance with Article 6, Section 9 of the Constitution.
 
 (c) Court jurisdiction. A court of competent jurisdiction shall have jurisdiction over certain matters. This applies regardless of any agreement to arbitrate. The matters are listed below.
    1. Applications for repossession orders under Section 7(a).
@@ -4512,13 +4512,13 @@ The notification shall be sent at least ten days before the disposition. A dispo
 
 (d) The parties may agree in writing to certain things. They may agree to the jurisdiction of a specific court. Alternatively, they may agree to the jurisdiction of a specific arbitration panel. The parties may not reach agreement. In that case, a certain court shall have jurisdiction. The court is in the jurisdiction where the Debtor resides. Alternatively, the court is where the collateral is located.
 ---
-## Statute 32: Civil Procedure Act (Arbitration-First)
+## Statute 2001: Civil Procedure Act (Arbitration-First)
 
 ### Section 1: Short Title and Constitutional Authorization
 
 (a) This Act shall be cited as the Civil Procedure Act.
 
-(b) This Act is enacted pursuant to Article VI, Section 9 of the Constitution, which provides: "Freedom of contract is guaranteed. Private arbitration is the default mechanism for resolving civil disputes."
+(b) This Act is enacted pursuant to Article 6, Section 9 of the Constitution, which provides: "Freedom of contract is guaranteed. Private arbitration is the default mechanism for resolving civil disputes."
 
 (c) Private arbitration is the default and primary mechanism for resolving civil disputes in the Republic. This Act governs court procedure only in the following circumstances:
    1. The parties have not agreed to arbitration, whether by contract or subsequent written agreement.
@@ -4531,17 +4531,17 @@ The notification shall be sent at least ten days before the disposition. A dispo
    2. The arbitration clause is the product of corruption.
    3. Enforcement of the arbitration clause would contravene the public policy of the Republic.
 
-(e) Nothing in this Act creates a right to court adjudication as the primary or preferred dispute resolution mechanism. Courts are the mechanism of last resort for civil disputes. The constitutional default is private arbitration under Article VI, Section 9 of the Constitution.
+(e) Nothing in this Act creates a right to court adjudication as the primary or preferred dispute resolution mechanism. Courts are the mechanism of last resort for civil disputes. The constitutional default is private arbitration under Article 6, Section 9 of the Constitution.
 
-(f) Article XII, Section 7 of the Constitution provides that common law principles remain in force where consistent with the Constitution. For matters of civil procedure not covered by this Act, courts shall apply common law principles consistent with the non-aggression principle and the rights catalog.
+(f) Article 12, Section 7 of the Constitution provides that common law principles remain in force where consistent with the Constitution. For matters of civil procedure not covered by this Act, courts shall apply common law principles consistent with the non-aggression principle and the rights catalog.
 
-(g) Specific statutory exceptions. Notwithstanding the arbitration-first default established by this section, a statute that expressly provides for direct judicial access in specified circumstances shall prevail over this Act to the extent of the inconsistency. In particular, nothing in this Act shall be construed to limit the right of a consumer to proceed directly to court under the Consumer Protection Act (Statute 19), or the right of any person to seek urgent interim relief from a court.
+(g) Specific statutory exceptions. Notwithstanding the arbitration-first default established by this section, a statute that expressly provides for direct judicial access in specified circumstances shall prevail over this Act to the extent of the inconsistency. In particular, nothing in this Act shall be construed to limit the right of a consumer to proceed directly to court under the Consumer Protection Act (Statute 3003), or the right of any person to seek urgent interim relief from a court.
 
 (h) Transitional opt-out. During the first five years following the effective date of this Act, a party to a dispute may elect direct court adjudication without first proceeding to arbitration, notwithstanding any contractual arbitration agreement, upon giving written notice to the other party and the court not less than fourteen days before any scheduled hearing. This transitional opt-out is intended to accommodate the period during which private arbitration bodies are being established and gaining public trust. This subsection expires five years after the effective date of this Act, after which the arbitration-first default applies in full.
 
 ### Section 2: Definitions
 
-(a) "Court" means a court of first instance established under the Judiciary Organization Act (Statute 23), including the District Courts, the Administrative Court, and the Small Claims Court, as their respective jurisdictions are defined by Statute 23.
+(a) "Court" means a court of first instance established under the Judiciary Organization Act (Organic Statute 708), including the District Courts, the Administrative Court, and the Small Claims Court, as their respective jurisdictions are defined by Organic Statute 708.
 
 (b) "Plaintiff" means a person who initiates civil proceedings before a Court.
 
@@ -4569,14 +4569,14 @@ The notification shall be sent at least ten days before the disposition. A dispo
 
 (n) "Discovery" means the process by which parties obtain information and evidence from each other and from third parties in preparation for trial.
 
-(o) "Arbitration" means a private dispute resolution process in which parties submit their dispute to one or more neutral arbitrators who render a binding decision, consistent with Article VI, Section 9 of the Constitution and Article VI, Section 12, which requires that at least three competing private arbitration bodies exist in the Republic.
+(o) "Arbitration" means a private dispute resolution process in which parties submit their dispute to one or more neutral arbitrators who render a binding decision, consistent with Article 6, Section 9 of the Constitution and Article 6, Section 12, which requires that at least three competing private arbitration bodies exist in the Republic.
 
 ### Section 3: Jurisdiction
 
 (a) Courts of first instance shall have jurisdiction over civil matters in the following circumstances only:
    1. Arbitration is unavailable because no arbitration agreement exists between the parties and no arbitration body has accepted the dispute.
    2. Arbitration has been exhausted, meaning the arbitral proceedings have concluded without a resolution or the time limit for arbitration has expired.
-   3. A matter of public interest requires court adjudication, including constitutional challenges, claims against the government under Article II, Section 14 of the Constitution, and disputes in which the Republic is a party.
+   3. A matter of public interest requires court adjudication, including constitutional challenges, claims against the government under Article 2, Section 14 of the Constitution, and disputes in which the Republic is a party.
    4. Interim relief is urgently needed before arbitration can be convened, in which case the Court's jurisdiction is limited to the interim relief requested.
 
 (b) Personal jurisdiction. A Court has personal jurisdiction over the following persons:
@@ -4585,7 +4585,7 @@ The notification shall be sent at least ten days before the disposition. A dispo
    3. Persons who have consented to the jurisdiction of the Court, whether by contract, by appearance, or by written submission.
    4. Legal entities registered in the Republic or conducting business in the Republic.
 
-(c) Subject matter jurisdiction. Subject matter jurisdiction is determined by the value and nature of the Claim in accordance with the Judiciary Organization Act (Statute 23). Claims below the monetary threshold set by Statute 23 for the Small Claims Court shall proceed in the Small Claims Court under the simplified procedures prescribed by Statute 23.
+(c) Subject matter jurisdiction. Subject matter jurisdiction is determined by the value and nature of the Claim in accordance with the Judiciary Organization Act (Organic Statute 708). Claims below the monetary threshold set by Organic Statute 708 for the Small Claims Court shall proceed in the Small Claims Court under the simplified procedures prescribed by Organic Statute 708.
 
 (d) Territorial jurisdiction. Venue lies in the following locations, at the election of the Plaintiff:
    1. The judicial district where the Defendant resides or has a principal place of business.
@@ -4641,7 +4641,7 @@ The notification shall be sent at least ten days before the disposition. A dispo
 
 (d) Privileges. The following privileges shall be recognized and protected:
    1. Communications between a client and the client's attorney made for the purpose of obtaining or providing legal advice.
-   2. Information that would tend to incriminate the holder in a criminal proceeding, as protected by Article VII, Section 7 of the Constitution.
+   2. Information that would tend to incriminate the holder in a criminal proceeding, as protected by Article 7, Section 7 of the Constitution.
    3. Communications made in the course of settlement negotiations, provided the communications are conducted with a genuine intent to settle the dispute.
    4. Trade secrets and confidential commercial information, provided the holder of the privilege demonstrates that disclosure would cause substantial competitive or commercial harm.
 
@@ -4667,7 +4667,7 @@ The notification shall be sent at least ten days before the disposition. A dispo
 
 (d) Documentary evidence. Original documents are preferred. Copies are admissible where originals are unavailable and the absence of the original is adequately explained. Electronic records are admissible on the same terms as paper records, provided their authenticity is established.
 
-(e) No exclusionary rule for civil proceedings. Evidence obtained by unlawful means is not automatically excluded from civil proceedings. The Court may exclude such evidence where the circumstances of its acquisition render its admission fundamentally unfair to a party. This subsection does not affect the exclusionary rule applicable to criminal proceedings under Article VII, Section 7 of the Constitution.
+(e) No exclusionary rule for civil proceedings. Evidence obtained by unlawful means is not automatically excluded from civil proceedings. The Court may exclude such evidence where the circumstances of its acquisition render its admission fundamentally unfair to a party. This subsection does not affect the exclusionary rule applicable to criminal proceedings under Article 7, Section 7 of the Constitution.
 
 (f) Hearsay. A statement made by a person other than the testifying witness, offered to prove the truth of the matter asserted, is hearsay and is not admissible unless it falls within a recognized exception to the hearsay rule or the parties stipulate to its admission. Recognized exceptions include, but are not limited to, present sense impressions, excited utterances, statements against interest, business records, public records, and statements made for purposes of medical diagnosis or treatment.
 
@@ -4732,15 +4732,15 @@ The notification shall be sent at least ten days before the disposition. A dispo
 
 ### Section 11: Relationship to Other Statutes
 
-(a) Statute 2 (Criminal Procedure Act). Criminal procedure in the Republic is governed by Statute 2. This Act applies exclusively to civil disputes. Nothing in this Act affects the procedures, standards, or rights applicable to criminal proceedings.
+(a) Organic Statute 701 (Criminal Procedure Act). Criminal procedure in the Republic is governed by Organic Statute 701. This Act applies exclusively to civil disputes. Nothing in this Act affects the procedures, standards, or rights applicable to criminal proceedings.
 
-(b) Statute 23 (Judiciary Organization Act). The structure, composition, appointment, and discipline of courts and judges are governed by Statute 23. This Act governs the procedure followed within the court structure established by Statute 23. In the event of a conflict between this Act and Statute 23 on a matter of court organization, Statute 23 prevails. In the event of a conflict on a matter of civil procedure, this Act prevails.
+(b) Organic Statute 708 (Judiciary Organization Act). The structure, composition, appointment, and discipline of courts and judges are governed by Organic Statute 708. This Act governs the procedure followed within the court structure established by Organic Statute 708. In the event of a conflict between this Act and Organic Statute 708 on a matter of court organization, Organic Statute 708 prevails. In the event of a conflict on a matter of civil procedure, this Act prevails.
 
-(c) Article VI, Section 9 of the Constitution. This Act is subordinate to the constitutional requirement that private arbitration is the default mechanism for resolving civil disputes. No provision of this Act shall be construed to expand court jurisdiction beyond the limited circumstances described in Section 1 of this Act. No provision of this Act shall be construed to diminish the right of parties to resolve their disputes through private arbitration.
+(c) Article 6, Section 9 of the Constitution. This Act is subordinate to the constitutional requirement that private arbitration is the default mechanism for resolving civil disputes. No provision of this Act shall be construed to expand court jurisdiction beyond the limited circumstances described in Section 1 of this Act. No provision of this Act shall be construed to diminish the right of parties to resolve their disputes through private arbitration.
 
-(d) Article VI, Section 12 of the Constitution. This Act shall not be construed to authorize any government body to accredit, regulate, or supervise private arbitration bodies beyond the mutual recognition framework established by Article VI, Section 12 of the Constitution.
+(d) Article 6, Section 12 of the Constitution. This Act shall not be construed to authorize any government body to accredit, regulate, or supervise private arbitration bodies beyond the mutual recognition framework established by Article 6, Section 12 of the Constitution.
 
-(e) Article XII, Section 7 of the Constitution. For matters of civil procedure not covered by this Act, courts shall apply common law principles consistent with the non-aggression principle and the rights catalog.
+(e) Article 12, Section 7 of the Constitution. For matters of civil procedure not covered by this Act, courts shall apply common law principles consistent with the non-aggression principle and the rights catalog.
 
 ### Section 12: Arbitration Interface
 
@@ -4764,15 +4764,15 @@ The notification shall be sent at least ten days before the disposition. A dispo
 
 (g) Costs of enforcement proceedings. The costs of proceedings to enforce or set aside an arbitration award shall be borne by the unsuccessful party, unless the Court orders otherwise.
 
-(h) Transitional public arbitration fallback. Until three competing private arbitration bodies are certified as operating in the Republic, the District Courts shall provide arbitration services at cost upon the joint request of the parties, applying the procedural standards of this Section. The District Courts shall cease to provide such arbitration services upon publication by the Audit Office of a certification that three competing private arbitration bodies operate in the Republic. This subsection is a transitional measure to prevent a market-failure gap in access to dispute resolution and does not authorize the government to accredit, supervise, or control private arbitration bodies beyond the mutual recognition framework of Article VI, Section 12 of the Constitution.
+(h) Transitional public arbitration fallback. Until three competing private arbitration bodies are certified as operating in the Republic, the District Courts shall provide arbitration services at cost upon the joint request of the parties, applying the procedural standards of this Section. The District Courts shall cease to provide such arbitration services upon publication by the Audit Office of a certification that three competing private arbitration bodies operate in the Republic. This subsection is a transitional measure to prevent a market-failure gap in access to dispute resolution and does not authorize the government to accredit, supervise, or control private arbitration bodies beyond the mutual recognition framework of Article 6, Section 12 of the Constitution.
 ---
-## Statute 33: Extradition Act (Organic)
+## Organic Statute 712: Extradition Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to Article VIII, Section 5(g) of the Constitution. Article VIII, Section 5(g) directs the legislature to establish by organic statute the detailed procedures for processing extradition requests. The statute must include time limits for executive action, judicial review, notification of the person sought, and the rights of the person during extradition proceedings.
+This Act is enacted pursuant to Article 8, Section 5(g) of the Constitution. Article 8, Section 5(g) directs the legislature to establish by organic statute the detailed procedures for processing extradition requests. The statute must include time limits for executive action, judicial review, notification of the person sought, and the rights of the person during extradition proceedings.
 
-This Act governs all extradition from the Republic to a requesting state, whether pursuant to a treaty ratified under Article XI or on the basis of reciprocity confirmed by the National Council. No extradition shall occur except in compliance with the procedures and safeguards set forth in this Act and in Article VIII, Section 5 of the Constitution.
+This Act governs all extradition from the Republic to a requesting state, whether pursuant to a treaty ratified under Article 11 or on the basis of reciprocity confirmed by the National Council. No extradition shall occur except in compliance with the procedures and safeguards set forth in this Act and in Article 8, Section 5 of the Constitution.
 
 ### Section 2: Definitions
 
@@ -4782,7 +4782,7 @@ This Act governs all extradition from the Republic to a requesting state, whethe
 
 (c) "Person sought" means the individual. The individual must be the subject of an extradition request.
 
-(d) "Political offense" means certain acts. These are any act of political speech. They also include political association. They also include political advocacy. They also include political expression. The act must be protected by the rights catalog in Article II of the Constitution. The term also includes any criminal offense committed in furtherance of a political objective. The act must not involve violence against persons.
+(d) "Political offense" means certain acts. These are any act of political speech. They also include political association. They also include political advocacy. They also include political expression. The act must be protected by the rights catalog in Article 2 of the Constitution. The term also includes any criminal offense committed in furtherance of a political objective. The act must not involve violence against persons.
 
 (e) "Double criminality" means a specific condition. The conduct alleged in the extradition request must constitute a criminal offense. The offense must carry a penalty of imprisonment. This must be true under the law of both the Republic and the requesting state.
 
@@ -4792,7 +4792,7 @@ This Act governs all extradition from the Republic to a requesting state, whethe
 
 (a) All extradition requests shall be transmitted through diplomatic channels to the National Council, which shall serve as the central authority for receiving and forwarding extradition requests.
 
-(b) An extradition request shall include several items. These are listed below. First, the identity and nationality of the person sought. Second, the text of the legal provision defining the offense. Third, a statement of the facts alleged. Fourth, the sentence that may be or has been imposed. Fifth, a copy of the arrest warrant, judgment, or other judicial document. The document must authorize the person's detention. Sixth, any assurance regarding certain matters. These matters are the death penalty, torture, or cruel, inhuman, or degrading treatment. The assurance must be required by Article VIII, Section 5(d).
+(b) An extradition request shall include several items. These are listed below. First, the identity and nationality of the person sought. Second, the text of the legal provision defining the offense. Third, a statement of the facts alleged. Fourth, the sentence that may be or has been imposed. Fifth, a copy of the arrest warrant, judgment, or other judicial document. The document must authorize the person's detention. Sixth, any assurance regarding certain matters. These matters are the death penalty, torture, or cruel, inhuman, or degrading treatment. The assurance must be required by Article 8, Section 5(d).
 
 (c) The National Council shall determine whether the request is formally complete. The determination must be within seven days of receipt. The request may be incomplete. In that case, the National Council shall notify the requesting state. The notification must specify the deficiencies. The requesting state shall have sixty days to supplement the request.
 
@@ -4816,7 +4816,7 @@ This Act governs all extradition from the Republic to a requesting state, whethe
 
 (b) The person sought has the right to be present at the hearing, to be represented by counsel of their choosing, to present evidence, and to cross-examine witnesses. If the person cannot afford counsel, the court shall appoint counsel at government expense.
 
-(c) The hearing shall determine the following: whether the requirements of Article VIII, Section 5 are satisfied, including double criminality; whether the offense is a political offense; whether the person would face the death penalty or torture without adequate assurance; whether the conduct is protected by the rights catalog; and whether the procedural requirements of this Act have been met.
+(c) The hearing shall determine the following: whether the requirements of Article 8, Section 5 are satisfied, including double criminality; whether the offense is a political offense; whether the person would face the death penalty or torture without adequate assurance; whether the conduct is protected by the rights catalog; and whether the procedural requirements of this Act have been met.
 
 (d) The burden of proving that the conditions for extradition are satisfied rests with the requesting state, presented through the Director of Public Prosecutions. The person sought bears no burden of proof but may introduce evidence to rebut the Director's showing.
 
@@ -4830,7 +4830,7 @@ This Act governs all extradition from the Republic to a requesting state, whethe
 
 (c) Torture and ill-treatment bar. The Extradition Judge shall deny extradition if there is a substantial risk that the person will be subjected to torture or cruel, inhuman, or degrading treatment. In assessing this risk, the court shall consider the human rights record of the requesting state, the conditions of detention in the relevant facility, and any reports of international human rights bodies.
 
-(d) Rights catalog protection. The Extradition Judge shall deny extradition if the conduct for which extradition is sought is protected by the rights catalog in Article II of the Constitution. It is no answer that the conduct is criminalized in the requesting state.
+(d) Rights catalog protection. The Extradition Judge shall deny extradition if the conduct for which extradition is sought is protected by the rights catalog in Article 2 of the Constitution. It is no answer that the conduct is criminalized in the requesting state.
 
 (e) Non bis in idem. The Extradition Judge shall deny extradition if the person has been finally convicted or acquitted of the same offense by a competent court in the Republic or in a third state.
 
@@ -4850,7 +4850,7 @@ This Act governs all extradition from the Republic to a requesting state, whethe
 
 (b) The Director of Public Prosecutions may appeal a denial of extradition to the Court of Appeal within fifteen days of the decision on the same timeline.
 
-(c) An appeal to the Court of Appeal shall be limited to questions of law and the correctness of the application of the legal standards set forth in this Act and Article VIII, Section 5.
+(c) An appeal to the Court of Appeal shall be limited to questions of law and the correctness of the application of the legal standards set forth in this Act and Article 8, Section 5.
 
 (d) A party may petition the Supreme Court for leave to appeal the Court of Appeal's decision within ten days. The Supreme Court shall grant leave only if the case presents a novel or significant question of constitutional law. The Supreme Court shall decide whether to grant leave within fifteen days.
 
@@ -4872,13 +4872,13 @@ This Act governs all extradition from the Republic to a requesting state, whethe
 
 (b) A person serving a sentence in the Republic may be temporarily surrendered to a requesting state for prosecution. This is permitted provided that the person is returned to the Republic to complete the sentence. The person must serve the domestic sentence before serving any sentence imposed by the requesting state. The duration of temporary surrender shall be agreed in writing between the Republic and the requesting state.
 ---
-## Statute 34: Secession Procedure Act (Organic)
+## Organic Statute 713: Secession Procedure Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to Article X, Section 3 of the Constitution. Article X, Section 3 directs the legislature to enact an organic statute governing the detailed process for secession. The statute must include the procedures for conducting and certifying a secession referendum. It must include the method for calculating debt obligations. It must include the process for independent valuation of infrastructure. It must include the treatment of contractual rights crossing the boundary. It must include the status of persons holding dual residency. It must include the effective date and transition arrangements.
+This Act is enacted pursuant to Article 10, Section 3 of the Constitution. Article 10, Section 3 directs the legislature to enact an organic statute governing the detailed process for secession. The statute must include the procedures for conducting and certifying a secession referendum. It must include the method for calculating debt obligations. It must include the process for independent valuation of infrastructure. It must include the treatment of contractual rights crossing the boundary. It must include the status of persons holding dual residency. It must include the effective date and transition arrangements.
 
-This Act implements the constitutional right of regions to secede as set forth in Article X and establishes the procedural framework by which secession shall be accomplished in an orderly, peaceful, and lawful manner.
+This Act implements the constitutional right of regions to secede as set forth in Article 10 and establishes the procedural framework by which secession shall be accomplished in an orderly, peaceful, and lawful manner.
 
 ### Section 2: Definitions
 
@@ -4892,7 +4892,7 @@ This Act implements the constitutional right of regions to secede as set forth i
 
 (e) "Transition period" means the period beginning on the date of referendum certification and ending on the effective date.
 
-(f) "Cooling period" means the period established under Article X, Section 2(d) during which the seceding entity may not join a military alliance directed against the Republic.
+(f) "Cooling period" means the period established under Article 10, Section 2(d) during which the seceding entity may not join a military alliance directed against the Republic.
 
 ### Section 3: Petition Format and Qualification
 
@@ -4906,7 +4906,7 @@ The petition shall also include certification that the territory is geographical
 
 (d) If the Electoral Commission certifies the petition, it shall set a referendum date. The date must be no fewer than one hundred twenty days and no more than one hundred eighty days from certification.
 
-(e) No secession petition may be filed for the same territory within ten years of a failed secession referendum covering substantially the same territory. This ten-year bar applies only to failed attempts. It does not shorten the twenty-five-year bar after a successful secession from the Republic, as provided in Article X, Section 1(a) of the Constitution. No secession petition may be filed for any territory within twenty-five years of a successful secession from the Republic.
+(e) No secession petition may be filed for the same territory within ten years of a failed secession referendum covering substantially the same territory. This ten-year bar applies only to failed attempts. It does not shorten the twenty-five-year bar after a successful secession from the Republic, as provided in Article 10, Section 1(a) of the Constitution. No secession petition may be filed for any territory within twenty-five years of a successful secession from the Republic.
 
 ### Section 4: Referendum Conduct
 
@@ -4914,7 +4914,7 @@ The petition shall also include certification that the territory is geographical
 
 (b) Only registered voters residing within the petitioning territory may vote in the referendum.
 
-(c) The referendum passes only if it satisfies Article X, Section 1(a) of the Constitution. The provision requires three things. First, three-fifths of the votes cast in the petitioning territory are in favor. Second, a majority of the districts within the petitioning territory return a favorable vote. Third, voter turnout in the petitioning territory is at least sixty percent of registered voters.
+(c) The referendum passes only if it satisfies Article 10, Section 1(a) of the Constitution. The provision requires three things. First, three-fifths of the votes cast in the petitioning territory are in favor. Second, a majority of the districts within the petitioning territory return a favorable vote. Third, voter turnout in the petitioning territory is at least sixty percent of registered voters.
 
 (d) Voter turnout must equal or exceed sixty percent of registered voters. The voters must be in the petitioning territory. This is required for the referendum to be valid.
 
@@ -4970,7 +4970,7 @@ The petition shall also include certification that the territory is geographical
 
 ### Section 9: Trade and Movement After Secession
 
-(a) Pursuant to Article X, Section 4(a) of the Constitution, neither the Republic nor the seceding entity may impose trade barriers, tariffs, or movement restrictions that did not exist before secession. This prohibition applies except by mutual agreement.
+(a) Pursuant to Article 10, Section 4(a) of the Constitution, neither the Republic nor the seceding entity may impose trade barriers, tariffs, or movement restrictions that did not exist before secession. This prohibition applies except by mutual agreement.
 
 (b) During the transition period, the Republic and the seceding entity shall negotiate a bilateral framework agreement. The agreement shall cover the following matters. First, customs procedures at the new boundary. Second, mutual recognition of professional qualifications, product standards, and certifications. Third, continued access to financial systems and payment infrastructure. Fourth, cross-border movement of persons, goods, and services.
 
@@ -4990,13 +4990,13 @@ The petition shall also include certification that the territory is geographical
 
 (e) The decision of the arbitration panel shall be final and binding on both parties. The Republic shall not employ military force, economic coercion, or other hostile measures to prevent or reverse secession. This applies only to secession that has been conducted in compliance with this Act.
 ---
-## Statute 35: Infectious Disease Response Act
+## Statute 5005: Infectious Disease Response Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to Article IX, Section 3(g) of the Constitution. That provision states a specific point. The legislature may address epidemics through ordinary legislation. It may do so rather than through emergency powers. This Act establishes a statutory framework. The framework is for responding to infectious disease threats. It incorporates the safeguards set forth in Article IX, Section 6.
+This Act is enacted pursuant to Article 9, Section 3(g) of the Constitution. That provision states a specific point. The legislature may address epidemics through ordinary legislation. It may do so rather than through emergency powers. This Act establishes a statutory framework. The framework is for responding to infectious disease threats. It incorporates the safeguards set forth in Article 9, Section 6.
 
-This Act is the primary statutory mechanism for infectious disease response. It is intended to make emergency declarations under Article IX unnecessary for epidemics. Nothing in this Act authorizes certain measures. It does not authorize measures inconsistent with the rights catalog in Article II of the Constitution.
+This Act is the primary statutory mechanism for infectious disease response. It is intended to make emergency declarations under Article 9 unnecessary for epidemics. Nothing in this Act authorizes certain measures. It does not authorize measures inconsistent with the rights catalog in Article 2 of the Constitution.
 
 ### Section 2: Definitions
 
@@ -5098,11 +5098,11 @@ This Act is the primary statutory mechanism for infectious disease response. It 
 
 (a) Any person affected by a compulsory measure may petition the Administrative Court for review of the measure. The court shall apply strict scrutiny. The government must demonstrate that the measure is necessary to address a direct and imminent threat. The government must also demonstrate that no less restrictive alternative exists.
 
-(b) The rights catalog in Article II of the Constitution may not be suspended or limited by any measure adopted under this Act. Public health statutes may authorize only specific, time-limited restrictions on freedom of movement and freedom of assembly. These restrictions are permitted only to the extent necessary to address a quantifiable public health threat.
+(b) The rights catalog in Article 2 of the Constitution may not be suspended or limited by any measure adopted under this Act. Public health statutes may authorize only specific, time-limited restrictions on freedom of movement and freedom of assembly. These restrictions are permitted only to the extent necessary to address a quantifiable public health threat.
 
 (c) No person may be detained under this Act for longer than forty-eight hours without a judicial hearing. At the hearing, the government shall justify the detention by specific, articulable facts demonstrating that the person poses a direct and imminent threat. The person shall have the right to counsel.
 
-(d) Any person may challenge the evidentiary basis for a compulsory measure in the Constitutional Court, which shall review whether the measure is supported by verified, contemporaneous data as required by Article IX, Section 1(f).
+(d) Any person may challenge the evidentiary basis for a compulsory measure in the Constitutional Court, which shall review whether the measure is supported by verified, contemporaneous data as required by Article 9, Section 1(f).
 
 ### Section 10: Accountability and Post-Epidemic Review
 
@@ -5112,11 +5112,11 @@ This Act is the primary statutory mechanism for infectious disease response. It 
 
 (c) No infectious disease measure adopted under this Act shall serve as precedent for the expansion of government authority. No statutory interpretation may rely on epidemic response practice to construe the scope of ordinary government powers.
 ---
-## Statute 36: Banking Resolution and Deposit Insurance Act
+## Statute 4001: Banking Resolution and Deposit Insurance Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to Article VI, Section 8 of the Constitution. Article VI, Section 8 directs the legislature to provide certain things by statute. First, a banking resolution fund. The fund is funded by bank levies. Second, a bail-in hierarchy. Under the hierarchy, shareholders bear losses before creditors. Creditors bear losses before depositors. Third, collateralized emergency liquidity. The liquidity is at a penalty rate. It is against quality collateral only. Fourth, small-depositor insurance. The insurance is funded by bank levies. No taxpayer bailout of any financial institution shall occur.
+This Act is enacted pursuant to Article 6, Section 8 of the Constitution. Article 6, Section 8 directs the legislature to provide certain things by statute. First, a banking resolution fund. The fund is funded by bank levies. Second, a bail-in hierarchy. Under the hierarchy, shareholders bear losses before creditors. Creditors bear losses before depositors. Third, collateralized emergency liquidity. The liquidity is at a penalty rate. It is against quality collateral only. Fourth, small-depositor insurance. The insurance is funded by bank levies. No taxpayer bailout of any financial institution shall occur.
 
 This Act establishes certain things. These are the resolution framework for financial institutions. They also include the deposit insurance scheme for small depositors. They also include the emergency liquidity facilities of the Currency Board. The Act implements the constitutional prohibition. The prohibition is on taxpayer-funded bailouts.
 
@@ -5150,7 +5150,7 @@ This Act establishes certain things. These are the resolution framework for fina
 
 ### Section 4: Banking Resolution Fund
 
-(a) Establishment. The Banking Resolution Fund is established as a special-purpose fund within the meaning of Article VI, Section 21(h) of the Constitution. The Fund shall be maintained separately from general revenue and may be used exclusively for the purposes set forth in this Act.
+(a) Establishment. The Banking Resolution Fund is established as a special-purpose fund within the meaning of Article 6, Section 21(h) of the Constitution. The Fund shall be maintained separately from general revenue and may be used exclusively for the purposes set forth in this Act.
 
 (b) Funding. Every bank licensed in the Republic shall pay an annual levy to the Banking Resolution Fund. The levy rate shall be set by the Resolution Authority and shall be risk-based: banks whose assets, capital ratios, liquidity positions, or risk profiles present greater risk to the financial system shall pay higher levies. The levy shall not exceed one-half of one percent of a bank's total deposits in any single year.
 
@@ -5184,7 +5184,7 @@ This Act establishes certain things. These are the resolution framework for fina
 
 ### Section 7: Deposit Insurance for Small Depositors
 
-(a) Establishment. The Deposit Insurance Fund is established as a special-purpose fund within the meaning of Article VI, Section 21(h) of the Constitution. The Fund shall be maintained separately from general revenue and from the Banking Resolution Fund.
+(a) Establishment. The Deposit Insurance Fund is established as a special-purpose fund within the meaning of Article 6, Section 21(h) of the Constitution. The Fund shall be maintained separately from general revenue and from the Banking Resolution Fund.
 
 (b) Insurance limit. Each natural person's deposits at any single bank shall be insured up to an amount equal to one-half of the median annual national income as certified by the Fiscal Council.
 
@@ -5229,15 +5229,15 @@ This Act establishes certain things. These are the resolution framework for fina
 (d) The Fiscal Council shall include certain things in its quarterly fiscal reports. These are the status of the Banking Resolution Fund. They also include the status of the Deposit Insurance Fund. The reports go to the legislature.
 
 ---
-## Statute 37: Constitutional Court Procedures Act (Organic)
+## Organic Statute 714: Constitutional Court Procedures Act
 
 ### Section 1: Constitutional Authorization
 
-This Act is enacted pursuant to Article IV, Section 4(k)(1) of the Constitution. That provision requires organic statutes for Constitutional Court procedures.
+This Act is enacted pursuant to Article 4, Section 4(k)(1) of the Constitution. That provision requires organic statutes for Constitutional Court procedures.
 
 ### Section 2: Panel Composition
 
-(a) The Constitutional Court shall sit in panels of three justices for concrete review proceedings, as provided in Article IV, Section 5(h).
+(a) The Constitutional Court shall sit in panels of three justices for concrete review proceedings, as provided in Article 4, Section 5(h).
 
 (b) The full panel of nine justices shall hear abstract review, inter-governmental disputes, entrenched clause challenges, and amendment certification.
 
@@ -5253,9 +5253,9 @@ This Act is enacted pursuant to Article IV, Section 4(k)(1) of the Constitution.
 
 ### Section 4: Timelines
 
-(a) The Court shall render a decision on abstract review within sixty days of filing, as provided in Article IV, Section 5(h).
+(a) The Court shall render a decision on abstract review within sixty days of filing, as provided in Article 4, Section 5(h).
 
-(b) The Court shall render a decision on concrete review within ninety days of filing, as provided in Article IV, Section 5(h).
+(b) The Court shall render a decision on concrete review within ninety days of filing, as provided in Article 4, Section 5(h).
 
 ### Section 5: Fee-Shifting
 
@@ -5263,15 +5263,15 @@ This Act is enacted pursuant to Article IV, Section 4(k)(1) of the Constitution.
 
 ### Section 6: Discretionary Review
 
-(a) After five years from the commencement of its first session, the Court may adopt discretionary review for concrete review, as provided in Article IV, Section 5(i).
+(a) After five years from the commencement of its first session, the Court may adopt discretionary review for concrete review, as provided in Article 4, Section 5(i).
 
-(b) The Court shall grant review in any case presenting: (1) a novel constitutional question; (2) a conflict with prior Constitutional Court precedent; or (3) a colorable claim of fundamental rights violation under Article II of the Constitution.
+(b) The Court shall grant review in any case presenting: (1) a novel constitutional question; (2) a conflict with prior Constitutional Court precedent; or (3) a colorable claim of fundamental rights violation under Article 2 of the Constitution.
 
 (c) Abstract review remains mandatory regardless of the adoption of discretionary review.
 
 (d) The Court shall publish annual statistics on petitions received, granted, and denied.
 ---
-## Statute 38: International Child Abduction (Hague Convention) Act
+## Statute 2002: International Child Abduction (Hague Convention) Act
 
 ### Section 1: Purpose and Scope
 
@@ -5350,11 +5350,11 @@ This Act does not determine custody on the merits. It also does not alter certai
 (d) The child may be interviewed in camera or through another age-appropriate method when necessary to assess the child's objection under Section 6(b).
 
 ---
-## Statute 39: Conformity Assessment and Accreditation Act
+## Statute 3010: Conformity Assessment and Accreditation Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to certain constitutional authorities. These are Article VI, Sections 11 and 12 of the Constitution. Those sections authorize a three-tier framework for economic activity. They also require mutual recognition of private certification. This Act is also enacted pursuant to Article VI, Section 14. That section authorizes revolving-fund institutions. This Act establishes a National Accreditation Body. The Body accredits private conformity assessment bodies. The Act enables the Republic to satisfy certain requirements. These are international trade requirements. They also include environmental requirements. They also include certification requirements. The satisfaction is through a competitive market of private certifiers. Nothing in this Act authorizes the government to certify products, services, or processes directly. The National Accreditation Body is a constitutional exclusive. The authorization is by Article VI, Section 14, subsection (6). It is also authorized by Sections 11 and 12 of the Constitution. The Body is the sole government body authorized to accredit conformity assessment bodies.
+This Act is enacted pursuant to certain constitutional authorities. These are Article 6, Sections 11 and 12 of the Constitution. Those sections authorize a three-tier framework for economic activity. They also require mutual recognition of private certification. This Act is also enacted pursuant to Article 6, Section 14. That section authorizes revolving-fund institutions. This Act establishes a National Accreditation Body. The Body accredits private conformity assessment bodies. The Act enables the Republic to satisfy certain requirements. These are international trade requirements. They also include environmental requirements. They also include certification requirements. The satisfaction is through a competitive market of private certifiers. Nothing in this Act authorizes the government to certify products, services, or processes directly. The National Accreditation Body is a constitutional exclusive. The authorization is by Article 6, Section 14, subsection (6). It is also authorized by Sections 11 and 12 of the Constitution. The Body is the sole government body authorized to accredit conformity assessment bodies.
 
 ### Section 2: Definitions
 
@@ -5374,11 +5374,11 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 ### Section 3: Establishment and Status of the National Accreditation Body
 
-(a) A National Accreditation Body is established as an independent statutory corporation. The Body shall operate on a cost-recovery basis and shall hold its fees in a ring-fenced revolving fund in accordance with Article VI, Section 14, subsection (6), of the Constitution.
+(a) A National Accreditation Body is established as an independent statutory corporation. The Body shall operate on a cost-recovery basis and shall hold its fees in a ring-fenced revolving fund in accordance with Article 6, Section 14, subsection (6), of the Constitution.
 
 (b) The sole function of the National Accreditation Body is to accredit conformity assessment bodies against the international accreditation standard. The Body shall not itself certify any product, process, service, person, or system. The Body shall not hold a monopoly on the provision of certification. Certification shall remain open to all accredited private conformity assessment bodies.
 
-(c) The Body shall be self-financing through accreditation fees. No appropriation from the general fund shall be made to the Body except to cover a deficit certified by the Fiscal Council under Article VI, Section 14, subsection (6), of the Constitution.
+(c) The Body shall be self-financing through accreditation fees. No appropriation from the general fund shall be made to the Body except to cover a deficit certified by the Fiscal Council under Article 6, Section 14, subsection (6), of the Constitution.
 
 ### Section 4: Governance and Independence
 
@@ -5402,7 +5402,7 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 (e) The Body shall publish an annual report detailing the number of accreditations granted, denied, suspended, and revoked, and the sectors covered.
 
-(f) The Body shall have the power to suspend or revoke the accreditation of any conformity assessment body. This applies in the following circumstances. First, the body fabricates, falsifies, or knowingly misstates the contents of a certification, verification, or assessment. Second, the body issues a certificate, verification, or assessment without having conducted the examination required by the relevant standard. Third, the body is convicted of an offense constituting Aggression under Article VII of the Constitution. Fourth, the body breaches a material condition of its accreditation. Fifth, the body ceases to meet the competence or financial-soundness requirements of its accreditation.
+(f) The Body shall have the power to suspend or revoke the accreditation of any conformity assessment body. This applies in the following circumstances. First, the body fabricates, falsifies, or knowingly misstates the contents of a certification, verification, or assessment. Second, the body issues a certificate, verification, or assessment without having conducted the examination required by the relevant standard. Third, the body is convicted of an offense constituting Aggression under Article 7 of the Constitution. Fourth, the body breaches a material condition of its accreditation. Fifth, the body ceases to meet the competence or financial-soundness requirements of its accreditation.
 
 (g) Before suspending or revoking accreditation, the Body shall give the accredited body written notice of the grounds. The notice shall include the evidence supporting them. The Body shall also give an opportunity to respond in writing and to be heard within thirty days. A decision to suspend or revoke shall state the reasons in writing. A suspension or revocation shall take effect no earlier than thirty days after notice. However, this does not apply if the Body finds that immediate suspension is necessary to prevent ongoing fraud or a serious and imminent risk to public health or safety. In that case, the Body may suspend accreditation with immediate effect pending the hearing. The hearing shall be held within fifteen days.
 
@@ -5416,7 +5416,7 @@ The Body may accredit conformity assessment bodies in any sector for which an in
 
 (b) Halal certification. This sector enables exporters to document compliance with recognized halal standards. The documentation is for trade with markets requiring such certification.
 
-(c) Environmental and social impact assessment. This sector enables the preparation of assessments. The assessments are required under Annex K, Section 10.
+(c) Environmental and social impact assessment. This sector enables the preparation of assessments. The assessments are required under Annex 11, Section 10.
 
 (d) Testing and calibration of products and materials.
 
@@ -5432,7 +5432,7 @@ The Body may accredit conformity assessment bodies in any sector for which an in
 
 (c) Halal certification shall be voluntary. No person shall be required to obtain halal certification. This applies as a condition of lawful activity. Certification shall serve only one purpose. That purpose is to document compliance for export to markets that require it.
 
-(d) The National Council may negotiate mutual recognition agreements. The agreements are with the authorities of importing states. The agreements provide for recognition of certain certificates. The certificates must be issued by bodies accredited by the National Accreditation Body. The recognition must be in the importing state. Such agreements shall be ratified in accordance with Annex E of the Constitution.
+(d) The National Council may negotiate mutual recognition agreements. The agreements are with the authorities of importing states. The agreements provide for recognition of certain certificates. The certificates must be issued by bodies accredited by the National Accreditation Body. The recognition must be in the importing state. Such agreements shall be ratified in accordance with Annex 5 of the Constitution.
 
 ### Section 8: Carbon-Content Verification
 
@@ -5444,7 +5444,7 @@ The Body may accredit conformity assessment bodies in any sector for which an in
 
 ### Section 9: Fees and Revolving Fund
 
-(a) The Body shall charge accreditation fees, application fees, and surveillance fees in accordance with Article VI, Section 14, of the Constitution.
+(a) The Body shall charge accreditation fees, application fees, and surveillance fees in accordance with Article 6, Section 14, of the Constitution.
 
 (b) All fees shall be held in the ring-fenced revolving fund of the Body. Surplus at the end of each fiscal year shall be transferred to the general fund. The Body shall be audited annually by the Audit Office, and the audit shall be published.
 
@@ -5466,7 +5466,7 @@ The Body may accredit conformity assessment bodies in any sector for which an in
 
 (a) Nothing in this Act authorizes the government to accredit conformity assessment bodies other than through the National Accreditation Body. It also does not authorize the government to create an exclusive government certifier for any sector. The only exception is where the Constitution expressly provides.
 
-(b) This Act is without prejudice to certain frameworks. The first is the tort framework. That framework is established in Annex K of the Constitution. The second is the authorization framework. That framework is established in Article VI, Section 11, of the Constitution.
+(b) This Act is without prejudice to certain frameworks. The first is the tort framework. That framework is established in Annex 11 of the Constitution. The second is the authorization framework. That framework is established in Article 6, Section 11, of the Constitution.
 
 (c) Mutual recognition of foreign certification shall be without prejudice to a certain right. The same applies to mutual recognition of accreditation under this Act. The right is the right of any person to challenge a certification. Alternatively, the right is to challenge an accreditation. The challenge is in the Administrative Court.
 
@@ -5477,11 +5477,11 @@ The Body may accredit conformity assessment bodies in any sector for which an in
 (b) The Body shall complete its initial recognition under the relevant multilateral recognition arrangement within five years of its establishment.
 
 ---
-## Statute 40: Customs Documentation and Trade Facilitation Act
+## Statute 4002: Customs Documentation and Trade Facilitation Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to certain constitutional authorities. The first is Article VI, Section 1, of the Constitution. Article VI, Section 1 prohibits certain things. These are tariffs. They also include quotas. They also include restrictions on trade. The prohibition applies except for the narrow exceptions stated therein. The second authority is Article VI, Section 14, of the Constitution. That section authorizes revolving-fund institutions. This Act establishes a Customs Documentation Authority. The Authority has sole functions. These are documentation. They also include certification of origin. They also include advance rulings. They also include single-window submission. They also include risk-based verification. Nothing in this Act authorizes certain conduct. The Authority is not authorized to impose, assess, or collect any tariff. The same applies to any duty. The same applies to any customs charge. This applies to charges on imports or exports. Such charges remain prohibited. The exception is charges expressly provided in Article VI, Section 1, of the Constitution. The Act is intended to enable the Republic to satisfy certain obligations. These are trade-facilitation obligations. The obligations are assumed under the World Trade Organization Agreement on Trade Facilitation. They also include equivalent bilateral arrangements.
+This Act is enacted pursuant to certain constitutional authorities. The first is Article 6, Section 1, of the Constitution. Article 6, Section 1 prohibits certain things. These are tariffs. They also include quotas. They also include restrictions on trade. The prohibition applies except for the narrow exceptions stated therein. The second authority is Article 6, Section 14, of the Constitution. That section authorizes revolving-fund institutions. This Act establishes a Customs Documentation Authority. The Authority has sole functions. These are documentation. They also include certification of origin. They also include advance rulings. They also include single-window submission. They also include risk-based verification. Nothing in this Act authorizes certain conduct. The Authority is not authorized to impose, assess, or collect any tariff. The same applies to any duty. The same applies to any customs charge. This applies to charges on imports or exports. Such charges remain prohibited. The exception is charges expressly provided in Article 6, Section 1, of the Constitution. The Act is intended to enable the Republic to satisfy certain obligations. These are trade-facilitation obligations. The obligations are assumed under the World Trade Organization Agreement on Trade Facilitation. They also include equivalent bilateral arrangements.
 
 ### Section 2: Definitions
 
@@ -5497,7 +5497,7 @@ This Act is enacted pursuant to certain constitutional authorities. The first is
 
 ### Section 3: Establishment and Status
 
-(a) A Customs Documentation Authority is established as an independent statutory corporation. The Authority shall hold its fees in a ring-fenced revolving fund in accordance with Article VI, Section 14, subsection (6), of the Constitution.
+(a) A Customs Documentation Authority is established as an independent statutory corporation. The Authority shall hold its fees in a ring-fenced revolving fund in accordance with Article 6, Section 14, subsection (6), of the Constitution.
 
 (b) The Authority shall be governed by a board of three directors appointed as follows: one by the National Council, one by the legislature upon confirmation by a two-thirds vote, and one by the Fiscal Council from among persons of recognized standing in trade facilitation. Directors shall serve staggered non-renewable terms of seven years. A director may be removed only upon a judicial finding of misconduct by the Constitutional Court.
 
@@ -5537,7 +5537,7 @@ This Act is enacted pursuant to certain constitutional authorities. The first is
 
 (a) The Authority shall operate a single electronic portal. Traders use the portal to submit documentation. The documentation must be required for import, export, and transit. The portal shall be machine-readable. It shall be interoperable. It shall be accessible without proprietary software.
 
-(b) Other competent bodies shall receive and respond to submissions through the single window. The submissions must be relevant to their functions. One such body is the body responsible for quarantine under Article VI, Section 1, of the Constitution. The responses must be within the deadlines the bodies publish.
+(b) Other competent bodies shall receive and respond to submissions through the single window. The submissions must be relevant to their functions. One such body is the body responsible for quarantine under Article 6, Section 1, of the Constitution. The responses must be within the deadlines the bodies publish.
 
 (c) Certain things shall be published in advance. These are the procedures of the single window. They also include deadlines. They also include data requirements. These things shall be applied uniformly.
 
@@ -5551,7 +5551,7 @@ This Act is enacted pursuant to certain constitutional authorities. The first is
 
 ### Section 9: Fees and Revolving Fund
 
-(a) The Authority shall charge processing fees for certificates of origin, advance rulings, and single-window submissions in accordance with Article VI, Section 14, of the Constitution.
+(a) The Authority shall charge processing fees for certificates of origin, advance rulings, and single-window submissions in accordance with Article 6, Section 14, of the Constitution.
 
 (b) All fees shall be held in the ring-fenced revolving fund of the Authority. Surplus at the end of each fiscal year shall be transferred to the general fund. The Authority shall be audited annually by the Audit Office, and the audit shall be published.
 
@@ -5563,7 +5563,7 @@ The Authority shall publish certain materials without charge. These are its proc
 
 ### Section 11: Sanctions and Quarantine Interface
 
-Where a shipment is subject to binding sanctions of the United Nations Security Council under Chapter VII of the Charter of the United Nations, the Authority shall coordinate with the competent body. The Authority shall also coordinate where a shipment is subject to quarantine under Article VI, Section 1, of the Constitution. The Authority shall not issue documentation that would circumvent the sanction or quarantine.
+Where a shipment is subject to binding sanctions of the United Nations Security Council under Chapter VII of the Charter of the United Nations, the Authority shall coordinate with the competent body. The Authority shall also coordinate where a shipment is subject to quarantine under Article 6, Section 1, of the Constitution. The Authority shall not issue documentation that would circumvent the sanction or quarantine.
 
 ### Section 12: Appeals
 
@@ -5574,7 +5574,7 @@ The Authority shall establish the single window and publish its initial rules of
 
 ### Section 9: Intellectual Property Border Measures
 
-(a) Application by right holder. A Person who holds an intellectual property right registered under the Intellectual Property Act (Statute 9) may apply to the customs authority to suspend the release of goods suspected of infringing that right. The application shall provide adequate evidence of the right and shall describe the suspected goods with sufficient specificity to allow customs to identify them.
+(a) Application by right holder. A Person who holds an intellectual property right registered under the Intellectual Property Act (Statute 3001) may apply to the customs authority to suspend the release of goods suspected of infringing that right. The application shall provide adequate evidence of the right and shall describe the suspected goods with sufficient specificity to allow customs to identify them.
 
 (b) Detention. Upon receiving a valid application, the customs authority shall detain the suspected goods for a period not exceeding ten working days, extendable by a further ten working days upon showing of good cause. The customs authority shall notify the importer and the right holder of the detention without delay.
 
@@ -5588,11 +5588,11 @@ The Authority shall establish the single window and publish its initial rules of
 
 ---
 
-## Statute 41: Investor Dispute Chamber Act
+## Statute 2003: Investor Dispute Chamber Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article VI of the Constitution, concerning economic framework and investment. It is also enacted pursuant to Article VII, Section 10, of the Constitution, concerning standing to challenge government action. It is further enacted pursuant to Article VI, Section 14, of the Constitution, concerning revolving-fund institutions. This Act establishes an Investor Dispute Chamber as a specialized division of the Administrative Court. The Chamber may include optional participation of foreign judges. It hears disputes between foreign investors and the Republic. The Chamber operates alongside, and does not displace, the right of the Republic to enter into investment treaties providing for arbitration under Statute 25. It also does not displace the jurisdiction of the ordinary courts.
+This Act is enacted pursuant to the authority of Article 6 of the Constitution, concerning economic framework and investment. It is also enacted pursuant to Article 7, Section 10, of the Constitution, concerning standing to challenge government action. It is further enacted pursuant to Article 6, Section 14, of the Constitution, concerning revolving-fund institutions. This Act establishes an Investor Dispute Chamber as a specialized division of the Administrative Court. The Chamber may include optional participation of foreign judges. It hears disputes between foreign investors and the Republic. The Chamber operates alongside, and does not displace, the right of the Republic to enter into investment treaties providing for arbitration under Organic Statute 709. It also does not displace the jurisdiction of the ordinary courts.
 
 ### Section 2: Definitions
 
@@ -5608,13 +5608,13 @@ This Act is enacted pursuant to the authority of Article VI of the Constitution,
 
 (a) An Investor Dispute Chamber is established as a specialized division of the Administrative Court.
 
-(b) The Chamber shall hold its fees in a ring-fenced revolving fund in accordance with Article VI, Section 14, subsection (6), of the Constitution. The fund shall meet the verified reasonable cost of the Chamber's operations, including the fees and expenses of foreign judges.
+(b) The Chamber shall hold its fees in a ring-fenced revolving fund in accordance with Article 6, Section 14, subsection (6), of the Constitution. The fund shall meet the verified reasonable cost of the Chamber's operations, including the fees and expenses of foreign judges.
 
 (c) The Chamber shall be administered by a registrar appointed by the Constitutional Court.
 
 ### Section 4: Jurisdiction
 
-(a) The Chamber has jurisdiction over a dispute between an investor and the Republic arising from an alleged breach of a stabilization lock granted under Statute 3, an investment agreement with the Republic, or an investment treaty ratified pursuant to Annex E of the Constitution.
+(a) The Chamber has jurisdiction over a dispute between an investor and the Republic arising from an alleged breach of a stabilization lock granted under Organic Statute 702, an investment agreement with the Republic, or an investment treaty ratified pursuant to Annex 5 of the Constitution.
 
 (b) The jurisdiction of the Chamber is optional. An investor may elect to bring the dispute before the Chamber, before the ordinary courts, or, where an applicable investment treaty so provides, to arbitration under that treaty. The Republic shall not require an investor to waive access to the Chamber as a condition of an investment agreement.
 
@@ -5652,15 +5652,15 @@ The Chamber shall apply this Constitution, the investment agreement or treaty at
 
 (a) A decision of the Chamber is final and binding on the parties, subject only to appeal on a question of constitutionality to the Constitutional Court under Section 12.
 
-(b) An award of compensation or specific performance against the Republic shall be enforceable as a judgment of the Administrative Court. The Republic has no sovereign immunity from suit or execution, in accordance with Article II, Section 14, of the Constitution.
+(b) An award of compensation or specific performance against the Republic shall be enforceable as a judgment of the Administrative Court. The Republic has no sovereign immunity from suit or execution, in accordance with Article 2, Section 14, of the Constitution.
 
 (c) An award may not require the Republic to enact, amend, or repeal legislation. Where a dispute turns on the validity of a statute, the Chamber shall refer the question of constitutionality to the Constitutional Court.
 
 ### Section 10: Fees and Revolving Fund
 
-(a) The Chamber shall charge filing and hearing fees in accordance with Article VI, Section 14, of the Constitution.
+(a) The Chamber shall charge filing and hearing fees in accordance with Article 6, Section 14, of the Constitution.
 
-(b) Fees shall be waived for an investor who demonstrates indigence to the standard set by statute, in accordance with Article VI, Section 14, subsection (7), of the Constitution.
+(b) Fees shall be waived for an investor who demonstrates indigence to the standard set by statute, in accordance with Article 6, Section 14, subsection (7), of the Constitution.
 
 (c) Surplus at the end of each fiscal year shall be transferred to the general fund. The Chamber shall be audited annually by the Audit Office, and the audit shall be published.
 
@@ -5676,21 +5676,21 @@ A party may appeal a decision of the Chamber to the Constitutional Court on the 
 
 ### Section 13: Relationship to Other Law
 
-(a) Nothing in this Act limits the right of the Republic to enter into investment treaties providing for arbitration, or the right of an investor to pursue arbitration under such a treaty, in accordance with Statute 25.
+(a) Nothing in this Act limits the right of the Republic to enter into investment treaties providing for arbitration, or the right of an investor to pursue arbitration under such a treaty, in accordance with Organic Statute 709.
 
 (b) Nothing in this Act limits the jurisdiction of the ordinary courts over disputes that do not fall within Section 4.
 
-(c) Nothing in this Act overrides any right guaranteed by Article II of the Constitution.
+(c) Nothing in this Act overrides any right guaranteed by Article 2 of the Constitution.
 
 ### Section 14: Transitional Provisions
 
 The Constitutional Court shall constitute the initial foreign-judge roster within one year. The same deadline applies to the registrar. The registrar shall publish the initial rules of procedure. The deadline is one year of the effective date of this Act.
 
-## Statute 42: Wildlife, Endangered Species, and Invasive Species Act
+## Statute 6001: Wildlife, Endangered Species, and Invasive Species Act
 
 ### Section 1: Purpose and Principles
 
-(a) This Act establishes a framework for the management of wildlife. The framework is based on certain things. These are property rights. They also include sustainable use. They also include proven conservation mechanisms. The framework is in accordance with Annex K, Section 6 of the Constitution.
+(a) This Act establishes a framework for the management of wildlife. The framework is based on certain things. These are property rights. They also include sustainable use. They also include proven conservation mechanisms. The framework is in accordance with Annex 11, Section 6 of the Constitution.
 
 (b) Sustainable use presumption. Several activities are permitted. These are hunting, fishing, ranching, and commercial harvest of wildlife. The permission is subject to certain things. These are the quotas established by this Act. They also include the permits established by this Act.
 
@@ -5734,7 +5734,7 @@ In this Act:
 
 ### Section 3: Property Rights Over Wildlife
 
-(a) Default status. Wildlife is unowned until lawfully reduced to possession by hunting, fishing, or capture in accordance with this Act, consistent with Annex K, Section 6 of the Constitution.
+(a) Default status. Wildlife is unowned until lawfully reduced to possession by hunting, fishing, or capture in accordance with this Act, consistent with Annex 11, Section 6 of the Constitution.
 
 (b) Private land. A landowner has the exclusive right to take wildlife lawfully present on the landowner's Property, subject to the quotas and permits under this Act, and to charge access fees to others for that purpose.
 
@@ -5762,7 +5762,7 @@ In this Act:
 
 (a) Establishment. There is hereby established the Wildlife Scientific Authority as an independent body.
 
-(b) Composition. The Scientific Authority shall consist of seven members appointed by the National Council from candidates accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 39), with demonstrated expertise in population biology, ecology, fisheries science, or wildlife management.
+(b) Composition. The Scientific Authority shall consist of seven members appointed by the National Council from candidates accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010), with demonstrated expertise in population biology, ecology, fisheries science, or wildlife management.
 
 (c) Terms. Members shall serve staggered terms of five years and may be reappointed once.
 
@@ -5778,7 +5778,7 @@ In this Act:
 
 (b) Tag content. Each traceability tag shall contain a unique serial number, the species code, the District of harvest, the date of harvest, and the identity of the harvester.
 
-(c) Issuance. Traceability tags shall be issued by issuers accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 39) upon verification of a valid permit.
+(c) Issuance. Traceability tags shall be issued by issuers accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010) upon verification of a valid permit.
 
 (d) Non-transferable. A traceability tag shall remain attached to the specimen from harvest through final sale or export and shall not be removed, altered, or reused.
 
@@ -5788,7 +5788,7 @@ In this Act:
 
 (a) Certification mark. The Management Authority shall maintain a sustainable-use certification mark for wildlife products harvested in compliance with this Act.
 
-(b) Accredited certifiers. Certification shall be issued by certifiers accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 39).
+(b) Accredited certifiers. Certification shall be issued by certifiers accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010).
 
 (c) Requirements. Certification shall require four things. First, a valid harvest permit. Second, a non-detriment finding for the source population. Third, a valid traceability tag. Fourth, evidence of benefit sharing. The evidence is required where the specimen originates from communal land. The sharing must be with the relevant community conservancy.
 
@@ -5802,7 +5802,7 @@ In this Act:
 
 (c) Landowner duty. A landowner shall take reasonable measures to control invasive species present on the landowner's Property. A landowner who fails to do so, and from whose Property invasive species spread to cause Quantifiable Harm to another, shall be liable in tort for that harm.
 
-(d) Bounty program. The National Council may establish a bounty for the harvest of designated invasive species, subject to the safeguards in subsection (e). A bounty fund shall be established as a ring-fenced revolving fund in accordance with Article VI, Section 14 of the Constitution, funded by permit fees collected under this Act and by appropriations.
+(d) Bounty program. The National Council may establish a bounty for the harvest of designated invasive species, subject to the safeguards in subsection (e). A bounty fund shall be established as a ring-fenced revolving fund in accordance with Article 6, Section 14 of the Constitution, funded by permit fees collected under this Act and by appropriations.
 
 (e) Bounty safeguards. Any bounty program established under this Section shall include (i) a cap on total payout per participant per calendar quarter, (ii) random audit of participants' harvest methods and facilities, (iii) a sunset clause requiring reauthorization by statute not later than three years after establishment, (iv) preference for commercial harvest mechanisms over bounties wherever a commercial market for the invasive species exists or can be developed, and (v) annual publication of total payouts and harvest statistics.
 
@@ -5814,9 +5814,9 @@ In this Act:
 
 (b) Hull fouling. A vessel arriving from a region designated by the Scientific Authority as high-risk for hull-fouling organisms shall clean its hull or provide certification of recent anti-fouling treatment before entering port.
 
-(c) Live import quarantine. Live animals and plants imported for any purpose shall be subject to inspection and quarantine at the point of entry in accordance with the Customs Documentation and Trade Facilitation Act (Statute 40). The importer shall bear the cost of inspection and quarantine.
+(c) Live import quarantine. Live animals and plants imported for any purpose shall be subject to inspection and quarantine at the point of entry in accordance with the Customs Documentation and Trade Facilitation Act (Statute 4002). The importer shall bear the cost of inspection and quarantine.
 
-(d) Pet and aquarium trade. The Scientific Authority may prohibit the importation of live species determined to present an unacceptable risk of becoming invasive, and such prohibition shall be enforced at points of entry under the Customs Documentation and Trade Facilitation Act (Statute 40).
+(d) Pet and aquarium trade. The Scientific Authority may prohibit the importation of live species determined to present an unacceptable risk of becoming invasive, and such prohibition shall be enforced at points of entry under the Customs Documentation and Trade Facilitation Act (Statute 4002).
 
 ### Section 10: Endangered Species Listing and Recovery
 
@@ -5876,11 +5876,11 @@ In this Act:
 
 (c) A Person who contravenes Section 9 is liable on conviction. The Person is liable to a fine. The fine must not exceed the cost of remediation. Alternatively, the Person is liable to imprisonment for a term not exceeding three years. The court may impose both.
 
-(d) Penalties under this Section are in addition to any civil liability for Quantifiable Harm under Article I of the Constitution. The penalties do not displace that civil liability.
+(d) Penalties under this Section are in addition to any civil liability for Quantifiable Harm under Article 1 of the Constitution. The penalties do not displace that civil liability.
 
 ### Section 15: Funding and Administration
 
-(a) Revolving funds. The bounty fund, the traceability tag fee account, and the permit fee account are hereby established as ring-fenced revolving funds in accordance with Article VI, Section 14 of the Constitution.
+(a) Revolving funds. The bounty fund, the traceability tag fee account, and the permit fee account are hereby established as ring-fenced revolving funds in accordance with Article 6, Section 14 of the Constitution.
 
 (b) Use of funds. Revenue from traceability tag fees and permit fees shall be applied to (i) the operations of the Scientific Authority and the Management Authority, (ii) the bounty program under Section 8, (iii) conservation easement rebates under Section 13, and (iv) population surveys and recovery plans.
 
@@ -5890,25 +5890,25 @@ In this Act:
 
 ### Section 16: Relationship to Other Law
 
-(a) This Act is adopted under the authority of Annex K, Section 6 of the Constitution. That provision delegates wildlife regulation to statute.
+(a) This Act is adopted under the authority of Annex 11, Section 6 of the Constitution. That provision delegates wildlife regulation to statute.
 
-(b) Quantifiable Harm to wildlife Habitat may be actionable under Article I of the Constitution. The same applies to Quantifiable Harm to a population. The action may be brought by the Person whose Property is affected. It may also be brought by the Person whose rights are affected.
+(b) Quantifiable Harm to wildlife Habitat may be actionable under Article 1 of the Constitution. The same applies to Quantifiable Harm to a population. The action may be brought by the Person whose Property is affected. It may also be brought by the Person whose rights are affected.
 
-(c) Accreditation functions under this Act shall be performed by the National Accreditation Body. The performance must be in accordance with the Conformity Assessment and Accreditation Act (Statute 39).
+(c) Accreditation functions under this Act shall be performed by the National Accreditation Body. The performance must be in accordance with the Conformity Assessment and Accreditation Act (Statute 3010).
 
-(d) Customs inspection at points of entry shall be performed under one Act. That Act is the Customs Documentation and Trade Facilitation Act (Statute 40). The same applies to quarantine. The same applies to enforcement.
+(d) Customs inspection at points of entry shall be performed under one Act. That Act is the Customs Documentation and Trade Facilitation Act (Statute 4002). The same applies to quarantine. The same applies to enforcement.
 
-(e) Disputes between investors and the government may be resolved under one Act. That Act is the Investor Dispute Chamber Act (Statute 41). The disputes must arise under this Act. The investor must qualify under that Act.
+(e) Disputes between investors and the government may be resolved under one Act. That Act is the Investor Dispute Chamber Act (Statute 2003). The disputes must arise under this Act. The investor must qualify under that Act.
 
 ### Section 17: Review
 
 This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall give particular attention to three matters. First, population trends of managed species. Second, the performance of bounty programs against the perverse-incentive safeguards in Section 8(e). Third, the number and outcome of sustainable-use exemptions granted under Section 11(d). The National Council shall publish a review report. The National Council may propose amendments to this Act.
 
-## Statute 43: Water Rights, Watershed, and Wetlands Act
+## Statute 6002: Water Rights, Watershed, and Wetlands Act
 
 ### Section 1: Purpose and Principles
 
-(a) This Act establishes a framework for the ownership, use, and protection of surface water, wetlands, and aquifer recharge areas, consistent with Article I, Section 1(j) of the Constitution and Annex K, Section 3.
+(a) This Act establishes a framework for the ownership, use, and protection of surface water, wetlands, and aquifer recharge areas, consistent with Article 1, Section 1(j) of the Constitution and Annex 11, Section 3.
 
 (b) Reasonable use presumption. Surface water is available for reasonable use by riparian owners and by Persons holding prior appropriation permits, subject to the environmental flow.
 
@@ -5948,7 +5948,7 @@ In this Act:
 
 (n) "Scientific Authority" means the body designated under Section 11.
 
-(o) "Management Authority" means the authority designated under Statute 42, Section 7, for the purposes of certification under this Act.
+(o) "Management Authority" means the authority designated under Statute 6001, Section 7, for the purposes of certification under this Act.
 
 ### Section 3: Surface Water Rights
 
@@ -5966,7 +5966,7 @@ In this Act:
 
 ### Section 4: Environmental Flows and Water Trusts
 
-(a) Environmental flow determination. The Scientific Authority shall determine the environmental flow regime for each managed watercourse based on the flow required to sustain native aquatic species, fisheries managed under the Wildlife, Endangered Species, and Invasive Species Act (Statute 42), and the ecological function of the watercourse.
+(a) Environmental flow determination. The Scientific Authority shall determine the environmental flow regime for each managed watercourse based on the flow required to sustain native aquatic species, fisheries managed under the Wildlife, Endangered Species, and Invasive Species Act (Statute 6001), and the ecological function of the watercourse.
 
 (b) Water trust mechanism. A water trust may acquire surface water rights or groundwater extraction rights by purchase or lease from willing sellers and shall hold those rights instream or unextracted for the purpose of maintaining the environmental flow or restoring degraded ecosystem function.
 
@@ -5976,15 +5976,15 @@ In this Act:
 
 ### Section 5: Wetlands Protection
 
-(a) Strict liability. A Person may become strictly liable under this subsection. The Person must do certain acts. These acts are draining, filling, excavating, or otherwise degrading a wetland of defined significance. The acts must cause Quantifiable Harm. The harm must be to certain things. These are downstream Property. They also include a surface water body. They also include a Person whose water rights are affected. They also include fisheries under Statute 42 that are affected. They also include an aquifer. The Person is strictly liable for that harm. The Person is also liable for the full cost of restoration. The owner of a wetland is free to alter it. However, the owner bears full liability. The liability is for any harm caused to others by the alteration.
+(a) Strict liability. A Person may become strictly liable under this subsection. The Person must do certain acts. These acts are draining, filling, excavating, or otherwise degrading a wetland of defined significance. The acts must cause Quantifiable Harm. The harm must be to certain things. These are downstream Property. They also include a surface water body. They also include a Person whose water rights are affected. They also include fisheries under Statute 6001 that are affected. They also include an aquifer. The Person is strictly liable for that harm. The Person is also liable for the full cost of restoration. The owner of a wetland is free to alter it. However, the owner bears full liability. The liability is for any harm caused to others by the alteration.
 
-(b) Wetland significance. The Scientific Authority shall designate wetlands of defined significance. The designation is based on four factors. First, hydrological function. This includes flood attenuation. It also includes aquifer recharge. Second, water quality function. This includes filtration. It also includes nutrient cycling. Third, habitat function. This is for native species. It is also for species listed under Statute 42. Fourth, size and ecological integrity.
+(b) Wetland significance. The Scientific Authority shall designate wetlands of defined significance. The designation is based on four factors. First, hydrological function. This includes flood attenuation. It also includes aquifer recharge. Second, water quality function. This includes filtration. It also includes nutrient cycling. Third, habitat function. This is for native species. It is also for species listed under Statute 6001. Fourth, size and ecological integrity.
 
-(c) Mitigation banking. A Person may offset wetland impact under this Section in three ways. First, the Person may restore or enhance a wetland. The wetland must be of equal or greater function. The wetland must be on the Person's own Property. Second, the Person may purchase credits. The credits must be from a wetland mitigation bank. The bank must be accredited by the National Accreditation Body. Accreditation is under the Conformity Assessment and Accreditation Act (Statute 39). Third, no bank credit may be reasonably available. In that case, the Person may pay into the wetland restoration fund. The fund is established under Section 14.
+(c) Mitigation banking. A Person may offset wetland impact under this Section in three ways. First, the Person may restore or enhance a wetland. The wetland must be of equal or greater function. The wetland must be on the Person's own Property. Second, the Person may purchase credits. The credits must be from a wetland mitigation bank. The bank must be accredited by the National Accreditation Body. Accreditation is under the Conformity Assessment and Accreditation Act (Statute 3010). Third, no bank credit may be reasonably available. In that case, the Person may pay into the wetland restoration fund. The fund is established under Section 14.
 
 (d) Replacement ratio. The minimum offset ratio shall be one unit of restored wetland function for each unit degraded, except that wetlands designated as high-value by the Scientific Authority shall require a ratio of two to one.
 
-(e) Perpetuity. A wetland restored or created under a mitigation bank shall be protected in perpetuity by a conservation easement under Statute 42, Section 13, or by an equivalent restrictive covenant recorded in the land registry.
+(e) Perpetuity. A wetland restored or created under a mitigation bank shall be protected in perpetuity by a conservation easement under Statute 6001, Section 13, or by an equivalent restrictive covenant recorded in the land registry.
 
 ### Section 6: Riparian Vegetation and Waterway Protection
 
@@ -5992,7 +5992,7 @@ In this Act:
 
 (b) Recommended buffer. The Scientific Authority shall publish recommended riparian buffer widths based on slope, soil type, and the sensitivity of the receiving water body. The recommended widths are guidance and shall be admissible as evidence of the standard of care in any tort action under this Section. A landowner who maintains a buffer at or beyond the recommended width shall be entitled to a presumption of reasonable care in any such action.
 
-(c) Voluntary incentive. A landowner who places a riparian buffer under a conservation easement under Statute 42, Section 13, or who maintains a buffer wider than the recommended width, shall be entitled to a rebate of property tax on the encumbered land on the same terms as apply to conservation easements.
+(c) Voluntary incentive. A landowner who places a riparian buffer under a conservation easement under Statute 6001, Section 13, or who maintains a buffer wider than the recommended width, shall be entitled to a rebate of property tax on the encumbered land on the same terms as apply to conservation easements.
 
 ### Section 7: Aquifer Recharge Area Protection
 
@@ -6000,15 +6000,15 @@ In this Act:
 
 (b) Land-use notice. The designation of an aquifer recharge area shall be recorded in the land registry and shall constitute notice to all successors in title of the affected land.
 
-(c) Liability and voluntary offset. A Person who develops land within a designated aquifer recharge area with impervious surface exceeding a threshold set by the Scientific Authority, and thereby causes a reduction in aquifer recharge that results in Quantifiable Harm to an overlying landowner's groundwater rights under Article I, Section 1(j) of the Constitution, is liable for that harm. A Person who anticipates such liability may manage the risk by (i) maintaining permeable surfaces, (ii) constructing infiltration or retention infrastructure, or (iii) purchasing recharge offset credits from a provider accredited by the National Accreditation Body under Statute 39.
+(c) Liability and voluntary offset. A Person who develops land within a designated aquifer recharge area with impervious surface exceeding a threshold set by the Scientific Authority, and thereby causes a reduction in aquifer recharge that results in Quantifiable Harm to an overlying landowner's groundwater rights under Article 1, Section 1(j) of the Constitution, is liable for that harm. A Person who anticipates such liability may manage the risk by (i) maintaining permeable surfaces, (ii) constructing infiltration or retention infrastructure, or (iii) purchasing recharge offset credits from a provider accredited by the National Accreditation Body under Statute 3010.
 
-(d) Prohibition. No Person shall discharge a hazardous substance into a designated aquifer recharge area. A violation is a strict liability offense under Annex K, Section 3 and Section 5.
+(d) Prohibition. No Person shall discharge a hazardous substance into a designated aquifer recharge area. A violation is a strict liability offense under Annex 11, Section 3 and Section 5.
 
 ### Section 8: Inter-Basin Transfers
 
 (a) Permit required. A Person shall not transfer surface water or extract groundwater for use in a different watershed except under an inter-basin transfer permit issued under this Section.
 
-(b) Permit criteria. The National Council shall issue an inter-basin transfer permit on application establishing (i) the absence of a reasonable alternative water source in the receiving watershed, (ii) the absence of significant ecological harm to the donor watershed, (iii) compensation to water rights holders in the donor watershed affected by the transfer, and (iv) an environmental and social impact assessment conducted under Annex K, Section 10.
+(b) Permit criteria. The National Council shall issue an inter-basin transfer permit on application establishing (i) the absence of a reasonable alternative water source in the receiving watershed, (ii) the absence of significant ecological harm to the donor watershed, (iii) compensation to water rights holders in the donor watershed affected by the transfer, and (iv) an environmental and social impact assessment conducted under Annex 11, Section 10.
 
 (c) Conditions. A permit under this Section may be conditioned on (i) limits on the volume of water transferred, (ii) seasonal restrictions on transfer, (iii) monitoring and reporting requirements, and (iv) review at intervals not exceeding ten years.
 
@@ -6016,37 +6016,37 @@ In this Act:
 
 (a) Standards. The Scientific Authority shall establish ambient water quality standards. The standards are for each managed water body. The standards must be expressed in measurable parameters. The parameters include certain things. These are temperature. They also include dissolved oxygen. They also include turbidity. They also include acidity measured on the standard scale. They also include concentrations of identified substances.
 
-(b) Compliance. A Person may cause a water body to fall below the applicable standard. In that case, the Person is liable to certain Persons. These are any Person whose water right is affected. They also include any Person whose Property is affected. The liability is in addition to any liability under Annex K, Section 3.
+(b) Compliance. A Person may cause a water body to fall below the applicable standard. In that case, the Person is liable to certain Persons. These are any Person whose water right is affected. They also include any Person whose Property is affected. The liability is in addition to any liability under Annex 11, Section 3.
 
-(c) Cumulative harm. Multiple sources may combine to cause a water body to fall below the applicable standard. Individual attribution may not be feasible. In that case, the legislature may establish a regulatory mechanism. The mechanism must be consistent with Annex K, Section 8.
+(c) Cumulative harm. Multiple sources may combine to cause a water body to fall below the applicable standard. Individual attribution may not be feasible. In that case, the legislature may establish a regulatory mechanism. The mechanism must be consistent with Annex 11, Section 8.
 
 ### Section 10: Dam Safety and Downstream Rights
 
 (a) Strict liability. A Person who constructs or operates a dam shall be strictly liable for any Quantifiable Harm caused by dam failure or by the alteration of downstream flow, sediment transport, or water quality.
 
-(b) Fish passage. A dam constructed across a watercourse bearing migratory species managed under Statute 42 shall provide for fish passage, unless the Scientific Authority determines that fish passage is infeasible, in which case the dam operator shall fund equivalent habitat mitigation.
+(b) Fish passage. A dam constructed across a watercourse bearing migratory species managed under Statute 6001 shall provide for fish passage, unless the Scientific Authority determines that fish passage is infeasible, in which case the dam operator shall fund equivalent habitat mitigation.
 
 (c) Environmental flow release. A dam operator shall release water sufficient to maintain the environmental flow determined under Section 4 downstream of the dam.
 
 ### Section 11: Administration
 
-(a) Scientific Authority. The Wildlife Scientific Authority shall serve as the scientific authority. The Authority is established under Statute 42, Section 5. The purpose is for this Act. The Authority may be supplemented. The supplementation is by additional members. The members must have expertise in certain fields. These are hydrology. They also include hydrogeology. They also include limnology. They also include water quality. The members are appointed by the National Council.
+(a) Scientific Authority. The Wildlife Scientific Authority shall serve as the scientific authority. The Authority is established under Statute 6001, Section 5. The purpose is for this Act. The Authority may be supplemented. The supplementation is by additional members. The members must have expertise in certain fields. These are hydrology. They also include hydrogeology. They also include limnology. They also include water quality. The members are appointed by the National Council.
 
-(b) Accreditation. Certain bodies shall be accredited by the National Accreditation Body. The accreditation is under Statute 39. These bodies are wetland mitigation banks. They also include recharge offset providers. They also include water quality certifiers.
+(b) Accreditation. Certain bodies shall be accredited by the National Accreditation Body. The accreditation is under Statute 3010. These bodies are wetland mitigation banks. They also include recharge offset providers. They also include water quality certifiers.
 
 (c) Registry. The National Council shall maintain a public registry. The registry covers certain things. These are water rights. They also include water trusts. They also include wetland mitigation banks. They also include riparian buffer easements. They also include designated aquifer recharge areas. They also include inter-basin transfer permits.
 
 ### Section 12: Relationship to Other Law
 
-(a) This Act implements the framework of Article I, Section 1(j) of the Constitution and Annex K, Section 3, and supplements the groundwater provisions of the Real Property Act (Statute 18), Section 8.
+(a) This Act implements the framework of Article 1, Section 1(j) of the Constitution and Annex 11, Section 3, and supplements the groundwater provisions of the Real Property Act (Statute 7004), Section 8.
 
-(b) Aquatic species and fisheries are governed by Statute 42. Where this Act and Statute 42 address the same water body, the provisions shall be construed harmoniously to achieve both sustainable use and water source protection.
+(b) Aquatic species and fisheries are governed by Statute 6001. Where this Act and Statute 6001 address the same water body, the provisions shall be construed harmoniously to achieve both sustainable use and water source protection.
 
-(c) Accreditation under this Act shall be performed by the National Accreditation Body in accordance with Statute 39.
+(c) Accreditation under this Act shall be performed by the National Accreditation Body in accordance with Statute 3010.
 
-(d) Customs and border enforcement for water-related trade is performed under the Customs Documentation and Trade Facilitation Act (Statute 40).
+(d) Customs and border enforcement for water-related trade is performed under the Customs Documentation and Trade Facilitation Act (Statute 4002).
 
-(e) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 41).
+(e) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 2003).
 
 ### Section 13: Penalties
 
@@ -6056,11 +6056,11 @@ In this Act:
 
 (c) A Person who constructs an inter-basin transfer without a permit under Section 8 commits an offense. The Person is liable on conviction to a fine. The fine must not exceed the cost of remediation. Alternatively, the Person is liable to imprisonment for a term not exceeding five years. The court may impose both.
 
-(d) Penalties under this Section are in addition to, and do not displace, civil liability for Quantifiable Harm under Article I of the Constitution.
+(d) Penalties under this Section are in addition to, and do not displace, civil liability for Quantifiable Harm under Article 1 of the Constitution.
 
 ### Section 14: Funding
 
-(a) Revolving funds. The wetland restoration fund, the water rights administration account, and the recharge offset account are hereby established as ring-fenced revolving funds in accordance with Article VI, Section 14 of the Constitution.
+(a) Revolving funds. The wetland restoration fund, the water rights administration account, and the recharge offset account are hereby established as ring-fenced revolving funds in accordance with Article 6, Section 14 of the Constitution.
 
 (b) Use of funds. Revenue from permit fees, offset payments, and penalties shall be applied to (i) the operations of the Scientific Authority, (ii) wetland restoration and recharge infrastructure, (iii) water rights registry maintenance, and (iv) environmental flow water trust acquisition under Section 4.
 
@@ -6068,13 +6068,13 @@ In this Act:
 
 This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall give particular attention to four matters. First, the adequacy of environmental flows. Second, the performance of wetland mitigation banks. Third, the status of designated aquifer recharge areas. Fourth, the volume and ecological impact of inter-basin transfers. The National Council shall publish a review report.
 
-## Statute 44: Forest Stewardship and Wildfire Act
+## Statute 6003: Forest Stewardship and Wildfire Act
 
 ### Section 1: Purpose and Principles
 
 (a) This Act establishes a framework for several matters. These are sustainable forest management. They also include reforestation. They also include deforestation offsetting. They also include carbon sequestration property rights. They also include wildfire risk management.
 
-(b) Sustainable forestry presumption. Timber harvest is permitted. The permission is subject to certain requirements. These are the permit requirements of the Wildlife, Endangered Species, and Invasive Species Act (Statute 42). They also include the quota requirements. They also include the non-detriment finding requirements. The harvest is also subject to the reforestation duty under this Act.
+(b) Sustainable forestry presumption. Timber harvest is permitted. The permission is subject to certain requirements. These are the permit requirements of the Wildlife, Endangered Species, and Invasive Species Act (Statute 6001). They also include the quota requirements. They also include the non-detriment finding requirements. The harvest is also subject to the reforestation duty under this Act.
 
 (c) Market mechanisms preference. Management under this Act shall prefer market mechanisms over command-and-control regulation. Market mechanisms include several things. These are reforestation bonds. They also include deforestation offset trading. They also include carbon sequestration property rights. They also include conservation easements.
 
@@ -6102,23 +6102,23 @@ In this Act:
 
 (i) "Defensible space" means an area around a structure or improvement where vegetation has been modified to reduce wildfire risk.
 
-(j) "Forest fire company" means a private fire company organized for wildfire response, recognized under Article V, Section 7 of the Constitution.
+(j) "Forest fire company" means a private fire company organized for wildfire response, recognized under Article 5, Section 7 of the Constitution.
 
-(k) "Scientific Authority" means the Wildlife Scientific Authority established under Statute 42, Section 5, serving as the scientific authority for the purposes of this Act.
+(k) "Scientific Authority" means the Wildlife Scientific Authority established under Statute 6001, Section 5, serving as the scientific authority for the purposes of this Act.
 
 ### Section 3: Sustainable Forestry Permits
 
-(a) Relationship to Statute 42. Timber is flora for the purposes of Statute 42, and the harvest of timber from a natural forest is subject to the permit, quota, non-detriment finding, and traceability tag requirements of Statute 42.
+(a) Relationship to Statute 6001. Timber is flora for the purposes of Statute 6001, and the harvest of timber from a natural forest is subject to the permit, quota, non-detriment finding, and traceability tag requirements of Statute 6001.
 
-(b) Voluntary sustainable forestry certification. A Person who harvests timber from a forest may obtain voluntary sustainable forestry certification. The certification must come from a certifier accredited by the National Accreditation Body. Accreditation is under the Conformity Assessment and Accreditation Act (Statute 39). The certification must address three matters. First, harvest rotation and residual stand structure. Second, protection of water sources and Habitat within the forest. Third, reforestation in accordance with Section 4. Certified operators may use a certification mark. They may also benefit from lower insurance premiums. They may also benefit from any market premium available for certified timber. Any operator is subject to the reforestation bond under Section 4. This applies whether the operator is certified or not. Any operator is also subject to the quota and non-detriment finding of Statute 42. Any operator is also subject to strict liability for Quantifiable Harm under Section 5.
+(b) Voluntary sustainable forestry certification. A Person who harvests timber from a forest may obtain voluntary sustainable forestry certification. The certification must come from a certifier accredited by the National Accreditation Body. Accreditation is under the Conformity Assessment and Accreditation Act (Statute 3010). The certification must address three matters. First, harvest rotation and residual stand structure. Second, protection of water sources and Habitat within the forest. Third, reforestation in accordance with Section 4. Certified operators may use a certification mark. They may also benefit from lower insurance premiums. They may also benefit from any market premium available for certified timber. Any operator is subject to the reforestation bond under Section 4. This applies whether the operator is certified or not. Any operator is also subject to the quota and non-detriment finding of Statute 6001. Any operator is also subject to strict liability for Quantifiable Harm under Section 5.
 
-(c) Small-scale use. A Person who harvests timber from a forest for personal or household use is subject to the reforestation duty under Section 4 where applicable. However, the Person is exempt from the certification under subsection (b). The Person is also exempt from the quota and permit requirements of Statute 42. The exemption applies under one condition. The harvest must be below the subsistence threshold set by the Scientific Authority.
+(c) Small-scale use. A Person who harvests timber from a forest for personal or household use is subject to the reforestation duty under Section 4 where applicable. However, the Person is exempt from the certification under subsection (b). The Person is also exempt from the quota and permit requirements of Statute 6001. The exemption applies under one condition. The harvest must be below the subsistence threshold set by the Scientific Authority.
 
 ### Section 4: Reforestation Duty and Bond
 
 (a) Duty. A Person who harvests timber from a forest shall reforest the harvested area within ten years of harvest, achieving a stocking level equivalent to the pre-harvest stand or to the applicable standard set by the Scientific Authority.
 
-(b) Bond. Before commencing harvest, the harvester shall post a reforestation bond with the National Council in an amount determined by an accredited certifier under Statute 39 as sufficient to cover the cost of reforestation. The bond shall be released upon verification by an accredited certifier that the reforestation duty has been fulfilled.
+(b) Bond. Before commencing harvest, the harvester shall post a reforestation bond with the National Council in an amount determined by an accredited certifier under Statute 3010 as sufficient to cover the cost of reforestation. The bond shall be released upon verification by an accredited certifier that the reforestation duty has been fulfilled.
 
 (c) Forfeiture. If the reforestation duty is not fulfilled within ten years, the bond shall be forfeited, and the National Council shall apply the bond proceeds to contract reforestation of the affected land or of equivalent land within the same watershed.
 
@@ -6128,15 +6128,15 @@ In this Act:
 
 (a) Liability. A Person who converts forest land to a non-forest use and thereby causes Quantifiable Harm to another through erosion, flooding, sedimentation, or loss of water regulation, is strictly liable for that harm. A Person is free to convert forest land on the Person's own Property, but bears full liability for any harm caused to others by the conversion.
 
-(b) Voluntary offset market. A Person who anticipates liability under this Section may manage the risk by (i) afforesting an equivalent area of land within the same watershed, (ii) purchasing afforestation credits from a landowner who has voluntarily afforested land in excess of baseline stocking, or (iii) obtaining insurance against the liability. Afforestation credits shall be certified by a body accredited under Statute 39.
+(b) Voluntary offset market. A Person who anticipates liability under this Section may manage the risk by (i) afforesting an equivalent area of land within the same watershed, (ii) purchasing afforestation credits from a landowner who has voluntarily afforested land in excess of baseline stocking, or (iii) obtaining insurance against the liability. Afforestation credits shall be certified by a body accredited under Statute 3010.
 
 (c) Insurance. A Person who converts forest land may obtain insurance against liability under this Section, and the insurer may require afforestation or other risk-management measures as a condition of coverage. The insurance market, rather than a government mandate, shall determine the appropriate level of offset for each conversion.
 
 ### Section 6: High-Conservation-Value Forest Designation
 
-(a) Designation criteria. The Scientific Authority may designate a forest as a high-conservation-value forest. The designation requires certain features. These are listed below. First, exceptional biodiversity value. This includes Habitat for species listed as endangered under Statute 42, Section 10. Second, critical watershed protection value. This includes forests within designated aquifer recharge areas. The areas are under the Water Rights, Watershed, and Wetlands Act (Statute 43), Section 7. Third, exceptional cultural significance. The significance must be documented on the public record.
+(a) Designation criteria. The Scientific Authority may designate a forest as a high-conservation-value forest. The designation requires certain features. These are listed below. First, exceptional biodiversity value. This includes Habitat for species listed as endangered under Statute 6001, Section 10. Second, critical watershed protection value. This includes forests within designated aquifer recharge areas. The areas are under the Water Rights, Watershed, and Wetlands Act (Statute 6002), Section 7. Third, exceptional cultural significance. The significance must be documented on the public record.
 
-(b) Effect of designation. A designation under this Section constitutes notice. The notice is that the forest possesses exceptional conservation value. The designation triggers a certain authority. The authority is the National Council's authority to acquire a conservation easement. The easement is over the designated forest. The basis is subsection (c). The designation does not itself restrict timber harvest. The owner is free to harvest until and unless an easement is acquired. The harvest is subject to certain things. These are the reforestation duty under Section 4. They also include strict liability for any Quantifiable Harm under Section 5. They also include the permit and quota requirements of Statute 42.
+(b) Effect of designation. A designation under this Section constitutes notice. The notice is that the forest possesses exceptional conservation value. The designation triggers a certain authority. The authority is the National Council's authority to acquire a conservation easement. The easement is over the designated forest. The basis is subsection (c). The designation does not itself restrict timber harvest. The owner is free to harvest until and unless an easement is acquired. The harvest is subject to certain things. These are the reforestation duty under Section 4. They also include strict liability for any Quantifiable Harm under Section 5. They also include the permit and quota requirements of Statute 6001.
 
 (c) Easement acquisition. The National Council may purchase a conservation easement. The easement is over a designated high-conservation-value forest. The purchase is from the owner. The price must be agreed between the parties. Alternatively, the price must be determined by independent appraisal. The easement may restrict timber harvest to selective methods. Alternatively, the easement may prohibit harvest entirely. The choice is as agreed. The owner and the National Council may not agree on price. In that case, the owner is free to harvest. The harvest is subject to the liabilities stated in subsection (b). Funding for easement acquisition shall come from a certain source. The source is the forest restoration fund under Section 13.
 
@@ -6150,7 +6150,7 @@ In this Act:
 
 (c) Consistency with harvest. A landowner who has sold a carbon sequestration right shall not harvest timber in a manner inconsistent with the carbon storage obligations of that right, unless the harvest is offset by equivalent carbon sequestration elsewhere and verified by an accredited certifier.
 
-(d) Certification. Carbon sequestration shall be measured and verified by certifiers accredited by the National Accreditation Body under Statute 39, and the resulting carbon credits shall be eligible for trade in any carbon market recognized by the National Council.
+(d) Certification. Carbon sequestration shall be measured and verified by certifiers accredited by the National Accreditation Body under Statute 3010, and the resulting carbon credits shall be eligible for trade in any carbon market recognized by the National Council.
 
 (e) International markets. The National Council shall seek recognition of carbon credits certified under this Section in international carbon markets, consistent with the treaties implementation guide.
 
@@ -6160,7 +6160,7 @@ In this Act:
 
 (b) Controlled burning. A Person may conduct a controlled burn only under a permit. The permit must be issued by the National Council. The permit shall require four things. First, a written burn plan. Second, advance notification of adjacent landowners. The notification also extends to the relevant forest fire company. Third, weather and fuel moisture conditions within safe limits. Fourth, the presence of trained personnel. The personnel and equipment must be sufficient to contain the burn.
 
-(c) Forest fire companies. Private forest fire companies shall be recognized under Article V, Section 7 of the Constitution. The companies must be organized for wildfire response. The companies shall be eligible for participation in certain frameworks. These are any insurance framework. They also include any mutual-aid framework. The frameworks must be established for structural fire companies.
+(c) Forest fire companies. Private forest fire companies shall be recognized under Article 5, Section 7 of the Constitution. The companies must be organized for wildfire response. The companies shall be eligible for participation in certain frameworks. These are any insurance framework. They also include any mutual-aid framework. The frameworks must be established for structural fire companies.
 
 (d) Suppression cost recovery. A wildfire may originate on the Property of a Person. The wildfire may spread to the Property of another. The wildfire is extinguished by a forest fire company. Alternatively, it is extinguished by another Person. In that case, the first Person shall be liable. The liability is for the reasonable suppression costs incurred. The Person may avoid liability under one condition. The Person must establish two facts. First, the fire was not caused by the Person's act. Alternatively, it was not caused by the Person's omission. Second, the Person had maintained defensible space in accordance with subsection (a).
 
@@ -6176,21 +6176,21 @@ In this Act:
 
 ### Section 10: Forest Certification and Markets
 
-(a) Sustainable forestry certification. The Management Authority under Statute 42, Section 7, shall maintain a sustainable forestry certification mark for timber and non-timber forest products harvested in compliance with this Act.
+(a) Sustainable forestry certification. The Management Authority under Statute 6001, Section 7, shall maintain a sustainable forestry certification mark for timber and non-timber forest products harvested in compliance with this Act.
 
-(b) Accredited certifiers. Certification shall be issued by certifiers accredited by the National Accreditation Body under Statute 39.
+(b) Accredited certifiers. Certification shall be issued by certifiers accredited by the National Accreditation Body under Statute 3010.
 
-(c) Chain of custody. A Person who processes, transports, or sells timber shall maintain chain-of-custody records linking the timber to a valid traceability tag under Statute 42, Section 6, or to a sustainable forestry certification under this Section.
+(c) Chain of custody. A Person who processes, transports, or sells timber shall maintain chain-of-custody records linking the timber to a valid traceability tag under Statute 6001, Section 6, or to a sustainable forestry certification under this Section.
 
 ### Section 11: Relationship to Other Law
 
-(a) This Act supplements the wildlife provisions of Statute 42 as they apply to flora, and the water provisions of Statute 43 as they apply to forested watersheds.
+(a) This Act supplements the wildlife provisions of Statute 6001 as they apply to flora, and the water provisions of Statute 6002 as they apply to forested watersheds.
 
-(b) Quantifiable Harm from deforestation, wildfire, or forest degradation is actionable under Article I of the Constitution by the Person whose Property or rights are affected.
+(b) Quantifiable Harm from deforestation, wildfire, or forest degradation is actionable under Article 1 of the Constitution by the Person whose Property or rights are affected.
 
-(c) Accreditation under this Act shall be performed by the National Accreditation Body in accordance with Statute 39.
+(c) Accreditation under this Act shall be performed by the National Accreditation Body in accordance with Statute 3010.
 
-(d) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 41).
+(d) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 2003).
 
 ### Section 12: Penalties
 
@@ -6200,19 +6200,19 @@ In this Act:
 
 (c) A Person who conducts a controlled burn without a permit under Section 8 commits an offense. The same applies to a Person who breaches permit conditions. The Person is liable on conviction to a fine. The fine must not exceed the cost of suppression and remediation. Alternatively, the Person is liable to imprisonment for a term not exceeding three years. The court may impose both.
 
-(d) Penalties under this Section are in addition to, and do not displace, civil liability for Quantifiable Harm under Article I of the Constitution.
+(d) Penalties under this Section are in addition to, and do not displace, civil liability for Quantifiable Harm under Article 1 of the Constitution.
 
 ### Section 13: Funding
 
-(a) Revolving funds. The forest restoration fund, the reforestation bond account, and the carbon certification account are hereby established as ring-fenced revolving funds in accordance with Article VI, Section 14 of the Constitution.
+(a) Revolving funds. The forest restoration fund, the reforestation bond account, and the carbon certification account are hereby established as ring-fenced revolving funds in accordance with Article 6, Section 14 of the Constitution.
 
-(b) Use of funds. Revenue from bond forfeitures, offset payments, and certification fees shall be applied to (i) contracted reforestation, (ii) high-conservation-value forest compensation under Section 6, (iii) wildfire response mutual-aid grants, and (iv) the operations of certifiers accredited under Statute 39.
+(b) Use of funds. Revenue from bond forfeitures, offset payments, and certification fees shall be applied to (i) contracted reforestation, (ii) high-conservation-value forest compensation under Section 6, (iii) wildfire response mutual-aid grants, and (iv) the operations of certifiers accredited under Statute 3010.
 
 ### Section 14: Review
 
 This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall give particular attention to the following matters. First, the rate of reforestation compliance. Second, the performance of deforestation offset markets. Third, the adequacy of high-conservation-value forest protection. Fourth, the volume of carbon sequestration rights traded. Fifth, the incidence and severity of wildfires. The National Council shall publish a review report.
 
-## Statute 45: Mining, Extractive Industries, and Reclamation Act
+## Statute 6004: Mining, Extractive Industries, and Reclamation Act
 
 ### Section 1: Purpose and Principles
 
@@ -6220,7 +6220,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 (b) Front-loaded financial assurance. The environmental cost of extraction shall be bonded before extraction commences, so that the operator, and not the public, bears the cost of reclamation and closure.
 
-(c) Community consent. Extraction affecting communal land requires the consent of the affected community, exercised through the community conservancy mechanism of Statute 42.
+(c) Community consent. Extraction affecting communal land requires the consent of the affected community, exercised through the community conservancy mechanism of Statute 6001.
 
 (d) Strict liability. An operator is strictly liable for Quantifiable Harm caused by the operation, including harm arising after closure.
 
@@ -6248,7 +6248,7 @@ In this Act:
 
 (j) "Closure plan" means the plan submitted by an operator under Section 11 describing the measures to be taken to achieve reclamation and post-closure stability.
 
-(k) "Scientific Authority" means the Wildlife Scientific Authority established under Statute 42, Section 5, serving as the scientific authority for the purposes of this Act, supplemented by members with expertise in mining engineering and geochemistry as appointed by the National Council.
+(k) "Scientific Authority" means the Wildlife Scientific Authority established under Statute 6001, Section 5, serving as the scientific authority for the purposes of this Act, supplemented by members with expertise in mining engineering and geochemistry as appointed by the National Council.
 
 ### Section 3: Exploration Permits
 
@@ -6258,19 +6258,19 @@ In this Act:
 
 (c) Compensation. The explorer shall compensate the surface owner for any damage to Property and for any loss of use caused by exploration activities.
 
-(d) Exploration authorization. Exploration that involves mechanized drilling or excavation exceeding a threshold set by the Scientific Authority requires an authorization issued under the Authorization and Market Access Act (Statute 15) and an environmental and social impact assessment under Annex K, Section 10.
+(d) Exploration authorization. Exploration that involves mechanized drilling or excavation exceeding a threshold set by the Scientific Authority requires an authorization issued under the Authorization and Market Access Act (Organic Statute 707) and an environmental and social impact assessment under Annex 11, Section 10.
 
 ### Section 4: Extraction Authorization
 
-(a) Authorization required. A Person shall not extract minerals except under an extraction authorization. The authorization must be issued under the Authorization and Market Access Act (Statute 15). The activity is classified as Tier 2. The license category requires legislative supermajority.
+(a) Authorization required. A Person shall not extract minerals except under an extraction authorization. The authorization must be issued under the Authorization and Market Access Act (Organic Statute 707). The activity is classified as Tier 2. The license category requires legislative supermajority.
 
-(b) Conditions precedent. The operator shall take four steps before an extraction authorization is granted. First, the operator shall submit a closure plan. The plan must be approved under Section 11. Second, the operator shall post a reclamation bond. The bond must be under Section 5. Third, the operator shall conduct an environmental and social impact assessment. The assessment must be under Annex K, Section 10. Fourth, the operator shall obtain consent. The consent must be from each affected surface owner. Alternatively, the consent must be from each affected community conservancy.
+(b) Conditions precedent. The operator shall take four steps before an extraction authorization is granted. First, the operator shall submit a closure plan. The plan must be approved under Section 11. Second, the operator shall post a reclamation bond. The bond must be under Section 5. Third, the operator shall conduct an environmental and social impact assessment. The assessment must be under Annex 11, Section 10. Fourth, the operator shall obtain consent. The consent must be from each affected surface owner. Alternatively, the consent must be from each affected community conservancy.
 
 (c) Duration. An extraction authorization shall be granted for a period. The period must not exceed thirty years. The authorization may be renewed. The renewal requires an application. The application must demonstrate continued compliance with this Act.
 
 ### Section 5: Reclamation Bond and Perpetual Care Trust
 
-(a) Bond required. The operator shall post a reclamation bond before commencing extraction. The bond must be with the National Council. The bond amount must be determined by an accredited certifier. The certifier must be under the Conformity Assessment and Accreditation Act (Statute 39). The amount must be sufficient. The sufficiency is to cover the full cost of reclamation and closure. The cost includes certain things. These are demolition. They also include earthworks. They also include revegetation. They also include water treatment. They also include long-term monitoring.
+(a) Bond required. The operator shall post a reclamation bond before commencing extraction. The bond must be with the National Council. The bond amount must be determined by an accredited certifier. The certifier must be under the Conformity Assessment and Accreditation Act (Statute 3010). The amount must be sufficient. The sufficiency is to cover the full cost of reclamation and closure. The cost includes certain things. These are demolition. They also include earthworks. They also include revegetation. They also include water treatment. They also include long-term monitoring.
 
 (b) Independent calculation. The certifier calculating the bond amount shall be independent of the operator and shall be accredited for mining reclamation cost estimation by the National Accreditation Body.
 
@@ -6284,7 +6284,7 @@ In this Act:
 
 ### Section 6: Tailings and Waste Rock Management
 
-(a) Design review. A tailings storage facility shall be designed by an engineer accredited by the National Accreditation Body under Statute 39, and the design shall be subject to independent review by a second accredited engineer before construction.
+(a) Design review. A tailings storage facility shall be designed by an engineer accredited by the National Accreditation Body under Statute 3010, and the design shall be subject to independent review by a second accredited engineer before construction.
 
 (b) Classification. Each tailings storage facility shall be classified by the Scientific Authority according to the consequence of potential failure, and the classification shall determine the required standard of construction, monitoring, and emergency response.
 
@@ -6298,7 +6298,7 @@ In this Act:
 
 (a) Acid mine drainage prevention. The operator shall design and operate the mine to prevent or minimize the generation of acid mine drainage, including the segregation and controlled placement of potentially acid-generating waste rock.
 
-(b) Water treatment. Water discharged from a mine shall meet the water quality standards established under the Water Rights, Watershed, and Wetlands Act (Statute 43), Section 9, before discharge to any surface water or groundwater.
+(b) Water treatment. Water discharged from a mine shall meet the water quality standards established under the Water Rights, Watershed, and Wetlands Act (Statute 6002), Section 9, before discharge to any surface water or groundwater.
 
 (c) Monitoring. The operator shall install and maintain monitoring wells and surface water monitoring stations sufficient to detect any departure from the applicable water quality standards, and shall report the results to the Scientific Authority quarterly.
 
@@ -6318,13 +6318,13 @@ In this Act:
 
 (c) Designated zones. The Scientific Authority may designate zones in which artisanal mining is permitted and zones in which it is restricted, based on environmental sensitivity and on the risk of conflict with other land uses.
 
-(d) Prohibited methods. No artisanal operator shall use mercury or cyanide except under a permit and in a manner consistent with the Chemicals, Pesticides, and Toxics Act (Statute 46) and with the international convention on mercury referenced in the treaties implementation guide.
+(d) Prohibited methods. No artisanal operator shall use mercury or cyanide except under a permit and in a manner consistent with the Chemicals, Pesticides, and Toxics Act (Statute 6005) and with the international convention on mercury referenced in the treaties implementation guide.
 
 ### Section 10: Orphaned and Abandoned Mines
 
 (a) Inventory. The Scientific Authority shall compile and maintain an inventory of orphaned and abandoned mine sites within the territory, assessing each for environmental risk.
 
-(b) Priority fund. A mine remediation fund is hereby established as a ring-fenced revolving fund in accordance with Article VI, Section 14 of the Constitution, funded by a levy on active extraction payable by each operator in proportion to production volume.
+(b) Priority fund. A mine remediation fund is hereby established as a ring-fenced revolving fund in accordance with Article 6, Section 14 of the Constitution, funded by a levy on active extraction payable by each operator in proportion to production volume.
 
 (c) Remediation. The National Council shall apply the mine remediation fund to the remediation of orphaned and abandoned sites in priority order of environmental and public health risk.
 
@@ -6342,15 +6342,15 @@ In this Act:
 
 ### Section 12: Relationship to Other Law
 
-(a) This Act supplements the subsurface property rights framework of Article I, Section 1(j) of the Constitution and the Real Property Act (Statute 18), Section 8.
+(a) This Act supplements the subsurface property rights framework of Article 1, Section 1(j) of the Constitution and the Real Property Act (Statute 7004), Section 8.
 
-(b) Water discharges from mining are subject to the Water Rights, Watershed, and Wetlands Act (Statute 43).
+(b) Water discharges from mining are subject to the Water Rights, Watershed, and Wetlands Act (Statute 6002).
 
-(c) The use of chemicals in mineral processing is subject to the Chemicals, Pesticides, and Toxics Act (Statute 46).
+(c) The use of chemicals in mineral processing is subject to the Chemicals, Pesticides, and Toxics Act (Statute 6005).
 
-(d) Accreditation under this Act shall be performed by the National Accreditation Body in accordance with Statute 39.
+(d) Accreditation under this Act shall be performed by the National Accreditation Body in accordance with Statute 3010.
 
-(e) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 41).
+(e) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 2003).
 
 ### Section 13: Penalties
 
@@ -6360,11 +6360,11 @@ In this Act:
 
 (c) A Person who discharges water from a mine in breach of Section 7 commits an offense. The Person is liable on conviction to a fine. The fine must not exceed three times the cost of remediation. Alternatively, the Person is liable to imprisonment for a term not exceeding five years. The court may impose both.
 
-(d) Penalties under this Section are in addition to, and do not displace, civil liability for Quantifiable Harm under Article I of the Constitution.
+(d) Penalties under this Section are in addition to, and do not displace, civil liability for Quantifiable Harm under Article 1 of the Constitution.
 
 ### Section 14: Funding
 
-(a) Revolving funds. The mine remediation fund, the reclamation bond account, and the perpetual care trust administration account are hereby established as ring-fenced revolving funds in accordance with Article VI, Section 14 of the Constitution.
+(a) Revolving funds. The mine remediation fund, the reclamation bond account, and the perpetual care trust administration account are hereby established as ring-fenced revolving funds in accordance with Article 6, Section 14 of the Constitution.
 
 (b) Use of funds. Revenue from the extraction levy, bond forfeitures, and penalties shall be applied to (i) orphaned mine remediation under Section 10, (ii) emergency response to mining incidents, and (iii) the operations of the Scientific Authority in respect of mining oversight.
 
@@ -6372,7 +6372,7 @@ In this Act:
 
 This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall give particular attention to four matters. First, the adequacy of reclamation bonds. Second, the safety record of tailings storage facilities. Third, the effectiveness of the orphaned mine remediation program. Fourth, the performance of perpetual care trusts. The National Council shall publish a review report.
 
-## Statute 46: Chemicals, Pesticides, and Toxics Act
+## Statute 6005: Chemicals, Pesticides, and Toxics Act
 
 ### Section 1: Purpose and Principles
 
@@ -6412,13 +6412,13 @@ In this Act:
 
 (l) "Producer responsibility organization" means an association of producers established under Section 9. It manages the collection and disposal of chemical products at their end-of-life.
 
-(m) "Scientific Authority" means the Wildlife Scientific Authority established under Statute 42, Section 5. It serves as the scientific authority for the purposes of this Act. It is supplemented by members with expertise in toxicology and occupational health. Those members are appointed by the National Council.
+(m) "Scientific Authority" means the Wildlife Scientific Authority established under Statute 6001, Section 5. It serves as the scientific authority for the purposes of this Act. It is supplemented by members with expertise in toxicology and occupational health. Those members are appointed by the National Council.
 
 ### Section 3: Chemical Registration and Classification
 
 (a) Registration. A producer shall register each chemical substance or mixture placed on the market with the National Council before the first placement. The producer shall provide the following: (i) the identity of the substance or mixture, (ii) the known hazards, (iii) the intended uses, (iv) the information necessary for classification. (v) any available toxicological and ecotoxicological data.
 
-(b) Classification. The Scientific Authority shall assign each registered substance or mixture to the applicable hazard category. The assignment is on the basis of an assessment by a certifier accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 39).
+(b) Classification. The Scientific Authority shall assign each registered substance or mixture to the applicable hazard category. The assignment is on the basis of an assessment by a certifier accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010).
 
 (c) Public registry. The National Council shall maintain a public registry of registered substances, their classifications, and any restrictions applicable to them.
 
@@ -6444,7 +6444,7 @@ In this Act:
 
 (c) Strict liability. A producer who places a substance of very high concern on the market is strictly liable for any Quantifiable Harm caused by the substance to a Person or to the Property of another. This liability applies regardless of the precautions taken or the warnings provided. A producer who has labeled honestly and bears this liability is free to place the substance on the market. No authorization or government permission is required.
 
-(d) Substitution information. The Scientific Authority shall publish and periodically update a list of safer alternatives to designated substances of very high concern. A producer may obtain voluntary substitution certification from a body accredited under Statute 39. This certification demonstrates that the producer has substituted a safer alternative. Certified products may bear a certification mark.
+(d) Substitution information. The Scientific Authority shall publish and periodically update a list of safer alternatives to designated substances of very high concern. A producer may obtain voluntary substitution certification from a body accredited under Statute 3010. This certification demonstrates that the producer has substituted a safer alternative. Certified products may bear a certification mark.
 
 ### Section 6: Restriction and Prohibition
 
@@ -6452,7 +6452,7 @@ In this Act:
 
 (b) Prohibition for persistent organic pollutants. The manufacture, placing on the market, and use of a chemical substance listed as a persistent organic pollutant under the relevant international convention are prohibited. The convention permits a specific exemption and the Scientific Authority has granted an authorization for that exemption.
 
-(c) Mercury restrictions. The use of mercury in specified processes and products shall be restricted. This shall be in accordance with the international convention on mercury referenced in the treaties implementation guide. This includes the phase-out of mercury use in artisanal and small-scale gold mining under Statute 45, Section 9(d).
+(c) Mercury restrictions. The use of mercury in specified processes and products shall be restricted. This shall be in accordance with the international convention on mercury referenced in the treaties implementation guide. This includes the phase-out of mercury use in artisanal and small-scale gold mining under Statute 6004, Section 9(d).
 
 (d) Asbestos. The extraction, manufacture, and placing on the market of asbestos and asbestos-containing products are prohibited.
 
@@ -6460,7 +6460,7 @@ In this Act:
 
 ### Section 7: Pesticide Application
 
-(a) Voluntary certification. A Person who applies pesticides may obtain certification from a body accredited by the National Accreditation Body under Statute 39. This certification demonstrates competence in safe handling, application, and disposal. Certified applicators may use a certification mark. They may benefit from lower insurance premiums. Any Person may apply pesticides. Every Person who applies pesticides is strictly liable for any Quantifiable Harm caused by drift, runoff, or misapplication to the Property or Person of another. This applies regardless of certification status.
+(a) Voluntary certification. A Person who applies pesticides may obtain certification from a body accredited by the National Accreditation Body under Statute 3010. This certification demonstrates competence in safe handling, application, and disposal. Certified applicators may use a certification mark. They may benefit from lower insurance premiums. Any Person may apply pesticides. Every Person who applies pesticides is strictly liable for any Quantifiable Harm caused by drift, runoff, or misapplication to the Property or Person of another. This applies regardless of certification status.
 
 (b) Setbacks. A Person who applies a pesticide in a manner that causes Quantifiable Harm to another, within a distance set by the Scientific Authority of (i) a surface water body, measured from the high-water mark, (ii) a dwelling or occupied building, and (iii) a school, hospital, or other sensitive premises, is liable in tort for that harm. The Scientific Authority shall publish recommended setback distances as guidance, which shall be admissible as evidence of the standard of care in any tort action.
 
@@ -6476,13 +6476,13 @@ In this Act:
 
 (b) Exposure limits. The Scientific Authority shall establish workplace exposure limits for chemical substances of concern, expressed as maximum concentrations in air or biological indicators.
 
-(c) Coordination. The duties under this Section supplement, and do not displace, the obligations of employers under the Labor and Unemployment Act (Statute 11).
+(c) Coordination. The duties under this Section supplement, and do not displace, the obligations of employers under the Labor and Unemployment Act (Statute 5001).
 
 ### Section 9: Extended Producer Responsibility
 
 (a) Scope. A producer of a chemical product that becomes hazardous waste at its end-of-life shall participate in a producer responsibility organization. The producer may instead operate an individual take-back scheme. Chemical products include batteries, paint, solvents, pharmaceuticals, and electronic goods.
 
-(b) Producer responsibility organization. A producer responsibility organization shall (i) establish collection points accessible to consumers, (ii) arrange for the transport and disposal of collected products through facilities accredited under Statute 39, (iii) set and report annually on collection targets, and (iv) publish information on the environmental performance of its operations.
+(b) Producer responsibility organization. A producer responsibility organization shall (i) establish collection points accessible to consumers, (ii) arrange for the transport and disposal of collected products through facilities accredited under Statute 3010, (iii) set and report annually on collection targets, and (iv) publish information on the environmental performance of its operations.
 
 (c) Financing. The producer responsibility organization shall be financed by its member producers. The cost of collection and disposal shall be reflected in the price of the product and shall not be charged to the consumer at the point of return.
 
@@ -6490,15 +6490,15 @@ In this Act:
 
 ### Section 10: Relationship to Other Law
 
-(a) This Act supplements the product safety provisions of the Consumer Protection Act (Statute 19) and the water quality provisions of the Water Rights, Watershed, and Wetlands Act (Statute 43).
+(a) This Act supplements the product safety provisions of the Consumer Protection Act (Statute 3003) and the water quality provisions of the Water Rights, Watershed, and Wetlands Act (Statute 6002).
 
-(b) Chemical contamination of soil or water is actionable under Annex K, Sections 3 and 5. Under Article I of the Constitution.
+(b) Chemical contamination of soil or water is actionable under Annex 11, Sections 3 and 5. Under Article 1 of the Constitution.
 
-(c) Accreditation under this Act shall be performed by the National Accreditation Body in accordance with Statute 39.
+(c) Accreditation under this Act shall be performed by the National Accreditation Body in accordance with Statute 3010.
 
-(d) The handling of hazardous chemical waste is governed by the Waste Management and Circular Economy Act (Statute 47).
+(d) The handling of hazardous chemical waste is governed by the Waste Management and Circular Economy Act (Statute 6006).
 
-(e) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 41).
+(e) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 2003).
 
 ### Section 11: Penalties
 
@@ -6508,11 +6508,11 @@ In this Act:
 
 (c) A Person who applies a pesticide in breach of Section 7 is liable on conviction to a fine. The fine shall not exceed three times the cost of any remediation. The person may also be imprisoned for a term not exceeding three years. Both penalties may apply.
 
-(d) Penalties under this Section are in addition to, and do not displace, civil liability for Quantifiable Harm under Article I of the Constitution.
+(d) Penalties under this Section are in addition to, and do not displace, civil liability for Quantifiable Harm under Article 1 of the Constitution.
 
 ### Section 12: Funding
 
-(a) Revolving funds. The chemical registration account and the producer responsibility compliance account are hereby established as ring-fenced revolving funds in accordance with Article VI, Section 14 of the Constitution.
+(a) Revolving funds. The chemical registration account and the producer responsibility compliance account are hereby established as ring-fenced revolving funds in accordance with Article 6, Section 14 of the Constitution.
 
 (b) Use of funds. Revenue from registration fees and penalties shall be applied to the following purposes. First, the operations of the Scientific Authority in respect of chemical assessment. Second, the maintenance of the public chemical registry. Third, the emergency response to chemical incidents.
 
@@ -6520,7 +6520,7 @@ In this Act:
 
 This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall pay particular attention to the following matters. First, the number of substances registered, classified, and restricted. Second, the performance of producer responsibility organizations. Third, the incidence of pesticide-related harm. Fourth, compliance with international convention obligations. The National Council shall publish a review report.
 
-## Statute 47: Waste Management and Circular Economy Act
+## Statute 6006: Waste Management and Circular Economy Act
 
 ### Section 1: Purpose and Principles
 
@@ -6554,7 +6554,7 @@ In this Act:
 
 (i) "Pay-as-you-throw" means a system of landfill charges based on the weight or volume of waste deposited, applied to incentivize diversion.
 
-(j) "Scientific Authority" means the Wildlife Scientific Authority established under Statute 42, Section 5, serving as the scientific authority for the purposes of this Act, supplemented by members with expertise in waste management and public health as appointed by the National Council.
+(j) "Scientific Authority" means the Wildlife Scientific Authority established under Statute 6001, Section 5, serving as the scientific authority for the purposes of this Act, supplemented by members with expertise in waste management and public health as appointed by the National Council.
 
 ### Section 3: Waste Collection
 
@@ -6562,17 +6562,17 @@ In this Act:
 
 (b) No license required. No license is required to provide waste collection services. A hauler who delivers waste to any location other than a facility meeting the standards of Section 4 is strictly liable under Section 10 (open dumping prohibition) and is liable in tort for any resulting Quantifiable Harm. A hauler shall maintain records of the origin, quantity, and destination of waste collected. Shall be admissible in any proceeding arising from loss or mismanagement of the waste.
 
-(c) Transitional provision. For a period not exceeding ten years from the effective date of this Act, the National Council may subsidize the establishment of collection infrastructure in areas where private collection is not yet available, within the spending limits of Article VI of the Constitution. The subsidy shall be reduced annually and shall terminate at the end of the transitional period.
+(c) Transitional provision. For a period not exceeding ten years from the effective date of this Act, the National Council may subsidize the establishment of collection infrastructure in areas where private collection is not yet available, within the spending limits of Article 6 of the Constitution. The subsidy shall be reduced annually and shall terminate at the end of the transitional period.
 
 ### Section 4: Landfill Standards
 
-(a) Licensing. A Person shall not operate a landfill without a license issued by the National Council. Shall require the operator to be accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 39).
+(a) Licensing. A Person shall not operate a landfill without a license issued by the National Council. Shall require the operator to be accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010).
 
-(b) Siting. A landfill shall not be sited (i) within a designated aquifer recharge area under the Water Rights, Watershed. Wetlands Act (Statute 43), Section 7, (ii) within a floodplain, (iii) within a distance set by the Scientific Authority of a surface water body or a dwelling, or (iv) on land designated as high-conservation-value under Statute 44, Section 6, or as a wetland of defined significance under Statute 43, Section 5.
+(b) Siting. A landfill shall not be sited (i) within a designated aquifer recharge area under the Water Rights, Watershed. Wetlands Act (Statute 6002), Section 7, (ii) within a floodplain, (iii) within a distance set by the Scientific Authority of a surface water body or a dwelling, or (iv) on land designated as high-conservation-value under Statute 6003, Section 6, or as a wetland of defined significance under Statute 6002, Section 5.
 
 (c) Construction standards. A landfill shall be constructed with (i) a base liner system preventing leachate migration to groundwater, (ii) a leachate collection and treatment system. (iii) a gas collection system capturing methane and other gases generated by decomposition. Captured methane may be used for energy generation by the operator.
 
-(d) Closure bond. A landfill operator shall post a closure bond in an amount determined by an accredited certifier under Statute 39 as sufficient to cover closure, capping. Post-closure monitoring for a minimum period of thirty years. The bond shall be released only upon verification by the Scientific Authority that the site is stable.
+(d) Closure bond. A landfill operator shall post a closure bond in an amount determined by an accredited certifier under Statute 3010 as sufficient to cover closure, capping. Post-closure monitoring for a minimum period of thirty years. The bond shall be released only upon verification by the Scientific Authority that the site is stable.
 
 (e) Pay-as-you-throw. A landfill shall charge a fee per unit of weight or volume for each load of waste deposited. The fee shall be set at a level that reflects the full cost of disposal, including closure and post-closure monitoring, and shall be published.
 
@@ -6580,25 +6580,25 @@ In this Act:
 
 (a) Materials market. Sorted recyclable materials, including paper, glass, metal, and plastic, may be bought and sold on the open market without restriction. The National Council shall not impose recycling mandates on households, but shall ensure that the pay-as-you-throw fee at landfills creates an economic incentive to divert recyclable materials.
 
-(b) Composting standards. A Person who operates a composting facility is strictly liable for any Quantifiable Harm caused by runoff, leachate. Pathogen release to the Property of another or to a surface water body. A composting operator may obtain voluntary certification of feedstock quality, process control. Product quality from a body accredited under Statute 39. Certified compost may bear a certification mark and is eligible for sale as a soil amendment. The Scientific Authority shall publish recommended composting standards as guidance, admissible as evidence of the standard of care in any tort action.
+(b) Composting standards. A Person who operates a composting facility is strictly liable for any Quantifiable Harm caused by runoff, leachate. Pathogen release to the Property of another or to a surface water body. A composting operator may obtain voluntary certification of feedstock quality, process control. Product quality from a body accredited under Statute 3010. Certified compost may bear a certification mark and is eligible for sale as a soil amendment. The Scientific Authority shall publish recommended composting standards as guidance, admissible as evidence of the standard of care in any tort action.
 
-(c) Recycling certification. A Person who operates a materials recovery facility shall be eligible for certification by a body accredited under Statute 39. Certified recycled-content products may bear a certification mark indicating the percentage of recycled material.
+(c) Recycling certification. A Person who operates a materials recovery facility shall be eligible for certification by a body accredited under Statute 3010. Certified recycled-content products may bear a certification mark indicating the percentage of recycled material.
 
 ### Section 6: Extended Producer Responsibility
 
 (a) Designated products. A producer of a designated product shall participate in a producer responsibility organization or shall operate an individual take-back scheme approved by the National Council. Designated products include (i) electrical and electronic equipment, (ii) batteries and accumulators, (iii) packaging, (iv) vehicles and tires, (v) paints and solvents, and (vi) pharmaceuticals.
 
-(b) Producer responsibility organization. A producer responsibility organization shall (i) establish collection points accessible to consumers, (ii) arrange for the transport and processing of collected products through facilities accredited under Statute 39, (iii) achieve collection targets set by the National Council, (iv) publish annual reports on the quantity collected, the rate of recycling or recovery, and the environmental performance of its operations. (v) be financed by its member producers at a cost reflected in the product price.
+(b) Producer responsibility organization. A producer responsibility organization shall (i) establish collection points accessible to consumers, (ii) arrange for the transport and processing of collected products through facilities accredited under Statute 3010, (iii) achieve collection targets set by the National Council, (iv) publish annual reports on the quantity collected, the rate of recycling or recovery, and the environmental performance of its operations. (v) be financed by its member producers at a cost reflected in the product price.
 
 (c) Free return. A consumer shall be entitled to return a designated product to any collection point free of charge.
 
-(d) Eco-design. A producer of a designated product shall, in the design of the product, take account of the ease of dismantling, the recyclability of materials, and the absence of substances of very high concern under the Chemicals, Pesticides. Toxics Act (Statute 46), Section 5. The Scientific Authority may set eco-design parameters for designated product categories.
+(d) Eco-design. A producer of a designated product shall, in the design of the product, take account of the ease of dismantling, the recyclability of materials, and the absence of substances of very high concern under the Chemicals, Pesticides. Toxics Act (Statute 6005), Section 5. The Scientific Authority may set eco-design parameters for designated product categories.
 
 ### Section 7: Hazardous Waste
 
 (a) Manifest system. A Person who generates hazardous waste shall initiate a cradle-to-grave manifest for each shipment, identifying the waste, its hazard category, the transporter. The designated treatment or disposal facility. The manifest shall accompany the waste from generation to final disposal and shall be signed by each Person in the chain.
 
-(b) Chain of custody and liability. A Person who transports or treats hazardous waste shall maintain a chain-of-custody record for each shipment, identifying the waste, its origin, its destination, and each handler in the chain. The record is a private document admissible in any tort or criminal proceeding. A Person who transports or treats hazardous waste is strictly liable for any Quantifiable Harm caused by spillage, leakage, or mismanagement during transport or treatment. Shall maintain insurance sufficient to cover reasonably foreseeable harm, verified by a certifier accredited under Statute 39.
+(b) Chain of custody and liability. A Person who transports or treats hazardous waste shall maintain a chain-of-custody record for each shipment, identifying the waste, its origin, its destination, and each handler in the chain. The record is a private document admissible in any tort or criminal proceeding. A Person who transports or treats hazardous waste is strictly liable for any Quantifiable Harm caused by spillage, leakage, or mismanagement during transport or treatment. Shall maintain insurance sufficient to cover reasonably foreseeable harm, verified by a certifier accredited under Statute 3010.
 
 (c) Disposal. Hazardous waste shall be treated or disposed of only at a facility licensed for the relevant hazard category. The National Council shall maintain a public registry of licensed hazardous waste facilities.
 
@@ -6610,7 +6610,7 @@ In this Act:
 
 (b) Treatment. Medical waste shall be treated by sterilization, incineration at an approved facility. An equivalent method approved by the Scientific Authority, before disposal.
 
-(c) Handling. A Person who generates, transports, or treats medical waste shall maintain a chain-of-custody record for each shipment and is strictly liable for any Quantifiable Harm caused by mismanagement, spillage, or exposure. The Person shall maintain insurance sufficient to cover reasonably foreseeable harm, verified by a certifier accredited under Statute 39.
+(c) Handling. A Person who generates, transports, or treats medical waste shall maintain a chain-of-custody record for each shipment and is strictly liable for any Quantifiable Harm caused by mismanagement, spillage, or exposure. The Person shall maintain insurance sufficient to cover reasonably foreseeable harm, verified by a certifier accredited under Statute 3010.
 
 ### Section 9: Construction and Demolition Waste
 
@@ -6630,13 +6630,13 @@ In this Act:
 
 (a) This Act implements the domestic obligations arising from the international conventions on hazardous waste and on chemicals referenced in the treaties implementation guide.
 
-(b) Quantifiable Harm from waste or waste management is actionable under Article I of the Constitution and Annex K.
+(b) Quantifiable Harm from waste or waste management is actionable under Article 1 of the Constitution and Annex 11.
 
-(c) Chemical waste is subject to the Chemicals, Pesticides, and Toxics Act (Statute 46) in respect of classification and labeling. To this Act in respect of management and disposal.
+(c) Chemical waste is subject to the Chemicals, Pesticides, and Toxics Act (Statute 6005) in respect of classification and labeling. To this Act in respect of management and disposal.
 
-(d) Accreditation under this Act shall be performed by the National Accreditation Body in accordance with Statute 39.
+(d) Accreditation under this Act shall be performed by the National Accreditation Body in accordance with Statute 3010.
 
-(e) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 41).
+(e) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 2003).
 
 ### Section 12: Penalties
 
@@ -6646,11 +6646,11 @@ In this Act:
 
 (c) A Person who disposes of waste in breach of Section 10 commits an offense. Section 10 prohibits open dumping. The Person is liable on conviction to a fine. The fine must not exceed three times the cost of remediation. Alternatively, the Person is liable to imprisonment for a term not exceeding three years. The court may impose both.
 
-(d) Penalties under this Section are in addition to civil liability for Quantifiable Harm under Article I of the Constitution. The penalties do not displace that civil liability.
+(d) Penalties under this Section are in addition to civil liability for Quantifiable Harm under Article 1 of the Constitution. The penalties do not displace that civil liability.
 
 ### Section 13: Funding
 
-(a) Revolving funds. The waste management fund and the landfill closure account are hereby established as ring-fenced revolving funds in accordance with Article VI, Section 14 of the Constitution.
+(a) Revolving funds. The waste management fund and the landfill closure account are hereby established as ring-fenced revolving funds in accordance with Article 6, Section 14 of the Constitution.
 
 (b) Use of funds. Revenue from landfill fees, licensing fees, and penalties shall be applied to (i) the remediation of open dumping sites under Section 10, (ii) transitional collection subsidies under Section 3, (iii) the operations of the Scientific Authority in respect of waste oversight. (iv) emergency response to waste-related incidents.
 
@@ -6658,7 +6658,7 @@ In this Act:
 
 This Act shall be reviewed by the National Council not later than five years after its effective date, with particular attention to (i) the rate of waste diversion from landfill, (ii) the performance of producer responsibility organizations against collection targets, (iii) the adequacy of hazardous waste tracking. (iv) the status of transitional collection subsidies. The National Council shall publish a review report.
 
-## Statute 48: Coastal and Marine Ecosystems Act
+## Statute 6007: Coastal and Marine Ecosystems Act
 
 ### Section 1: Purpose and Principles
 
@@ -6666,7 +6666,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 (b) Ecosystem as asset. Coastal and marine ecosystems shall be managed so that their economic value, including fisheries support, coastal protection, carbon sequestration. Tourism, is reflected in the decisions of Persons who affect them.
 
-(c) Integration. This Act shall be construed harmoniously with the fisheries provisions of Statute 42, the water provisions of Statute 43. The forest and carbon provisions of Statute 44.
+(c) Integration. This Act shall be construed harmoniously with the fisheries provisions of Statute 6001, the water provisions of Statute 6002. The forest and carbon provisions of Statute 6003.
 
 ### Section 2: Definitions
 
@@ -6688,41 +6688,41 @@ In this Act:
 
 (h) "Marine spatial plan" means a plan adopted under Section 8 allocating marine space to designated uses, including fisheries, conservation, tourism, navigation, and aquaculture.
 
-(i) "Scientific Authority" means the Wildlife Scientific Authority established under Statute 42, Section 5, serving as the scientific authority for the purposes of this Act, supplemented by members with expertise in marine biology and coastal geomorphology as appointed by the National Council.
+(i) "Scientific Authority" means the Wildlife Scientific Authority established under Statute 6001, Section 5, serving as the scientific authority for the purposes of this Act, supplemented by members with expertise in marine biology and coastal geomorphology as appointed by the National Council.
 
 ### Section 3: Mangrove Protection
 
-(a) Classification. Mangroves are hereby classified as wetlands of defined significance and as high-value wetlands under the Water Rights, Watershed. Wetlands Act (Statute 43), Section 5. The strict liability standard applicable to high-value wetlands under that Section applies to mangroves. A Person who degrades a mangrove ecosystem and thereby causes Quantifiable Harm to downstream fisheries, water quality. Coastal protection is strictly liable for that harm and for the cost of restoration at the ratio applicable to high-value wetlands.
+(a) Classification. Mangroves are hereby classified as wetlands of defined significance and as high-value wetlands under the Water Rights, Watershed. Wetlands Act (Statute 6002), Section 5. The strict liability standard applicable to high-value wetlands under that Section applies to mangroves. A Person who degrades a mangrove ecosystem and thereby causes Quantifiable Harm to downstream fisheries, water quality. Coastal protection is strictly liable for that harm and for the cost of restoration at the ratio applicable to high-value wetlands.
 
-(b) Carbon eligibility. Mangrove ecosystems are eligible for carbon sequestration rights under the Forest Stewardship and Wildfire Act (Statute 44), Section 7, reflecting the high rate of carbon storage per unit area of mangrove forest.
+(b) Carbon eligibility. Mangrove ecosystems are eligible for carbon sequestration rights under the Forest Stewardship and Wildfire Act (Statute 6003), Section 7, reflecting the high rate of carbon storage per unit area of mangrove forest.
 
-(c) Sustainable use. A Person who holds rights over land bearing mangroves may use the mangrove ecosystem for sustainable harvest of non-timber products, fisheries. Eco-tourism, subject to a non-detriment finding under Statute 42, Section 4.
+(c) Sustainable use. A Person who holds rights over land bearing mangroves may use the mangrove ecosystem for sustainable harvest of non-timber products, fisheries. Eco-tourism, subject to a non-detriment finding under Statute 6001, Section 4.
 
 ### Section 4: Coral Reef Protection
 
-(a) Prohibited acts. No Person shall (i) use explosives, poisons, or other noxious substances to capture fish on or near a coral reef, (ii) anchor a vessel on a coral reef other than at a designated mooring. (iii) harvest coral except under a permit issued under Statute 42.
+(a) Prohibited acts. No Person shall (i) use explosives, poisons, or other noxious substances to capture fish on or near a coral reef, (ii) anchor a vessel on a coral reef other than at a designated mooring. (iii) harvest coral except under a permit issued under Statute 6001.
 
 (b) Strict liability. A Person who damages a coral reef in breach of this Section is strictly liable for the cost of restoration. Shall be assessed by the Scientific Authority on the basis of the ecosystem function lost and the cost of restoration or equivalent offset.
 
 (c) Tourism permits. Reef-based tourism, including diving and snorkeling, may be managed through limited-entry permits allocated on a catch-share model, where the Scientific Authority determines that the number of visitors exceeds the carrying capacity of the reef.
 
-(d) Adjacent development. Development on land adjacent to a coral reef that may affect the reef through sediment, nutrient. Chemical runoff shall be subject to an environmental and social impact assessment under Annex K, Section 10.
+(d) Adjacent development. Development on land adjacent to a coral reef that may affect the reef through sediment, nutrient. Chemical runoff shall be subject to an environmental and social impact assessment under Annex 11, Section 10.
 
 ### Section 5: Seagrass and Benthic Habitat Protection
 
 (a) Propeller scarring. A Person who operates a vessel in a manner that causes propeller damage to a seagrass bed is liable for the cost of restoration, assessed by the Scientific Authority.
 
-(b) No-trawl coordination. The Scientific Authority may designate seagrass beds and other sensitive benthic habitats as no-trawl zones. Enforcement shall be supported by the holders of catch shares under Statute 42 who depend on the habitat for their fisheries.
+(b) No-trawl coordination. The Scientific Authority may designate seagrass beds and other sensitive benthic habitats as no-trawl zones. Enforcement shall be supported by the holders of catch shares under Statute 6001 who depend on the habitat for their fisheries.
 
 (c) Mooring. The Scientific Authority may require the use of designated moorings or environmentally friendly anchoring methods in areas of sensitive benthic habitat.
 
 ### Section 6: Estuary Management
 
-(a) Classification. Estuaries of defined significance are hereby classified as high-value wetlands under Statute 43, Section 5, with the two-to-one mitigation ratio applicable.
+(a) Classification. Estuaries of defined significance are hereby classified as high-value wetlands under Statute 6002, Section 5, with the two-to-one mitigation ratio applicable.
 
-(b) Freshwater inflow. The environmental flow determined under Statute 43, Section 4, shall include the flow required to maintain the salinity gradient and ecosystem function of each estuary. A dam operator shall release water sufficient to maintain the estuarine component of the environmental flow, in accordance with Statute 43, Section 10(c).
+(b) Freshwater inflow. The environmental flow determined under Statute 6002, Section 4, shall include the flow required to maintain the salinity gradient and ecosystem function of each estuary. A dam operator shall release water sufficient to maintain the estuarine component of the environmental flow, in accordance with Statute 6002, Section 10(c).
 
-(c) Estuary fisheries. Fisheries within an estuary are governed by Statute 42, including the catch-share mechanism where applicable.
+(c) Estuary fisheries. Fisheries within an estuary are governed by Statute 6001, including the catch-share mechanism where applicable.
 
 ### Section 7: Coastal Construction Liability
 
@@ -6730,7 +6730,7 @@ In this Act:
 
 (b) No prohibition. No Person is prohibited from constructing a structure on the Person's own coastal Property. The owner bears the full risk of coastal hazards and the full liability for any Quantifiable Harm caused to others.
 
-(c) Voluntary buffer incentive. A landowner who maintains or restores a vegetated buffer of native coastal vegetation on coastal Property shall be eligible for a conservation easement and tax rebate under Statute 42, Section 13.
+(c) Voluntary buffer incentive. A landowner who maintains or restores a vegetated buffer of native coastal vegetation on coastal Property shall be eligible for a conservation easement and tax rebate under Statute 6001, Section 13.
 
 ### Section 8: Marine Spatial Planning
 
@@ -6738,39 +6738,39 @@ In this Act:
 
 (b) Advisory for private actors. The marine spatial plan is advisory for private actors, but a Person who acts in a manner inconsistent with the plan shall bear the burden of demonstrating that the action does not cause Quantifiable Harm.
 
-(c) Binding on permits. The marine spatial plan is binding on government permits, licenses, and authorizations issued under this Act or under Statute 42, Statute 43, or Statute 44.
+(c) Binding on permits. The marine spatial plan is binding on government permits, licenses, and authorizations issued under this Act or under Statute 6001, Statute 6002, or Statute 6003.
 
 (d) Review. The marine spatial plan shall be reviewed and updated every ten years, with public consultation.
 
 ### Section 9: Marine Protected Areas
 
-(a) Establishment. A marine protected area may be established (i) by the purchase or lease of marine fishing rights by a water trust or equivalent conservation body, under the mechanism of Statute 43, Section 4, applied to the marine domain. (ii) by designation by the National Council, where the designation does not extinguish an existing property right without just compensation.
+(a) Establishment. A marine protected area may be established (i) by the purchase or lease of marine fishing rights by a water trust or equivalent conservation body, under the mechanism of Statute 6002, Section 4, applied to the marine domain. (ii) by designation by the National Council, where the designation does not extinguish an existing property right without just compensation.
 
-(b) Purpose. A marine protected area shall be designated for (i) the protection of biodiversity, including species listed under Statute 42, Section 10, (ii) the protection of ecosystem function, including nursery habitat for fisheries. (iii) the protection of cultural or scientific values.
+(b) Purpose. A marine protected area shall be designated for (i) the protection of biodiversity, including species listed under Statute 6001, Section 10, (ii) the protection of ecosystem function, including nursery habitat for fisheries. (iii) the protection of cultural or scientific values.
 
-(c) Management. A marine protected area may be managed by a government agency, a community conservancy under Statute 42, a water trust under Statute 43. A non-profit association, as the National Council shall determine in consultation with affected rights-holders.
+(c) Management. A marine protected area may be managed by a government agency, a community conservancy under Statute 6001, a water trust under Statute 6002. A non-profit association, as the National Council shall determine in consultation with affected rights-holders.
 
 (d) Effect. Within a marine protected area, activities that cause Quantifiable Harm to the protected values are prohibited. Permitted activities, including sustainable fishing, tourism, and research, may be regulated by the management body.
 
 ### Section 10: Aquaculture Standards
 
-(a) Permit. A Person shall not operate an aquaculture facility without a permit issued by the National Council, which shall require (i) an environmental and social impact assessment under Annex K, Section 10, (ii) measures to prevent the escapement of farmed stock, (iii) compliance with water quality standards under Statute 43, Section 9, (iv) limits on the use of antibiotics and chemicals in accordance with Statute 46. (v) measures to prevent the transmission of disease to wild populations.
+(a) Permit. A Person shall not operate an aquaculture facility without a permit issued by the National Council, which shall require (i) an environmental and social impact assessment under Annex 11, Section 10, (ii) measures to prevent the escapement of farmed stock, (iii) compliance with water quality standards under Statute 6002, Section 9, (iv) limits on the use of antibiotics and chemicals in accordance with Statute 6005. (v) measures to prevent the transmission of disease to wild populations.
 
 (b) Siting. An aquaculture facility shall be sited in accordance with the marine spatial plan under Section 8 and shall not be sited in a marine protected area, in a mangrove ecosystem, or on a coral reef.
 
-(c) Certification. An aquaculture operator may obtain sustainable aquaculture certification from a body accredited by the National Accreditation Body under Statute 39. Certified products may bear a certification mark.
+(c) Certification. An aquaculture operator may obtain sustainable aquaculture certification from a body accredited by the National Accreditation Body under Statute 3010. Certified products may bear a certification mark.
 
 ### Section 11: Relationship to Other Law
 
-(a) This Act extends the wetland protections of Statute 43 and the fisheries management of Statute 42 into the coastal and marine domain.
+(a) This Act extends the wetland protections of Statute 6002 and the fisheries management of Statute 6001 into the coastal and marine domain.
 
-(b) Marine pollution from ships is governed by the Transport, Maritime and Aviation Act (Statute 22).
+(b) Marine pollution from ships is governed by the Transport, Maritime and Aviation Act (Statute 7005).
 
-(c) Ballast water and hull fouling controls are governed by Statute 42, Section 9.
+(c) Ballast water and hull fouling controls are governed by Statute 6001, Section 9.
 
-(d) Accreditation under this Act shall be performed by the National Accreditation Body in accordance with Statute 39.
+(d) Accreditation under this Act shall be performed by the National Accreditation Body in accordance with Statute 3010.
 
-(e) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 41).
+(e) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 2003).
 
 ### Section 12: Penalties
 
@@ -6780,11 +6780,11 @@ In this Act:
 
 (c) A Person who constructs a permanent structure in breach of the coastal setback under Section 7 is liable on conviction to a fine. The structure may be ordered removed at the owner's expense.
 
-(d) Penalties under this Section are in addition to, and do not displace, civil liability for Quantifiable Harm under Article I of the Constitution.
+(d) Penalties under this Section are in addition to, and do not displace, civil liability for Quantifiable Harm under Article 1 of the Constitution.
 
 ### Section 13: Funding
 
-(a) Revolving funds. The marine ecosystem fund and the marine protected area acquisition account are hereby established as ring-fenced revolving funds in accordance with Article VI, Section 14 of the Constitution.
+(a) Revolving funds. The marine ecosystem fund and the marine protected area acquisition account are hereby established as ring-fenced revolving funds in accordance with Article 6, Section 14 of the Constitution.
 
 (b) Use of funds. Revenue from permits, certification fees, and penalties shall be applied to (i) the acquisition of marine rights for marine protected areas under Section 9, (ii) coral reef and mangrove restoration, (iii) the marine spatial planning process. (iv) the operations of the Scientific Authority in respect of marine oversight.
 
@@ -6792,7 +6792,7 @@ In this Act:
 
 This Act shall be reviewed by the National Council not later than five years after its effective date, with particular attention to (i) the condition of mangrove, coral reef, and seagrass ecosystems, (ii) the effectiveness of marine protected areas, (iii) the adequacy of the coastal setback. (iv) the environmental performance of aquaculture. The National Council shall publish a review report.
 
-## Statute 49: Agricultural Environmental Standards Act
+## Statute 6008: Agricultural Environmental Standards Act
 
 ### Section 1: Purpose and Principles
 
@@ -6820,13 +6820,13 @@ In this Act:
 
 (f) "Best management practice" means a practice recognized by the Scientific Authority as effective in reducing the environmental impact of agricultural operations. This includes including nutrient loss, soil erosion, pesticide drift, and water contamination.
 
-(g) "Scientific Authority" means the Wildlife Scientific Authority established under Statute 42, Section 5. It serves as the scientific authority for the purposes of this Act. It is supplemented by members with expertise in agronomy, soil science, and veterinary medicine. These members are appointed by the National Council.
+(g) "Scientific Authority" means the Wildlife Scientific Authority established under Statute 6001, Section 5. It serves as the scientific authority for the purposes of this Act. It is supplemented by members with expertise in agronomy, soil science, and veterinary medicine. These members are appointed by the National Council.
 
 ### Section 3: Nutrient Management
 
-(a) An operator of an agricultural operation whose nutrient application causes Quantifiable Harm to a surface water body is strictly liable. This also applies to harm to the groundwater rights of another. It also applies to harm to the Property of another. Liability is under the Water Rights, Watershed, and Wetlands Act (Statute 43), Section 9. Under Article I of the Constitution. How the operator manages nutrients to avoid causing harm is the operator's decision. It is not the government's decision.
+(a) An operator of an agricultural operation whose nutrient application causes Quantifiable Harm to a surface water body is strictly liable. This also applies to harm to the groundwater rights of another. It also applies to harm to the Property of another. Liability is under the Water Rights, Watershed, and Wetlands Act (Statute 6002), Section 9. Under Article 1 of the Constitution. How the operator manages nutrients to avoid causing harm is the operator's decision. It is not the government's decision.
 
-(b) Voluntary certification. An operator may obtain voluntary nutrient management certification from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 39). The certification demonstrates that the operator applies nutrients in a manner that minimizes loss to water. Certified operators may use a certification mark. They may benefit from lower insurance premiums. They may also benefit from any market premium available for certified agricultural products.
+(b) Voluntary certification. An operator may obtain voluntary nutrient management certification from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010). The certification demonstrates that the operator applies nutrients in a manner that minimizes loss to water. Certified operators may use a certification mark. They may benefit from lower insurance premiums. They may also benefit from any market premium available for certified agricultural products.
 
 (c) Record-keeping. An operator who applies nutrients above a threshold set by the Scientific Authority shall maintain records. The records shall include the source, quantity, date, location, and weather conditions of each application. Records shall be kept for a period of five years. These records shall be admissible as evidence in any tort action arising from water contamination.
 
@@ -6836,13 +6836,13 @@ In this Act:
 
 (a) Liability. A landowner whose agricultural practices cause topsoil to be deposited on the Property of another. Into a surface water body, in quantities that cause Quantifiable Harm, is liable in tort for that harm and for the cost of remediation. How the landowner prevents erosion is the landowner's decision.
 
-(b) Voluntary certification. An operator of an agricultural operation on land with a slope exceeding a threshold set by the Scientific Authority. On land designated as highly erodible, may obtain voluntary soil conservation certification from a body accredited under Statute 39. Certified operators may use a certification mark and may benefit from lower insurance premiums.
+(b) Voluntary certification. An operator of an agricultural operation on land with a slope exceeding a threshold set by the Scientific Authority. On land designated as highly erodible, may obtain voluntary soil conservation certification from a body accredited under Statute 3010. Certified operators may use a certification mark and may benefit from lower insurance premiums.
 
 (c) Recommended practices. The Scientific Authority shall publish recommended soil conservation practices as guidance, admissible as evidence of the standard of care in any tort action under this Section. Practices may include contour cultivation, terracing, cover cropping, agroforestry, retention of vegetative buffer strips, and reduced or no-till cultivation.
 
 ### Section 5: Pesticide Coordination
 
-(a) Application standards. The application of pesticides on agricultural operations is subject to one Act. That Act is the Chemicals, Pesticides, and Toxics Act (Statute 46), Section 7. This includes strict liability for misapplication harm. It also includes recommended setbacks. It also includes record-keeping requirements. Voluntary applicator certification under Statute 46 is available. It may reduce insurance premiums.
+(a) Application standards. The application of pesticides on agricultural operations is subject to one Act. That Act is the Chemicals, Pesticides, and Toxics Act (Statute 6005), Section 7. This includes strict liability for misapplication harm. It also includes recommended setbacks. It also includes record-keeping requirements. Voluntary applicator certification under Statute 6005 is available. It may reduce insurance premiums.
 
 (b) Integrated pest management. The Scientific Authority shall promote integrated pest management for agricultural operations. Promotion may include several things. It may include biological control. It may include crop rotation. It may include pest monitoring. The purpose is to reduce reliance on chemical pesticides. Participation in integrated pest management programs is voluntary. Participation may be recognized in the certification under Section 6.
 
@@ -6850,33 +6850,33 @@ In this Act:
 
 (a) Program. The Scientific Authority shall establish a voluntary agricultural environmental certification program, recognizing operators who implement best management practices exceeding the minimum standards of this Act.
 
-(b) Certification. Certification shall be issued by certifiers accredited by the National Accreditation Body under Statute 39. Certified operators may use a certification mark on their products and may be eligible for market premiums.
+(b) Certification. Certification shall be issued by certifiers accredited by the National Accreditation Body under Statute 3010. Certified operators may use a certification mark on their products and may be eligible for market premiums.
 
 (c) Public registry. The National Council shall maintain a public registry of certified operators.
 
 ### Section 7: Water Coordination
 
-(a) Water quality. Agricultural discharges to surface water or groundwater are subject to the water quality standards of the Water Rights, Watershed. Wetlands Act (Statute 43), Section 9.
+(a) Water quality. Agricultural discharges to surface water or groundwater are subject to the water quality standards of the Water Rights, Watershed. Wetlands Act (Statute 6002), Section 9.
 
-(b) Riparian buffers. Agricultural operations shall maintain the riparian buffers required by Statute 43, Section 6, along all surface water bodies on or adjacent to the operation.
+(b) Riparian buffers. Agricultural operations shall maintain the riparian buffers required by Statute 6002, Section 6, along all surface water bodies on or adjacent to the operation.
 
-(c) Water extraction. Agricultural extraction of surface water is subject to Statute 43, Section 3. Extraction of groundwater is subject to Article I, Section 1(j) of the Constitution and Statute 18, Section 8.
+(c) Water extraction. Agricultural extraction of surface water is subject to Statute 6002, Section 3. Extraction of groundwater is subject to Article 1, Section 1(j) of the Constitution and Statute 7004, Section 8.
 
 ### Section 8: Relationship to Other Law
 
-(a) This Act supplements the water quality provisions of Statute 43, the pesticide provisions of Statute 46. The waste provisions of Statute 47.
+(a) This Act supplements the water quality provisions of Statute 6002, the pesticide provisions of Statute 6005. The waste provisions of Statute 6006.
 
-(b) Quantifiable Harm from agricultural activities is actionable under Article I of the Constitution and Annex K.
+(b) Quantifiable Harm from agricultural activities is actionable under Article 1 of the Constitution and Annex 11.
 
-(c) Accreditation under this Act shall be performed by the National Accreditation Body in accordance with Statute 39.
+(c) Accreditation under this Act shall be performed by the National Accreditation Body in accordance with Statute 3010.
 
-(d) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 41).
+(d) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 2003).
 
 ### Section 9: Penalties
 
 (a) An operator who fails to prepare or implement a nutrient management plan under Section 3 is liable on conviction to a fine. The fine shall not exceed the cost of remediation of any resulting environmental harm. An operator who fails to prepare or implement a soil conservation plan under Section 4 is also liable on conviction to a fine not exceeding the cost of remediation.
 
-(b) An operator whose activities cause Quantifiable Harm to a surface water body or to the Property of another, in breach of this Act, is liable on conviction to a fine not exceeding three times the cost of remediation, in addition to civil liability under Article I of the Constitution.
+(b) An operator whose activities cause Quantifiable Harm to a surface water body or to the Property of another, in breach of this Act, is liable on conviction to a fine not exceeding three times the cost of remediation, in addition to civil liability under Article 1 of the Constitution.
 
 ### Section 10: Review
 
@@ -6888,7 +6888,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 The National Council shall publish a review report.
 
-## Statute 50: Biosafety and Genetically Modified Organisms Act
+## Statute 6009: Biosafety and Genetically Modified Organisms Act
 
 ### Section 1: Purpose and Principles
 
@@ -6912,13 +6912,13 @@ In this Act:
 
 (e) "Label" means information. The information must identify a product. The product must contain genetically modified organisms. Alternatively, the product must consist of genetically modified organisms. The information must be displayed on the product. Alternatively, it must be displayed on its packaging.
 
-(f) "Scientific Authority" means the Wildlife Scientific Authority established under Statute 42, Section 5, serving as the scientific authority for the purposes of this Act. It shall be supplemented by members with expertise in molecular biology and biosafety as appointed by the National Council.
+(f) "Scientific Authority" means the Wildlife Scientific Authority established under Statute 6001, Section 5, serving as the scientific authority for the purposes of this Act. It shall be supplemented by members with expertise in molecular biology and biosafety as appointed by the National Council.
 
 ### Section 3: Pre-Release Assessment
 
 (a) Assessment required. A Person shall not conduct an environmental release of a genetically modified organism without an assessment approved by the Scientific Authority.
 
-(b) Content. The assessment shall be conducted by a certifier accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 39), and shall address (i) the characteristics of the organism and the inserted genetic material, (ii) the potential for gene flow to related species, (iii) the potential for the organism to become invasive, (iv) the potential for adverse effects on non-target species. (v) the potential for adverse effects on human health.
+(b) Content. The assessment shall be conducted by a certifier accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010), and shall address (i) the characteristics of the organism and the inserted genetic material, (ii) the potential for gene flow to related species, (iii) the potential for the organism to become invasive, (iv) the potential for adverse effects on non-target species. (v) the potential for adverse effects on human health.
 
 (c) Conditions. The Scientific Authority may approve an environmental release subject to conditions, including monitoring, reporting, buffer zones, and time limits.
 
@@ -6962,13 +6962,13 @@ In this Act:
 
 (a) This Act implements the domestic obligations arising from the international convention on biosafety referenced in the treaties implementation guide.
 
-(b) A genetically modified organism that is a pesticide or a chemical is additionally subject to the Chemicals, Pesticides, and Toxics Act (Statute 46).
+(b) A genetically modified organism that is a pesticide or a chemical is additionally subject to the Chemicals, Pesticides, and Toxics Act (Statute 6005).
 
-(c) Consumer protection aspects of labeling are supplemented by the Consumer Protection Act (Statute 19).
+(c) Consumer protection aspects of labeling are supplemented by the Consumer Protection Act (Statute 3003).
 
-(d) Accreditation under this Act shall be performed by the National Accreditation Body in accordance with Statute 39.
+(d) Accreditation under this Act shall be performed by the National Accreditation Body in accordance with Statute 3010.
 
-(e) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 41).
+(e) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 2003).
 
 ### Section 9: Penalties
 
@@ -6976,13 +6976,13 @@ In this Act:
 
 (b) A Person may commit an offense. The Person places on the market a product in breach of the labeling requirement under Section 6. In that case, the Person is liable on conviction to a fine. The fine must not exceed three times the market value of the product.
 
-(c) Penalties under this Section are in addition to civil liability for Quantifiable Harm. The penalties do not displace that civil liability. The liability includes certain things. These are gene-flow trespass. They are under Article I of the Constitution. They are also under Section 4 of this Act.
+(c) Penalties under this Section are in addition to civil liability for Quantifiable Harm. The penalties do not displace that civil liability. The liability includes certain things. These are gene-flow trespass. They are under Article 1 of the Constitution. They are also under Section 4 of this Act.
 
 ### Section 10: Review
 
 This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall give particular attention to four matters. First, the number and outcome of environmental release assessments. Second, the incidence of gene-flow trespass claims. Third, the effectiveness of coexistence rules and buffer zones. Fourth, consumer awareness of labeling. The National Council shall publish a review report.
 
-## Statute 51: Protected Areas Network Act
+## Statute 6010: Protected Areas Network Act
 
 ### Section 1: Purpose and Principles
 
@@ -6990,9 +6990,9 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 (b) Voluntary acquisition. Protected areas under this Act shall be established only through the voluntary sale of land or conservation easements by willing sellers. No compulsory reservation of private land is authorized.
 
-(c) Systematic representation. The network shall be designed to ensure the representation of all major ecosystem types, the viability of species populations under Statute 42, Section 10. The connectivity of protected areas through corridors.
+(c) Systematic representation. The network shall be designed to ensure the representation of all major ecosystem types, the viability of species populations under Statute 6001, Section 10. The connectivity of protected areas through corridors.
 
-(d) Mixed management. Protected areas may be managed by government agencies, community conservancies under Statute 42, non-profit associations. Private operators, as best serves the conservation objective.
+(d) Mixed management. Protected areas may be managed by government agencies, community conservancies under Statute 6001, non-profit associations. Private operators, as best serves the conservation objective.
 
 ### Section 2: Definitions
 
@@ -7000,7 +7000,7 @@ In this Act:
 
 (a) "Protected area" means a geographically defined area. The area must be designated or managed for a purpose. The purpose is to achieve certain things. These are the long-term conservation of nature. They also include associated ecosystem services. They also include cultural values.
 
-(b) "Conservation easement" has the meaning given in certain statutes. These are the Forest Stewardship and Wildfire Act (Statute 44), Section 13. They also include the Wildlife, Endangered Species, and Invasive Species Act (Statute 42), Section 13.
+(b) "Conservation easement" has the meaning given in certain statutes. These are the Forest Stewardship and Wildfire Act (Statute 6003), Section 13. They also include the Wildlife, Endangered Species, and Invasive Species Act (Statute 6001), Section 13.
 
 (c) "Corridor" means an area of land or water. The area must connect two or more protected areas. The area must facilitate certain things. These are the movement of species. They also include the maintenance of ecological processes.
 
@@ -7008,13 +7008,13 @@ In this Act:
 
 (e) "Protected areas fund" means the fund established under Section 7 for the acquisition of land and conservation easements.
 
-(f) "Scientific Authority" means the Wildlife Scientific Authority established under Statute 42, Section 5, serving as the scientific authority for the purposes of this Act.
+(f) "Scientific Authority" means the Wildlife Scientific Authority established under Statute 6001, Section 5, serving as the scientific authority for the purposes of this Act.
 
 ### Section 3: Ecosystem Assessment and Network Plan
 
 (a) Assessment. The Scientific Authority shall conduct and periodically update an assessment of the ecosystems of the territory, classifying them by type, mapping their distribution. Identifying the representation of each type within the existing protected areas network.
 
-(b) Gap analysis. The assessment shall identify ecosystem representation gaps, species under Statute 42, Section 10, whose habitat is inadequately protected. Opportunities for corridor connections between existing protected areas.
+(b) Gap analysis. The assessment shall identify ecosystem representation gaps, species under Statute 6001, Section 10, whose habitat is inadequately protected. Opportunities for corridor connections between existing protected areas.
 
 (c) Network plan. The Scientific Authority shall prepare a protected areas network plan identifying priority areas for acquisition or easement, based on the gap analysis. The plan shall be published and shall be updated every five years.
 
@@ -7026,27 +7026,27 @@ In this Act:
 
 (b) Just compensation. The price paid for land acquired under this Section shall reflect the full fair market value of the land and any improvements, and, where only a partial interest is acquired, the reduction in value of the retained land.
 
-(c) Priority. Acquisition shall be prioritized in accordance with the network plan under Section 3, with priority given to (i) ecosystem representation gaps, (ii) habitat for species listed as endangered under Statute 42, Section 10. (iii) corridors connecting existing protected areas.
+(c) Priority. Acquisition shall be prioritized in accordance with the network plan under Section 3, with priority given to (i) ecosystem representation gaps, (ii) habitat for species listed as endangered under Statute 6001, Section 10. (iii) corridors connecting existing protected areas.
 
-(d) Land registry. All acquisitions under this Section shall be recorded in the land registry. Any conservation easement shall be binding on successors in title in accordance with Statute 42, Section 13, or Statute 44, Section 13, as applicable.
+(d) Land registry. All acquisitions under this Section shall be recorded in the land registry. Any conservation easement shall be binding on successors in title in accordance with Statute 6001, Section 13, or Statute 6003, Section 13, as applicable.
 
 ### Section 5: Management
 
 (a) Management plan. Each protected area shall have a management plan, prepared by the management body and approved by the Scientific Authority, addressing (i) the conservation objectives, (ii) the permitted and prohibited uses, (iii) the monitoring program, and (iv) the budget.
 
-(b) Permitted uses. Within a protected area, activities that are compatible with the conservation objectives are permitted. This includes including sustainable harvesting under Statute 42, eco-tourism, research, education, and traditional use by local communities. Activities that cause Quantifiable Harm to the protected values are prohibited.
+(b) Permitted uses. Within a protected area, activities that are compatible with the conservation objectives are permitted. This includes including sustainable harvesting under Statute 6001, eco-tourism, research, education, and traditional use by local communities. Activities that cause Quantifiable Harm to the protected values are prohibited.
 
-(c) Sustainable use. Where a protected area includes habitat for species managed under Statute 42, the management plan shall incorporate the relevant quotas and non-detriment findings.
+(c) Sustainable use. Where a protected area includes habitat for species managed under Statute 6001, the management plan shall incorporate the relevant quotas and non-detriment findings.
 
-(d) Management bodies. A protected area may be managed by (i) a government agency, (ii) a community conservancy under Statute 42, Section 3(c), (iii) a non-profit association. (iv) a private operator under contract, as the National Council shall determine in consultation with affected rights-holders and local communities.
+(d) Management bodies. A protected area may be managed by (i) a government agency, (ii) a community conservancy under Statute 6001, Section 3(c), (iii) a non-profit association. (iv) a private operator under contract, as the National Council shall determine in consultation with affected rights-holders and local communities.
 
 ### Section 6: Marine Protected Areas
 
-Marine protected areas established under the Coastal and Marine Ecosystems Act (Statute 48), Section 9, shall be part of the protected areas network under this Act. The network plan under Section 3 shall include marine ecosystems and shall identify marine representation gaps.
+Marine protected areas established under the Coastal and Marine Ecosystems Act (Statute 6007), Section 9, shall be part of the protected areas network under this Act. The network plan under Section 3 shall include marine ecosystems and shall identify marine representation gaps.
 
 ### Section 7: Funding
 
-(a) Revolving fund. The protected areas fund is hereby established as a ring-fenced revolving fund in accordance with Article VI, Section 14 of the Constitution.
+(a) Revolving fund. The protected areas fund is hereby established as a ring-fenced revolving fund in accordance with Article 6, Section 14 of the Constitution.
 
 (b) Sources. The protected areas fund shall be funded by (i) appropriations by the National Council, (ii) donations from Persons and non-profit associations, (iii) revenue from eco-tourism and sustainable use within protected areas, and (iv) revenue from environmental certification and offset programs under Statutes 42, 43, and 44.
 
@@ -7054,29 +7054,29 @@ Marine protected areas established under the Coastal and Marine Ecosystems Act (
 
 ### Section 8: Relationship to Other Law
 
-(a) Protected areas established under this Act supplement, and do not displace, the habitat protections of Statute 42, Section 13, the high-conservation-value forest protections of Statute 44, Section 6, the wetland protections of Statute 43, Section 5. The marine protected areas of Statute 48, Section 9.
+(a) Protected areas established under this Act supplement, and do not displace, the habitat protections of Statute 6001, Section 13, the high-conservation-value forest protections of Statute 6003, Section 6, the wetland protections of Statute 6002, Section 5. The marine protected areas of Statute 6007, Section 9.
 
 (b) The rights of surface owners and community conservancies under Statutes 42, 43. 44 are not affected by this Act except to the extent that the owner voluntarily sells land or an easement under Section 4.
 
-(c) Quantifiable Harm to a protected area is actionable under Article I of the Constitution by the management body or by the holder of the rights affected.
+(c) Quantifiable Harm to a protected area is actionable under Article 1 of the Constitution by the management body or by the holder of the rights affected.
 
-(d) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 41).
+(d) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 2003).
 
 ### Section 9: Review
 
 This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall give particular attention to four matters. First, the representation of ecosystems within the network. Second, the number and area of acquisitions and easements. Third, the management effectiveness of protected areas. Fourth, the adequacy of funding. The National Council shall publish a review report.
 
-## Statute 52: Carbon Cap-and-Trade Act
+## Statute 6011: Carbon Cap-and-Trade Act
 
 ### Section 1: Purpose and Principles
 
-(a) This Act establishes a market for greenhouse gas emission allowances, creating a demand-side mechanism that complements the carbon sequestration rights created under the Forest Stewardship and Wildfire Act (Statute 44), Section 7.
+(a) This Act establishes a market for greenhouse gas emission allowances, creating a demand-side mechanism that complements the carbon sequestration rights created under the Forest Stewardship and Wildfire Act (Statute 6003), Section 7.
 
 (b) Market mechanism. The reduction of greenhouse gas emissions shall be achieved through a cap-and-trade system in which the total quantity of allowances is fixed and declines over time, allowing the market to determine the price and the location of reductions.
 
 (c) Revenue. Revenue from the auction of emission allowances shall be directed to environmental revolving funds and shall not be used for general government expenditure.
 
-(d) Offset integration. Carbon credits generated under Statute 44, Section 7, and under equivalent international standards recognized by the Scientific Authority, may be used to satisfy obligations under this Act.
+(d) Offset integration. Carbon credits generated under Statute 6003, Section 7, and under equivalent international standards recognized by the Scientific Authority, may be used to satisfy obligations under this Act.
 
 ### Section 2: Definitions
 
@@ -7090,13 +7090,13 @@ In this Act:
 
 (d) "Auction" means a process. In the process, emission allowances are sold. The seller is the National Council. The buyer is the highest bidder.
 
-(e) "Carbon credit" means a verified unit. The unit must be of greenhouse gas reduction. Alternatively, it must be of greenhouse gas removal. The unit is generated under one of two things. First, the Forest Stewardship and Wildfire Act (Statute 44), Section 7. Second, an equivalent standard. The standard must be recognized by the Scientific Authority.
+(e) "Carbon credit" means a verified unit. The unit must be of greenhouse gas reduction. Alternatively, it must be of greenhouse gas removal. The unit is generated under one of two things. First, the Forest Stewardship and Wildfire Act (Statute 6003), Section 7. Second, an equivalent standard. The standard must be recognized by the Scientific Authority.
 
 (f) "Carbon dioxide equivalent" means a quantity. The quantity is of a greenhouse gas. The quantity is multiplied by its global warming potential. The potential is relative to carbon dioxide. The determination is by the Scientific Authority.
 
 (g) "Compliance period" means a period of three years during which covered facilities must surrender emission allowances or carbon credits equal to their verified emissions.
 
-(h) "Scientific Authority" means the Wildlife Scientific Authority established under Statute 42, Section 5, serving as the scientific authority for the purposes of this Act, supplemented by members with expertise in atmospheric science and emissions measurement as appointed by the National Council.
+(h) "Scientific Authority" means the Wildlife Scientific Authority established under Statute 6001, Section 5, serving as the scientific authority for the purposes of this Act, supplemented by members with expertise in atmospheric science and emissions measurement as appointed by the National Council.
 
 ### Section 3: Cap and Decline
 
@@ -7110,7 +7110,7 @@ In this Act:
 
 (a) Threshold. A facility that emits greenhouse gases at or above a threshold set by the Scientific Authority is a covered facility. The threshold shall be set to capture the major sources of emissions while excluding small sources that are not cost-effective to regulate under this Act.
 
-(b) Registration. The operator of a covered facility shall register the facility with the National Council and shall report annual emissions, verified by a certifier accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 39).
+(b) Registration. The operator of a covered facility shall register the facility with the National Council and shall report annual emissions, verified by a certifier accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010).
 
 (c) Surrender obligation. At the end of each compliance period, the operator of a covered facility shall surrender emission allowances and carbon credits equal to the verified emissions of the facility during the period.
 
@@ -7118,7 +7118,7 @@ In this Act:
 
 (a) Auction. Emission allowances shall be sold by auction conducted by the National Council at intervals of not less than once per year. The auction shall be open to any Person, and allowances shall be sold to the highest bidders.
 
-(b) No free allocation. All emission allowances shall be sold by auction under subsection (a). No allowance shall be allocated free of charge to any covered facility or sector. To address the risk of carbon leakage, meaning the relocation of emissions to jurisdictions without equivalent carbon pricing, the National Council may impose a border carbon adjustment on imports from jurisdictions without an equivalent carbon price. The adjustment shall reflect the carbon content of the imported goods, determined by a certifier accredited under Statute 39, and the prevailing auction price of allowances. The border carbon adjustment shall be consistent with the international trade obligations of the Republic. The National Council shall determine equivalence on the basis of a published methodology. That methodology evaluates whether the exporting jurisdiction has a carbon pricing mechanism covering substantially the same sectors and gases, and achieving comparable carbon cost levels, as this Act. Imported goods from jurisdictions with an equivalent carbon pricing mechanism shall be exempt from the border carbon adjustment. Exporters in the Republic shall be eligible for a rebate of emission allowance costs for goods exported to jurisdictions with equivalent carbon pricing, to maintain export competitiveness. Any border carbon adjustment imposed under this subsection shall be subject to judicial review in the Administrative Court on the grounds that it is inconsistent with the Republic's international trade obligations or that the equivalence determination was arbitrary or unsupported by evidence.
+(b) No free allocation. All emission allowances shall be sold by auction under subsection (a). No allowance shall be allocated free of charge to any covered facility or sector. To address the risk of carbon leakage, meaning the relocation of emissions to jurisdictions without equivalent carbon pricing, the National Council may impose a border carbon adjustment on imports from jurisdictions without an equivalent carbon price. The adjustment shall reflect the carbon content of the imported goods, determined by a certifier accredited under Statute 3010, and the prevailing auction price of allowances. The border carbon adjustment shall be consistent with the international trade obligations of the Republic. The National Council shall determine equivalence on the basis of a published methodology. That methodology evaluates whether the exporting jurisdiction has a carbon pricing mechanism covering substantially the same sectors and gases, and achieving comparable carbon cost levels, as this Act. Imported goods from jurisdictions with an equivalent carbon pricing mechanism shall be exempt from the border carbon adjustment. Exporters in the Republic shall be eligible for a rebate of emission allowance costs for goods exported to jurisdictions with equivalent carbon pricing, to maintain export competitiveness. Any border carbon adjustment imposed under this subsection shall be subject to judicial review in the Administrative Court on the grounds that it is inconsistent with the Republic's international trade obligations or that the equivalence determination was arbitrary or unsupported by evidence.
 
 (c) Banking. A Person who holds an emission allowance may bank it for use in a subsequent compliance period. Banked allowances remain valid subject to the cap.
 
@@ -7126,21 +7126,21 @@ In this Act:
 
 ### Section 6: Carbon Credits as Offsets
 
-(a) Recognition. A carbon credit generated under Statute 44, Section 7, may be surrendered in lieu of an emission allowance under Section 4(c), subject to the limits in subsection (b).
+(a) Recognition. A carbon credit generated under Statute 6003, Section 7, may be surrendered in lieu of an emission allowance under Section 4(c), subject to the limits in subsection (b).
 
 (b) Limit. A covered facility may satisfy not more than ten percent of its surrender obligation through carbon credits. The Scientific Authority may adjust this limit every five years on the basis of the supply of credits and the integrity of the offset market.
 
-(c) International credits. A carbon credit generated under an international standard recognized by the Scientific Authority may be surrendered on the same terms as a domestic credit, provided that the standard ensures additionality, permanence. Verification equivalent to Statute 44, Section 7.
+(c) International credits. A carbon credit generated under an international standard recognized by the Scientific Authority may be surrendered on the same terms as a domestic credit, provided that the standard ensures additionality, permanence. Verification equivalent to Statute 6003, Section 7.
 
 ### Section 7: Revenue
 
-(a) Revolving fund. The carbon auction revenue account is hereby established as a ring-fenced revolving fund in accordance with Article VI, Section 14 of the Constitution.
+(a) Revolving fund. The carbon auction revenue account is hereby established as a ring-fenced revolving fund in accordance with Article 6, Section 14 of the Constitution.
 
-(b) Use of revenue. Revenue from the auction of emission allowances shall be applied to (i) the acquisition of carbon sequestration rights and conservation easements under Statute 44, Section 7, and Statute 51, Section 4, (ii) research into low-emission technologies, (iii) the operations of the Scientific Authority under this Act. (iv) a per-capita rebate to residents of the Republic, distributed annually, to offset the consumer cost of carbon pricing. The proportion allocated to the per-capita rebate shall not be less than fifty percent.
+(b) Use of revenue. Revenue from the auction of emission allowances shall be applied to (i) the acquisition of carbon sequestration rights and conservation easements under Statute 6003, Section 7, and Statute 6010, Section 4, (ii) research into low-emission technologies, (iii) the operations of the Scientific Authority under this Act. (iv) a per-capita rebate to residents of the Republic, distributed annually, to offset the consumer cost of carbon pricing. The proportion allocated to the per-capita rebate shall not be less than fifty percent.
 
 ### Section 8: Monitoring and Enforcement
 
-(a) Verification. Emissions reported by a covered facility under Section 4(b) shall be verified by a certifier accredited by the National Accreditation Body under Statute 39. The verification shall confirm the accuracy of the measurement methods, the completeness of the emissions inventory, and the consistency of reporting.
+(a) Verification. Emissions reported by a covered facility under Section 4(b) shall be verified by a certifier accredited by the National Accreditation Body under Statute 3010. The verification shall confirm the accuracy of the measurement methods, the completeness of the emissions inventory, and the consistency of reporting.
 
 (b) Penalty for excess emissions. A covered facility that fails to surrender sufficient allowances and credits under Section 4(c) shall be liable to a penalty equal to three times the average auction price of an allowance for each metric tonne of carbon dioxide equivalent in excess. Shall surrender the deficit allowances in the following compliance period.
 
@@ -7148,15 +7148,15 @@ In this Act:
 
 ### Section 9: Relationship to Other Law
 
-(a) This Act creates the demand-side complement to the carbon sequestration rights established under Statute 44, Section 7.
+(a) This Act creates the demand-side complement to the carbon sequestration rights established under Statute 6003, Section 7.
 
-(b) Emissions that cause Quantifiable Harm remain actionable under Article I of the Constitution and Annex K, independently of compliance with this Act.
+(b) Emissions that cause Quantifiable Harm remain actionable under Article 1 of the Constitution and Annex 11, independently of compliance with this Act.
 
-(c) Accreditation under this Act shall be performed by the National Accreditation Body in accordance with Statute 39.
+(c) Accreditation under this Act shall be performed by the National Accreditation Body in accordance with Statute 3010.
 
 (d) The international conventions on climate change and on greenhouse gas emissions referenced in the treaties implementation guide shall be implemented in part through this Act.
 
-(e) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 41).
+(e) Disputes between investors and the government arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 2003).
 
 ### Section 10: Review
 
@@ -7164,19 +7164,19 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 ### Section 11: Environmental Quality Threshold Regulations
 
-(a) The National Council is authorized to issue implementing regulations establishing specific numeric thresholds for noise, odor, light, and ambient air quality. This authority is in accordance with Annex K, Sections 2 and 4 of the Constitution. Those sections provide that such thresholds shall be established by statute or by regulation under statutory authority.
+(a) The National Council is authorized to issue implementing regulations establishing specific numeric thresholds for noise, odor, light, and ambient air quality. This authority is in accordance with Annex 11, Sections 2 and 4 of the Constitution. Those sections provide that such thresholds shall be established by statute or by regulation under statutory authority.
 
-(b) Regulations issued under this Section shall include the following. First, noise thresholds for residential, commercial, and industrial areas, measured at the property boundary. Second, odor thresholds for identified substances, set by the Scientific Authority established under Statute 42, Section 5. Third, light thresholds for residential and commercial areas, measured at the property boundary. Fourth, ambient air quality standards for particulate matter and identified pollutants. These standards shall be expressed as concentrations not to be exceeded in outdoor air at any monitoring point within a populated area.
+(b) Regulations issued under this Section shall include the following. First, noise thresholds for residential, commercial, and industrial areas, measured at the property boundary. Second, odor thresholds for identified substances, set by the Scientific Authority established under Statute 6001, Section 5. Third, light thresholds for residential and commercial areas, measured at the property boundary. Fourth, ambient air quality standards for particulate matter and identified pollutants. These standards shall be expressed as concentrations not to be exceeded in outdoor air at any monitoring point within a populated area.
 
-(c) Regulations issued under this Section shall be subject to the sunset requirement of Article VII, Section 11 of the Constitution. Each regulation shall be reviewed by the National Council not later than five years after issuance and shall be reissued, amended, or allowed to expire. Failure to reissue shall cause the regulation to expire.
+(c) Regulations issued under this Section shall be subject to the sunset requirement of Article 7, Section 11 of the Constitution. Each regulation shall be reviewed by the National Council not later than five years after issuance and shall be reissued, amended, or allowed to expire. Failure to reissue shall cause the regulation to expire.
 
-(d) Nothing in this Section or in any regulation issued under it shall limit the tort remedies available under Annex K or under Article I of the Constitution. Compliance with a regulatory threshold shall not constitute a defense to a tort action where the actual harm caused exceeds the regulatory threshold.
+(d) Nothing in this Section or in any regulation issued under it shall limit the tort remedies available under Annex 11 or under Article 1 of the Constitution. Compliance with a regulatory threshold shall not constitute a defense to a tort action where the actual harm caused exceeds the regulatory threshold.
 
-## Statute 53: Securities and Capital Markets Act
+## Statute 4003: Securities and Capital Markets Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article VI (Economic Framework) of the Constitution. Its purpose is to enable capital formation through the issuance, trading, and holding of securities, and the operation of investment funds. It does so by means of a disclosure-based regime that requires no government approval to issue, list, or trade securities. No Person shall be required to obtain a license, permit, or approval from any official or body to issue securities. No Person shall be required to obtain a license, permit, or approval to establish or operate a securities Exchange. No Person shall be required to obtain a license, permit, or approval to establish or operate an investment fund. The only exceptions are the filing and registration obligations set out in this Act. Those obligations exist for the publication of information only. They confer no discretion to approve or disapprove the merits of any security or transaction.
+This Act is enacted pursuant to the authority of Article 6 (Economic Framework) of the Constitution. Its purpose is to enable capital formation through the issuance, trading, and holding of securities, and the operation of investment funds. It does so by means of a disclosure-based regime that requires no government approval to issue, list, or trade securities. No Person shall be required to obtain a license, permit, or approval from any official or body to issue securities. No Person shall be required to obtain a license, permit, or approval to establish or operate a securities Exchange. No Person shall be required to obtain a license, permit, or approval to establish or operate an investment fund. The only exceptions are the filing and registration obligations set out in this Act. Those obligations exist for the publication of information only. They confer no discretion to approve or disapprove the merits of any security or transaction.
 
 ### Section 2: Definitions
 
@@ -7211,7 +7211,7 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 (c) The Disclosure document shall contain, at a minimum:
    1. A description of the Issuer's business, history, and principal assets.
-   2. Audited financial statements prepared in accordance with a recognized accounting standard, audited by an independent auditor accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 39).
+   2. Audited financial statements prepared in accordance with a recognized accounting standard, audited by an independent auditor accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010).
    3. A statement of the material risks of the investment.
    4. The intended use of the proceeds.
    5. The identity and background of the directors, officers, and principal holders of the Issuer.
@@ -7236,13 +7236,13 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 (c) The following Persons shall be liable jointly and severally with the Issuer under this Section. This applies where the misstatement or omission is in a part of the Disclosure document for which they are responsible. The liable Persons are: every Person who signed the Disclosure document, every director or officer of the Issuer at the time of filing. Every underwriter who purchased the Securities from the Issuer with a view to distribution. A Person other than the Issuer may avoid liability. To do so, the Person must establish that, after reasonable investigation, it had reasonable ground to believe and did believe that the statements made were true and that there was no material omission.
 
-(d) An auditor shall be liable under this Section for any material misstatement or omission in the audited financial statements that it certified. This applies where the auditor failed to conduct the audit in accordance with the applicable auditing standard. The standard must be accredited under the Conformity Assessment and Accreditation Act (Statute 39).
+(d) An auditor shall be liable under this Section for any material misstatement or omission in the audited financial statements that it certified. This applies where the auditor failed to conduct the audit in accordance with the applicable auditing standard. The standard must be accredited under the Conformity Assessment and Accreditation Act (Statute 3010).
 
 (e) A purchaser shall be entitled to rescission. The purchaser may recover the consideration paid for the Security together with interest at ten percent per annum from the date of payment. This is less any income received. If the Security has been sold, the purchaser may recover damages equal to the purchase price less the proceeds of sale. The court may, in addition, award damages for any further Quantifiable Harm proved.
 
 (f) No contractual term may exclude or limit the liability of an Issuer under this Section.
 
-(g) The liability established by this Section is in addition to. Does not displace, any right of action for fraud under Article I of the Constitution, the Consumer Protection Act (Statute 19), or the general law of contract and tort.
+(g) The liability established by this Section is in addition to. Does not displace, any right of action for fraud under Article 1 of the Constitution, the Consumer Protection Act (Statute 3003), or the general law of contract and tort.
 
 ### Section 5: Exchanges and Self-Regulation
 
@@ -7250,11 +7250,11 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 (b) Listing standards adopted by an Exchange shall be contractual terms between the Exchange and any Issuer that chooses to list. The Exchange shall be free to set standards that are more or less demanding than those of any other Exchange.
 
-(c) An Exchange may obtain voluntary certification of its surveillance, clearing, and settlement arrangements. The certification shall be from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 39). Certification is voluntary. It creates no monopoly or privilege.
+(c) An Exchange may obtain voluntary certification of its surveillance, clearing, and settlement arrangements. The certification shall be from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010). Certification is voluntary. It creates no monopoly or privilege.
 
 (d) The rules of an Exchange shall be enforceable as contracts among the Exchange, its listed Issuers, and its participants. An Exchange may impose fines, suspend trading, or delist a Security in accordance with its published rules.
 
-(e) No Exchange shall be granted, and no law shall confer, any exclusive right to list or trade any class of Securities. Any agreement or conduct that restrains competition among Exchanges shall be governed by the Competition Act (Statute 21).
+(e) No Exchange shall be granted, and no law shall confer, any exclusive right to list or trade any class of Securities. Any agreement or conduct that restrains competition among Exchanges shall be governed by the Competition Act (Statute 3005).
 
 (f) An Exchange shall afford its participants a fair procedure, including notice and an opportunity to be heard, before imposing any sanction under its rules.
 
@@ -7262,9 +7262,9 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 (a) An investment fund shall operate by registration under Section 3 and by filing with the Registrar a statement of (i) its investment objectives and policies, (ii) its fee structure, (iii) the identity of its manager and custodian. (iv) the procedures for the issue and redemption of its units. No license shall be required to establish or operate an investment fund.
 
-(b) An investment fund shall appoint an independent custodian, being a bank under the Banking Resolution and Deposit Insurance Act (Statute 36) or a trust company under the Trust Act (Statute 29). Shall hold the assets of the fund segregated from the assets of the manager and the custodian. The assets of the fund shall be trust Property for the benefit of the unitholders.
+(b) An investment fund shall appoint an independent custodian, being a bank under the Banking Resolution and Deposit Insurance Act (Statute 4001) or a trust company under the Trust Act (Statute 3007). Shall hold the assets of the fund segregated from the assets of the manager and the custodian. The assets of the fund shall be trust Property for the benefit of the unitholders.
 
-(c) An investment fund shall procure an annual audit by an independent auditor accredited under the Conformity Assessment and Accreditation Act (Statute 39).
+(c) An investment fund shall procure an annual audit by an independent auditor accredited under the Conformity Assessment and Accreditation Act (Statute 3010).
 
 (d) Units or shares issued by an investment fund are Securities for the purposes of this Act. A public offering of such units shall comply with Section 3.
 
@@ -7274,7 +7274,7 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 ### Section 7: Market Conduct
 
-(a) An Insider who purchases or sells a Security while in possession of material non-public information, in breach of a duty of trust or confidence owed to the Issuer, to the source of the information. To the other party to the transaction, commits fraud against the persons injured by the transaction and is liable to them under Article I of the Constitution and the Consumer Protection Act (Statute 19).
+(a) An Insider who purchases or sells a Security while in possession of material non-public information, in breach of a duty of trust or confidence owed to the Issuer, to the source of the information. To the other party to the transaction, commits fraud against the persons injured by the transaction and is liable to them under Article 1 of the Constitution and the Consumer Protection Act (Statute 3003).
 
 (b) A Person who communicates material non-public information to another Person, in breach of a duty as described in subsection (a). A Person who receives such information knowing of the breach, shall be jointly and severally liable with the Insider who traded.
 
@@ -7288,7 +7288,7 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 (e) The remedies available under this Section shall be civil, and shall include damages, rescission, and injunctive relief. Where the conduct was willful, the court may award damages up to three times the loss suffered or the gain made, whichever is greater.
 
-(f) Nothing in this Section creates a criminal offense separate from fraud as defined by the general law and the Criminal Procedure Act (Statute 2).
+(f) Nothing in this Section creates a criminal offense separate from fraud as defined by the general law and the Criminal Procedure Act (Organic Statute 701).
 
 ### Section 8: Cross-border Offerings
 
@@ -7298,25 +7298,25 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 (c) Foreign Issuers and foreign investors shall enjoy national treatment and most-favored-nation treatment equal to that accorded to domestic Issuers and investors. No additional filing, fee, or condition shall be imposed on them by reason only of their foreign status.
 
-(d) Judgments, arbitral awards, and regulatory information relating to Securities obtained from a jurisdiction of equivalent standing shall be recognized and enforced in accordance with the Civil Procedure Act (Statute 32).
+(d) Judgments, arbitral awards, and regulatory information relating to Securities obtained from a jurisdiction of equivalent standing shall be recognized and enforced in accordance with the Civil Procedure Act (Statute 2001).
 
 ### Section 9: Relationship to Other Law
 
-(a) Securities fraud, market manipulation, and unfair contract terms remain actionable under Article I of the Constitution and the Consumer Protection Act (Statute 19), and this Act supplements, and does not displace, those remedies.
+(a) Securities fraud, market manipulation, and unfair contract terms remain actionable under Article 1 of the Constitution and the Consumer Protection Act (Statute 3003), and this Act supplements, and does not displace, those remedies.
 
-(b) Anti-competitive conduct by an Exchange, an Issuer, a fund, or any participant shall be governed by the Competition Act (Statute 21).
+(b) Anti-competitive conduct by an Exchange, an Issuer, a fund, or any participant shall be governed by the Competition Act (Statute 3005).
 
-(c) The beneficial ownership disclosure of Issuers and the prevention of money laundering in Securities transactions shall be governed by the Financial Integrity Act (Statute 25).
+(c) The beneficial ownership disclosure of Issuers and the prevention of money laundering in Securities transactions shall be governed by the Financial Integrity Act (Organic Statute 709).
 
-(d) The insolvency of an Issuer, an Exchange, or an investment fund shall be governed by the Bankruptcy and Insolvency Act (Statute 16).
+(d) The insolvency of an Issuer, an Exchange, or an investment fund shall be governed by the Bankruptcy and Insolvency Act (Statute 3002).
 
-(e) Custody and trust arrangements under this Act shall be governed by the Trust Act (Statute 29). Security interests in Securities by the Secured Transactions Act (Statute 31).
+(e) Custody and trust arrangements under this Act shall be governed by the Trust Act (Statute 3007). Security interests in Securities by the Secured Transactions Act (Statute 3009).
 
-(f) The legal form and registration of an Issuer, an Exchange. A fund as a business Entity shall be governed by the Business Entities and Registration Act (Statute 27).
+(f) The legal form and registration of an Issuer, an Exchange. A fund as a business Entity shall be governed by the Business Entities and Registration Act (Organic Statute 711).
 
-(g) Disputes arising under this Act may be resolved by arbitration in accordance with the Civil Procedure Act (Statute 32). Disputes between a foreign investor and the Republic may be resolved under the Investor Dispute Chamber Act (Statute 41).
+(g) Disputes arising under this Act may be resolved by arbitration in accordance with the Civil Procedure Act (Statute 2001). Disputes between a foreign investor and the Republic may be resolved under the Investor Dispute Chamber Act (Statute 2003).
 
-(h) Nothing in this Act overrides any right guaranteed by Article II of the Constitution.
+(h) Nothing in this Act overrides any right guaranteed by Article 2 of the Constitution.
 
 ### Section 10: Penalties
 
@@ -7326,7 +7326,7 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 (c) A Person who misappropriates assets held in custody under Section 4 commits an offense. The same applies to misappropriation under Section 6. The Person is liable on conviction to imprisonment for a term not exceeding ten years. The Person is also liable to civil liability for the full amount misappropriated.
 
-(d) Penalties under this Section are in addition to civil liability for Quantifiable Harm under Article I of the Constitution. The penalties do not displace that civil liability.
+(d) Penalties under this Section are in addition to civil liability for Quantifiable Harm under Article 1 of the Constitution. The penalties do not displace that civil liability.
 
 (e) Proceedings for an offense under this Section shall be commenced within five years. The period runs from the date on which the offense was discovered. It also runs from the date on which the offense reasonably should have been discovered.
 
@@ -7340,11 +7340,11 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 The National Council shall publish a review report.
 
-## Statute 54: Insurance Regulation Act
+## Statute 4004: Insurance Regulation Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article VI (Economic Framework) of the Constitution. Its purpose is to enable the formation and operation of markets for insurance, including marine, cargo, liability, life, property, and reinsurance business. It does so through a regime of solvency disclosure certified by private actuaries. It also protects policyholder funds through segregation and trust requirements. No Person shall be required to obtain a license or product approval to act as an Insurer, to set premium rates, or to issue a policy form. No regulatory agency or commissioner of insurance shall be established by this Act.
+This Act is enacted pursuant to the authority of Article 6 (Economic Framework) of the Constitution. Its purpose is to enable the formation and operation of markets for insurance, including marine, cargo, liability, life, property, and reinsurance business. It does so through a regime of solvency disclosure certified by private actuaries. It also protects policyholder funds through segregation and trust requirements. No Person shall be required to obtain a license or product approval to act as an Insurer, to set premium rates, or to issue a policy form. No regulatory agency or commissioner of insurance shall be established by this Act.
 
 ### Section 2: Definitions
 
@@ -7362,7 +7362,7 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 (g) "Solvency margin" means the excess of the assets of an Insurer over its Technical provisions and other identifiable liabilities.
 
-(h) "Actuary" means a Person accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 39) to certify the solvency of Insurers.
+(h) "Actuary" means a Person accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010) to certify the solvency of Insurers.
 
 (i) "Intermediary" means a Person, other than an Insurer, who arranges, advises on. Places contracts of insurance between an Insurer and a Policyholder, and includes brokers and agents.
 
@@ -7371,7 +7371,7 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 ### Section 3: Insurer Registration
 
 (a) A Person shall, before carrying on the business of insurance, register as an Insurer by filing with the Registrar for publication in the public insurance registry:
-   1. Its name and the legal form under which it is established, registered under the Business Entities and Registration Act (Statute 27).
+   1. Its name and the legal form under which it is established, registered under the Business Entities and Registration Act (Organic Statute 711).
    2. A certification by an Actuary that the Insurer's Technical provisions are fully covered by identifiable assets and that its Solvency margin is not less than ten percent of its net written Premium in the preceding twelve months, or, for a new Insurer, not less than the amount of its paid-in capital.
    3. The classes of insurance business it intends to write.
 
@@ -7383,11 +7383,11 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 ### Section 4: Policyholder Protection
 
-(a) An Insurer shall hold all Premiums received in trust for the benefit of Policyholders. The Insurer shall also hold all assets backing its Technical provisions in trust. These funds shall be segregated from the assets of the Insurer and of its shareholders. These funds shall be held in a trust account with an independent custodian. The custodian must be a bank under the Banking Resolution and Deposit Insurance Act (Statute 36). Alternatively, the custodian must be a trust company under the Trust Act (Statute 29).
+(a) An Insurer shall hold all Premiums received in trust for the benefit of Policyholders. The Insurer shall also hold all assets backing its Technical provisions in trust. These funds shall be segregated from the assets of the Insurer and of its shareholders. These funds shall be held in a trust account with an independent custodian. The custodian must be a bank under the Banking Resolution and Deposit Insurance Act (Statute 4001). Alternatively, the custodian must be a trust company under the Trust Act (Statute 3007).
 
-(b) The assets backing Technical provisions shall consist only of the following. First, cash. Second, deposits with a solvent bank. Third, negotiable instruments issued or governed under the Negotiable Instruments and Payment Systems Act (Statute 55). Fourth, government bonds. Fifth, readily marketable securities.
+(b) The assets backing Technical provisions shall consist only of the following. First, cash. Second, deposits with a solvent bank. Third, negotiable instruments issued or governed under the Negotiable Instruments and Payment Systems Act (Statute 4005). Fourth, government bonds. Fifth, readily marketable securities.
 
-(c) The trust funds and segregated assets described in this Section shall not form part of the estate of an insolvent Insurer. They shall be distributed to Policyholders in priority to all other creditors. This distribution shall be in accordance with the Trust Act (Statute 29) and Section 8 of this Act.
+(c) The trust funds and segregated assets described in this Section shall not form part of the estate of an insolvent Insurer. They shall be distributed to Policyholders in priority to all other creditors. This distribution shall be in accordance with the Trust Act (Statute 3007) and Section 8 of this Act.
 
 (d) An Insurer shall publish in the public insurance registry, within thirty days of the end of each calendar quarter, a statement of the balance and composition of the trust accounts held under this Section.
 
@@ -7406,13 +7406,13 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 (c) An equivalence determination under this Section shall be informational only. It shall not constitute an approval of any Insurer. It also shall not constitute an approval of any product.
 
-(d) Insolvency proceedings may occur in a cross-border Insurer's home jurisdiction. Such proceedings shall be recognized in the Republic. Recognition is in accordance with the Bankruptcy and Insolvency Act (Statute 16). It is also in accordance with the Civil Procedure Act (Statute 32).
+(d) Insolvency proceedings may occur in a cross-border Insurer's home jurisdiction. Such proceedings shall be recognized in the Republic. Recognition is in accordance with the Bankruptcy and Insolvency Act (Statute 3002). It is also in accordance with the Civil Procedure Act (Statute 2001).
 
 ### Section 6: Intermediaries
 
-(a) No license shall be required to act as an Intermediary. An Intermediary may obtain voluntary certification of competence from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 39).
+(a) No license shall be required to act as an Intermediary. An Intermediary may obtain voluntary certification of competence from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010).
 
-(b) An Intermediary owes the Policyholder a duty to act with reasonable care and skill, to disclose all commissions received in connection with the contract. To place the contract on terms no less favorable than those reasonably available in the market. Breach of this duty shall be actionable as a breach of contract and as fraud under the Consumer Protection Act (Statute 19).
+(b) An Intermediary owes the Policyholder a duty to act with reasonable care and skill, to disclose all commissions received in connection with the contract. To place the contract on terms no less favorable than those reasonably available in the market. Breach of this duty shall be actionable as a breach of contract and as fraud under the Consumer Protection Act (Statute 3003).
 
 (c) A Premium received by an Intermediary shall be held in trust for the Insurer and shall be remitted to the trust account of the Insurer under Section 4 within fifteen days of receipt.
 
@@ -7428,7 +7428,7 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 ### Section 8: Insolvency
 
-(a) The insolvency of an Insurer shall be administered under the Bankruptcy and Insolvency Act (Statute 16). This is subject to the priority and exclusion from the estate provided by Section 4 of this Act.
+(a) The insolvency of an Insurer shall be administered under the Bankruptcy and Insolvency Act (Statute 3002). This is subject to the priority and exclusion from the estate provided by Section 4 of this Act.
 
 (b) The trust funds and segregated assets held under Section 4 shall be applied first to discharge the obligations of the Insurer to its Policyholders. Only the residue, if any, shall enter the estate of the Insurer for the benefit of general creditors.
 
@@ -7436,23 +7436,23 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 ### Section 9: Relationship to Other Law
 
-(a) Trust accounts and segregated assets under this Act shall be governed as trusts by the Trust Act (Statute 29).
+(a) Trust accounts and segregated assets under this Act shall be governed as trusts by the Trust Act (Statute 3007).
 
-(b) Banks and trust companies acting as custodians under this Act shall be governed by the Banking Resolution and Deposit Insurance Act (Statute 36) and the Trust Act (Statute 29), respectively.
+(b) Banks and trust companies acting as custodians under this Act shall be governed by the Banking Resolution and Deposit Insurance Act (Statute 4001) and the Trust Act (Statute 3007), respectively.
 
-(c) Unfair terms and fraudulent statements in the marketing of insurance shall be actionable under the Consumer Protection Act (Statute 19).
+(c) Unfair terms and fraudulent statements in the marketing of insurance shall be actionable under the Consumer Protection Act (Statute 3003).
 
-(d) Anti-competitive conduct in insurance markets shall be governed by the Competition Act (Statute 21).
+(d) Anti-competitive conduct in insurance markets shall be governed by the Competition Act (Statute 3005).
 
-(e) The prevention of money laundering in insurance and the beneficial ownership of Insurers shall be governed by the Financial Integrity Act (Statute 25).
+(e) The prevention of money laundering in insurance and the beneficial ownership of Insurers shall be governed by the Financial Integrity Act (Organic Statute 709).
 
-(f) The legal form and registration of an Insurer as a business Entity shall be governed by the Business Entities and Registration Act (Statute 27).
+(f) The legal form and registration of an Insurer as a business Entity shall be governed by the Business Entities and Registration Act (Organic Statute 711).
 
-(g) Disputes arising under this Act may be resolved by arbitration in accordance with the Civil Procedure Act (Statute 32).
+(g) Disputes arising under this Act may be resolved by arbitration in accordance with the Civil Procedure Act (Statute 2001).
 
-(h) Negotiable instruments held as assets under Section 4 shall be governed by the Negotiable Instruments and Payment Systems Act (Statute 55).
+(h) Negotiable instruments held as assets under Section 4 shall be governed by the Negotiable Instruments and Payment Systems Act (Statute 4005).
 
-(i) Nothing in this Act overrides any right guaranteed by Article II of the Constitution.
+(i) Nothing in this Act overrides any right guaranteed by Article 2 of the Constitution.
 
 ### Section 10: Penalties
 
@@ -7462,7 +7462,7 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 (c) A Person who misappropriates trust funds held under this Act commits an offense. The Person is liable on conviction to imprisonment for a term not exceeding ten years. The Person is also liable to civil liability for the full amount misappropriated.
 
-(d) Penalties under this Section are in addition to civil liability for Quantifiable Harm under Article I of the Constitution. The penalties do not displace that civil liability.
+(d) Penalties under this Section are in addition to civil liability for Quantifiable Harm under Article 1 of the Constitution. The penalties do not displace that civil liability.
 
 (e) Proceedings for an offense under this Section shall be commenced within five years. The period runs from the date on which the offense was discovered. It also runs from the date on which the offense reasonably should have been discovered.
 
@@ -7480,11 +7480,11 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 **(e)** The National Council shall publish a review report.
 
-## Statute 55: Negotiable Instruments and Payment Systems Act
+## Statute 4005: Negotiable Instruments and Payment Systems Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article VI (Economic Framework) of the Constitution. Its purpose is to establish the legal framework for negotiable instruments, electronic records and signatures, letters of credit, and payment systems. The framework is based on the following principles. First, instruments are freely transferable. Second, electronic records are equivalent in law to records on paper. Third, a letter of credit is independent of the contract under which it arises. Fourth, the operation of a payment system is a matter of contract among its participants. No Person shall be required to obtain a license to operate a payment system, to process payments, to transmit money, or to issue stored value. The only exceptions are the filing, segregation, and conduct obligations set out in this Act.
+This Act is enacted pursuant to the authority of Article 6 (Economic Framework) of the Constitution. Its purpose is to establish the legal framework for negotiable instruments, electronic records and signatures, letters of credit, and payment systems. The framework is based on the following principles. First, instruments are freely transferable. Second, electronic records are equivalent in law to records on paper. Third, a letter of credit is independent of the contract under which it arises. Fourth, the operation of a payment system is a matter of contract among its participants. No Person shall be required to obtain a license to operate a payment system, to process payments, to transmit money, or to issue stored value. The only exceptions are the filing, segregation, and conduct obligations set out in this Act.
 
 ### Section 2: Definitions
 
@@ -7552,7 +7552,7 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 (f) An Instrument may be issued in electronic form. It may also be transferred in electronic form. It may also be presented in electronic form. The Instrument shall be treated as negotiable under one condition. The condition concerns the system on which it is recorded. The system must permit the unique identification of the Person entitled to the Instrument. The system must also permit the secure transfer of that entitlement. The transfer must be from one Person to another.
 
-(g) A Person may obtain voluntary certification. The certification concerns the reliability of its Electronic signature services. The certification must come from a body. The body must be accredited by the National Accreditation Body. Accreditation is under the Conformity Assessment and Accreditation Act (Statute 39). Use of a certified service is voluntary. The use creates no monopoly.
+(g) A Person may obtain voluntary certification. The certification concerns the reliability of its Electronic signature services. The certification must come from a body. The body must be accredited by the National Accreditation Body. Accreditation is under the Conformity Assessment and Accreditation Act (Statute 3010). Use of a certified service is voluntary. The use creates no monopoly.
 
 (h) An Electronic record satisfies any requirement that a record be retained. This applies under one condition. The condition is that the record is retained in a certain form. The form must permit its reproduction. The form must also permit reference. The retention must be for the period required by law.
 
@@ -7584,9 +7584,9 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 (e) Execution of a payment order in favor of a beneficiary is completed when the beneficiary's bank accepts the order for the account of the beneficiary, at which time the beneficiary's bank becomes indebted to the beneficiary for the amount of the order.
 
-(f) Funds received from a sender for the purpose of transmission shall be held in trust for the beneficiary, segregated from the assets of the Payment system operator and of any intermediary Participant, in accordance with the Trust Act (Statute 29).
+(f) Funds received from a sender for the purpose of transmission shall be held in trust for the beneficiary, segregated from the assets of the Payment system operator and of any intermediary Participant, in accordance with the Trust Act (Statute 3007).
 
-(g) The right of a sender to reverse or recall a payment order. The right of a beneficiary to charge back a transaction, shall be determined by the rules of the Payment system concerned and, in a consumer transaction, by the Consumer Protection Act (Statute 19).
+(g) The right of a sender to reverse or recall a payment order. The right of a beneficiary to charge back a transaction, shall be determined by the rules of the Payment system concerned and, in a consumer transaction, by the Consumer Protection Act (Statute 3003).
 
 (h) Settlement of obligations among Participants may be effected across correspondent accounts among participating banks, across the books of a clearing arrangement agreed by Participants. Across accounts at the Central Bank. No Person shall be compelled to settle through the Central Bank. The Central Bank shall hold no monopoly over the provision of settlement.
 
@@ -7612,27 +7612,27 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 (d) Equivalence under this Section shall be published by the National Council for information. Publication shall not constitute an approval of any instrument, signature, or institution.
 
-(e) Judgments and arbitral awards obtained in a jurisdiction of equivalent standing shall be recognized and enforced. Recognition applies to judgments and awards relating to instruments and Fund transfers. The recognition and enforcement shall occur in accordance with the Civil Procedure Act (Statute 32).
+(e) Judgments and arbitral awards obtained in a jurisdiction of equivalent standing shall be recognized and enforced. Recognition applies to judgments and awards relating to instruments and Fund transfers. The recognition and enforcement shall occur in accordance with the Civil Procedure Act (Statute 2001).
 
 ### Section 9: Relationship to Other Law
 
-(a) Funds held in trust under this Act shall be governed as trusts by the Trust Act (Statute 29).
+(a) Funds held in trust under this Act shall be governed as trusts by the Trust Act (Statute 3007).
 
-(b) Banks acting as drawees, issuers of Letters of credit, or settlement banks shall be governed by the Banking Resolution and Deposit Insurance Act (Statute 36).
+(b) Banks acting as drawees, issuers of Letters of credit, or settlement banks shall be governed by the Banking Resolution and Deposit Insurance Act (Statute 4001).
 
-(c) Consumer transactions effected by means of instruments or Payment systems shall remain subject to the Consumer Protection Act (Statute 19).
+(c) Consumer transactions effected by means of instruments or Payment systems shall remain subject to the Consumer Protection Act (Statute 3003).
 
-(d) Anti-competitive conduct in the provision of Payment systems shall be governed by the Competition Act (Statute 21).
+(d) Anti-competitive conduct in the provision of Payment systems shall be governed by the Competition Act (Statute 3005).
 
-(e) The prevention of money laundering through Payment systems and instruments shall be governed by the Financial Integrity Act (Statute 25).
+(e) The prevention of money laundering through Payment systems and instruments shall be governed by the Financial Integrity Act (Organic Statute 709).
 
-(f) Security interests taken in Instruments shall be governed by the Secured Transactions Act (Statute 31).
+(f) Security interests taken in Instruments shall be governed by the Secured Transactions Act (Statute 3009).
 
-(g) The legal form and registration of an operator of a Payment system as a business Entity shall be governed by the Business Entities and Registration Act (Statute 27).
+(g) The legal form and registration of an operator of a Payment system as a business Entity shall be governed by the Business Entities and Registration Act (Organic Statute 711).
 
-(h) Disputes arising under this Act may be resolved by arbitration in accordance with the Civil Procedure Act (Statute 32).
+(h) Disputes arising under this Act may be resolved by arbitration in accordance with the Civil Procedure Act (Statute 2001).
 
-(i) Nothing in this Act overrides any right guaranteed by Article II of the Constitution.
+(i) Nothing in this Act overrides any right guaranteed by Article 2 of the Constitution.
 
 ### Section 10: Penalties
 
@@ -7642,7 +7642,7 @@ This Act is enacted pursuant to the authority of Article VI (Economic Framework)
 
 (c) A Person who fails to segregate funds as required by Section 6 shall be liable to a civil penalty. The penalty equals the median annual national income for each day of continued failure. The penalty is in addition to restoration of the funds.
 
-(d) Penalties under this Section are in addition to civil liability for Quantifiable Harm under Article I of the Constitution. The penalties do not displace that civil liability.
+(d) Penalties under this Section are in addition to civil liability for Quantifiable Harm under Article 1 of the Constitution. The penalties do not displace that civil liability.
 
 (e) Proceedings for an offense under this Section shall be commenced within five years. The period runs from the date on which the offense was discovered. It also runs from the date on which the offense reasonably should have been discovered.
 
@@ -7658,18 +7658,18 @@ This Act shall be reviewed by the National Council not later than five years aft
 - No em dashes or en dashes; commas and parentheses used throughout.
 - All numbers written as words (`thirty-five`, `ten percent`, `twelve months`, `seven years`, `five business days`). Structural section numbers use digits.
 - No Latin terms (`void`, not `void ab initio`. `appears on its face`, not `prima facie`. `in good faith`, not `bona fide`. `fraud as to the essential nature of the transaction`, not `fraud in the factum`).
-- No country references; mechanisms described in full prose. The country-neutral monetary unit `median annual national income` (already used in Statute 1) replaces all currency thresholds.
+- No country references; mechanisms described in full prose. The country-neutral monetary unit `median annual national income` (already used in Organic Statute 700) replaces all currency thresholds.
 - `must not` used for direct prohibitions on state actors (Registrar, registration officials); `shall`/`No Person shall` elsewhere.
 - Defined terms capitalized on every use (Person, Property, Entity, Quantifiable Harm, Security, Issuer, Exchange, Investment fund, Insurer, Policyholder, Technical provisions, Solvency margin, Actuary, Intermediary, Instrument, Check, Holder, Holder in due course, Indorsement, Electronic record/signature, Letter of credit, Payment system, Participant, Fund transfer, Registrar, Central Bank, National Council, National Accreditation Body, Republic, Constitution).
-- Cross-references use the `the Y Act (Statute Z)` / `Section X of the Y Act (Statute Z)` / `Article VI (Economic Framework) of the Constitution` format throughout. Statute 54 forward-references Statute 55 (both inserted together).
+- Cross-references use the `the Y Act (Statute Z)` / `Section X of the Y Act (Statute Z)` / `Article 6 (Economic Framework) of the Constitution` format throughout. Statute 4004 forward-references Statute 4005 (both inserted together).
 - 11 sections per statute, each with lettered subsections, a Relationship to Other Law section. A five-year National Council Review section in the standard `(i)/(ii)/(iii)/(iv)` form.
 - No file was written.
 
-## Statute 56: Maritime Commercial Law Act
+## Statute 3011: Maritime Commercial Law Act
 
 ### Section 1: Purpose and Scope
 
-This Act establishes the commercial legal framework for carriage of goods by sea, bills of lading, ship registration, maritime liens, salvage, and limitation of maritime liability. This Act complements the Transport, Maritime and Aviation Act (Statute 22). Governs maritime safety, navigation, marine pollution, and admiralty jurisdiction. This Act governs commercial matters only.
+This Act establishes the commercial legal framework for carriage of goods by sea, bills of lading, ship registration, maritime liens, salvage, and limitation of maritime liability. This Act complements the Transport, Maritime and Aviation Act (Statute 7005). Governs maritime safety, navigation, marine pollution, and admiralty jurisdiction. This Act governs commercial matters only.
 
 ### Section 2: Definitions
 
@@ -7729,25 +7729,25 @@ In this Act:
 
 ### Section 8: Arbitration
 
-Any dispute arising under this Act shall be resolved by arbitration under the Civil Procedure Act (Statute 32). The parties agree otherwise in writing.
+Any dispute arising under this Act shall be resolved by arbitration under the Civil Procedure Act (Statute 2001). The parties agree otherwise in writing.
 
 ### Section 9: Relationship to Other Law
 
-(a) This Act complements the Transport, Maritime and Aviation Act (Statute 22). Statute 22 governs safety, pollution, and criminal matters. This Act governs commercial matters.
+(a) This Act complements the Transport, Maritime and Aviation Act (Statute 7005). Statute 7005 governs safety, pollution, and criminal matters. This Act governs commercial matters.
 
 (b) No cabotage restriction shall be imposed. Foreign flag vessels may trade freely between ports of the Republic.
 
-(c) Marine insurance is governed by the Insurance Regulation Act (Statute 54).
+(c) Marine insurance is governed by the Insurance Regulation Act (Statute 4004).
 
 ### Section 10: Review
 
 This Act shall be reviewed by the National Council not later than five years after its effective date. The National Council shall publish a review report.
 
-## Statute 57: Aviation Commerce Act
+## Statute 3012: Aviation Commerce Act
 
 ### Section 1: Purpose and Scope
 
-This Act establishes the commercial legal framework for several matters. These are aircraft registration. They also include civil aviation carriage. They also include carrier liability. They also include aircraft finance. They also include private airports. They also include bilateral air services. This Act complements the Transport, Maritime and Aviation Act (Statute 22). That Act governs certain things. These are aviation safety. They also include airworthiness. They also include airspace regulation. This Act governs commercial matters only.
+This Act establishes the commercial legal framework for several matters. These are aircraft registration. They also include civil aviation carriage. They also include carrier liability. They also include aircraft finance. They also include private airports. They also include bilateral air services. This Act complements the Transport, Maritime and Aviation Act (Statute 7005). That Act governs certain things. These are aviation safety. They also include airworthiness. They also include airspace regulation. This Act governs commercial matters only.
 
 ### Section 2: Definitions
 
@@ -7779,7 +7779,7 @@ This Act establishes the commercial legal framework for several matters. These a
 
 (a) A private airport shall set its own operational standards, security procedures, fees, and access policies. The National Council shall not impose uniform operational standards.
 
-(b) A private airport may obtain voluntary certification from a body accredited under the Conformity Assessment and Accreditation Act (Statute 39).
+(b) A private airport may obtain voluntary certification from a body accredited under the Conformity Assessment and Accreditation Act (Statute 3010).
 
 (c) A private airport shall be liable in tort for Quantifiable Harm caused to Persons or Property on the premises by the airport's negligence.
 
@@ -7791,25 +7791,25 @@ This Act establishes the commercial legal framework for several matters. These a
 
 ### Section 7: Relationship to Other Law
 
-(a) This Act complements the Transport, Maritime and Aviation Act (Statute 22). Statute 22 governs safety and airspace regulation. This Act governs commercial matters.
+(a) This Act complements the Transport, Maritime and Aviation Act (Statute 7005). Statute 7005 governs safety and airspace regulation. This Act governs commercial matters.
 
-(b) Aircraft leases and security interests are governed by the Secured Transactions Act (Statute 31).
+(b) Aircraft leases and security interests are governed by the Secured Transactions Act (Statute 3009).
 
 ### Section 8: Review
 
 This Act shall be reviewed by the National Council not later than five years after its effective date. The National Council shall publish a review report.
 
-## Statute 58: Telecommunications and Spectrum Act
+## Statute 4006: Telecommunications and Spectrum Act
 
 ### Section 1: Purpose and Scope
 
-This Act establishes the framework for several matters. These are telecommunications infrastructure. They also include interconnection. They also include number portability. They also include international frequency coordination. This Act complements the concession framework of the Authorization and Market Access Act (Statute 15), Section 6(a). That Act establishes the spectrum auction and concession mechanism.
+This Act establishes the framework for several matters. These are telecommunications infrastructure. They also include interconnection. They also include number portability. They also include international frequency coordination. This Act complements the concession framework of the Authorization and Market Access Act (Organic Statute 707), Section 6(a). That Act establishes the spectrum auction and concession mechanism.
 
 ### Section 2: Definitions
 
 In this Act:
 
-**(a)** "Spectrum Concession" means a time-limited authorization. The authorization is to transmit radio frequency energy within a defined band and geographic area. It is allocated by auction under Statute 15, Section 6(a).
+**(a)** "Spectrum Concession" means a time-limited authorization. The authorization is to transmit radio frequency energy within a defined band and geographic area. It is allocated by auction under Organic Statute 707, Section 6(a).
 
 **(b)** "Carrier" means any Person that operates a telecommunications network.
 
@@ -7819,7 +7819,7 @@ In this Act:
 
 ### Section 3: Spectrum Concessions
 
-(a) Spectrum is a finite natural resource and shall not be treated as permanent property. Spectrum concessions shall be allocated by auction for a term of ten years. Fifteen years for bands designated as infrastructure-intensive by the National Council, in accordance with Statute 15, Section 6(a).
+(a) Spectrum is a finite natural resource and shall not be treated as permanent property. Spectrum concessions shall be allocated by auction for a term of ten years. Fifteen years for bands designated as infrastructure-intensive by the National Council, in accordance with Organic Statute 707, Section 6(a).
 
 (b) The concession holder shall pay an annual spectrum rent to the public fund. At the end of the term, the concession reverts for re-auction.
 
@@ -7835,7 +7835,7 @@ In this Act:
 
 (b) A Carrier shall not refuse to negotiate interconnection with another Carrier solely because the other is a competitor. No Carrier shall be compelled to enter into an agreement.
 
-(c) If Carriers cannot agree on interconnection terms within thirty days of a written request, either party may submit the dispute to binding arbitration under the Civil Procedure Act (Statute 32).
+(c) If Carriers cannot agree on interconnection terms within thirty days of a written request, either party may submit the dispute to binding arbitration under the Civil Procedure Act (Statute 2001).
 
 ### Section 5: Number Portability
 
@@ -7843,7 +7843,7 @@ A Consumer shall be entitled to retain the same telephone number when changing C
 
 ### Section 6: Consumer Protection
 
-Consumer protection in telecommunications is governed by the Consumer Protection Act (Statute 19). A Carrier shall publish its rates, terms of service, and quality indicators in a standardized format.
+Consumer protection in telecommunications is governed by the Consumer Protection Act (Statute 3003). A Carrier shall publish its rates, terms of service, and quality indicators in a standardized format.
 
 ### Section 7: International Coordination
 
@@ -7851,7 +7851,7 @@ The National Council shall coordinate with the International Telecommunication U
 
 ### Section 1: Purpose
 
-This Act establishes the framework for several matters. These are the recognition and enforcement of foreign court judgments. They also include the conduct of mediation. They also include conciliation as alternatives to arbitration. They also include the coordination of cross-border insolvency proceedings. This Act complements the Civil Procedure Act (Statute 32). That Act governs arbitration. Arbitration is the primary dispute resolution mechanism.
+This Act establishes the framework for several matters. These are the recognition and enforcement of foreign court judgments. They also include the conduct of mediation. They also include conciliation as alternatives to arbitration. They also include the coordination of cross-border insolvency proceedings. This Act complements the Civil Procedure Act (Statute 2001). That Act governs arbitration. Arbitration is the primary dispute resolution mechanism.
 
 ### Section 2: Definitions
 
@@ -7887,7 +7887,7 @@ In this Act:
 
 (d) Settlement agreement. A settlement agreement reached in Mediation shall be a contract enforceable between the parties. A settlement agreement arising from a Mediation involving a Reciprocal Jurisdiction may be recorded with the court and enforced as a judgment.
 
-(e) Mediator qualifications. No license is required to act as a mediator. A mediator may obtain voluntary certification from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 39).
+(e) Mediator qualifications. No license is required to act as a mediator. A mediator may obtain voluntary certification from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010).
 
 ### Section 5: Conciliation
 
@@ -7903,7 +7903,7 @@ Conciliation shall be governed by the same provisions as Mediation in Section 4,
 
 ### Section 7: Cross-Border Insolvency Cooperation
 
-(a) This Section supplements Section 7 of the Bankruptcy and Insolvency Act (Statute 16). Provides for the recognition of foreign insolvency proceedings.
+(a) This Section supplements Section 7 of the Bankruptcy and Insolvency Act (Statute 3002). Provides for the recognition of foreign insolvency proceedings.
 
 (b) A Foreign Representative shall have standing to appear before the domestic courts to seek recognition of a foreign main proceeding or a foreign non-main proceeding.
 
@@ -7913,9 +7913,9 @@ Conciliation shall be governed by the same provisions as Mediation in Section 4,
 
 ### Section 8: Relationship to Other Law
 
-(a) Arbitration remains the primary dispute resolution mechanism. The basis is the Civil Procedure Act (Statute 32). This Act provides Mediation and Conciliation. These are additional voluntary alternatives.
+(a) Arbitration remains the primary dispute resolution mechanism. The basis is the Civil Procedure Act (Statute 2001). This Act provides Mediation and Conciliation. These are additional voluntary alternatives.
 
-(b) Cross-border insolvency is governed by Statute 16, Section 7. That provision is supplemented by Section 7 of this Act.
+(b) Cross-border insolvency is governed by Statute 3002, Section 7. That provision is supplemented by Section 7 of this Act.
 
 (c) The reciprocity designation under Section 6 of this Act shall serve as the master reciprocity framework. The framework applies to all other statutes. Those statutes must reference Reciprocal Jurisdiction status.
 
@@ -7923,11 +7923,11 @@ Conciliation shall be governed by the same provisions as Mediation in Section 4,
 
 This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall pay particular attention to the following matters. First, the number of Foreign Judgments recognized. Second, the uptake of Mediation. Third, the effectiveness of cross-border insolvency cooperation. The National Council shall publish a review report.
 
-## Statute 64: Tax Cooperation Act
+## Statute 7006: Tax Cooperation Act
 
 ### Section 1: Purpose
 
-This Act establishes the framework for the relief of double taxation, the implementation of tax treaty obligations. The exchange of tax information with foreign jurisdictions on a reciprocal basis. This Act complements the Revenue and Funding Act (Statute 3).
+This Act establishes the framework for the relief of double taxation, the implementation of tax treaty obligations. The exchange of tax information with foreign jurisdictions on a reciprocal basis. This Act complements the Revenue and Funding Act (Organic Statute 702).
 
 ### Section 2: Definitions
 
@@ -7935,11 +7935,11 @@ In this Act:
 
 **(a)** "Foreign Tax" means a tax of a type substantially similar to a tax imposed under the laws of the Republic. The tax is paid to a jurisdiction outside the territory.
 
-**(b)** "Reciprocal Jurisdiction" has the meaning given in Section 6 of the Cross-Border Enforcement and Dispute Resolution Act (Statute 63).
+**(b)** "Reciprocal Jurisdiction" has the meaning given in Section 6 of the Cross-Border Enforcement and Dispute Resolution Act (Statute 2004).
 
 **(c)** "Tax Information" means information relating to the identification of taxpayers. It also relates to the determination of tax liability. It also relates to the collection of tax.
 
-**(d)** "Competent Authority" means the Tax Authority designated under the Revenue and Funding Act (Statute 3).
+**(d)** "Competent Authority" means the Tax Authority designated under the Revenue and Funding Act (Organic Statute 702).
 
 ### Section 3: Foreign Tax Credit
 
@@ -7965,17 +7965,17 @@ Where a bilateral or multilateral tax treaty is in force between the Republic an
 
 ### Section 6: Relationship to Other Law
 
-This Act supplements the Revenue and Funding Act (Statute 3). Where a treaty is in force, the treaty prevails. The Tax Authority designated under Statute 3 is the Competent Authority for this Act.
+This Act supplements the Revenue and Funding Act (Organic Statute 702). Where a treaty is in force, the treaty prevails. The Tax Authority designated under Organic Statute 702 is the Competent Authority for this Act.
 
 ### Section 7: Review
 
 This Act shall be reviewed by the National Council not later than five years after its effective date, with particular attention to the volume of foreign tax credits claimed, the number of information exchange requests, and the reciprocity balance. The National Council shall publish a review report.
 
-## Statute 65: Professional Qualifications Recognition Act
+## Statute 5006: Professional Qualifications Recognition Act
 
 ### Section 1: Purpose
 
-This Act establishes the framework for recognizing professional qualifications obtained outside the territory. The framework enables the mobility of skilled persons. It also enables the supply of professional services across borders. This Act implements the transitional equivalence established by Section 16 of Article XII of the Constitution.
+This Act establishes the framework for recognizing professional qualifications obtained outside the territory. The framework enables the mobility of skilled persons. It also enables the supply of professional services across borders. This Act implements the transitional equivalence established by Section 16 of Article 12 of the Constitution.
 
 ### Section 2: Definitions
 
@@ -7983,13 +7983,13 @@ In this Act:
 
 **(a)** "Professional Qualification" means a credential, degree, diploma, certificate, license, or other authorization. It is required to practice a profession. Professions include several fields. These are medicine, law, engineering, and architecture. They also include accountancy, dentistry, and pharmacy. They also include veterinary medicine and nursing.
 
-**(b)** "Reciprocal Jurisdiction" has the meaning given in Section 6 of the Cross-Border Enforcement and Dispute Resolution Act (Statute 63).
+**(b)** "Reciprocal Jurisdiction" has the meaning given in Section 6 of the Cross-Border Enforcement and Dispute Resolution Act (Statute 2004).
 
 **(c)** "Recognized Qualification" means a Professional Qualification that has been recognized under this Act.
 
 ### Section 3: Automatic Recognition
 
-(a) A Person holding a Professional Qualification may practice the profession within the territory. The qualification must be issued by a Reciprocal Jurisdiction. The Person does not need to obtain a domestic qualification. However, the Person must register the qualification. The registration is with the National Accreditation Body. The registration is under the Conformity Assessment and Accreditation Act (Statute 39).
+(a) A Person holding a Professional Qualification may practice the profession within the territory. The qualification must be issued by a Reciprocal Jurisdiction. The Person does not need to obtain a domestic qualification. However, the Person must register the qualification. The registration is with the National Accreditation Body. The registration is under the Conformity Assessment and Accreditation Act (Statute 3010).
 
 (b) Registration shall be granted upon submission of certain items. First, evidence of the qualification. Second, evidence of good standing in the issuing jurisdiction. Third, evidence of professional liability insurance. Alternatively, evidence of financial security.
 
@@ -7997,7 +7997,7 @@ In this Act:
 
 ### Section 4: Equivalency Assessment
 
-(a) A Person may apply for equivalency assessment. The Person must hold a Professional Qualification. The qualification must be from a jurisdiction. The jurisdiction must not be a Reciprocal Jurisdiction. The assessment is by a body. The body must be accredited by the National Accreditation Body. The accreditation is under Statute 39.
+(a) A Person may apply for equivalency assessment. The Person must hold a Professional Qualification. The qualification must be from a jurisdiction. The jurisdiction must not be a Reciprocal Jurisdiction. The assessment is by a body. The body must be accredited by the National Accreditation Body. The accreditation is under Statute 3010.
 
 (b) The assessment shall evaluate a question. The question is whether certain things are substantially equivalent. These are the Person's education. They also include the Person's training. They also include the Person's experience. The equivalence is to the domestic standard for the profession.
 
@@ -8007,7 +8007,7 @@ In this Act:
 
 ### Section 5: Transitional Foreign Qualifications
 
-During the transitional period, any Person may practice within the territory. The transitional period is established by Section 16 of Article XII of the Constitution. The Person must hold a Professional Qualification. The qualification must be recognized in a certain jurisdiction. The jurisdiction must have a comparable professional standards regime. The Person is subject to the same strict liability for harm as a domestic practitioner. This provision expires ten years after the effective date of the Constitution.
+During the transitional period, any Person may practice within the territory. The transitional period is established by Section 16 of Article 12 of the Constitution. The Person must hold a Professional Qualification. The qualification must be recognized in a certain jurisdiction. The jurisdiction must have a comparable professional standards regime. The Person is subject to the same strict liability for harm as a domestic practitioner. This provision expires ten years after the effective date of the Constitution.
 
 ### Section 6: Professional Liability
 
@@ -8015,17 +8015,17 @@ A Person practicing under a Recognized Qualification shall be subject to strict 
 
 ### Section 7: Relationship to Other Law
 
-(a) This Act implements the transitional equivalence of Section 16 of Article XII of the Constitution.
+(a) This Act implements the transitional equivalence of Section 16 of Article 12 of the Constitution.
 
-(b) Accreditation functions are performed by the National Accreditation Body under Statute 39.
+(b) Accreditation functions are performed by the National Accreditation Body under Statute 3010.
 
-(c) Nothing in this Act requires the government to issue professional licenses. Professional licensing remains governed by the occupational licensing prohibition of Article VI, Section 10 of the Constitution.
+(c) Nothing in this Act requires the government to issue professional licenses. Professional licensing remains governed by the occupational licensing prohibition of Article 6, Section 10 of the Constitution.
 
 ### Section 8: Review
 
 This Act shall be reviewed by the National Council not later than five years after its effective date, with particular attention to the number of recognitions granted, the performance of equivalency assessments. The number of Reciprocal Jurisdictions designated. The National Council shall publish a review report.
 
-## Statute 66: Credit Reporting Act
+## Statute 4007: Credit Reporting Act
 
 ### Section 1: Purpose
 
@@ -8045,7 +8045,7 @@ In this Act:
 
 ### Section 3: Credit Bureau Operation
 
-(a) No license is required to operate a Credit Bureau. A Credit Bureau may obtain voluntary certification from a body accredited by the National Accreditation Body under Statute 39.
+(a) No license is required to operate a Credit Bureau. A Credit Bureau may obtain voluntary certification from a body accredited by the National Accreditation Body under Statute 3010.
 
 (b) A Credit Bureau shall collect credit information only with the consent of the Consumer or from publicly available records. This includes including court judgments and bankruptcy filings.
 
@@ -8075,19 +8075,19 @@ A Credit Bureau or Debt Collector that knowingly or negligently reports false in
 
 ### Section 7: Relationship to Other Law
 
-(a) Personal data in credit reports is also governed by the Data Protection and Privacy Act (Statute 20).
+(a) Personal data in credit reports is also governed by the Data Protection and Privacy Act (Statute 3004).
 
-(b) Consumer protection aspects are governed by the Consumer Protection Act (Statute 19).
+(b) Consumer protection aspects are governed by the Consumer Protection Act (Statute 3003).
 
 ### Section 8: Review
 
 This Act shall be reviewed by the National Council not later than five years after its effective date. The National Council shall publish a review report.
 
-## Statute 67: Maritime Security Act
+## Statute 7007: Maritime Security Act
 
 ### Section 1: Purpose
 
-This Act establishes the framework for several matters. These are maritime security. They also include fisheries enforcement. They also include coast guard operations. The operations are within the territorial sea. They also occur in the exclusive economic zone. This Act complements three statutes. These are the Defense Act (Statute 7). They also include the Transport, Maritime and Aviation Act (Statute 22). They also include the Wildlife, Endangered Species, and Invasive Species Act (Statute 42).
+This Act establishes the framework for several matters. These are maritime security. They also include fisheries enforcement. They also include coast guard operations. The operations are within the territorial sea. They also occur in the exclusive economic zone. This Act complements three statutes. These are the Defense Act (Organic Statute 706). They also include the Transport, Maritime and Aviation Act (Statute 7005). They also include the Wildlife, Endangered Species, and Invasive Species Act (Statute 6001).
 
 ### Section 2: Definitions
 
@@ -8097,11 +8097,11 @@ In this Act:
 
 **(b)** "Exclusive Economic Zone" means the area beyond and adjacent to the territorial sea. It extends to two hundred nautical miles from the baseline. In this zone, the Republic has sovereign rights for the exploration, exploitation, conservation, and management of living and non-living resources.
 
-**(c)** "Fisheries Patrol" means the inspection and enforcement of catch-share quotas, permits, and non-detriment findings under Statute 42. This applies within the Exclusive Economic Zone.
+**(c)** "Fisheries Patrol" means the inspection and enforcement of catch-share quotas, permits, and non-detriment findings under Statute 6001. This applies within the Exclusive Economic Zone.
 
 ### Section 3: Coast Guard Authority
 
-(a) The Coast Guard shall operate under the defense authority established by the Defense Act (Statute 7), with a civilian maritime safety function in peacetime and a defense support function in wartime.
+(a) The Coast Guard shall operate under the defense authority established by the Defense Act (Organic Statute 706), with a civilian maritime safety function in peacetime and a defense support function in wartime.
 
 (b) The Coast Guard shall have authority to perform the following functions. First, patrol the territorial sea and Exclusive Economic Zone. Second, board and inspect vessels suspected of fisheries violations, pollution, smuggling, or unauthorized entry. Third, detain vessels and persons for violations of the laws of the Republic. Fourth, conduct search and rescue operations.
 
@@ -8109,7 +8109,7 @@ In this Act:
 
 ### Section 4: Fisheries Enforcement
 
-(a) The Coast Guard shall enforce the catch-share quotas, permits, and non-detriment findings established under Statute 42 and the Coastal and Marine Ecosystems Act (Statute 48).
+(a) The Coast Guard shall enforce the catch-share quotas, permits, and non-detriment findings established under Statute 6001 and the Coastal and Marine Ecosystems Act (Statute 6007).
 
 (b) A vessel found in the Exclusive Economic Zone without a valid permit may be detained. A vessel in violation of its quota may also be detained. Its catch may be seized. The owner and master shall be liable for the value of the illegally caught fish. They shall also be liable for a penalty of three times that value.
 
@@ -8117,9 +8117,9 @@ In this Act:
 
 ### Section 5: Port State Control
 
-(a) The Coast Guard may inspect foreign vessels in the ports of the Republic for compliance with the safety standards of the Transport, Maritime and Aviation Act (Statute 22) and the marine pollution standards of Annex K.
+(a) The Coast Guard may inspect foreign vessels in the ports of the Republic for compliance with the safety standards of the Transport, Maritime and Aviation Act (Statute 7005) and the marine pollution standards of Annex 11.
 
-(b) A vessel found to be substandard may be detained until the deficiencies are corrected. Detention shall be lifted upon verification by an accredited inspector under Statute 39.
+(b) A vessel found to be substandard may be detained until the deficiencies are corrected. Detention shall be lifted upon verification by an accredited inspector under Statute 3010.
 
 ### Section 6: Search and Rescue
 
@@ -8127,15 +8127,15 @@ The Coast Guard shall coordinate search and rescue operations within the territo
 
 ### Section 7: Relationship to Other Law
 
-(a) This Act complements Statute 7 (defense), Statute 22 (maritime safety), Statute 42 (wildlife and fisheries). Statute 48 (coastal and marine ecosystems).
+(a) This Act complements Organic Statute 706 (defense), Statute 7005 (maritime safety), Statute 6001 (wildlife and fisheries). Statute 6007 (coastal and marine ecosystems).
 
-(b) Maritime commercial law is governed by the Maritime Commercial Law Act (Statute 56).
+(b) Maritime commercial law is governed by the Maritime Commercial Law Act (Statute 3011).
 
 ### Section 8: Review
 
 This Act shall be reviewed by the National Council not later than five years after its effective date. The National Council shall publish a review report.
 
-## Statute 68: Cybersecurity Act
+## Statute 4008: Cybersecurity Act
 
 ### Section 1: Purpose
 
@@ -8150,7 +8150,7 @@ In this Act:
 
 ### Section 3: Voluntary Standards
 
-(a) Cybersecurity standards shall be voluntary. The standards shall be developed by industry. They shall be certified by certain bodies. These are bodies accredited by the National Accreditation Body. Accreditation is under the Conformity Assessment and Accreditation Act (Statute 39).
+(a) Cybersecurity standards shall be voluntary. The standards shall be developed by industry. They shall be certified by certain bodies. These are bodies accredited by the National Accreditation Body. Accreditation is under the Conformity Assessment and Accreditation Act (Statute 3010).
 
 (b) No Person shall be required to adopt specific cybersecurity measures by law. The same applies to requirements by regulation. The market shall determine the appropriate level of cybersecurity for each Entity. This occurs through insurance underwriting. It also occurs through contractual requirements.
 
@@ -8178,11 +8178,11 @@ In this Act:
 
 ### Section 7: Relationship to Other Law
 
-(a) Data protection is governed by the Data Protection and Privacy Act (Statute 20).
+(a) Data protection is governed by the Data Protection and Privacy Act (Statute 3004).
 
-(b) E-commerce and platform liability are governed by the E-Commerce and Digital Trade Act (Statute 62).
+(b) E-commerce and platform liability are governed by the E-Commerce and Digital Trade Act (Statute 3013).
 
-(c) Cybercrime is governed by the Criminal Procedure Act (Statute 2).
+(c) Cybercrime is governed by the Criminal Procedure Act (Organic Statute 701).
 
 ### Section 8: Review
 
