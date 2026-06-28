@@ -1,0 +1,387 @@
+# Annexes: 9-12 (Territory and Environment)
+
+> Part of the Libertarian Legal Framework. See [en/README.md](../../README.md) for the full document set.
+
+<!--
+  Code Level: Constitution (Annex)
+  Annexes: 9-12
+  Language: en
+  File: en/national/annexes/03-territory-and-environment.md
+  Source: annexes-draft.md (split)
+-->
+
+## Annex 9: Space Resource Rights.
+
+### Section 1: No Territorial Sovereignty.
+
+1. No branch of the national government shall claim sovereignty over any celestial body. It shall not claim sovereignty over any orbital position. It shall not claim sovereignty over any region of outer space. This prohibition is consistent with applicable international law. It shall be interpreted in accordance with applicable international law.
+
+### Section 2: Extracted Resources as Property.
+
+1. Resources physically extracted from celestial bodies or outer space by a private entity shall constitute the property of that entity. The property right shall attach at the moment of extraction. It shall not attach at the time of claim, exploration, or presence.
+
+2. Property in extracted space resources shall be subject to registration, safety, and liability requirements established by statute.
+
+### Section 3: Registration.
+
+1. All space operations conducted by natural or legal persons subject to the jurisdiction of this Constitution shall be registered in a public registry. The registry shall be maintained by the national government. The registry shall record the identity of the operator. It shall record the nature and purpose of the operation. It shall record the location of activity. It shall record any resource extraction claims.
+
+2. Registration shall be a condition of lawful operation. Operations conducted without registration shall not receive the protections of this Annex.
+
+### Section 4: Deconfliction and Safety.
+
+1. All space operators subject to the jurisdiction of this Constitution shall coordinate with one another to avoid harmful interference. Harmful interference means any action that degrades, disrupts, or damages another operator's space object. It also means any action that creates a collision probability exceeding one in ten thousand per conjunction event.
+
+2. Safety zones may be established around active space operations to protect operational safety. A safety zone shall not constitute a territorial claim. Safety zones shall be limited in extent and duration. They shall be limited to what is necessary for the safe conduct of operations.
+
+### Section 5: Liability.
+
+1. Space operators shall bear strict liability for any damage caused by their space objects or operations. This applies to damage to other operators, to third parties, or to property on Earth or in outer space.
+
+2. No operator shall be permitted to conduct space operations without maintaining adequate insurance or providing a financial guarantee. The insurance or guarantee must be in an amount sufficient to cover potential liability. The legislature shall establish by statute the minimum level of insurance or financial guarantee required.
+
+### Section 6: International Law Compliance.
+
+1. All space activities shall comply with applicable international law. This applies to activities conducted by natural or legal persons subject to the jurisdiction of this Constitution. This includes the Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space. It also includes the treaty on the Moon and Other Celestial Bodies.
+
+---
+
+## Annex 10: Territorial Organization and Local Autonomy.
+
+### Section 1: Constitutional Principle and Subsidiarity.
+
+1. All governmental powers not exclusively vested in the national government by this Constitution are reserved first to Local Authorities. A region may exercise a power only where a matter demonstrably exceeds the capacity of a single Local Authority. A region may also exercise a power only where the matter exceeds the territorial reach of a single Local Authority. Regions and Local Authorities are autonomous in their respective spheres of competence.
+
+2. The national government shall exercise only those powers expressly granted to it by the Constitution. All other powers shall be exercised at the lowest level capable of effective performance. The level may be regional. It may also be Local. This follows the principle of subsidiarity established in Article 1 of the Constitution.
+
+3. Regions and Local Authorities coordinate with national government agencies at the local and regional level. However, they shall not direct national functions. They shall not control national functions. They shall not supervise national functions.
+
+### Section 2: Structure and Regional Governance.
+
+1. A regional tier of government may exist between the national government and Local Authorities. This is established in Annex 12 of this Constitution. Regions are created by organic statute. They are based on geographic coherence, population, and the principle of subsidiarity. A region shall comprise not fewer than three Local Authorities. A region shall serve as an intermediate level for matters that exceed the capacity of a single Local Authority. Such matters must not require national uniformity.
+
+2. Local Authorities shall be created by statute. The statute shall establish minimum population and geographic thresholds for the creation of a Local Authority.
+
+3. No Local Authority shall be merged, divided, or have its boundaries altered without a local referendum of the affected residents. The referendum shall require a majority vote of those participating. There shall be a minimum participation threshold of thirty percent of registered voters.
+
+4. The legal hierarchy is as follows. This Constitution, including its Annexes, is supreme. Below the Constitution, in descending order, are treaties, organic statutes, ordinary statutes, regional legislation, regulations, and Local ordinances. Where a regional ordinance and a Local ordinance conflict, the regional ordinance prevails within regional competence. Where a national statute and a regional ordinance conflict, the national statute prevails within national competence. The Constitutional Court has exclusive jurisdiction to resolve conflicts between tiers.
+
+### Section 3: Local Competence.
+
+1. Local Authorities shall have competence over the following matters. This list is illustrative, not exhaustive.
+
+   (a) Local police liaison. This means coordination with national police and private security providers. Operational policing shall remain a national function in accordance with Article 5 of the Constitution.
+
+   (b) Local infrastructure. This includes roads, sidewalks, public lighting, and drainage within Local boundaries. Local Authorities may maintain urban roads directly or contract with private operators. Inter-city roads and highways shall be subject to mandatory privatization in accordance with Article 5 of the Constitution.
+
+   (c) Zoning, if the Local Authority chooses to implement zoning. No national mandate shall require Local Authorities to adopt zoning.
+
+   (d) Fire service coordination with private fire companies.
+
+   (e) Local small-claims mediation. This operates as a statutorily delegated unit of the national District Court system. It is not a separate court tier.
+
+   (f) Waste management coordination.
+
+   (g) Local public health inspection for safety purposes.
+
+   (h) Local property and procurement.
+
+2. Local Authorities may contract out any service to private providers.
+
+3. Local Authorities may form voluntary associations for shared services, including water supply, public transport, and emergency response. Such associations shall have no independent taxing authority and shall be funded by contributions from member Local Authorities.
+
+### Section 4: National Exclusive Competence.
+
+1. The following matters are reserved to the exclusive competence of the national government.
+
+   (a) National defense.
+
+   (b) Foreign affairs.
+
+   (c) Currency.
+
+   (d) Criminal law and criminal procedure.
+
+   (e) Enforcement of constitutional rights.
+
+   (f) Customs and border control.
+
+   (g) Resolution of disputes between Local Authorities.
+
+   (h) National infrastructure, including ports, airports, and rail backbone.
+
+### Section 5: Local Taxation.
+
+1. Local Authorities may levy taxes. They are subject to the same constitutional constraints that apply to national taxation under Article 6 of the Constitution. These constraints include uniformity, general application, and sunset.
+
+2. Local taxation shall be limited to the following categories.
+
+   (a) A Local land value fee, subject to a combined national and Local land value fee cap of two and one-half percent. The national and Local land value fees combined shall not exceed two and one-half percent of assessed land value.
+
+   (b) User fees for Local services, which shall be cost-based and proportionate to the service provided.
+
+   (c) A Local consumption surcharge not exceeding two percent, levied on the same base as the national consumption tax. The surcharge shall be uniform and shall contain no exemptions.
+
+3. Local Authorities shall not levy income taxes, corporate taxes, wealth taxes, or any tax type not enumerated in this Section.
+
+4. The total combined national and Local tax burden on any individual income stream shall not exceed twenty percent. Any Local tax that causes the total burden to exceed twenty percent of any individual income stream shall be void from inception. This applies when the Local tax is combined with national taxes.
+
+### Section 6: Local Incorporation Safeguards.
+
+1. No Local Authority shall be created where a single employer employs more than thirty-five percent of the proposed resident population. For purposes of this calculation, employment includes the following. It includes direct employees. It includes subcontractors who work regularly on the employer's premises. It also includes subcontractors who work under the employer's operational control. It includes independent contractors deriving more than fifty percent of their annual income from the single employer.
+
+2. The creation of a Local Authority shall require all of the following.
+
+   (a) Demonstration that no single entity controls more than thirty percent of the land area within the proposed boundaries.
+
+   (b) Affirmative vote of a majority of registered voters within the proposed boundaries. There shall be a minimum participation of fifty percent of registered voters.
+
+   (c) Publication of an impact assessment on existing Local Authorities within ten kilometers of the proposed boundaries.
+
+   (d) Demonstration that no single entity accounts for more than twenty-five percent of total economic activity within the proposed boundaries. Total economic activity shall be measured by revenue or value-added.
+
+3. No officer, director, or shareholder holding more than ten percent of any single employer within a Local Authority may hold elected Local office. This prohibition applies during the period of that employment or ownership. It also applies for two years after that.
+
+4. If, within five years of the creation of a Local Authority, a single employer employs more than forty percent of the employed registered voters within the Local Authority, any resident may petition the Constitutional Court for dissolution. This includes subcontractors and dependent contractors as defined in subsection 1 of this Section. The Court may order dissolution. The Court must find that the incorporation safeguard threshold has been exceeded.
+
+### Section 7: Inter-Governmental Disputes.
+
+1. The Constitutional Court shall have exclusive jurisdiction over disputes between the national government, regions, and Local Authorities. This applies to disputes concerning the allocation of powers. It also applies to disputes concerning the scope of regional or Local competence. It also applies to disputes concerning the validity of regional or Local legislation.
+
+2. In any such dispute, the principle of subsidiarity shall create a presumption in favor of the lower tier. The higher tier shall bear the burden of proving that the matter falls within its exclusive competence. Alternatively, the higher tier must prove that the lower tier cannot effectively perform the function.
+
+### Section 8: Competence Matrix.
+
+The following matrix allocates each governmental function to the tier responsible for its performance. The governing principle is that the tier funding a function shall deliver it. No tier may impose an obligation on a lower tier without transferring the revenue needed to perform it.
+
+**National Exclusive Competence.** The following functions shall be performed exclusively by the national government:
+
+(a) Defense and foreign affairs.
+(b) Currency and monetary framework.
+(c) Enforcement of constitutional rights.
+(d) Criminal law, criminal procedure, and the courts.
+(e) Customs, border control, and immigration.
+(f) National infrastructure. This includes ports, airports, rail backbone, and inter-city highways operated under private concession.
+(g) Tax assessment and collection.
+(h) Securities, insurance, and banking standards. These standards shall be disclosure-based. There shall be no product approval.
+(i) Telecommunications spectrum concessions and frequency coordination.
+(j) Energy safety standards and cross-border interconnection.
+(k) Environmental minimum standards (floor).
+(l) Intellectual property registration and protection.
+(m) Competition law and market access authorization.
+
+**Regional Competence.** The following functions shall be performed by regional legislatures and councils where a region has been created under Annex 12:
+
+(a) Education delivery. This includes administration of the education voucher system. It also includes coordination of private schools. It also includes management of transitional public school privatization. All of this is under national minimum standards.
+(b) Healthcare delivery. This includes administration of healthcare savings accounts. It also includes coordination of private hospitals and clinics. It also includes emergency medical services coordination. All of this is under national minimum standards.
+(c) Regional transport. This includes regional roads not designated as national infrastructure. It also includes regional public transit franchises. It also includes ports and airports of regional significance under private concession.
+(d) Regional land-use planning. This includes voluntary regional development frameworks. It also includes coordination of infrastructure corridors crossing local authority boundaries.
+(e) Regional environmental coordination. This includes cross-boundary water resource management. It also includes fire response coordination.
+(f) Regional economic development. This includes investment promotion.
+
+**Local Competence.** The following functions shall be performed by local authorities:
+
+(a) Waste collection coordination, contracted to private haulers. No local monopoly on collection.
+(b) Local streets, sidewalks, public lighting, and drainage. These shall be maintained by private operators under contract.
+(c) Local fire and emergency response coordination. This includes facilitating mutual aid among private fire companies.
+(d) Voluntary zoning, if the local authority chooses to adopt it. Any such zoning shall be limited to nuisance prevention.
+(e) Local emergency dispatch, operated by private contractors.
+(f) Utility service franchise coordination. A local authority may award, by competitive tender, a franchise to a private operator within the local authority area. The franchise may cover the supply of drinking water. It may also cover the collection and treatment of wastewater. It may also cover the operation of a district heating network. A franchise shall be awarded for a term not exceeding twenty-five years. A franchise shall be non-exclusive where more than one operator can physically compete. The local authority shall not operate any utility service directly except during a transitional period. This transitional period shall not exceed ten years from the effective date. During this period, a private operator is being procured.
+(g) Sewer connection requirement. Where a centralized wastewater collection and treatment system exists and is operational, a property owner whose Property is served by the system shall connect to it. This applies provided that the connection fee is reasonable. The system must also meet the effluent standards of the Water Rights, Watershed, and Wetlands Act (Statute 6002). This requirement is justified as prevention of aggression. Untreated wastewater discharged to shared water constitutes Quantifiable Harm to downstream Persons. A property owner who installs and maintains an individual treatment system that meets the effluent standards of Statute 6002 is exempt from the connection requirement.
+(h) Building permit registration. a local authority shall register building permits issued by private certified inspectors. The registration shall occur within fourteen days of application. A permit is deemed issued if the local authority does not respond within fourteen days. Where a local authority lacks the technical capacity to maintain a permit registry, the regional authority shall serve as the default registry. The technical review of building plans shall be performed exclusively by private inspectors. These inspectors must be accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010). No government body shall perform technical review. For large-scale projects exceeding thresholds set by regulation, additional requirements apply. These projects include high-rise buildings, industrial facilities, hospitals, and major infrastructure. The technical review shall require certification by an inspector holding advanced structural accreditation. The project sponsor shall obtain an independent second review by a different accredited firm. The thresholds and the advanced accreditation categories shall be published by the National Accreditation Body. The cost of all reviews shall be borne by the project sponsor.
+
+**Shared Competence with Standards Floor.** The following functions have national minimum standards that regional and local authorities may exceed but not fall below:
+
+(a) Education benchmark standards.
+(b) Healthcare quality standards.
+(c) Environmental protection standards.
+(d) Food safety standards.
+(e) Building safety standards.
+
+**No Overlap Rule.** Where a function is listed as exclusive to one tier, no other tier shall perform that function. Where a function is shared, the lower tier delivers the service and the national government sets only the minimum standard.
+
+---
+
+## Annex 11: Environmental Non-Aggression Principle Framework.
+
+### Section 1: Core Principle.
+
+1. Pollution constitutes aggression under the non-aggression principle. This is established in Article 1 of the Constitution. Environmental harm crossing property boundaries is trespass. It is also nuisance. It is also strict liability tort. Such harm shall be remedied through private legal action. It shall not be remedied through centralized regulatory command.
+
+2. No centralized environmental regulatory agency shall be established. No government body shall have the authority to issue preemptive environmental permits for routine emissions. No government body shall impose command-and-control regulation of lawful economic activity. Where required, environmental and social impact assessment shall be conducted exclusively by private accredited assessors. This shall operate under Section 10 of this Annex.
+
+### Section 2: Air Pollution.
+
+1. Emission of any substance may cross a property boundary. If it is present on another person's property above a published threshold level, it constitutes trespass.
+
+2. Standing to bring a claim under this Section shall belong to any person who demonstrates by specific evidence that a pollutant is present on that person's property. The pollutant must originate from the defendant's activity. It must also exceed the published threshold level.
+
+3. Causation shall be established by scientific preponderance of evidence. Absolute certainty of causation shall not be required.
+
+4. The remedy for a violation of this Section shall include injunction and damages. Where feasible, it shall also include restoration of the affected property. The restoration shall return the property to its condition prior to the trespass.
+
+### Section 3: Water Pollution.
+
+1. Contamination of shared water resources that causes harm to downstream users constitutes nuisance. Riparian rights shall be recognized. Downstream users shall have an actionable claim against upstream polluters.
+
+2. Strict liability shall apply to any person who discharges hazardous substances into water resources. The discharger shall be liable for all resulting harm. This applies regardless of intent, negligence, or precautionary measures taken.
+
+### Section 4: Noise, Odor, and Light.
+
+1. Quantifiable harm thresholds for noise, odor, and light shall be established by statute. Thresholds shall be expressed in measurable units. These include decibels for noise. These include particulate concentration for odor. These include lux for light intensity.
+
+2. Activity producing noise, odor, or light below the established threshold shall be regarded as an ordinary incident of community life. It shall not give rise to liability.
+
+3. Activity producing noise, odor, or light above the established threshold shall constitute actionable nuisance. The person responsible for the exceeding activity shall be liable for damages. That person shall also be subject to injunction.
+
+### Section 5: Soil Contamination.
+
+1. Strict liability shall apply to any person who causes soil contamination. The contaminator shall be liable for cleanup costs. The contaminator shall also be liable for all resulting damages to adjacent property owners.
+
+2. A successor owner of contaminated property shall be liable for cleanup only if the successor knew of the contamination at the time of acquisition. The successor is also liable if the successor should have known of the contamination at the time of acquisition.
+
+### Section 6: Wildlife.
+
+1. Wildlife shall not receive standalone constitutional protection under this Annex. Wildlife shall be regarded as an unowned natural resource.
+
+2. Hunting, fishing, and wildlife management shall be regulated by statute only, as a matter of resource management, and shall not be grounded in constitutional rights.
+
+### Section 7: Standing.
+
+1. Standing to bring an environmental claim shall require a showing of personal harm. The harm must be to the claimant's person or property. No person shall bring a claim on behalf of nature, ecosystems, or natural features. This applies in the absence of personal harm.
+
+2. Class actions shall be permitted for widespread contamination that affects multiple persons. The requirements for class certification shall be established by statute.
+
+3. Nothing in this Annex shall limit the standing provisions established in Article 7 of the Constitution. Those provisions allow challenging government action regarding environmental regulation or enforcement.
+
+### Section 8: Causation and Multi-Source Pollution.
+
+1. Expert testimony shall be required to establish scientific causation in any environmental claim.
+
+2. Where pollution originates from multiple identifiable sources, all contributing sources shall bear shared liability. Each source is individually responsible for the full amount. A plaintiff shall bear the burden of proving personal harm. The plaintiff must also prove that the defendants' activities contributed to the pollutant causing the harm. A defendant may escape liability only by proving a negligibly small contribution. This means less than one-tenth of one percent of the total pollutant concentration at the point of harm.
+
+3. Scientific consensus may establish cumulative harm from multiple sources that cannot be individually attributed. In that case, the legislature may establish a uniform emissions fee. The fee shall apply to the category of activity producing the diffuse pollution. The fee shall be calibrated to the estimated marginal damage per unit of emission. Scientific evidence shall determine that damage. Revenue from the fee shall be distributed as a per-capita dividend to all residents. This makes the mechanism revenue-neutral.
+
+4. The authority to establish a uniform emissions fee under subsection 3 of this Section shall be triggered only when all of the following conditions are met.
+
+   (a) Published scientific consensus establishes cumulative harm from the category of activity.
+
+   (b) An identifiable harm threshold has been exceeded.
+
+   (c) Individual source attribution is scientifically impossible.
+
+5. The uniform emissions fee shall function as a price signal. It shall not constitute command-and-control regulation.
+
+### Section 9: Criminal Environmental Law.
+
+1. Knowing or reckless discharge of hazardous substances that causes harm to another person or another person's property shall constitute a criminal offense. The prosecution shall establish the volume and toxicity of the discharge. The prosecution shall also establish the number of persons affected. The prosecution shall also establish the extent of harm caused.
+
+2. Penalties for criminal environmental offenses shall include restitution, cleanup costs, and an aggravated multiplier. The aggravated multiplier applies if the discharge was willful.
+
+### Section 10: Environmental and Social Impact Assessment.
+
+1. For projects subject to Tier 2 or Tier 3 authorization under the Authorization and Market Access Act (Organic Statute 707), an environmental and social impact assessment shall be mandatory. The assessment shall form part of the authorization application. For all other projects, assessments are voluntary private instruments. They are prepared at the discretion of the project sponsor. Such voluntary assessments are typically prepared to satisfy the environmental and social frameworks of multilateral financial institutions. They also satisfy frameworks of export credit agencies. They also satisfy frameworks of private lenders. The legislature may by statute establish the risk thresholds and criteria. These determine which projects require Tier 2 or Tier 3 authorization.
+
+2. Any assessment required under this Section shall be prepared exclusively by a private assessor. The assessor must be accredited by the national accreditation body established by statute. The government shall not conduct assessments itself. The government shall not employ a salaried assessing cadre.
+
+3. The assessment shall be reviewed against objective, published criteria. The reviewing authority shall approve the assessment within thirty days of submission. This is unless it identifies a specific deficiency in writing. No discretion to withhold approval on policy grounds shall be exercised.
+
+4. The primary mechanism for environmental enforcement remains the tort framework of this Annex. It also remains the private insurance market. Operators in high-risk sectors designated by statute shall maintain environmental liability insurance. They may also post a reclamation bond. These sectors include mining, oil and gas extraction, chemical manufacturing, and large-scale infrastructure. The insurance or bond shall be in an amount sufficient to cover the verified reasonable cost of remediation. It shall also cover third-party damages. The sufficiency of the insurance or bond shall be assessed by an assessor. The assessor must be accredited by the national accreditation body. The sufficiency shall be reviewed annually.
+
+5. The authorization framework established in Article 6 of the Constitution shall apply where demonstrable public health or safety risk exists. This includes standards-based licensing for high-risk activities. In such cases, the government bears the burden of proof.
+
+6. Private environmental auditing and certification by independent bodies shall operate as market signals. Certification shall not be required as a condition of lawful activity. This is except where this Annex or an organic statute expressly provides.
+
+### Section 11: Cumulative Environmental Harm.
+
+(a) Cumulative emissions from an identifiable category of activity may cause demonstrable harm. The harm must meet the Quantifiable Harm threshold. Where this occurs, individual source attribution may be impracticable. In that case, the legislature may establish a strict liability regime. Under that regime, all operators in that category bear shared and several liability. Liability shall be proportionate to their market share of emissions.
+
+(b) Revenue from any such liability regime shall be distributed to affected persons as compensation for Quantifiable Harm, not to the government.
+
+(c) The strict liability regime under this Section applies only where affected persons are identifiable. Individualized compensation must also be practicable. Where victims cannot be individually identified, the uniform emissions fee mechanism under Section 8, items 3 through 5 shall apply exclusively. No operator shall be subjected to both mechanisms for the same emissions category. No operator shall be subjected to both mechanisms for the same time period.
+
+---
+
+## Annex 12: Regional Governance Framework.
+
+### Section 1: Principle of Subsidiarity and Regional Competence.
+
+1. Governmental functions shall be exercised at the lowest level capable of effective performance. The national government shall exercise only those powers expressly granted to it by this Constitution. Remaining powers are reserved to regional legislatures. They are also reserved to Local Authorities. This reservation applies in descending order.
+
+2. A regional legislature may exercise competence in the following matters. This applies only where the matters are not reserved to the national government under Annex 10, Section 4. It also applies only where the matters are not more appropriately handled by a Local Authority.
+
+   (a) Education delivery. This includes administration of the education voucher system under the Education Standards and Certification Act (Statute 5003). It also includes coordination of private schools within the region. It further includes management of transitional public school privatization under Article 5, Section 10 of the Constitution.
+
+   (b) Healthcare delivery. This includes administration of healthcare savings accounts and the safety net under the Healthcare Act (Organic Statute 703). It also includes coordination of private hospitals and clinics within the region. It further includes emergency medical services coordination.
+
+   (c) Regional transport infrastructure. This includes regional roads not designated as national infrastructure. It also includes regional public transit. It further includes ports of regional significance. It also includes regional airport coordination.
+
+   (d) Regional land-use planning. This includes voluntary regional development frameworks. Local Authorities may adopt them by choice. It also includes coordination of infrastructure corridors crossing Local boundaries.
+
+   (e) Regional environmental coordination. This includes coordination of water resource management under Statute 6002 across Local boundaries within a watershed. It also includes coordination of fire response under Statute 6003 across Local boundaries.
+
+   (f) Regional economic development. This includes promotion of investment in the region. It also includes coordination with the Investor Dispute Chamber under Statute 2003.
+
+3. A matter is more appropriately handled by a Local Authority where the effects of the matter are confined to a single Local area. A matter is more appropriately handled by the national government where uniformity across all regions is required.
+
+### Section 2: Regional Legislature.
+
+1. Each region shall have a regional legislature. It shall be elected by proportional representation from the residents of the region. It shall use the same electoral roll as for national elections.
+
+2. The regional legislature shall consist of a number of members. The number shall be determined by the population of the region. There shall be one member per twenty thousand residents or fraction thereof. This is subject to a minimum of fifteen members. It is also subject to a maximum of fifty members.
+
+3. Elections shall be held concurrently with national elections. The Electoral Commission shall administer regional elections. It shall use the same rules governing national elections.
+
+4. The regional legislature shall adopt its own rules of procedure. These rules shall provide for public consultation. They shall also provide for transparent voting. They shall also require publication of all proposed and enacted regional legislation.
+
+5. A regional legislature may be dissolved by a referendum of the residents of the region. The referendum shall be triggered by a petition signed by ten percent of registered voters in the region. Upon dissolution, fresh elections shall be held within sixty days.
+
+### Section 3: Regional Executive.
+
+1. The regional executive shall consist of a Regional Council of five members. The Council shall be elected by the regional legislature. The election shall be from among its members. It shall be by majority vote.
+
+2. The Regional Council shall exercise executive authority within regional competence. It shall implement regional legislation. It shall coordinate with the national National Council on matters of shared interest. It shall also coordinate with Local Authorities on matters of shared interest.
+
+3. The Regional Council shall publish an annual report. The report shall cover regional expenditure. It shall cover service delivery. It shall cover compliance with national standards.
+
+### Section 4: Regional Revenue.
+
+1. A region shall not levy taxes independent of the national tax system. Regional revenue shall consist of the following.
+
+   (a) A share of national tax revenue, determined by organic statute. The share shall be allocated to regions on the basis of population. It shall also be based on objective service obligations. It shall further be based on geography-based delivery costs.
+
+   (b) User fees for regional services. These fees shall be cost-based and proportionate to the service provided.
+
+   (c) Voluntary contributions from Local Authorities for shared services.
+
+   (d) Revenue from regional concessions and spectrum rents. This applies where a spectrum concession or other concession is located within the region.
+
+2. The total combined national, regional, and Local tax burden on any individual income stream shall not exceed twenty percent. This is established in Annex 10, Section 5, item 4. Regional revenue derived from the national tax share and user fees shall be accounted for within this cap.
+
+3. A region shall publish annual audited accounts, subject to audit by the national Audit Office.
+
+### Section 5: Relationship Between Tiers.
+
+1. National statutes prevail over regional legislation within national competence. Regional legislation prevails over Local ordinances within regional competence.
+
+2. A regional legislature may not legislate on a matter reserved to the exclusive competence of the national government. This is established in Annex 10, Section 4.
+
+3. A region may not preempt Local action on a matter within Local competence under Annex 10, Section 3. The only exception is where the matter has demonstrable cross-boundary effects. A single Local Authority must be unable to address those effects.
+
+4. The Constitutional Court has exclusive jurisdiction over disputes between tiers. These disputes concern the allocation of powers between the national government, regions, and Local Authorities. In any such dispute, the principle of subsidiarity creates a presumption in favor of the lower tier.
+
+### Section 6: Creation, Merger, and Dissolution of Regions.
+
+1. Regions shall be created by organic statute. The statute shall establish regions based on geographic coherence. It shall also consider watershed boundaries where practicable. It shall also consider population. It shall also consider economic viability.
+
+2. No region shall be merged, divided, or have its boundaries altered without a referendum of the affected residents. The referendum shall require a majority vote. There shall be a minimum participation of forty percent of registered voters in each affected region.
+
+3. A region may be dissolved by organic statute if the regional legislature has been inactive for a continuous period of two years. A region may also be dissolved if a referendum of the region's residents approves dissolution. Upon dissolution, the region's assets and liabilities shall be distributed among its constituent Local Authorities. The distribution shall be proportionate to population.
+
+### Section 7: Standards Floor.
+
+1. A region may not adopt standards for education that are lower than the minimum standards established by national organic statute. A region may not adopt standards for healthcare that are lower than those minimum standards. A region may not adopt standards for environmental protection that are lower than those minimum standards. A region may adopt higher standards where it determines that regional conditions warrant.
+
+2. National organic statutes shall establish minimum standards only. They shall leave to regions and Local Authorities the manner of implementation. They shall also leave to regions and Local Authorities the determination of whether higher standards are appropriate.
+
+3. Where a region fails to maintain the minimum standards established by national organic statute, the Constitutional Court may order the region to comply within a specified period. This shall occur upon petition by the national government or by any resident of the region.
