@@ -1,0 +1,70 @@
+# Compact Governance Configuration: 2-Level
+# National -> Local (no regional level)
+config_name: compact-2level
+description: Compact two-level governance for small countries. Regional functions are split: frameworks to national, delivery to local.
+
+regional:
+  name: null
+  council_name: null
+  meeting_frequency: null
+  # All regional parameters null — regional level does not exist
+
+local:
+  name: "Local"
+  council_name: "Local Council"
+  meeting_frequency: 12
+  special_session_petition_count: 50
+  special_session_petition_threshold: null
+  executive_title: "Local Executive"
+  budget_deadline_months: 3
+  fiscal_year_start_month: "January 1"
+  revenue_sources: "local taxes, service charges, national transfers"
+  audit_days: 60
+  compensation_cap: 50
+  removal_threshold: 60
+  amendment_threshold: 60
+  amendment_interval_days: 30
+  amendment_review_days: 14
+  meeting_notice_days: 7
+  records_access_days: 14
+  vote_record_days: 7
+  locality_name: "Locality"
+  shared_services_national: "national shared services"
+
+# Flags for conditional sections
+has_regional: false
+
+# Floor modules (always included)
+include_floor: true
+
+services:
+  # Education
+  curriculum_minimum_standards: "national core curriculum"
+  certification_body: "national education authority"
+  minimum_enrollment_age: 6
+  education_delivery_hours: 900
+  parental_notification_days: 30
+  # Healthcare
+  preventive_care_coverage: "basic preventive services"
+  emergency_response_time_minutes: 30
+  telehealth_permit: "permitted under national licensing framework"
+  license_recognition_threshold: "reciprocal recognition agreements"
+  # Water
+  water_quality_standard: "national drinking water standards"
+  testing_frequency: "monthly"
+  service_continuity_hours: 72
+  emergency_water_plan: "regional emergency water contingency plan"
+  # Waste
+  collection_frequency: "weekly"
+  separation_requirements: "source separation of recyclables and organics"
+  disposal_site_standards: "national disposal facility standards"
+  illegal_dumping_penalty: "monetary penalty proportionate to environmental harm"
+  # Fire
+  response_time_minutes: 15
+  mutual_aid_radius_km: 50
+  training_hours_per_year: 120
+  equipment_standards: "national fire equipment standards"
+  # Transport
+  road_maintenance_standards: "national road quality standards"
+  public_transport_minimum: "minimum service frequency of two daily return trips on designated routes"
+  intermunicipal_routes: "intermunicipal public transport routes designated by agreement of participating councils"
