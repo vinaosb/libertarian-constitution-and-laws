@@ -1,0 +1,49 @@
+%=========================================================================
+% cover-page.tex
+% Standalone cover page for a formal legal document book.
+%
+% Usage: include it after \begin{document} and before \frontmatter, for
+% example with \input{cover-page}, or set the $cover$ variable in the
+% legal-book.tex template to the path of this file.
+%
+% Note: this fragment relies on the xcolor package and the rulegray color
+% defined by legal-book.tex. If you compile it standalone, load xcolor and
+% define \definecolor{rulegray}{HTML}{555555} in the preamble first.
+%
+% Pandoc variables: $title$, $subtitle$, $author$, $date$.
+% Encoding: UTF-8 without BOM. Line endings: LF.
+%=========================================================================
+
+\begin{titlepage}
+  \thispagestyle{empty}
+  \centering
+  \vspace*{3cm}
+
+  % Decorative rule above the title.
+  \noindent{\color{rulegray}\rule{\textwidth}{1.5pt}}
+  \vspace{2cm}
+
+  {\fontsize{32pt}{40pt}\selectfont\bfseries $title$ \par}
+  $if(subtitle)$
+  \vspace{1.2cm}
+  {\fontsize{18pt}{24pt}\selectfont\itshape $subtitle$ \par}
+  $endif$
+
+  \vspace{2cm}
+  % Decorative rule below the title.
+  \noindent{\color{rulegray}\rule{\textwidth}{1.5pt}}
+
+  \vfill
+
+  $if(author)$
+  {\Large $author$ \par}
+  \vspace{1.5cm}
+  $endif$
+
+  $if(date)$
+  {\large $date$ \par}
+  $endif$
+
+  \vspace*{2cm}
+\end{titlepage}
+\clearpage

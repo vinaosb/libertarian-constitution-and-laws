@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0" default-locale="en">
+  <info>
+    <title>Legal Framework</title>
+    <id>http://www.zotero.org/styles/legal-framework</id>
+    <category citation-format="note"/>
+    <category field="law"/>
+    <summary>Custom legal citation style for the Libertarian Legal Framework</summary>
+    <updated>2024-01-01T00:00:00+00:00</updated>
+  </info>
+  <citation>
+    <layout>
+      <text variable="title" suffix=", "/>
+      <text variable="container-title" suffix=" "/>
+      <text variable="volume" suffix=" "/>
+      <text variable="page" suffix=" (" />
+      <date variable="issued" form="numeric" suffix=")."/>
+    </layout>
+  </citation>
+</style>

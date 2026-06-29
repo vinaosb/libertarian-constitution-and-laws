@@ -1,0 +1,33 @@
+name: Build PDF
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build-pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install pandoc and TeX Live
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc texlive-xetex texlive-fonts-recommended texlive-latex-recommended
+
+      - name: Install PowerShell Core
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y powershell
+
+      - name: Build PDF
+        run: pwsh tools/build.ps1 -Lang en -Target en
+
+      - name: Upload PDF artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: legal-framework-pdf
+          path: build/en/complete-legal-framework.pdf

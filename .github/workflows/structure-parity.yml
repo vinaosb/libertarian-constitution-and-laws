@@ -1,0 +1,61 @@
+name: Structure Parity
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  structure-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install PowerShell Core
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y powershell
+
+      - name: Run gate scripts
+        run: |
+          pwsh .sisyphus/drafts/gates/gate-no-draft-suffix.ps1
+          pwsh .sisyphus/drafts/gates/gate-no-old-numbering.ps1
+          pwsh .sisyphus/drafts/gates/gate-agents-refs.ps1
+          pwsh .sisyphus/drafts/gates/gate-placeholder-count.ps1
+
+      - name: Check expected directories and files exist
+        run: |
+          test -d en/national/constitution
+          test -d en/national/annexes
+          test -d en/national/statutes
+          test -d en/national/treaties
+          test -f en/national/regulations.md
+          test -d en/regional
+          test -d en/local
+          test -d en/modules
+          test -d en/configs
+          test -d templates
+          test -f tools/generate-framework.ps1
+          test -f tools/build.ps1
+
+      - name: Validate framework generation
+        run: |
+          pwsh tools/generate-framework.ps1 -Config standard-3level
+          pwsh tools/generate-framework.ps1 -Config compact-2level
+
+  gate-counts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install PowerShell Core
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y powershell
+
+      - name: Run content gate scripts
+        run: |
+          pwsh .sisyphus/drafts/gates/gate-roundtrip.ps1
+          pwsh .sisyphus/drafts/gates/gate-xref-count.ps1
+          pwsh .sisyphus/drafts/gates/gate-statute-coverage.ps1
