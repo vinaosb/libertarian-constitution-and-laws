@@ -5,7 +5,7 @@
 <!--
   Code Level: Statute
   Volume: 7
-  Statutes: 1001, 7001-7007
+  Statutes: 1001, 7001-7014
   Language: en
   File: en/national/statutes/07-property-transport-admin.md
   Source: statutes-draft.md (split)
@@ -150,7 +150,7 @@ This Act is enacted pursuant to the authority of Article 4 (Government Structure
 
 (e) Any corporation convicted of corruption, fraud, or bid-rigging shall be automatically excluded from government procurement for a period of ten years following the date of conviction.
 
-(f) Non-discrimination. No distinction shall be made between domestic and foreign suppliers in government procurement. A foreign supplier shall be eligible to participate in procurement on the same terms as a domestic supplier. No domestic registration, domestic presence, or domestic partnership shall be required. A supplier from a Reciprocal Jurisdiction designated under Section 6 of the Cross-Border Enforcement and Dispute Resolution Act (Statute 2004) shall be entitled to participate without any additional requirements. A supplier from a non-reciprocal jurisdiction may participate. However, such a supplier shall not be entitled to preferential treatment. Such a supplier also shall not be entitled to challenge procurement decisions before domestic tribunals, unless a bilateral agreement provides otherwise.
+(f) Non-discrimination. No distinction shall be made between domestic and foreign suppliers in government procurement. A foreign supplier shall be eligible to participate in procurement on the same terms as a domestic supplier. No domestic registration, domestic presence, or domestic partnership shall be required. A supplier from a Reciprocal Jurisdiction designated under Section 6 of the Civil Procedure Act (Statute 2001) shall be entitled to participate without any additional requirements. A supplier from a non-reciprocal jurisdiction may participate. However, such a supplier shall not be entitled to preferential treatment. Such a supplier also shall not be entitled to challenge procurement decisions before domestic tribunals, unless a bilateral agreement provides otherwise.
 
 ### Section 4: Civil Service
 
@@ -803,7 +803,7 @@ In this Act:
 
 **(a)** "Foreign Tax" means a tax of a type substantially similar to a tax imposed under the laws of the Republic. The tax is paid to a jurisdiction outside the territory.
 
-**(b)** "Reciprocal Jurisdiction" has the meaning given in Section 6 of the Cross-Border Enforcement and Dispute Resolution Act (Statute 2004).
+**(b)** "Reciprocal Jurisdiction" has the meaning given in Section 6 of the Civil Procedure Act (Statute 2001).
 
 **(c)** "Tax Information" means information relating to the identification of taxpayers. It also relates to the determination of tax liability. It also relates to the collection of tax.
 
@@ -892,3 +892,581 @@ The Coast Guard shall coordinate search and rescue operations within the territo
 ### Section 8: Review
 
 This Act shall be reviewed by the National Council not later than five years after its effective date. The National Council shall publish a review report.
+
+---
+
+## Statute 7010: Immigration and Visa Act
+
+### Section 1: Purpose and Authorization
+
+This Act is enacted pursuant to Article 8 (Citizenship and Borders) of the Constitution. This Act establishes the registration framework governing the entry, stay, and departure of Persons. This Act provides visa categories, work authorization rules, and the grounds for denial and deportation. This Act recognizes that freedom of movement is the default. Restrictions on movement shall be limited to preventing demonstrable harm. This Act does not impose numerical quotas on immigration.
+
+### Section 2: Definitions
+
+In this Act:
+
+**(a)** "Visa" means a formal authorization issued by the Border Authority permitting a Person to enter and remain in the territory for a specified purpose and duration.
+
+**(b)** "Residence Permit" means an authorization for a Person to reside in the territory for a period exceeding twelve months.
+
+**(c)** "Work Authorization" means a determination that a Person may engage in employment in the territory. Under this Act, most Persons do not need separate Work Authorization because employment is a private contract between the Person and the employer.
+
+**(d)** "Permanent Resident" means a Person who has been granted the right to reside in the territory without time limit, subject to the conditions of this Act.
+
+**(e)** "Visa overstayer" means a Person who remains in the territory beyond the authorized period of a Visa or Residence Permit without having obtained an extension or a new authorization.
+
+**(f)** "Deportable Person" means a Person subject to a final court order of deportation under Section 10 of this Act.
+
+### Section 3: Open Borders Principle
+
+(a) All Persons may enter, remain in, and depart from the territory. Freedom of movement is the default position of this legal framework.
+
+(b) Restrictions on entry or stay shall be limited to the specific grounds listed in Section 8 of this Act. No numerical quotas on immigration shall be established. No restrictions based on nationality, race, religion, or political opinion shall be imposed.
+
+(c) The State may require registration of Persons who enter the territory. Registration serves the purposes of public safety, tax administration, and health monitoring. Registration does not constitute permission to enter.
+
+### Section 4: Registration Requirement
+
+(a) Every Person entering the territory shall register with the Border Authority within seventy-two hours of arrival. Registration is free of charge.
+
+(b) Registration shall capture the following information. First, full legal name. Second, date of birth. Third, nationality. Fourth, purpose of visit. Fifth, intended duration of stay. Sixth, address while in the territory.
+
+(c) A Person who fails to register within the required period commits an administrative offense. The civil penalty for failure to register shall be no more than five hundred dollars. The Person shall be given fourteen days to cure the failure before the penalty is assessed.
+
+(d) Registration records shall be maintained by the Border Authority. Records shall be subject to the data protection provisions of the Personal Data Protection Act (Statute 3004).
+
+### Section 5: Visa Categories
+
+(a) Tourist Visa. A Person entering as a tourist may remain for up to ninety days. The Person may not engage in employment. The Tourist Visa may be renewed once for an additional ninety days.
+
+(b) Business Visitor Visa. A Person entering for business purposes may remain for up to sixty days. The Person may not enter into employment. Permitted activities include attending meetings, negotiating contracts, and exploring commercial opportunities.
+
+(c) Student Visa. A Person enrolled in an educational program at a recognized institution may remain for the duration of the program. The Person may engage in employment for up to twenty hours per week during the academic term. The Person may engage in full-time employment during official breaks.
+
+(d) Temporary Worker Visa. A Person with an employer-sponsored employment contract may remain for the duration of the contract plus thirty days. The employer shall confirm the terms of employment. The employer shall notify the Tax Authority of the hiring.
+
+(e) Investor Visa. A Person who invests no less than one hundred thousand dollars in productive assets within the territory may remain for three years. Productive assets include business capital, real estate development, or registered venture investments. The Visa is renewable upon demonstration of continued investment.
+
+(f) Digital Nomad Visa. A Person who demonstrates foreign-source income exceeding three thousand dollars per month may remain for one year. The Person shall provide evidence of income. The Visa is renewable for additional one-year periods.
+
+(g) Family Reunification Visa. A spouse and minor children of a Person lawfully residing in the territory may apply for a Family Reunification Visa. The residency status shall match the status of the sponsoring family member.
+
+### Section 6: Visa-Free Entry
+
+(a) Nationals of designated Visa-Free Jurisdictions may enter the territory as a Tourist or Business Visitor without obtaining a Visa in advance. Such Persons shall register under Section 4 upon arrival.
+
+(b) The National Council shall publish the list of Visa-Free Jurisdictions. The list shall be reviewed at least once per year.
+
+(c) A Visa-Free Jurisdiction may be removed from the list only upon published justification. The justification shall state the specific grounds for removal. Removal shall not be retroactive for Persons already in the territory.
+
+### Section 7: Work Authorization
+
+(a) There is no general work permit requirement. Employment is a private contract between a Person and an employer. The State does not control access to the labor market except as provided in this section.
+
+(b) An employer shall verify the registration status of every employee. The employer shall report the hiring to the Tax Authority within thirty days. Failure to report shall result in a civil penalty of one thousand dollars per unreported employee.
+
+(c) The Temporary Worker Visa category in Section 5(d) exists for employer-sponsored long-term assignments. This category does not restrict other Persons from entering into employment contracts under subsection (a).
+
+### Section 8: Grounds for Denial
+
+(a) Entry to the territory may be denied only on the following grounds.
+
+(b) First, the Person has a communicable disease that poses a demonstrable public health risk as determined under the Infectious Disease Prevention and Response Act (Statute 5005).
+
+(c) Second, the Person has been convicted of a serious violent crime within the preceding ten years. A serious violent crime means homicide, rape, kidnapping, armed robbery, or aggravated assault resulting in serious bodily injury.
+
+(d) Third, the Person is a member of an organization identified as an organized crime enterprise under Annex 1 (Organized Crime) of the Constitution.
+
+(e) Fourth, the Person has presented fraudulent documents in connection with prior entry, registration, or a Visa application.
+
+(f) Fifth, the Person is subject to an active judicial warrant issued by a court of competent jurisdiction.
+
+(g) Denial on any ground under this section shall be documented in writing. The Person shall receive written notice stating the specific ground.
+
+### Section 9: Appeal of Denial
+
+(a) A Person whose entry has been denied may seek review by the Administrative Court within seven days of receiving the denial notice.
+
+(b) The Administrative Court shall conduct an expedited proceeding. The Court shall render a decision within fourteen days of filing.
+
+(c) The Person may be held at the port of entry for a maximum of seventy-two hours pending review. Release into the territory with reporting conditions shall be preferred over detention. Detention shall be used only where there is specific evidence that the Person will not comply with reporting conditions.
+
+(d) During the review period, the Person shall have access to legal counsel. The Person shall have access to an interpreter at no cost if the Person does not speak the official language.
+
+### Section 10: Deportation
+
+(a) No Person shall be deported except by court order following a hearing. The hearing shall provide the Person with the right to counsel, the right to an interpreter, and the right to present evidence and cross-examine witnesses.
+
+(b) The court may order deportation on the following grounds. First, the Person has been convicted of a serious crime in the territory. Second, the Person committed fraud in a Visa or Residence Permit application. Third, the Person poses a demonstrable threat to public safety established by clear and convincing evidence.
+
+(c) The Person may appeal the deportation order. Deportation shall be stayed pending appeal unless the court finds by clear and convincing evidence that the Person presents a demonstrable flight risk.
+
+(d) No Person shall be deported to a country where the Person faces persecution on account of race, religion, nationality, political opinion, or membership in a particular social group. This protection is governed by the Asylum and Refugee Protection Act (Statute 5011).
+
+### Section 11: Path to Permanent Residency
+
+(a) A Person who has maintained continuous lawful residence in the territory for five years may apply for Permanent Residency.
+
+(b) The applicant shall demonstrate the following. First, self-sufficiency. The applicant shall not have relied on public funds for more than six months in total during the five-year period. Second, basic proficiency in the official language or evidence of integration as defined in the Integration and Social Cohesion Act (Statute 5010). Third, no conviction for a serious crime during the period of residence.
+
+(c) The application fee shall be set by regulation. The fee shall not exceed one hundred dollars.
+
+(d) The Border Authority shall render a decision on the application within one hundred eighty days of filing. Failure to decide within this period shall result in deemed approval.
+
+### Section 12: Path to Citizenship
+
+(a) The path to Citizenship is governed by the Citizenship Act (Organic Statute 705).
+
+(b) A period of Permanent Residency of no less than two years may count toward the naturalization period required under Organic Statute 705, subject to the conditions and limitations of that statute.
+
+### Section 13: Data Protection
+
+(a) All immigration data collected under this Act shall be subject to the Personal Data Protection Act (Statute 3004).
+
+(b) No immigration data shall be shared with foreign governments except pursuant to a treaty obligation or a judicial warrant issued by a court of competent jurisdiction.
+
+(c) The Border Authority shall publish an annual report on the number of registrations, Visas issued, entries denied, and deportations ordered. The report shall not contain individually identifiable information.
+
+### Section 14: Relationship to Other Law
+
+This Act shall be read together with the Citizenship Act (Organic Statute 705), the Infectious Disease Prevention and Response Act (Statute 5005), the Asylum and Refugee Protection Act (Statute 5011), Annex 1 (Organized Crime) of the Constitution, and Article 8 (Citizenship and Borders) of the Constitution. In the event of a conflict with a treaty obligation, the treaty shall prevail.
+
+### Section 15: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The National Council shall assess the impact of the registration framework, the effectiveness of Visa categories, and the fairness of denial and deportation procedures. The National Council shall publish a review report.
+
+---
+
+## Statute 7011: Space Activities Act
+
+### Section 1: Purpose and Authorization
+
+This Act is enacted pursuant to Article 6 (Economic Framework) of the Constitution. This Act implements the principles of Treaty 245 (Outer Space Treaty) in domestic law. This Act establishes a registration-based framework for Space Activities. This Act is not an exclusive licensing regime. Any Person who satisfies the registration requirements may conduct Space Activities. This Act sets liability rules, debris mitigation standards, and payload restrictions.
+
+### Section 2: Definitions
+
+In this Act:
+
+**(a)** "Space Activity" means any activity conducted in outer space or involving the launch, operation, or re-entry of a Space Object. This includes remote sensing, communications, navigation, scientific research, and resource extraction.
+
+**(b)** "Launch" means the deliberate act of propelling a Space Object from the surface of the Earth into outer space or suborbital trajectory.
+
+**(c)** "Re-entry" means the return of a Space Object or any part of a Space Object from outer space to the surface of the Earth.
+
+**(d)** "Space Object" means any object launched into outer space, including its component parts and any payload carried by it.
+
+**(e)** "Launch Operator" means the Person who has registered a Space Activity and who is responsible for the launch, operation, and disposal of a Space Object.
+
+**(f)** "Payload" means any object carried by a Space Object that is not a component part of the launch vehicle itself.
+
+**(g)** "Orbital Debris" means any non-functional Space Object or fragment of a Space Object in orbit around the Earth.
+
+**(h)** "Payload Register" means the public record maintained by the Space Authority listing all registered Space Objects and their Payloads.
+
+### Section 3: Authorization Framework
+
+(a) Any Person may conduct Space Activities after registering with the Space Authority. Registration is required. No exclusive license is required. The Space Authority may not refuse registration except for specific grounds stated in writing.
+
+(b) To register, the Person shall demonstrate the following. First, technical competence to conduct the proposed Space Activity. Competence may be demonstrated through prior experience, certifications, or third-party verification under the Conformity Assessment Act (Statute 3010). Second, insurance coverage of no less than fifty million dollars or a bond of equivalent value posted with a recognized financial institution. Third, a debris mitigation plan meeting the standards of Section 8.
+
+(c) The Space Authority shall process a registration within sixty days of receiving a complete application. Failure to act within sixty days shall result in deemed registration.
+
+### Section 4: Space Authority
+
+(a) The Space Authority shall be an independent body within the Executive branch. It shall exercise its functions independently of direction by any other government body.
+
+(b) The Space Authority shall consist of five members. Members shall be appointed by the National Council with confirmation by a two-thirds majority. Terms shall be seven years and non-renewable.
+
+(c) The Space Authority shall perform the following functions. First, publish technical standards for Space Activities. Second, maintain the Payload Register. Third, review registration applications. Fourth, assess debris mitigation plans. Fifth, investigate incidents involving Space Objects.
+
+(d) The Space Authority shall publish annual reports on registered Space Activities, incidents, and orbital debris assessments.
+
+### Section 5: Launch Requirements
+
+(a) A Launch Operator shall file a launch notice with the Space Authority no less than one hundred eighty days before the planned launch date.
+
+(b) The launch notice shall include the following information. First, vehicle specification including type, size, and propulsion system. Second, planned trajectory. Third, description of Payload. Fourth, proof of insurance or bond. Fifth, debris mitigation plan.
+
+(c) The launch shall be deemed approved ninety days after filing unless the Space Authority publishes a specific objection. An objection must state the factual and technical basis for the concern. The objection shall be published.
+
+(d) A Launch Operator affected by an objection may seek review by the Administrative Court. The Administrative Court shall render a decision within thirty days of filing.
+
+### Section 6: Payload Review
+
+(a) A Payload may not contain any of the following. First, nuclear weapons. Second, weapons of mass destruction. Third, biological weapons. Fourth, chemical weapons. These restrictions implement Article IV of Treaty 245 (Outer Space Treaty).
+
+(b) Permitted Payloads include civilian remote sensing instruments, communications equipment, navigation systems, and scientific instruments.
+
+(c) The Space Authority shall record all Payloads in the Payload Register. The Payload Register shall be published in machine-readable format and shall be accessible at no cost.
+
+### Section 7: Liability and Insurance
+
+(a) The Launch Operator shall be strictly liable for Quantifiable Harm caused to third parties on the ground or in the air by a Space Object. Strict liability means the Operator is liable regardless of fault.
+
+(b) Liability shall be capped at five hundred million dollars per incident. The cap shall be adjusted for inflation every five years based on the consumer price index.
+
+(c) Insurance or bond coverage in the amount required under Section 3(b)(ii) shall be maintained at all times during the operation of the Space Object.
+
+(d) The government shall not indemnify Launch Operators for losses or liabilities. The government shall not provide subsidies or guarantees for Space Activities.
+
+### Section 8: Orbital Debris
+
+(a) The Launch Operator shall publish a debris mitigation plan before launch. The plan shall address the following matters. First, passivation of the Space Object at end of mission life to prevent accidental explosion. Second, disposal of the Space Object from orbit within twenty-five years of end of mission for objects in low Earth orbit. Third, participation in conjunction assessment and data sharing with other operators. Fourth, tracking and reporting of the Space Object throughout its operational life.
+
+(b) Failure to comply with the debris mitigation plan shall result in a civil penalty of no more than ten million dollars per violation. Each day of continued non-compliance shall constitute a separate violation.
+
+(c) The Space Authority shall publish an annual assessment of orbital debris risks and the compliance status of registered Launch Operators.
+
+### Section 9: Re-entry
+
+(a) A Launch Operator planning a controlled re-entry shall file notice with the Space Authority no less than sixty days before the planned re-entry date.
+
+(b) The Launch Operator shall publish the planned landing zone at least thirty days before re-entry. The Space Authority shall establish a safety corridor around the landing zone.
+
+(c) Persons residing within the safety corridor shall be notified no less than twenty-four hours before re-entry. The Launch Operator shall compensate persons for demonstrable inconvenience, including evacuation costs and temporary displacement.
+
+### Section 10: Resource Extraction
+
+(a) The extraction of resources from celestial bodies is permitted under this Act. This includes minerals, water, and other materials found on or beneath the surface of the Moon, asteroids, or other celestial bodies.
+
+(b) Ownership of extracted resources shall belong to the Person who extracted them. This is consistent with Article II of Treaty 245 (Outer Space Treaty), which prohibits national appropriation of celestial bodies while not prohibiting the appropriation of extracted resources.
+
+(c) The government shall not claim ownership of any celestial body. The government shall not claim exclusive rights to any area of a celestial body.
+
+(d) Extracted resources brought to the territory shall be subject to the same tax and regulatory treatment as other mineral resources under the relevant statutes.
+
+### Section 11: Small Satellites and Constellations
+
+(a) Satellites with a total mass of less than five hundred kilograms shall be subject to a streamlined registration process. The Space Authority shall process such registrations within thirty days of receiving a complete application.
+
+(b) Operators of satellite constellations shall participate in conjunction data sharing with other operators. The Space Authority shall publish conjunction data sharing standards.
+
+(c) All small satellites shall be designed for automatic deorbit within twenty-five years of end of mission. Operators shall provide evidence of compliance at registration.
+
+### Section 12: Relationship to Other Law
+
+This Act shall be read together with the Telecommunications Regulation Act (Statute 4006) for satellite communications services, the Cybersecurity Act (Statute 4008) for the security of space-based information systems, Treaty 245 (Outer Space Treaty), and Article 6 (Economic Framework) of the Constitution.
+
+### Section 13: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The National Council shall assess the adequacy of the liability framework, the effectiveness of debris mitigation, and the impact of the registration system on innovation. The National Council shall publish a review report.
+
+---
+
+## Statute 7012: Civil Defense and Disaster Management Act
+
+### Section 1: Purpose and Authorization
+
+This Act is enacted pursuant to Article 5 (Collective Functions) and Article 9 (Emergency Powers) of the Constitution. This Act establishes the framework for civil defense and disaster management. This Act is distinct from the Infectious Disease Prevention and Response Act (Statute 5005), which governs public health emergencies. This Act covers natural disasters including earthquakes, floods, wildfires, severe storms, and industrial accidents. This Act establishes coordination mechanisms, preparedness requirements, and response standards. This Act recognizes and enables private first responders alongside public agencies.
+
+### Section 2: Definitions
+
+In this Act:
+
+**(a)** "Disaster" means an event or series of events causing or threatening to cause widespread harm to Persons, property, or the environment. Disasters include natural events and industrial accidents. Disasters do not include public health emergencies governed by Statute 5005.
+
+**(b)** "Civil Defense" means the organized system of measures for protecting the civilian population, property, and infrastructure during a Disaster.
+
+**(c)** "Emergency" means a condition of serious danger to life, property, or infrastructure that requires immediate action beyond the capacity of routine operations.
+
+**(d)** "Hazard Mitigation" means sustained measures taken before a Disaster to reduce or eliminate long-term risk to life and property.
+
+**(e)** "First Responder" means a Person or organization trained and equipped to provide immediate assistance during a Disaster. First Responders include both public agencies and private providers.
+
+**(f)** "Critical Infrastructure" means physical or virtual assets and systems so vital that their incapacitation would have a debilitating impact on public safety or the economy. The list of Critical Infrastructure categories shall be published by the National Council.
+
+**(g)** "Mutual Aid Agreement" means a written agreement between two or more First Responder organizations to share resources during a Disaster.
+
+### Section 3: Civil Defense Authority
+
+(a) The Civil Defense Authority shall be an independent agency within the Executive branch. It shall exercise its functions independently of direction by any other government body.
+
+(b) The Director of the Civil Defense Authority shall be appointed by the National Council with confirmation by a two-thirds majority. The term shall be seven years.
+
+(c) The Civil Defense Authority shall coordinate with private response providers. The Civil Defense Authority may not commandeer private resources without providing compensation at fair market value plus a twenty-five percent premium.
+
+(d) The Civil Defense Authority shall maintain a national registry of First Responder organizations, both public and private. The registry shall include capabilities, contact information, and areas of operation.
+
+### Section 4: Preparedness
+
+(a) The Civil Defense Authority shall publish risk maps identifying areas at elevated risk from earthquakes, floods, wildfires, severe storms, and industrial accidents. Risk maps shall be updated every three years.
+
+(b) Risk maps shall be published in machine-readable format and shall be accessible at no cost. Private mapping services may supplement the official maps.
+
+(c) Building codes may incorporate disaster-resistant construction standards for new construction in areas identified as high-risk on the official risk maps. No mandatory retrofit of existing structures shall be required under this Act.
+
+(d) The Civil Defense Authority shall conduct annual exercises simulating Disaster scenarios. Private First Responder organizations shall be invited to participate.
+
+### Section 5: Early Warning
+
+(a) The Civil Defense Authority shall operate and maintain early warning systems. Warning systems shall detect and communicate threats from earthquakes, tsunamis, severe weather, volcanic activity, and industrial releases.
+
+(b) All warnings shall be published in machine-readable format. Warnings shall be disseminated through redundant communication channels. At least three independent channels shall be used.
+
+(c) Private warning services are permitted alongside the public system. Private services shall not be restricted or regulated beyond the requirements applicable to general communications services.
+
+### Section 6: Response Framework
+
+(a) During a Disaster, the Civil Defense Authority shall coordinate public and private response efforts. The priority order shall be as follows. First, life safety. Second, protection of property. Third, restoration of essential services.
+
+(b) The Civil Defense Authority may request voluntary assistance from private First Responder organizations. Requests shall specify the nature and duration of assistance needed.
+
+(c) Mandatory assistance may be required only by court order or upon declaration of an Emergency under Article 9 of the Constitution. Mandatory assistance shall be compensated at fair market value plus a twenty-five percent premium.
+
+(d) All First Responder organizations receiving public funds for Disaster response shall publish after-action reports within sixty days of the conclusion of the response. Reports shall describe actions taken, resources used, and lessons learned.
+
+### Section 7: Evacuation
+
+(a) Voluntary evacuation shall be recommended where a Disaster threatens an area. The Civil Defense Authority shall issue voluntary evacuation advisories through the warning systems established under Section 5.
+
+(b) Mandatory evacuation may be ordered only upon a declaration of Emergency under Article 9 of the Constitution. Each mandatory evacuation order shall include an individualized finding of imminent threat to life for the affected area.
+
+(c) The government shall provide transportation and temporary shelter for evacuees who are unable to arrange their own evacuation. Transportation and shelter shall be provided at no cost to the evacuee.
+
+(d) A mandatory evacuation order shall expire no later than thirty days after issuance. Extension requires reauthorization by the authority that issued the original order.
+
+### Section 8: Private First Responders
+
+(a) Private fire protection, medical response, search and rescue, and other emergency service companies are permitted and encouraged. No government monopoly on emergency services shall exist.
+
+(b) Private First Responder organizations shall obtain certification under the Conformity Assessment Act (Statute 3010). Certification shall verify training, equipment, and operational standards.
+
+(c) Private First Responder organizations are encouraged to enter into Mutual Aid Agreements with each other and with public agencies. Mutual Aid Agreements shall specify the terms of resource sharing, liability allocation, and cost reimbursement.
+
+(d) The emergency communications dispatch system, known as nine-one-one or its equivalent, shall route calls to the nearest qualified First Responder regardless of whether the responder is public or private.
+
+### Section 9: Critical Infrastructure Resilience
+
+(a) Operators of Critical Infrastructure shall publish resilience plans. Resilience plans shall include the following elements. First, backup power systems capable of operating for no less than seventy-two hours. Second, redundant communications systems. Third, Mutual Aid Agreements with other Critical Infrastructure operators. Fourth, staff training and exercise programs.
+
+(b) Failure to publish a resilience plan within twelve months of designation as Critical Infrastructure shall result in a civil penalty of no more than one percent of the operator's annual revenue.
+
+(c) The National Council shall publish the list of Critical Infrastructure categories. Designation of specific assets within each category shall be published by the Civil Defense Authority after consultation with the asset operator.
+
+### Section 10: Disaster Relief
+
+(a) Voluntary contributions to the national disaster relief fund are permitted and encouraged.
+
+(b) The government shall match voluntary contributions to the disaster relief fund at a rate of one dollar per dollar contributed. The total government matching contribution in any fiscal year shall not exceed zero point one percent of gross domestic product.
+
+(c) Relief funds shall be distributed based on demonstrated need. Need shall be assessed through documented loss and the financial capacity of the affected Person. Relief shall prioritize immediate needs including food, water, shelter, and medical care.
+
+(d) Relief shall be limited to immediate assistance. The relief fund shall not finance long-term reconstruction. Reconstruction financing shall be the responsibility of property owners and private insurance.
+
+(e) No Person shall receive relief payments for more than twelve months following a Disaster unless the National Council authorizes an extension by a two-thirds majority vote. Extensions shall not exceed an additional twelve months.
+
+### Section 11: International Cooperation
+
+(a) The Civil Defense Authority may coordinate with foreign civil defense agencies under bilateral or multilateral arrangements. Coordination includes information sharing, joint exercises, and mutual aid.
+
+(b) International assistance from foreign governments and non-governmental organizations may be received. No restriction shall be placed on private international relief organizations operating in the territory during a Disaster, except for compliance with generally applicable registration requirements.
+
+### Section 12: Compensation
+
+(a) A Person whose property is damaged or commandeered during a Disaster response shall be compensated at fair market value plus a twenty-five percent premium. This framework follows the constitutional protections against regulatory takings.
+
+(b) Claims for compensation shall be filed with the Civil Defense Authority within ninety days of the damage or commandeering. The Authority shall process the claim and issue a determination within ninety days of filing.
+
+(c) A Person dissatisfied with the compensation determination may appeal to the Administrative Court within thirty days of the determination. The Administrative Court shall render a decision within sixty days.
+
+### Section 13: Relationship to Other Law
+
+This Act shall be read together with the Infectious Disease Prevention and Response Act (Statute 5005), Article 9 (Emergency Powers) of the Constitution, the Cybersecurity Act (Statute 4008) for critical information infrastructure, and the Defense Innovation Act (Statute 7003) for dual-use technologies in disaster response.
+
+### Section 14: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The National Council shall assess the effectiveness of the preparedness framework, the adequacy of private First Responder integration, and the fairness of the compensation system. The National Council shall publish a review report.
+
+---
+
+## Statute 7013: Statistics and Census Act
+
+### Section 1: Purpose and Authorization
+
+This Act is enacted pursuant to Article 6 (Economic Framework) of the Constitution. This Act provides for the collection and publication of Official Statistics as a public good. Reliable statistics enable informed decision-making by government, businesses, and Citizens. This Act establishes the Statistical Authority, the census framework, privacy protections, and open data requirements.
+
+### Section 2: Definitions
+
+In this Act:
+
+**(a)** "Statistical Authority" means the independent agency responsible for collecting, compiling, analyzing, and publishing Official Statistics.
+
+**(b)** "Census" means the mandatory enumeration of all residents conducted every ten years.
+
+**(c)** "Survey" means a data collection exercise directed at a sample of Persons or entities for statistical purposes.
+
+**(d)** "Administrative Data" means data collected by government agencies in the course of administering laws and programs, which may be accessed by the Statistical Authority for statistical purposes.
+
+**(e)** "De-identified Data" means data from which all direct identifiers have been removed and which cannot reasonably be used to re-identify an individual.
+
+**(f)** "Official Statistic" means a statistic published by the Statistical Authority that has been compiled using methods that meet the quality standards published under Section 9.
+
+### Section 3: Statistical Authority
+
+(a) The Statistical Authority shall be an independent agency. It shall exercise its functions independently of direction by any other government body, including the Executive branch.
+
+(b) The Director of the Statistical Authority shall be appointed by the National Council with confirmation by a two-thirds majority. The term shall be seven years.
+
+(c) The Statistical Authority shall publish Official Statistics. The Executive branch may not direct the Statistical Authority on methodology, sampling, or the content of publications. The Statistical Authority shall publish its methodology alongside every release of Official Statistics.
+
+### Section 4: Census
+
+(a) A Census shall be conducted every ten years, beginning in the year following the effective date of this Act. The Census shall enumerate all residents of the territory on a single reference date designated by the Statistical Authority.
+
+(b) Participation in the Census is mandatory for all adult residents. A Person who refuses to participate without lawful excuse shall be liable for a civil penalty of two hundred dollars.
+
+(c) Data collected in the Census shall be limited to the following. First, name. Second, age. Third, sex. Fourth, address. Fifth, household composition. Sixth, citizenship status. Seventh, primary language spoken. Eighth, employment status. All other data shall be disclosed on a voluntary basis only.
+
+(d) The Statistical Authority shall publish Census results in aggregate form within eighteen months of the reference date. Detailed results shall be published in machine-readable format at no cost.
+
+### Section 5: Administrative Data
+
+(a) The Statistical Authority may access government Administrative Data for statistical purposes. Access shall be granted upon written request stating the statistical purpose.
+
+(b) Administrative Data accessed under this section shall be De-identified before use in any statistical product. The Statistical Authority shall document the de-identification methods applied.
+
+(c) Linkage of datasets from different sources shall be permitted only after the Statistical Authority has published a privacy impact assessment. The privacy impact assessment shall describe the data sources, the linkage method, the de-identification steps, and the residual re-identification risk.
+
+### Section 6: Privacy Protections
+
+(a) All individual data collected under this Act shall be confidential for one hundred years from the date of collection. No individual data shall be disclosed during the confidentiality period except pursuant to a judicial warrant.
+
+(b) Publication of statistical results shall be limited to aggregate form. No table or release shall contain a cell with fewer than ten Persons. Cells below this threshold shall be suppressed or combined with adjacent cells.
+
+(c) A breach of confidentiality by any officer or employee of the Statistical Authority shall be a criminal offense under the Criminal Code (Statute 2004).
+
+(d) No individual data collected under this Act shall be shared with law enforcement agencies except pursuant to a judicial warrant issued by a court of competent jurisdiction.
+
+### Section 7: Surveys
+
+(a) Surveys conducted by the Statistical Authority shall be voluntary unless designated as mandatory by the National Council.
+
+(b) The National Council may designate a survey as mandatory only upon publishing a specific justification. The justification shall explain why the survey is essential for Official Statistics and why voluntary response would be insufficient.
+
+(c) Mandatory surveys shall be limited to those directly supporting Official Statistics required for the functions of government.
+
+### Section 8: Open Data
+
+(a) All Official Statistics shall be published in machine-readable format at no cost. The Statistical Authority shall maintain a publicly accessible data portal.
+
+(b) Methodologies, sampling frames, and quality assessments shall be published alongside all Official Statistics.
+
+(c) Where possible, De-identified raw data shall be published to enable independent analysis. The Statistical Authority shall assess the re-identification risk before publishing raw data and shall apply safeguards as necessary.
+
+### Section 9: Quality Standards
+
+(a) The Statistical Authority shall publish a quality framework for Official Statistics. The quality framework shall address accuracy, timeliness, coherence, comparability, and completeness.
+
+(b) An independent audit of the Statistical Authority shall be conducted every five years. The audit shall assess compliance with the quality framework and the adequacy of privacy protections.
+
+(c) Corrections to published Official Statistics shall be published prominently. Corrections shall include an explanation of the error, the affected data, and the corrected figures.
+
+### Section 10: Relationship to Other Law
+
+This Act shall be read together with the Personal Data Protection Act (Statute 3004), the Scientific Research Authority Act (Statute 5007) where scientific evidence is needed to support statistical methodology, and Article 2 (Rights and Freedoms) of the Constitution regarding privacy.
+
+### Section 11: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The National Council shall assess the adequacy of privacy protections, the quality of Official Statistics, and the effectiveness of the open data framework. The National Council shall publish a review report.
+
+---
+
+## Statute 7014: Extractive Revenue Management Act
+
+### Section 1: Purpose and Authorization
+
+This Act is enacted pursuant to Article 6 (Economic Framework) of the Constitution. This Act establishes the framework for managing revenue derived from the extraction of non-renewable natural resources. The purpose is to prevent the mismanagement and corruption that have affected resource-rich jurisdictions. This Act complements the Mining, Minerals, and Geological Survey Act (Statute 6004), which addresses environmental and safety regulation of extractive activities. This Act establishes the Natural Resource Fund, revenue collection standards, transparency requirements, and anti-corruption measures.
+
+### Section 2: Definitions
+
+In this Act:
+
+**(a)** "Extractive Revenue" means all payments received by the government from the extraction of non-renewable natural resources. This includes royalties, bonuses, profit shares, fees, and taxes directly attributable to extractive operations.
+
+**(b)** "Royalty" means a payment to the government calculated as a percentage of the gross value of extracted resources at the point of extraction.
+
+**(c)** "Bonus" means an upfront payment made by an Extractive Company upon being awarded extraction rights.
+
+**(d)** "Profit Share" means a payment to the government calculated as a percentage of the profits derived from extractive operations, after deduction of allowable costs.
+
+**(e)** "Natural Resource Fund" means the sovereign wealth fund established under this Act to receive, manage, and distribute Extractive Revenue.
+
+**(f)** "Extractive Company" means a Person engaged in the commercial extraction of non-renewable natural resources from public land, unclaimed land, or the continental shelf.
+
+**(g)** "Beneficial Owner" means a natural Person who ultimately owns or controls an Extractive Company, either directly or indirectly, or who ultimately benefits from its activities.
+
+### Section 3: Revenue Framework
+
+(a) All Extractive Revenue from mineral, hydrocarbon, and other non-renewable resource extraction on public land, unclaimed land, or the continental shelf shall be deposited in the Natural Resource Fund. No Extractive Revenue shall be diverted to the general treasury or any other government account.
+
+(b) Extractive Revenue from resources extracted on privately owned land belongs to the private owner. The private owner shall pay applicable taxes under the Revenue and Funding Act (Organic Statute 702). The private owner shall comply with the environmental and safety regulations of the Mining, Minerals, and Geological Survey Act (Statute 6004).
+
+### Section 4: Natural Resource Fund
+
+(a) The Natural Resource Fund shall be a sovereign wealth fund. The Fund shall receive all Extractive Revenue as described in Section 3. The Fund shall invest its assets to generate returns for the benefit of present and future Citizens.
+
+(b) The Fund shall be managed by an independent Board of five members. Board members shall be appointed by the National Council with confirmation by a two-thirds majority. Terms shall be seven years and non-renewable.
+
+(c) The investment policy of the Fund shall meet the following requirements. First, the portfolio shall be diversified across asset classes, geographies, and sectors. Second, the investment strategy, holdings, and performance shall be transparent and published quarterly. Third, the Fund shall not invest in domestic government debt. Fourth, the Fund shall not invest in Extractive Companies.
+
+(d) The Board shall publish quarterly reports including total assets under management, investment returns, asset allocation, and any material changes to the investment strategy.
+
+### Section 5: Distribution Framework
+
+(a) The Natural Resource Fund shall distribute income annually based on the following formula. The distribution shall be limited to the real return above inflation, capped at a rate of three percent of the Fund's average value over the preceding five years.
+
+(b) The distribution shall be made to all Citizens as a per capita dividend. The dividend shall be proportional to the number of years the Citizen has been a resident of the territory.
+
+(c) In any single year, the distribution shall not exceed the five-year average of real returns. If real returns in a given year exceed the five-year average, the excess shall be retained in the Fund.
+
+(d) The National Council may suspend distributions for one year upon a two-thirds majority vote. The suspension shall be published with a statement of reasons. Suspension shall not affect the Fund's obligation to accept and invest Extractive Revenue.
+
+### Section 6: Transparency
+
+(a) All payments of Extractive Revenue by Extractive Companies shall be published within thirty days of receipt. Publications shall identify the paying company, the amount, the resource type, and the payment category.
+
+(b) The Natural Resource Fund shall publish quarterly reports including all holdings, transactions, and performance data. Reports shall be published in machine-readable format.
+
+(c) The Beneficial Owner of every Extractive Company operating in the territory shall be registered publicly under the anti-corruption framework of the Criminal Code (Statute 2004).
+
+### Section 7: Royalty Framework
+
+(a) The minimum royalty rate shall be five percent of the gross value of extracted resources at the point of extraction.
+
+(b) The maximum royalty rate shall be fifteen percent. The National Council shall set the royalty rate for each resource type.
+
+(c) Royalty rates may be differentiated by resource type only on the basis of demonstrable environmental or social impact associated with the extraction of that resource. Differentiation shall not be based on the type of Extractive Company or the nationality of the owner.
+
+(d) There shall be no discretionary negotiation of royalty rates. The published royalty schedule shall apply to all Extractive Companies extracting the same resource type under the same conditions.
+
+### Section 8: Bonus and Auction
+
+(a) New extraction rights on public land, unclaimed land, or the continental shelf shall be awarded by public auction. Auctions shall be open competitive bidding processes.
+
+(b) No extraction rights shall be awarded through direct negotiation. The minimum bid for each auction shall be published at least sixty days before the auction date.
+
+(c) The winning bidder shall pay a bonus upon award of extraction rights. The bonus amount shall be the bid price. Bonus proceeds shall be deposited in the Natural Resource Fund.
+
+### Section 9: Audit
+
+(a) The Natural Resource Fund shall be subject to an independent annual audit. The audit shall cover financial statements, investment performance, compliance with the investment policy, and the distribution framework.
+
+(b) The audit report shall be published within ninety days of the end of the fiscal year.
+
+(c) The audit shall be conducted by an international audit firm. The audit firm shall rotate every five years. The same firm shall not conduct audits for more than two consecutive five-year periods.
+
+### Section 10: Anti-Corruption
+
+(a) Extractive Companies shall disclose all payments to government officials, political parties, and intermediaries. Disclosures shall be published in machine-readable format and updated quarterly.
+
+(b) A violation of the disclosure requirement in subsection (a) shall be a criminal offense under the Criminal Code (Statute 2004). Upon conviction, the Extractive Company shall be subject to a ban from holding government contracts for a period of ten years.
+
+(c) Any Person who offers, promises, or gives an undue advantage to a government official in connection with extractive operations shall be liable under the criminal provisions of Statute 2004.
+
+### Section 11: Relationship to Other Law
+
+This Act shall be read together with the Mining, Minerals, and Geological Survey Act (Statute 6004), Article 6 (Economic Framework) of the Constitution, the Revenue and Funding Act (Organic Statute 702), and the National Prosperity Fund Act (Statute 710). In the event of a conflict between this Act and Statute 6004 regarding environmental regulation, Statute 6004 shall prevail.
+
+### Section 12: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The National Council shall assess the performance of the Natural Resource Fund, the adequacy of transparency measures, the effectiveness of anti-corruption provisions, and the fairness of the royalty framework. The National Council shall publish a review report.

@@ -5,7 +5,7 @@
 <!--
   Code Level: Treaty
   Tier: 3
-  Treaties: 301-339
+  Treaties: 301-345
   Language: en
   File: en/national/treaties/03-tier-beneficial.md
   Source: treaties-draft.md (split)
@@ -234,7 +234,7 @@ See table below.
 | Ratification tier | Tier One (judicial cooperation). |
 | Priority | Essential for cross-border litigation. Without it, evidence located abroad cannot be obtained through formal channels. This requirements reliance on informal means with uncertain legal effect. |
 
-### Treaty 317: Singapore Convention on Mediation
+### Treaty 317: United Nations Convention on International Settlement Agreements Resulting from Mediation
 
 See table below.
 
@@ -305,12 +305,12 @@ See table below.
 
 | Item | Details |
 |---|---|
-| Scope | The Convention, adopted by member states of the Organisation for Economic Co-operatening and Development, requirements criminalization of bribery of foreign public officials in international business transactions. It additionally requirements enforcement of those offenses. |
+| Scope | The Convention, adopted by member states of the Organisation for Economic Co-operation and Development, requirements criminalization of bribery of foreign public officials in international business transactions. It additionally requirements enforcement of those offenses. |
 | What it requirements domestically | a criminal offense of bribery of foreign public officials. It additionally requirements effective enforcement. It requirements accounting and internal control requirements for companies. It additionally requirements mutual legal assistance. |
 | Current framework status | Article 7 constitutional criminalizes aggression, including coercion and fraud. Statute 7001 provides procurement anti-corruption measures. The gap is a specific offense of bribery of foreign public officials and formal adoption of the Convention principles. |
 | Implementation path | Adopt the Convention principles through legislation. Enact a specific offense of offering, promising, or providing a pecuniary or other advantage to a foreign public official in connection with international business transactions. This shall be punishable as coercion or fraud under Article 7. Require companies to maintain books and documentation that accurately reflect transactions. Require them to maintain adequate internal controls. This shall be a condition of Tier 1 registration under the Authorization and Market Access Act (Organic Statute 707). |
 | Ratification tier | Tier Two (affects criminal law and trade). |
-| Priority | Important for trade with member states of the Organisation for Economic Co-operatening and Development. Without adoption of the Convention principles, Republic companies bidding on contracts in member states may face competitive disadvantages or exclusion. |
+| Priority | Important for trade with member states of the Organisation for Economic Co-operation and Development. Without adoption of the Convention principles, Republic companies bidding on contracts in member states may face competitive disadvantages or exclusion. |
 
 ### Treaty 319: Convention on the Contract for the International Carriage of Goods by Road
 
@@ -338,6 +338,108 @@ See table below.
 | Ratification tier | Tier One (mutual recognition of standards). |
 | Priority | Important for international design protection. Without it, designers in the Republic must file separate applications in each country where protection is sought. This adds cost and complexity. |
 | Notes | --- |
+
+### Treaty 340: Hague Convention on the Law Applicable to Trusts and on Their Recognition
+
+See table below.
+
+| Item | Details |
+|---|---|
+| Scope | The Convention determines the law applicable to trusts having cross-border connections and provides rules for their recognition by contracting states. It defines a trust as a legal relationship created when a person transfers property to another person, the trustee, who holds and manages it for the benefit of beneficiaries or for a specified purpose. The Convention applies only to trusts created voluntarily and evidenced in writing. |
+| What it requirements domestically | recognition of trusts governed by the law of a foreign contracting state. It additionally requirements the application of the Convention's conflict-of-law rules to determine the governing law when a trust has connections to more than one state. It requirements that recognition not be refused solely because the Republic's own law does not provide for the trust institution. |
+| Current framework status | The Republic enforces contracts and property arrangements under Article 6, Sections 3, 9, and 25 of the Constitution and the Agency and Fiduciary Duties Act (Statute 3008). Statute 3008 provides the framework for fiduciary relationships, including trustees and agents. The gap is specific recognition rules for foreign trusts and accession. |
+| Libertarian compatibility assessment | Fully compatible. The Convention respects freedom of contract by allowing the settlor to choose the governing law of the trust. It does not impose substantive requirements on trust structures beyond the written form requirement. Recognition of foreign trusts expands individual choice in estate planning and asset management. No transfer of adjudicative authority occurs. The Convention governs choice of law rather than creating an international tribunal. |
+| Reservations | None. |
+| Implementation authority | The National Council shall enact implementing legislation amending the Civil Procedure Act (Statute 2001) to include recognition of foreign trusts under the Convention's rules. The Administrative Court shall serve as the authority for questions of recognition under the Convention. |
+| Cross-references | Constitution, Article 6, Sections 3, 9, and 25. Statute 2001 (Civil Procedure Act). Statute 3008 (Agency and Fiduciary Duties Act). Organic Statute 709. Annex 5. |
+| Implementation path | Accede. Amend Statute 2001 to include provisions for the recognition of trusts governed by foreign law in accordance with the Convention. The settlor may designate the governing law. In the absence of a designation, the Convention's default rules shall apply. No trust shall be recognized that is created for a purpose contrary to Republic public policy, including trusts intended to defraud creditors. |
+| Ratification tier | Tier Three (affects fundamental private law arrangements). Mandatory referendum. |
+| Priority | Important for international estate planning, cross-border asset management, and financial services. Without accession, Republic trusts may not be recognized abroad, and foreign trusts may not be recognized in the Republic. This creates uncertainty for individuals with cross-border assets. |
+
+### Treaty 341: Hague Convention on the Conflicts of Laws Relating to the Form of Testamentary Dispositions
+
+See table below.
+
+| Item | Details |
+|---|---|
+| Scope | The Convention determines the law applicable to the form of wills and other testamentary dispositions. It provides that a will is valid in form if it complies with the internal law of the place where the testator made it, the law of a nationality or domicile of the testator at the time of making the will or at the time of death, or the law of the place where the property is situated. This broad set of connecting factors reduces the risk that a will fails for purely formal reasons. |
+| What it requirements domestically | acceptance of the Convention's connecting factors for determining the validity of the form of testamentary dispositions. It additionally requirements that Republic authorities accept foreign wills that satisfy any of the Convention's alternative forms. |
+| Current framework status | The Republic protects the right to dispose of property by will or inheritance under Article 6, Section 3 and Section 9 of the Constitution. Succession law is governed by statute. The gap is specific conflict-of-law rules for testamentary form and accession. |
+| Libertarian compatibility assessment | Fully compatible. The Convention expands individual testamentary freedom by accepting a broad range of forms. A testator who makes a will in compliance with the law of any relevant connecting factor shall have that will recognized. This reduces the risk of intestacy caused by technical formal defects. No transfer of adjudicative authority occurs. The Convention provides conflict-of-law rules without creating an international tribunal. |
+| Reservations | None. |
+| Implementation authority | The National Council shall enact implementing legislation through amendment of the Civil Procedure Act (Statute 2001) or the relevant succession statute. The courts of the Republic shall apply the Convention's connecting factors when determining the validity of the form of testamentary dispositions. |
+| Cross-references | Constitution, Article 6, Sections 3, 9, and 25. Statute 2001 (Civil Procedure Act). Organic Statute 709. Annex 5. |
+| Implementation path | Accede. Amend the succession provisions to incorporate the Convention's connecting factors. A testamentary disposition shall not be invalid in form merely because it fails to comply with Republic formal requirements, provided it satisfies the law of any connecting factor specified in the Convention. |
+| Ratification tier | Tier Three (affects fundamental private law arrangements). Mandatory referendum. |
+| Priority | Important for cross-border succession and recognition of wills made by foreign nationals holding property in the Republic or by Republic nationals holding property abroad. Without accession, formal defects in a will may lead to intestacy even when the testator's intent is clear. |
+
+### Treaty 342: Hague Convention on the Law Applicable to Contracts for the International Sale of Goods
+
+See table below.
+
+| Item | Details |
+|---|---|
+| Scope | The Convention determines the law applicable to contracts for the international sale of goods when the parties have not chosen a governing law. It provides conflict-of-law rules based on the seller's habitual residence as the default governing law. It allows parties to derogate from the default rules by agreement. The Convention covers contracts for the sale of goods between parties whose places of business are in different states. |
+| What it requirements domestically | the application of the Convention's conflict-of-law rules to contracts for the international sale of goods where the parties have not chosen a governing law. It additionally requirements that parties remain free to choose the governing law of their contract under Article 6, Section 9 of the Constitution. |
+| Current framework status | The Republic enforces freedom of contract, including choice of governing law, under Article 6, Section 9 of the Constitution. Statute 4001 (Contracts and Commercial Transactions Act) provides the general contract framework. The gap is specific conflict-of-law rules for international sales contracts in the absence of party choice. |
+| Libertarian compatibility assessment | Fully compatible. The Convention respects freedom of contract by allowing parties to choose the governing law. The default rule, based on the seller's habitual residence, provides predictability without restricting party autonomy. No transfer of adjudicative authority occurs. The Convention provides conflict-of-law rules without creating an international tribunal. |
+| Reservations | None. |
+| Implementation authority | The National Council shall enact implementing legislation through amendment of the Contracts and Commercial Transactions Act (Statute 4001) to incorporate the Convention's conflict-of-law rules as the default for international sales contracts. The courts shall apply the Convention's rules where the parties have not chosen a governing law. |
+| Cross-references | Constitution, Article 6, Sections 3, 9, and 25. Statute 4001 (Contracts and Commercial Transactions Act). Statute 2001 (Civil Procedure Act). Organic Statute 709. Annex 5. |
+| Implementation path | Accede. Amend Statute 4001 to incorporate the Convention's conflict-of-law rules. Where parties to an international sales contract have not chosen a governing law, the law of the seller's habitual residence shall apply. Parties may derogate from this rule at any time by agreement. The Convention's rules shall not apply to consumer contracts for personal, family, or household use. |
+| Ratification tier | Tier Three (affects fundamental private law arrangements). Mandatory referendum. |
+| Priority | Important for cross-border trade in goods. Without accession, courts may apply inconsistent conflict-of-law rules when parties to an international sales contract have not chosen a governing law. This creates uncertainty for commercial parties. |
+
+### Treaty 343: Convention on Jurisdiction, Applicable Law, Recognition, Enforcement and Cooperation in Respect of Parental Responsibility and Measures for the Protection of Children
+
+See table below.
+
+| Item | Details |
+|---|---|
+| Scope | The Convention provides a comprehensive framework for cross-border cooperation in matters of parental responsibility and child protection. It determines which state's authorities have jurisdiction over measures protecting children. It sets rules on applicable law, recognition and enforcement of protective measures, and cooperation between central authorities. The Convention applies to children from birth until the age of eighteen. |
+| What it requirements domestically | recognition of foreign protective measures for children that meet the Convention's standards. It additionally requirements designation of a central authority to receive and transmit requests for cooperation. It requirements that Republic authorities cooperate with foreign authorities in matters of parental responsibility and child protection. |
+| Current framework status | Article 2 of the Constitution protects the rights of individuals, including children, under the non-aggression principle. Family law is governed by statute. The gap is a framework for cross-border recognition of parental responsibility measures and international cooperation in child protection. |
+| Libertarian compatibility assessment | Compatible with reservation. The Convention supports cross-border cooperation in child protection, which is consistent with the non-aggression principle as applied to children. The Republic shall enter a reservation that measures taken under the Convention shall not override the constitutional rights of parents and children under Article 2 and Article 6. Recognition shall be refused for any measure that is manifestly contrary to Republic public policy, including measures that impose obligations inconsistent with the non-aggression principle. The Convention transfers limited adjudicative authority through its recognition framework, which triggers Tier Three. |
+| Reservations | The Republic shall enter a reservation that recognition of foreign protective measures may be refused when such measures are inconsistent with the constitutional rights of parents and children, including the rights under Article 2 and Article 6 of the Constitution. |
+| Implementation authority | The National Council shall enact implementing legislation designating a central authority and providing for recognition and enforcement of foreign protective measures. The courts shall have jurisdiction over recognition proceedings. The Constitutional Court shall hear challenges to the recognition of foreign measures. |
+| Cross-references | Constitution, Article 2, Article 6. Statute 2001 (Civil Procedure Act). Organic Statute 709. Annex 5. |
+| Implementation path | Accede with reservation. Designate the family court division as the central authority for receiving and transmitting requests. Amend the relevant family law statute to provide for recognition and enforcement of foreign protective measures in accordance with the Convention. Grounds for refusal shall include that the measure is manifestly contrary to Republic public policy. They shall include that the child was not given an opportunity to be heard in the proceedings leading to the measure, having regard to the child's age and maturity. |
+| Ratification tier | Tier Three (transfers adjudicative authority through international recognition framework). Mandatory referendum. |
+| Priority | Important for cross-border families and child protection. Without accession, protective measures issued by foreign authorities may not be recognized in the Republic, and Republic measures may not be recognized abroad. This creates risk for children who move across borders. |
+
+### Treaty 344: Hague Convention on the International Recovery of Child Support and Other Forms of Family Maintenance
+
+See table below.
+
+| Item | Details |
+|---|---|
+| Scope | The Convention provides a system for the international recovery of child support and other forms of family maintenance. It establishes central authorities to process applications for the establishment, modification, recognition, and enforcement of maintenance obligations. It streamlines cross-border recovery by reducing procedural barriers and providing for direct cooperation between authorities of contracting states. The Convention covers maintenance obligations owed to children and other family members. |
+| What it requirements domestically | designation of a central authority to process incoming and outgoing applications. It additionally requirements recognition and enforcement of foreign maintenance decisions. It requirements the application of the Convention's simplified procedures for establishing and enforcing maintenance obligations across borders. |
+| Current framework status | The Republic enforces contractual obligations under Article 6, Section 9 of the Constitution. Family law and maintenance obligations are governed by statute. The gap is a framework for cross-border recognition and enforcement of maintenance decisions. |
+| Libertarian compatibility assessment | Compatible with reservation. The Convention facilitates enforcement of voluntarily undertaken maintenance obligations across borders, which is consistent with freedom of contract and the protection of children. The Republic shall enter a reservation that maintenance obligations derive from voluntary commitments, including marriage, cohabitation agreements, or parental acknowledgments, and shall not be imposed on the basis of status alone. Recognition shall be refused for any obligation or decision that is manifestly contrary to Republic public policy. The Convention transfers limited adjudicative authority through its recognition and enforcement framework. |
+| Reservations | The Republic shall enter a reservation that the enforcement of maintenance obligations under the Convention shall not extend to obligations that have not been voluntarily undertaken or that arise solely from status without a supporting contractual or acknowledgment framework. |
+| Implementation authority | The National Council shall enact implementing legislation designating a central authority and providing for recognition and enforcement of foreign maintenance decisions. The family court division shall process incoming and outgoing applications. |
+| Cross-references | Constitution, Article 6, Sections 3, 9, and 25. Statute 2001 (Civil Procedure Act). Organic Statute 709. Annex 5. |
+| Implementation path | Accede with reservation. Designate the family court division as the central authority. Amend the relevant family law statute to provide for recognition and enforcement of foreign maintenance decisions in accordance with the Convention. Applications shall be processed without charge to the applicant. Grounds for refusal shall include that the decision is manifestly contrary to Republic public policy. They shall include that the parties were not given an opportunity to be heard. They shall include that the decision is incompatible with a prior Republic decision. |
+| Ratification tier | Tier Three (transfers adjudicative authority through international recognition and enforcement framework). Mandatory referendum. |
+| Priority | Important for cross-border families and the protection of children entitled to maintenance. Without accession, maintenance decisions issued by foreign authorities may not be enforced in the Republic, and Republic decisions may not be enforced abroad. This impairs the ability of custodial parents to recover maintenance from absent parents residing in other contracting states. |
+
+### Treaty 345: Second Additional Protocol to the Convention on Cybercrime on Enhanced Cooperation and Disclosure of Electronic Evidence
+
+See table below.
+
+| Item | Details |
+|---|---|
+| Scope | The Protocol enhances international cooperation for obtaining electronic evidence in criminal investigations. It establishes frameworks for cross-border requests to service providers for the disclosure of subscriber information, traffic data, and content data. It provides for direct disclosure to foreign authorities in specific circumstances. It additionally creates safeguards for the protection of personal data and the rights of affected persons. |
+| What it requirements domestically | the capacity to receive and transmit cross-border requests for electronic evidence. It additionally requirements cooperation with foreign authorities in obtaining electronic evidence from service providers operating within the Republic. It requirements safeguards for the protection of data and the rights of persons subject to disclosure requests. |
+| Current framework status | Organic Statute 701, Section 18 (Computer Offenses) makes relevant cybercrime conduct a criminal offense. Statute 3004 (Data Protection and Privacy Act) provides the data protection framework. The gap is a specific framework for cross-border requests for electronic evidence and accession. |
+| Libertarian compatibility assessment | Compatible with reservation. The Protocol supports cross-border cooperation in criminal investigations, which is consistent with the non-aggression principle. However, the direct disclosure mechanisms in the Protocol raise concerns about due process and the protection of personal data. The Republic shall enter a reservation ensuring that all cross-border data requests require judicial authorization based on probable cause. The Protocol transfers adjudicative authority through its international cooperation framework. |
+| Reservations | The Republic enters with the following reservations. First, all cross-border data requests must be supported by a judicial warrant issued by a court of competent jurisdiction based on probable cause that a specific offense has been committed and that the evidence sought is relevant to that offense. Second, no bulk data sharing shall be permitted. Each request must identify a specific account, subscriber, or device. Third, no direct access to service provider systems shall be permitted without prior judicial authorization issued under Republic law. Fourth, data received from foreign authorities shall not be used in proceedings if the request did not comply with these reservation requirements. |
+| Implementation authority | The National Council shall enact implementing legislation through amendment of Organic Statute 701 and Statute 3004. The designated cybercrime authority shall serve as the central authority for receiving and transmitting requests. All outgoing requests shall require prior judicial authorization. The Constitutional Court shall have jurisdiction over challenges to the lawfulness of disclosure requests. |
+| Cross-references | Constitution, Article 2, Article 6, Article 7. Organic Statute 701, Section 18. Statute 3004 (Data Protection and Privacy Act). Statute 2001 (Civil Procedure Act). Organic Statute 709. Annex 5. |
+| Implementation path | Accede with reservations. Amend Organic Statute 701 to provide for the processing of incoming and outgoing requests for electronic evidence in accordance with the Protocol. All outgoing requests shall require a judicial warrant based on probable cause. Incoming requests shall be executed only if they meet the standards of Republic law, including the reservation requirements. Data received from foreign authorities shall be subject to the safeguards of Statute 3004. Individuals affected by a disclosure request shall have the right to challenge the lawfulness of the request before the courts. No data obtained in violation of the reservation requirements shall be admissible in any proceeding. |
+| Ratification tier | Tier Three (transfers adjudicative authority through international cooperation framework). Mandatory referendum. |
+| Priority | Important for effective cross-border investigation of cybercrime and serious offenses. Without accession, the Republic cannot participate in the enhanced cooperation framework for electronic evidence. This impairs the ability of law enforcement to obtain evidence from service providers in other contracting states. |
 
 ## Implementation Roadmap for a Devastated Country.
 

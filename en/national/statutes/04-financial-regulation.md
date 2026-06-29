@@ -5,7 +5,7 @@
 <!--
   Code Level: Statute
   Volume: 4
-  Statutes: 4001-4008
+  Statutes: 4001-4010
   Language: en
   File: en/national/statutes/04-financial-regulation.md
   Source: statutes-draft.md (split)
@@ -977,3 +977,319 @@ In this Act:
 ### Section 8: Review
 
 This Act shall be reviewed by the National Council not later than five years after its effective date, with particular attention to the number and severity of reported incidents, the uptake of voluntary certification. The adequacy of the no-backdoor protection. The National Council shall publish a review report.
+
+---
+
+## Statute 4009: Pharmaceuticals and Medical Devices Act
+
+### Section 1: Purpose and Authorization
+
+This Act is enacted pursuant to certain constitutional authorities. First, Article 5, Section 3, of the Constitution. Article 5, Section 3 directs the legislature to provide for the prevention of Quantifiable Harm. Second, Article 6, Section 8, of the Constitution. Article 6, Section 8 directs the legislature to provide market regulation. The regulation shall be limited to enforcement of the non-aggression principle. Nothing in this Act shall be construed to create an exclusive government licensing scheme for the manufacture, import, distribution, or sale of Pharmaceutical Products or Medical Devices. Article 6, Section 10, of the Constitution prohibits exclusive occupational licensing. That prohibition applies fully to the pharmaceutical and medical device sectors. Private certification is permitted and encouraged under this Act.
+
+### Section 2: Definitions
+
+In this Act:
+
+(a) "Pharmaceutical Product" means any substance or combination of substances presented for treating, preventing, or diagnosing disease in a Person, or for modifying physiological functions in a Person. A Pharmaceutical Product includes medicines, vaccines, blood products, and biological therapies.
+
+(b) "Medical Device" means any instrument, apparatus, appliance, software, material, or other article, whether used alone or in combination. The device is intended by the manufacturer to be used for medical purposes. The medical purposes include diagnosis, prevention, monitoring, treatment, or alleviation of disease. They also include diagnosis, monitoring, treatment, or alleviation of injury. They also include compensation for injury, investigation, replacement, or modification of anatomy, or control of conception.
+
+(c) "Clinical Trial" means any systematic investigation in human subjects. The investigation is intended to discover or verify the effects of one or more Pharmaceutical Products or Medical Devices. The investigation may also be intended to discover or verify the safety, efficacy, or pharmacological properties of such products or devices.
+
+(d) "Adverse Event" means any untoward medical occurrence in a subject administered a Pharmaceutical Product or a user of a Medical Device. The occurrence does not necessarily have a causal relationship with the product or device.
+
+(e) "Marketing Authorization Holder" means a Person who holds a valid marketing authorization for a Pharmaceutical Product or Medical Device under this Act. The Person is responsible for the quality, safety, and efficacy of the product or device throughout its market life.
+
+(f) "Good Manufacturing Practice" means the standards and procedures ensuring that Pharmaceutical Products and Medical Devices are consistently produced and controlled according to quality standards appropriate to their intended use and as required by the marketing authorization.
+
+(g) "Scientific Authority" means the body designated under Section 3 of this Act to evaluate the safety and efficacy of Pharmaceutical Products and Medical Devices.
+
+(h) "Serious Adverse Event" means an Adverse Event that results in death, is life-threatening, requires hospitalization or prolongs existing hospitalization, results in persistent or significant disability or incapacity, or is a congenital anomaly or birth defect.
+
+(i) "Novel Pharmaceutical" means a Pharmaceutical Product containing a new active substance that has not been previously authorized in any Reciprocal Jurisdiction.
+
+### Section 3: Scientific Authority
+
+(a) The Scientific Authority for Pharmaceutical Products and Medical Devices shall be the same body designated under the Food Safety Act (Statute 5007) to evaluate food safety and nutrition claims. Where no such body exists, or where the National Council determines that a separate body is needed, the National Council shall designate a Scientific Authority by ordinance. The designation shall be published in the official gazette.
+
+(b) The Scientific Authority shall operate independently of the executive branch, the legislature, and any commercial interest. No member of the Scientific Authority shall hold a financial interest in any Person that manufactures, imports, or distributes Pharmaceutical Products or Medical Devices during the member's tenure and for three years after that.
+
+(c) The Scientific Authority shall publish all opinions, safety evaluations, and risk assessments on which any decision under this Act is based. Publication shall occur within fifteen days of the decision. The opinions shall include the scientific evidence relied upon and the reasoning of the Scientific Authority.
+
+(d) The Scientific Authority shall maintain a public database of all marketing authorizations, adverse event reports, and post-market surveillance data. The database shall be accessible to the public without charge.
+
+### Section 4: Marketing Authorization Framework
+
+(a) No pre-market approval shall be required for any Pharmaceutical Product or Medical Device. This Act establishes a registration-based framework. Any Person may market a Pharmaceutical Product or Medical Device after registering the product or device with the Scientific Authority. Registration shall be effective upon submission of the required information. The Scientific Authority must not approve, disapprove, or delay registration on the merits of the product or device.
+
+(b) Registration of a Pharmaceutical Product shall require the submission of the following information to the Scientific Authority:
+
+1. The name and description of the product, including its active ingredients and dosage form.
+2. The name and address of the Marketing Authorization Holder.
+3. A summary of the safety and efficacy data supporting the product, including results of pre-clinical studies and, where available, clinical trials.
+4. The proposed labeling, including dosage, indications, contraindications, and warnings.
+5. A description of the manufacturing process and the identity of the manufacturing facility.
+6. Evidence of Good Manufacturing Practice certification from a body accredited under the Conformity Assessment and Accreditation Act (Statute 3010).
+
+(c) Registration of a Medical Device shall require the submission of the following information to the Scientific Authority:
+
+1. The name and description of the device, including its intended use and classification under Section 8.
+2. The name and address of the manufacturer and the Marketing Authorization Holder.
+3. A summary of the safety and performance data supporting the device, including clinical data where required by Section 8.
+4. Evidence of conformity assessment from a body accredited under the Conformity Assessment and Accreditation Act (Statute 3010).
+5. The proposed labeling and instructions for use.
+
+(d) The exception to the no pre-market approval requirement applies to Novel Pharmaceuticals. A Novel Pharmaceutical shall not be registered until the Marketing Authorization Holder has submitted data from Phase III clinical trials. The data must demonstrate safety and efficacy in the intended population. The Scientific Authority shall evaluate the data and shall publish its opinion within ninety days of submission. Registration of the Novel Pharmaceutical is effective upon publication of the Scientific Authority's favorable opinion. The Scientific Authority shall not withhold registration except upon a published finding of demonstrable risk of serious harm that outweighs the anticipated benefit.
+
+(e) A Pharmaceutical Product or Medical Device that has been registered in a Reciprocal Jurisdiction may be registered in the Republic upon submission of the same information required under subsections (b) and (c). The Scientific Authority shall accept the safety evaluation of the Reciprocal Jurisdiction as evidence of safety, provided that the jurisdiction applies standards substantially equivalent to those of this Act.
+
+(f) The Scientific Authority shall maintain a public registry of all registered Pharmaceutical Products and Medical Devices. The registry shall include the product name, the Marketing Authorization Holder, the date of registration, and any safety communications issued under Section 7. The registry shall be searchable and accessible to the public without charge.
+
+### Section 5: Clinical Trials
+
+(a) No Person shall conduct a Clinical Trial in the Republic without the informed consent of each trial subject. Informed consent shall be documented in writing. The consent shall explain the purpose, procedures, risks, benefits, and alternatives of the trial in language the subject understands.
+
+(b) No Person shall commence a Clinical Trial without approval from an Institutional Review Board. The Institutional Review Board shall be independent of the trial sponsor. The board shall evaluate the trial protocol for the protection of human subjects. No license is required to operate an Institutional Review Board. The board may obtain voluntary certification from a body accredited under the Conformity Assessment and Accreditation Act (Statute 3010).
+
+(c) The sponsor of a Clinical Trial shall register the trial in a public database maintained by the Scientific Authority before enrolling any subjects. The registration shall include the trial protocol, the identity of the sponsor, and the investigational product.
+
+(d) The sponsor of a Clinical Trial shall report the results of the trial to the Scientific Authority within twelve months of the conclusion of the trial. The results shall be published in the public database maintained under subsection (c). The sponsor shall not withhold unfavorable results.
+
+(e) A Person who suffers injury as a result of participation in a Clinical Trial shall be entitled to compensation from the trial sponsor. The compensation shall cover medical expenses, lost income, and any other Quantifiable Harm arising from the injury. The right to compensation is not contingent upon proof of fault by the sponsor.
+
+(f) The Scientific Authority shall publish guidelines on the conduct of Clinical Trials. The guidelines shall address the composition and responsibilities of Institutional Review Boards, the content of informed consent forms, and the standards for trial design and reporting. Publication of guidelines shall be informational and shall not create enforceable obligations beyond those stated in this Act.
+
+### Section 6: Good Manufacturing Practice
+
+(a) A manufacturer of Pharmaceutical Products or Medical Devices shall obtain certification of Good Manufacturing Practice from a body accredited under the Conformity Assessment and Accreditation Act (Statute 3010). The certification shall be specific to the type of product manufactured.
+
+(b) No exclusive certification shall exist. Any body accredited under the Conformity Assessment and Accreditation Act (Statute 3010) may certify Good Manufacturing Practice. The market shall determine which certification bodies manufacturers engage.
+
+(c) Good Manufacturing Practice certifications issued by a competent authority in a Reciprocal Jurisdiction shall be recognized in the Republic. Recognition applies where the certification standards are substantially equivalent to those of a body accredited under the Conformity Assessment and Accreditation Act (Statute 3010).
+
+(d) The Scientific Authority shall publish a list of substantially equivalent international certification standards. The list shall be updated at least once per year.
+
+(e) A manufacturer that fails to maintain Good Manufacturing Practice certification shall not register new products under Section 4 until certification is restored. The Scientific Authority shall publish notice of the failure in the public registry. Products already registered at the time of certification failure shall remain on the market unless a specific safety concern arises under Section 7.
+
+### Section 7: Post-Market Surveillance
+
+(a) The Marketing Authorization Holder of a Pharmaceutical Product or Medical Device shall report Adverse Events to the Scientific Authority. The reporting shall be in accordance with the following timeframes:
+
+1. A Serious Adverse Event that results in death shall be reported within seventy-two hours of the Marketing Authorization Holder becoming aware of the event.
+2. A Serious Adverse Event that does not result in death shall be reported within fifteen days of the Marketing Authorization Holder becoming aware of the event.
+3. Any other Adverse Event shall be reported in a periodic aggregate report submitted to the Scientific Authority every six months.
+
+(b) Healthcare professionals and consumers may report Adverse Events directly to the Scientific Authority. The Scientific Authority shall maintain a public reporting system for this purpose.
+
+(c) Upon receiving a report of an Adverse Event, the Scientific Authority may require the Marketing Authorization Holder to conduct a risk evaluation. The evaluation shall assess the causal relationship between the product or device and the event. The Marketing Authorization Holder shall submit the risk evaluation to the Scientific Authority within thirty days of the request.
+
+(d) The Scientific Authority may recommend market withdrawal of a Pharmaceutical Product or Medical Device only upon publishing a scientific opinion. The opinion must demonstrate that continued marketing presents a demonstrable risk of serious harm. The Marketing Authorization Holder shall comply with a published withdrawal opinion within fifteen days. The Marketing Authorization Holder may appeal the withdrawal opinion to the Administrative Court within that period.
+
+(e) The Marketing Authorization Holder may voluntarily withdraw a Pharmaceutical Product or Medical Device from the market at any time. The Marketing Authorization Holder shall notify the Scientific Authority within five days of the withdrawal and shall state the reason for the withdrawal.
+
+(f) The Scientific Authority shall publish quarterly aggregate reports on adverse events reported under this Section. The reports shall be anonymized. The reports shall identify trends in product safety.
+
+### Section 8: Medical Device Classification
+
+(a) Medical Devices shall be classified into four classes according to the risk presented by the device:
+
+1. Class A: minimal risk. These are devices that present negligible risk to the patient or user. Examples include non-invasive devices that do not contact injured skin, reusable surgical instruments, and manual wheelchairs.
+2. Class B: low risk. These are devices that present low risk to the patient or user. Examples include non-invasive devices that contact injured skin, suction devices, and sterile surgical instruments.
+3. Class C: moderate risk. These are devices that present moderate risk to the patient or user. Examples include invasive surgical devices, devices that administer medicines by absorption, and lung ventilators.
+4. Class D: high risk. These are devices that present high risk to the patient or user. Examples include implantable devices, devices that administer life-sustaining medicines, and devices employing ionizing radiation.
+
+(b) All Medical Devices shall undergo conformity assessment. The assessment shall be conducted by a body accredited under the Conformity Assessment and Accreditation Act (Statute 3010). The depth of assessment shall correspond to the risk class of the device.
+
+(c) A Medical Device classified as Class C or Class D shall not be registered under Section 4 unless the Marketing Authorization Holder submits clinical data demonstrating the safety and performance of the device. The clinical data shall be generated in accordance with the principles of Section 5, to the extent applicable to Medical Devices.
+
+(d) The Scientific Authority shall publish the criteria for device classification and shall update those criteria as technology evolves. A manufacturer may request a classification determination from the Scientific Authority before registration. The Scientific Authority shall issue the determination within thirty days of a complete request.
+
+### Section 9: Strict Liability
+
+(a) A manufacturer of a Pharmaceutical Product or Medical Device is strictly liable for Quantifiable Harm caused to a Person by a defect in the product or device. The framework established by Section 6 of the Food Safety Act (Statute 5007) shall apply to pharmaceutical and medical device liability under this Act. The defenses available to a manufacturer under this Section are limited to the following:
+
+1. The manufacturer did not put the product or device into circulation.
+2. The defect did not exist at the time the product or device was put into circulation.
+3. The product or device was not manufactured for sale or any form of distribution for economic purposes.
+4. The defect is attributable to compliance with a mandatory regulation issued by a public authority.
+
+(b) Strict liability under this Section shall apply whether or not the manufacturer knew of the defect. The injured Person shall not be required to prove negligence or fault.
+
+(c) A Person injured by a Pharmaceutical Product or Medical Device shall be entitled to recover damages for all Quantifiable Harm proved, including medical expenses, lost income, pain and suffering, and any other demonstrable loss.
+
+(d) No contractual term may exclude or limit the liability of a manufacturer under this Section.
+
+(e) Liability under this Section is in addition to any right of action under Article 1 of the Constitution, the Consumer Protection Act (Statute 3003), and the general law of contract and tort.
+
+### Section 10: Parallel Importation
+
+(a) Any Person may import a Pharmaceutical Product or Medical Device that is lawfully marketed in a Reciprocal Jurisdiction. No Person shall be required to obtain authorization from the original Marketing Authorization Holder to engage in parallel importation.
+
+(b) The Scientific Authority shall not enforce any territorial restriction on the sale or distribution of a Pharmaceutical Product or Medical Device within the territory of the Republic.
+
+(c) A parallel imported product shall meet the same registration requirements as any other imported product under Section 4.
+
+(d) A parallel imported product shall retain its original labeling. The importer shall add labeling in the official language of the Republic. The labeling shall include the product name, dosage, expiration date, and the name and address of the importer.
+
+### Section 11: Pricing
+
+(a) No price control shall be imposed on any Pharmaceutical Product or Medical Device. The same applies to reference pricing, maximum pricing, or any other form of government price regulation.
+
+(b) The market shall determine the price of Pharmaceutical Products and Medical Devices. Competition among manufacturers and distributors shall be the mechanism for price determination.
+
+(c) No compulsory license shall be granted for a Pharmaceutical Product or Medical Device except upon the following conditions:
+
+1. The Constitutional Court has made a specific finding of a demonstrable public emergency.
+2. The court has determined that voluntary licensing negotiations have failed after a period of not less than ninety days.
+3. Full compensation shall be paid to the rights holder. The compensation shall be determined by a valuation method agreed by the parties or, failing agreement, by the Administrative Court.
+
+(d) The intellectual property rights in Pharmaceutical Products and Medical Devices shall be governed by the Intellectual Property Act (Statute 3001).
+
+### Section 12: Relationship to Other Law
+
+(a) Food safety and nutrition claims are governed by the Food Safety Act (Statute 5007). Where a product is both a food and a Pharmaceutical Product, the more specific regulation shall apply.
+
+(b) Conformity assessment and accreditation of certification bodies are governed by the Conformity Assessment and Accreditation Act (Statute 3010).
+
+(c) Patents and other intellectual property rights in Pharmaceutical Products and Medical Devices are governed by the Intellectual Property Act (Statute 3001).
+
+(d) Fraud in the marketing or sale of Pharmaceutical Products or Medical Devices is governed by the Criminal Code (Statute 2004).
+
+(e) Consumer protection in the purchase of Pharmaceutical Products and Medical Devices is governed by the Consumer Protection Act (Statute 3003).
+
+(f) Strict liability for defective products is governed by this Act and by Section 6 of the Food Safety Act (Statute 5007), which applies by reference.
+
+(g) Disputes arising under this Act may be resolved by arbitration in accordance with the Civil Procedure Act (Statute 2001).
+
+(h) Nothing in this Act overrides any right guaranteed by Article 2 of the Constitution.
+
+### Section 13: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall pay particular attention to the following matters:
+
+1. The adequacy of the registration framework in ensuring product safety.
+2. The volume and timeliness of adverse event reporting.
+3. The effectiveness of post-market surveillance in protecting public health.
+4. The impact of parallel importation on product availability and pricing.
+5. The uptake of voluntary Good Manufacturing Practice certification.
+
+The National Council shall publish a review report.
+
+---
+
+## Statute 4010: Postal and Courier Services Act
+
+### Section 1: Purpose and Authorization
+
+This Act is enacted pursuant to Article 6 (Economic Framework) of the Constitution. Its purpose is to establish the framework for postal and courier services. The framework is based on open competition and the prohibition of government monopoly. No Person shall be required to obtain a license to operate a Postal Service or a Courier Service. The government shall not hold an exclusive right to deliver mail or parcels.
+
+### Section 2: Definitions
+
+In this Act:
+
+(a) "Postal Service" means a service for the collection, sorting, transport, and delivery of Mail.
+
+(b) "Courier Service" means a service for the time-definite collection, transport, and delivery of Parcels or documents.
+
+(c) "Universal Service" means a minimum level of Postal Service made available to all users at an affordable price, regardless of geographic location.
+
+(d) "Mail" means any letter, postcard, printed matter, or small packet addressed to a specific Person and conveyed by Postal Service.
+
+(e) "Parcel" means any package or item exceeding the size or weight limits for Mail, conveyed by Postal Service or Courier Service.
+
+(f) "Express Delivery" means a Courier Service that guarantees delivery within a specified time period.
+
+### Section 3: No Government Monopoly
+
+(a) The government shall not establish or maintain a monopoly on the collection, sorting, transport, or delivery of Mail or Parcels. No exclusive privilege shall be granted to any Person or government entity for the provision of Postal Services or Courier Services.
+
+(b) Any Person may operate a Postal Service or a Courier Service. No license, permit, or approval from any government authority shall be required to commence or operate such a service.
+
+(c) An existing government postal operator, if any, shall be divested or converted to a competitive enterprise within three years of the effective date of this Act. The conversion shall eliminate any exclusive privilege, statutory monopoly, or regulatory advantage enjoyed by the operator.
+
+### Section 4: Universal Service Framework
+
+(a) The National Council may designate a Universal Service obligation. The obligation shall ensure that Postal Service is available to all addressed premises within the territory. Universal Service shall be defined as delivery at least twice weekly to all addressed premises.
+
+(b) If the National Council designates a Universal Service obligation, the obligation shall be awarded by competitive tender. The tender shall be open to all qualified bidders, including government-converted and private operators. The award shall go to the lowest qualified bidder.
+
+(c) Universal Service shall be funded by user fees, not by taxes or general revenue. The National Council may permit a Universal Service provider to collect a contribution from other Postal Services and Courier Services that benefit from the infrastructure of the Universal Service provider. The contribution shall be proportionate to the benefit received and shall not exceed the verified reasonable cost of providing Universal Service.
+
+(d) Any designation of a Universal Service obligation under this Section shall be subject to a sunset provision. The designation shall expire five years after its effective date. The National Council may renew the designation only upon a fresh determination that the market cannot provide Universal Service without a designated obligation.
+
+### Section 5: Interoperability
+
+(a) All Postal Services shall use a standardized address format published by the Statistical Authority. The format shall be published and shall be available to the public without charge.
+
+(b) All Postal Services shall participate in inter-carrier mail exchange on terms published by each carrier. The terms shall be transparent and shall not discriminate between carriers of different ownership structures.
+
+(c) A Person shall be entitled to port their postal address between carriers. The former carrier shall forward Mail to the new carrier for a period of not less than six months from the date of the change, at no charge to the address holder.
+
+### Section 6: Postal Privacy
+
+(a) The contents of Mail shall be protected under Article 2, Section 15, of the Constitution. No Person shall open Mail without a judicial warrant issued upon probable cause and describing the particular Mail to be opened.
+
+(b) Postal metadata, being the information on the exterior of Mail and the records of its transmission, shall be protected under the digital rights provisions of Article 2 of the Constitution. No government authority shall collect or access postal metadata without a judicial warrant.
+
+(c) A Courier Service shall protect the confidentiality of Parcels in transit. No Courier Service shall open a Parcel without the consent of the sender or the addressee, except pursuant to a judicial warrant.
+
+### Section 7: Universal Postal Union Membership
+
+(a) The state shall participate in the international postal framework established by the Treaty on the Universal Postal Union. The treaties directory referenced in the national legal framework governs the state's international postal obligations.
+
+(b) International Mail shall be handled in accordance with the treaty framework of the Universal Postal Union. The handling includes the exchange of outbound and inbound Mail with other member states.
+
+(c) The provisions of this Act shall not conflict with the treaty obligations of the state under the Universal Postal Union framework. In case of conflict, the treaty shall prevail to the extent of the conflict.
+
+### Section 8: Customs Procedures for International Mail
+
+(a) Parcels entering the territory with a declared value exceeding one hundred dollars shall be subject to electronic pre-arrival information. The sender or the carrier shall submit the information to the Customs Documentation Authority established under the Customs Documentation and Trade Facilitation Act (Statute 4002).
+
+(b) The Customs Documentation Authority shall apply risk-based inspection to international Mail and Parcels. The inspection shall not delay ordinary Mail. Inspection of Parcels shall be completed within forty-eight hours of arrival unless a specific customs issue is identified. A Parcel that is not inspected within forty-eight hours shall be released to the addressee.
+
+(c) A Parcel detained for customs inspection shall be released to the addressee upon payment of any applicable charges or upon resolution of the customs issue, whichever applies. The Customs Documentation Authority shall notify the addressee of the detention within twenty-four hours of detention.
+
+### Section 9: Liability
+
+(a) A carrier shall be liable for lost or damaged registered Mail up to one hundred Special Drawing Rights per item. The carrier shall be liable for lost or damaged registered Parcels up to two hundred Special Drawing Rights per item.
+
+(b) A carrier shall be liable for lost or damaged insured Mail or Parcels up to the insured value declared by the sender at the time of posting.
+
+(c) A carrier shall not be liable for loss of or damage to ordinary Mail unless the sender proves negligence on the part of the carrier.
+
+(d) A carrier that delays registered Mail beyond the published delivery standard by more than five business days shall refund the postage to the sender. The carrier shall not be liable for any further damages unless the delay resulted from the carrier's willful misconduct.
+
+(e) A claim under this Section shall be made to the carrier in writing within thirty days of the date of posting or, for a delayed item, within thirty days of the date the item was due for delivery.
+
+### Section 10: Consumer Protection
+
+(a) A Postal Service or Courier Service shall publish transparent pricing. The pricing shall be available to the public before the service is used.
+
+(b) A Postal Service or Courier Service shall publish delivery standards. The standards shall include the expected delivery time for each class of service and the geographic areas served.
+
+(c) A Postal Service or Courier Service shall maintain a complaint procedure. A consumer who files a complaint shall receive a response from the carrier within thirty days. The response shall address the substance of the complaint.
+
+(d) A complaint that is not resolved to the satisfaction of the consumer within thirty days may be referred to private arbitration under the Civil Procedure Act (Statute 2001). The cost of arbitration shall be borne by the carrier unless the consumer's claim is found to be without merit.
+
+### Section 11: Relationship to Other Law
+
+(a) Consumer protection in postal and courier services is governed by the Consumer Protection Act (Statute 3003).
+
+(b) Customs procedures for international Mail and Parcels are governed by the Customs Documentation and Trade Facilitation Act (Statute 4002).
+
+(c) Disputes arising under this Act may be resolved by arbitration in accordance with the Civil Procedure Act (Statute 2001).
+
+(d) Employment in postal and courier services is governed by the Employment Relations Act (Statute 6001).
+
+(e) Nothing in this Act overrides any right guaranteed by Article 2 of the Constitution.
+
+### Section 12: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall pay particular attention to the following matters:
+
+1. The adequacy of competition in postal and courier markets.
+2. The effectiveness of the Universal Service framework in ensuring access.
+3. The protection of postal privacy under this Act and under the Constitution.
+4. The timeliness of customs procedures for international Mail and Parcels.
+
+The National Council shall publish a review report.

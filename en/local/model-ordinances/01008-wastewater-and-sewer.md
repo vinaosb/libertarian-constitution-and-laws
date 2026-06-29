@@ -18,30 +18,113 @@
 | franchise term | the franchise term shall not exceed twenty-five years |
 | natural monopoly rule | where a single pipe network exists, wastewater collection and treatment is a natural monopoly |
 | price regulation | the franchise shall include price regulation by a mechanism specified in the franchise agreement |
+| allowed mechanisms | price indexing, rate-of-return caps, and benchmarking against comparable utilities |
 | direct operation limit | the Local Authority shall not operate a wastewater system directly except during a transitional period |
 | transition limit | that period shall not exceed ten years from the effective date and shall exist only while a private franchise is being procured |
+| transitional finance rule | any transitional government operation shall be self-financing through user fees and shall not be subsidized from general taxation |
 
-### Section 2: Connection Requirement
+### Section 2: Effluent Standards
 
-| Matter | Rule |
-|---|---|
-| basic duty | where a centralized wastewater collection system exists and is operational, a property owner whose Property is served by the system shall connect to it within twelve months after receiving notice from the operator |
-| justification | this requirement is justified as prevention of aggression |
-| harm statement | untreated wastewater discharged to shared water or ground constitutes Quantifiable Harm to downstream Persons and to the environment |
-| exemption | a property owner is exempt where the owner installs and maintains an individual wastewater treatment system that meets the effluent standards of the Water Rights, Watershed, and Wetlands Act (Statute 6002) |
-| certification for exemption | the individual system shall be certified by a body accredited under the Conformity Assessment and Accreditation Act (Statute 3010) |
-| connection fee cap | the connection fee shall be reasonable and shall not exceed the actual cost of connecting the Property to the nearest available point on the network |
+(a) The franchise operator shall treat wastewater to meet the effluent standards established under the Water Rights, Watershed, and Wetlands Act (Statute 6002). It shall do so before discharge to any surface water or groundwater.
 
-### Section 3: Effluent Standards
+(b) The operator shall monitor effluent quality continuously for the following key parameters: biochemical oxygen demand, total suspended solids, pH, and any additional parameters specified in the franchise agreement.
 
-(a) The franchise operator shall treat wastewater to meet the effluent standards established under Regulation 600203 issued under the Water Rights, Watershed, and Wetlands Act (Statute 6002). It shall do so before discharge to any surface water or groundwater.
+(c) The operator shall publish monitoring results monthly in a public registry within fifteen days of the end of each month.
 
-(b) The operator shall monitor effluent quality continuously for key parameters. It shall publish the results monthly.
+(d) The operator shall notify the Local Authority and the relevant Regional Authority within twenty-four hours of any effluent discharge that does not meet the applicable standards.
 
-(c) The operator shall be strictly liable for any Quantifiable Harm caused by discharge of effluent that does not meet the applicable standards. This liability is in addition to any liability under Statute 6002.
+(e) The operator shall submit a remedial plan to the Local Authority within fourteen days of any non-compliance event and shall implement the plan within a timeframe approved by the Local Authority.
 
-### Section 4: Rates
+(f) The operator shall be strictly liable for any Quantifiable Harm caused by discharge of effluent that does not meet the applicable standards. This liability is in addition to any liability under Statute 6002.
 
-(a) Wastewater rates may be volumetric or fixed. Where rates are volumetric, water consumption may be used as a proxy for wastewater generation. Rates shall be published. They shall be uniform within each customer category.
+### Section 3: Rates and Connection
 
-(b) The operator shall not disconnect wastewater service for non-payment, but may pursue collection through the courts.
+(a) Wastewater rates may be volumetric or fixed. Where rates are volumetric, water consumption may be used as a proxy for wastewater generation. Rates shall be published at least thirty days before taking effect. They shall be uniform within each customer category.
+
+| Customer category |
+|---|
+| residential |
+| commercial |
+| industrial |
+
+(b) The connection fee shall be reasonable and shall not exceed the actual cost of connecting the Property to the nearest available point on the network.
+
+(c) Where a centralized wastewater collection system exists and is operational, a property owner whose Property is served by the system shall connect to it within twelve months after receiving notice from the operator. This requirement is justified as prevention of aggression because untreated wastewater discharged to shared water or ground constitutes Quantifiable Harm to downstream Persons and to the environment.
+
+(d) A property owner is exempt from the connection duty where the owner installs and maintains an individual wastewater treatment system that meets the effluent standards of Statute 6002. The individual system shall be certified by a body accredited under the Conformity Assessment and Accreditation Act (Statute 3010).
+
+(e) The operator shall not disconnect wastewater service for non-payment, but may pursue collection through the courts. The operator shall not terminate service to a household where termination would create a demonstrable risk to public health.
+
+(f) The operator shall offer a payment plan to any residential consumer who demonstrates financial hardship. The payment plan shall allow the consumer to pay the outstanding amount in instalments over a period not exceeding twelve months.
+
+### Section 4: Franchise Award Process
+
+(a) The Local Authority shall publish a request for proposals for each wastewater franchise at least one hundred and twenty days before the closing date for submissions.
+
+(b) The request for proposals shall specify the service area, the required effluent standards under Section 2, the performance standards, the maximum franchise term, and the criteria for evaluating proposals.
+
+(c) The evaluation criteria shall include the proposed rate structure, the operator's technical capability and financial capacity, the quality of the proposed infrastructure plan, and the operator's record of compliance with environmental standards.
+
+(d) The Local Authority shall evaluate all proposals received by the closing date and shall award the franchise to the proposal that offers the best overall value, considering price and quality.
+
+(e) The Local Authority shall publish the reasons for its award decision within thirty days of making the award.
+
+(f) An unsuccessful bidder may challenge the award in the Civil Court under the Civil Procedure Act (Statute 2001) within sixty days of the publication of the award decision.
+
+### Section 5: Pretreatment Requirements
+
+(a) An industrial or commercial user that discharges wastewater with pollutants at concentrations higher than those typical of domestic wastewater shall pretreat the wastewater before discharge to the public sewer.
+
+(b) The franchise operator shall publish a list of prohibited discharges and pretreatment standards consistent with Statute 6002. The list shall include discharges that may damage the sewer network, interfere with treatment processes, or contaminate sludge.
+
+(c) An industrial or commercial user shall obtain a discharge permit from the operator before discharging any non-domestic wastewater to the public sewer. The operator shall issue or refuse the permit within sixty days of receiving a complete application.
+
+(d) The operator shall monitor discharges from permitted industrial and commercial users not less than quarterly and shall report any non-compliance to the Local Authority.
+
+(e) The operator may require a non-compliant user to install pretreatment equipment at the user's own cost. The operator may suspend discharge rights where the user fails to comply with the pretreatment standards within ninety days of notice.
+
+### Section 6: Sludge and Byproduct Management
+
+(a) The franchise operator shall manage sludge and all treatment byproducts in accordance with the Waste Management and Circular Economy Act (Statute 6006).
+
+(b) The operator shall prepare a sludge management plan as part of the franchise agreement. The plan shall address dewatering, stabilization, reuse, and final disposal.
+
+(c) Sludge may be applied to agricultural land only where it meets the quality standards for agricultural use published by the Scientific Authority under Statute 6002. The operator shall test sludge quality before any land application.
+
+(d) Sludge that does not meet the standards for agricultural use shall be treated as waste under Statute 6006 and shall be disposed of in a licensed facility.
+
+(e) The operator shall maintain records of the volume, quality, and destination of all sludge removed from the treatment plant. The operator shall submit an annual report to the Local Authority within sixty days of the end of each year.
+
+### Section 7: Dispute Resolution
+
+(a) Any dispute between the operator and a consumer arising under this Ordinance shall first be referred to the operator's internal complaints process.
+
+(b) If the internal complaints process does not resolve the dispute within thirty days, either party may refer the dispute to mediation administered by the Local Authority or by a private mediator agreed by both parties.
+
+(c) If mediation does not resolve the dispute within sixty days, either party may refer the dispute to arbitration under the rules of a recognised arbitration institution specified in the franchise agreement.
+
+(d) A dispute between the operator and the Local Authority concerning the interpretation or application of this Ordinance or the franchise agreement shall be resolved by arbitration under subsection (c).
+
+(e) Nothing in this Section prevents a party from seeking urgent interim relief from the Civil Court where delay would cause irreparable harm.
+
+### Section 8: Relationship to Other Law
+
+(a) This Ordinance supplements the Water Rights, Watershed, and Wetlands Act (Statute 6002). Where a provision of this Ordinance imposes a more stringent requirement than Statute 6002, the more stringent requirement prevails.
+
+(b) The operator shall comply with the Waste Management and Circular Economy Act (Statute 6006) for all matters concerning sludge, byproducts, and waste disposal.
+
+(c) The Conformity Assessment and Accreditation Act (Statute 3010) governs the accreditation of any certification body that certifies an individual wastewater treatment system under Section 3(d).
+
+(d) The Civil Procedure Act (Statute 2001) governs all court proceedings arising under this Ordinance.
+
+(e) This Ordinance does not affect any right or remedy that a Person may have under the general law of contract, tort, or Property.
+
+### Section 9: Review
+
+(a) The Local Authority shall review the operation of this Ordinance and each franchise agreement at least once every five years.
+
+(b) The review shall consider the operator's performance against the effluent standards in Section 2, the adequacy of the rate structure, consumer satisfaction, and any changes in technology or industry practice.
+
+(c) The Local Authority shall publish the findings of each review and may amend this Ordinance by resolution following a public hearing held on at least thirty days notice.
+
+(d) An amendment to this Ordinance shall not affect the terms of an existing franchise agreement unless the operator consents in writing.

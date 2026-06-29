@@ -12,40 +12,230 @@
 
 ### Section 1: Purpose
 
-This Act coordinates regional transport infrastructure. It covers regional roads. It covers regional public transit. It covers ports of regional significance. It complements the national transport framework established by the Transport, Maritime and Aviation Act (Statute 7005).
+(1) This Act coordinates regional transport infrastructure across Local Authority boundaries within a region. It establishes the framework under which the Regional Council may tender franchises and concessions for regional roads, regional public transit, and regional ports and airports.
+
+(2) This Act does not authorize the Regional Council to own or operate any transport service directly. All transport services covered by this Act shall be provided by private operators under contract, franchise, or concession awarded through competitive tender.
+
+(3) This Act complements the national transport framework established by Statute 7005 (Transport, Maritime and Aviation Act). Where this Act and Statute 7005 address the same subject, Statute 7005 prevails.
+
+(4) The principles governing this Act are as follows:
+
+(a) private operation of all transport services, with no government monopoly;
+
+(b) competitive tender as the default method for awarding franchises and concessions;
+
+(c) performance-based contracting with published standards and measurable targets;
+
+(d) non-discriminatory access to transport infrastructure for all qualified operators and carriers;
+
+(e) transparency through published inventories, service standards, and performance data in machine-readable format.
 
 ### Section 2: Regional Roads
 
-(a) The Regional Council shall maintain an inventory of regional roads. For this Act, a regional road is a road that connects two or more Local Authorities within the region and is not designated as national infrastructure under Annex 10(4).
+(1) For this Act, a regional road is a road that connects two or more Local Authorities within the region and is not designated as national infrastructure under Annex 10(4).
 
-(b) Regional roads shall be maintained by private operators under contract with the Regional Council. Funding shall come from regional user fees, including tolls, and from the regional share of national tax revenue.
+(2) The Regional Council shall maintain a published inventory of all regional roads. The inventory shall include:
 
-(c) The Regional Council shall not construct a new road.
+(a) the name, location, and length of each road;
 
-(d) A private operator may propose a new road.
+(b) the road classification under subsection (3);
 
-(e) The Regional Council shall approve a private road proposal unless it issues a published written decision within ninety days that finds one of the following:
+(c) the name of the private operator holding the maintenance contract, if any;
 
-(1) the road would cause demonstrable Quantifiable Harm to persons or Property; or
+(d) the current maintenance status and any outstanding repair reports.
 
-(2) the road would materially impair an existing road franchise.
+(3) The Regional Council shall classify each regional road into one of three categories:
 
-(f) A decision under this Section is subject to review by the Administrative Court.
+(a) arterial roads, which carry high volumes of through traffic between major destinations within the region;
+
+(b) collector roads, which connect arterial roads to local roads and serve moderate traffic volumes;
+
+(c) local regional roads, which serve lower traffic volumes and provide access to adjacent properties.
+
+(4) The Regional Council shall publish the road inventory annually in a machine-readable format, freely accessible to the public.
+
+(5) The Regional Council shall not construct a new road.
+
+(6) A private operator may propose a new road. The Regional Council shall approve a private road proposal unless it issues a published written decision within thirty days that finds one of the following:
+
+(a) the road would cause demonstrable Quantifiable Harm to persons or Property; or
+
+(b) the road would materially impair an existing road franchise.
+
+(7) If the Regional Council does not issue a written decision within thirty days, the proposal is deemed approved.
+
+(8) A decision under subsection (6) is subject to review by the Administrative Court.
+
+(9) Regional roads shall be maintained by private operators under contract with the Regional Council. The Regional Council shall award each maintenance contract through competitive tender. The Regional Council shall select the lowest qualified bidder. The evaluation criteria shall be published in the tender documents.
+
+(10) A maintenance contract under this Section shall have a term not exceeding ten years. The contract shall be performance-based and shall include:
+
+(a) minimum maintenance standards under subsection (11);
+
+(b) response time requirements under subsection (12);
+
+(c) a bonus payment for each consecutive quarter in which road availability exceeds ninety-five percent;
+
+(d) penalties for failure to meet the required standards.
+
+(11) Maintenance standards for regional roads are as follows:
+
+(a) arterial roads shall be maintained to a standard that allows safe travel at the posted speed limit at all times;
+
+(b) collector roads shall be maintained to a standard that allows safe travel at no less than eighty percent of the posted speed limit;
+
+(c) local regional roads shall be maintained to a standard that allows safe passage of emergency vehicles at all times.
+
+(12) Response time requirements for reported defects are as follows:
+
+(a) for a pothole or surface defect on an arterial road, the operator shall commence repair within twenty-four hours and complete the repair within seventy-two hours;
+
+(b) for a pothole or surface defect on a collector road, the operator shall commence repair within forty-eight hours and complete the repair within seven days;
+
+(c) for a pothole or surface defect on a local regional road, the operator shall commence repair within seven days and complete the repair within thirty days.
+
+(13) Funding for regional road maintenance shall come from the following sources:
+
+(a) tolls collected on the road, where tolling is feasible and does not create a monopoly;
+
+(b) where tolling is not feasible, assessments apportioned by benefit district among the Property owners who receive direct access or benefit from the road;
+
+(c) the regional share of national tax revenue, used only to supplement the amounts raised under paragraphs (a) and (b).
+
+(14) The Regional Council shall not impose a toll on a road that is already tolled by a private operator under a franchise or concession, unless the Regional Council compensates the operator for the reduction in toll revenue.
 
 ### Section 3: Regional Public Transit
 
-(a) The Regional Council may coordinate public transit services that cross Local boundaries within the region.
+(1) The Regional Council may coordinate public transit services that cross Local Authority boundaries within the region.
 
-(b) Public transit shall be operated by private operators under franchise. The Regional Council shall award each franchise through competitive tender. A franchise term shall not exceed ten years.
+(2) Public transit shall be operated by private operators under franchise. The Regional Council shall award each franchise through competitive tender.
 
-(c) Franchise terms shall specify minimum service levels. The operator and the Regional Council shall negotiate those levels.
+(3) A franchise term shall not exceed ten years. A franchise may be renewed upon application by the operator if the operator has met at least ninety percent of the published service levels for each year of the franchise term.
 
-(d) The Regional Council may not unilaterally increase minimum service levels during the franchise term without the operator's consent.
+(4) The tender documents for each franchise shall specify:
+
+(a) the minimum service frequency for each route, with separate specifications for peak periods and off-peak periods;
+
+(b) the maximum fare that the operator may charge;
+
+(c) the service area and route map;
+
+(d) the performance standards against which the operator will be evaluated;
+
+(e) the evaluation criteria for selecting the winning bidder.
+
+(5) The Regional Council shall select the lowest qualified bidder in each tender. The evaluation criteria shall be published in the tender documents and may include:
+
+(a) the proposed fare structure;
+
+(b) the proposed service frequency;
+
+(c) the operator's experience and financial capacity;
+
+(d) the operator's compliance record under any existing franchise.
+
+(6) The Regional Council may not unilaterally increase minimum service levels during the franchise term without the operator's consent.
+
+(7) If an operator fails to meet the published service levels in any month, the Regional Council shall impose a penalty equal to one percent of the monthly payment for each percentage point by which the operator falls short of the required service level. The penalty shall not exceed twenty-five percent of the monthly payment in any month.
+
+(8) The Regional Council shall ensure that all public transit services within the region use a single regional farecard or interoperable fare systems that allow passengers to transfer between operators without paying a separate fare for each leg of a single journey.
+
+(9) All public transit services shall comply with the accessibility requirements of Statute 5009 (Disability Access and Support Act). Each franchise shall include:
+
+(a) requirements for wheelchair-accessible vehicles on all routes;
+
+(b) audio and visual stop announcements on all vehicles;
+
+(c) accessible boarding facilities at all stops and stations;
+
+(d) a process for passengers to request accessibility accommodations.
+
+(10) The Regional Council shall publish the service levels achieved by each operator annually in a machine-readable format.
 
 ### Section 4: Regional Ports and Airports
 
-(a) Ports and airports of regional significance shall be managed by private operators under concession from the Regional Council.
+(1) Ports and airports of regional significance shall be managed by private operators under concession from the Regional Council. The Regional Council shall not operate a port or airport directly.
 
-(b) The Regional Council shall not operate a port directly. It shall not operate an airport directly.
+(2) A concession term shall not exceed twenty-five years. Each concession shall be awarded through competitive tender.
 
-(c) Concession terms shall not exceed twenty-five years. Each concession shall be awarded through competitive tender.
+(3) The tender documents for each concession shall specify:
+
+(a) the minimum operational standards under subsection (4);
+
+(b) the maximum fees or charges that the concession holder may impose;
+
+(c) any capital investment requirements;
+
+(d) the performance standards against which the concession holder will be evaluated.
+
+(4) Operational standards for regional ports and airports shall include:
+
+(a) safety inspections conducted at intervals no longer than twelve months, in accordance with international standards applicable to the facility type;
+
+(b) security procedures that meet the requirements of Statute 7005 (Transport, Maritime and Aviation Act);
+
+(c) maintenance standards that keep all facilities in a condition safe for their intended use;
+
+(d) environmental compliance under subsection (6).
+
+(5) The concession holder shall provide non-discriminatory access to all qualified carriers. The concession holder shall not refuse access on the basis of the carrier's ownership, nationality, or business model; charge different fees to different carriers for the same level of service; or give preferential treatment to any carrier affiliated with the concession holder.
+
+(6) The concession holder shall comply with all applicable environmental standards under Statute 6007 (Coastal and Marine Environment Act) and any other applicable environmental law.
+
+(7) The Regional Council shall publish the operational performance of each concession holder annually in a machine-readable format.
+
+### Section 5: Multimodal Coordination
+
+(1) The Regional Council may facilitate the development of intermodal transfer facilities where passengers or freight transfer between different transport modes. An intermodal transfer facility shall be developed and operated by a private operator under contract awarded through competitive tender. The Regional Council shall not develop or operate an intermodal transfer facility directly.
+
+(2) The Regional Council shall publish freight logistics information, including the location and capacity of freight terminals within the region, the scheduled services of freight carriers that choose to publish their schedules, and road conditions and restrictions that affect freight movement. The Regional Council shall not operate a freight logistics platform or freight brokerage service. Its role is limited to publishing market data that private logistics operators may use.
+
+(3) The Regional Council shall publish passenger information data, including real-time arrival and departure information for all franchised public transit services, route maps and schedules, fare information, and service disruption notices. The data shall be in a machine-readable format and freely accessible to the public.
+
+(4) Private application developers may use the data published under subsection (3) to create passenger information applications. The Regional Council shall not require a license or charge a fee for access to or use of this data.
+
+(5) The Regional Council shall not develop or operate a passenger information application that competes with private applications, unless no private application has been available for at least two years and the Regional Council has published a notice of intent and invited private proposals for at least six months.
+
+### Section 6: Safety and Enforcement
+
+(1) The Regional Council may contract with private operators to enforce moving violations on regional roads using automated enforcement methods only.
+
+(2) Speed cameras may be used only if a warning sign is posted at least three hundred meters before each camera location, the Regional Council publishes a notice of each camera location at least thirty days before the camera becomes operational, and the camera is calibrated and certified at intervals no longer than twelve months.
+
+(3) Red light cameras at signalized intersections may be used only if the intersection has a visible traffic signal and the camera is calibrated and certified at intervals no longer than twelve months.
+
+(4) A contract operator shall not retain any portion of the penalties collected. All penalties shall be paid first to any person who suffered Quantifiable Harm from the violation, up to the amount of the harm, and the remainder to the general fund of the Regional Council.
+
+(5) The Regional Council shall conduct an annual audit of all enforcement activities. The audit shall include a comparison of violation rates before and after each camera was installed, an analysis of whether camera locations were chosen to maximize revenue rather than to improve safety, a review of the calibration records for each camera, and a report on the total penalties collected and their disposition. The audit shall be published in a machine-readable format.
+
+(6) If the audit finds that a camera location was chosen primarily to generate revenue rather than to improve safety, the Regional Council shall remove the camera within thirty days.
+
+(7) A person who receives a penalty notice under this Section may contest the notice before an independent adjudicator appointed by the Regional Council. The adjudicator shall not be affiliated with the contract operator.
+
+### Section 7: Dispute Resolution
+
+(1) A dispute between the Regional Council and an operator under a franchise, concession, or contract governed by this Act shall be resolved through private arbitration under Statute 2001 (Arbitration and Mediation Act).
+
+(2) A dispute between a passenger and an operator concerning service quality, fares, or accessibility under this Act shall be resolved as follows: the passenger shall first submit the dispute to the operator's internal complaint process; if the operator does not resolve the dispute within thirty days, the passenger may submit the dispute to arbitration under Statute 2001; if the amount in dispute does not exceed ten thousand dollars, the passenger may instead bring a claim in small claims court.
+
+(3) A dispute between two operators concerning access to infrastructure, intermodal transfer facilities, or fare interoperability under this Act shall be resolved through private arbitration under Statute 2001.
+
+(4) The Regional Council shall publish an annual report summarizing the number and type of disputes resolved under this Section, without disclosing the identities of the parties.
+
+### Section 8: Relationship to Other Law
+
+(1) This Act is subject to Statute 7005 (Transport, Maritime and Aviation Act). Where a provision of this Act conflicts with Statute 7005, Statute 7005 prevails.
+
+(2) All franchises, concessions, and contracts under this Act shall comply with the accessibility requirements of Statute 5009 (Disability Access and Support Act) and the conformity assessment requirements of Statute 3010 (Conformity Assessment Act).
+
+(3) This Act is subject to Constitution, Article 5 (Economic Liberty). No provision of this Act shall be interpreted to authorize the Regional Council to grant an exclusive franchise that creates a monopoly unless the monopoly is necessary for the operation of a natural monopoly infrastructure facility, to restrict entry into a transport market by a qualified private operator, or to impose a tax, fee, or charge that is not reasonably related to the cost of the service provided.
+
+(4) This Act is subject to Statute 6007 (Coastal and Marine Environment Act) with respect to ports and any transport infrastructure that affects coastal or marine environments.
+
+(5) This Act does not limit the authority of a Local Authority to regulate local roads, local transit, or local transport services within its boundaries, except to the extent that such regulation conflicts with a franchise or concession granted under this Act.
+
+### Section 9: Review
+
+(1) The Regional Council shall review this Act every five years from the date of its adoption. The review shall assess whether the competitive tender procedures have produced efficient and cost-effective transport services, whether the performance standards and penalties have maintained or improved service quality, whether the dispute resolution mechanisms have provided timely and fair outcomes, and whether any provision has created an unintended barrier to entry by private operators.
+
+(2) The Regional Council shall publish the review findings in a machine-readable format. The review may recommend amendments to this Act. An amendment shall not take effect until it has been adopted through the applicable legislative process.

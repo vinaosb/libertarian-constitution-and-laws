@@ -2441,3 +2441,169 @@ This Act is enacted pursuant to Article 4, Section 4(k)(1) of the Constitution. 
 (c) Abstract review remains mandatory regardless of the adoption of discretionary review.
 
 (d) The Court shall publish annual statistics on petitions received, granted, and denied.
+
+---
+
+## Ordinary Statute 1002: Elections Finance Act
+
+### Section 1: Purpose and Authorization
+
+(a) This Act regulates the financial operations of Political Parties, Candidates, and Political Committees during and outside campaign periods.
+
+(b) This Act is enacted under Constitution, Article 4. That Article establishes the structure of government and includes anti-cronyism provisions. Those provisions require transparency in political finance.
+
+(c) This Act supplements the procedural rules of Organic Statute 700 (Referendum and Election Procedure Act). Organic Statute 700 governs election mechanics. This Act governs money in politics.
+
+(d) Constitution, Article 2 protects freedom of speech and freedom of expression. This Act shall not restrict the amount any Person may spend on political communication. Disclosure is the primary tool of transparency under this Act, not restriction of spending.
+
+### Section 2: Definitions
+
+(a) "Political Party" means any organization registered with the Electoral Commission that nominates Candidates for elected office.
+
+(b) "Candidate" means any Person who has filed a declaration of candidacy with the Electoral Commission or who has been nominated by a registered Political Party.
+
+(c) "Campaign Contribution" means any gift, loan, advance, or transfer of anything of value made for the purpose of influencing the election of any Candidate or the outcome of any referendum.
+
+(d) "Independent Expenditure" means any expenditure made for the purpose of influencing the election of any Candidate or the outcome of any referendum, where the expenditure is made without coordination with any Candidate or Political Party.
+
+(e) "Political Committee" means any organization, other than a Political Party, that raises or spends money for the purpose of influencing any election or referendum.
+
+(f) "Donor" means any Person who makes a Campaign Contribution to any Candidate, Political Party, or Political Committee.
+
+(g) "Disclosure Threshold" means one thousand dollars per calendar year per recipient, above which disclosure is required under Section 4 of this Act.
+
+(h) "Beneficial Owner" means any Person who, directly or indirectly, owns more than twenty-five percent of an entity or exercises substantial control over an entity.
+
+(i) "Campaign Period" means the period beginning one hundred and eighty days before an election and ending thirty days after that election, as defined in Section 10 of this Act.
+
+### Section 3: Contribution Limits
+
+(a) No limit shall be imposed on the amount any Person may contribute to any Political Party, Candidate, or Political Committee.
+
+(b) Freedom of association and freedom of expression under Constitution, Article 2 protect unlimited political spending. The state shall not restrict the volume of political communication by any Person.
+
+(c) Nothing in this Section shall be construed to authorize fraud, coercion, or foreign interference. Those matters are addressed in Sections 5, 6, and 12 of this Act.
+
+### Section 4: Disclosure Framework
+
+(a) Every Candidate, Political Party, and Political Committee shall disclose all Campaign Contributions at or above the Disclosure Threshold within thirty days of receipt.
+
+(b) Each disclosure shall include: (1) the full legal name of the Donor; (2) the amount of the contribution; (3) the date of the contribution; and (4) the identity of the recipient.
+
+(c) All disclosure reports shall be published in a machine-readable public registry maintained by the Electoral Commission. The registry shall be searchable and available at no cost to the public.
+
+(d) Any Candidate, Political Party, or Political Committee that fails to disclose a contribution as required by this Section shall be liable for a civil penalty equal to three times the undisclosed amount.
+
+(e) The Electoral Commission shall audit disclosure reports on a random basis. The Commission shall audit at least ten percent of all reports filed each calendar year.
+
+### Section 5: Anonymous Contributions
+
+(a) No Person shall make an anonymous Campaign Contribution above fifty dollars to any Candidate, Political Party, or Political Committee.
+
+(b) Every Person making a Campaign Contribution at or above fifty dollars shall provide identifying information sufficient for the Electoral Commission to verify the identity of the Donor.
+
+(c) Campaign Contributions below fifty dollars may be made anonymously. This exception protects the privacy of Persons who wish to support political causes without public disclosure of their identity.
+
+(d) No Candidate, Political Party, or Political Committee shall accept an anonymous contribution above fifty dollars. If received, the contribution shall be returned to the Donor within fourteen days. If the Donor cannot be identified, the contribution shall be forfeited to the general treasury.
+
+### Section 6: Foreign Contributions
+
+(a) No contributions shall be accepted from foreign governments, foreign political parties, or non-resident foreign nationals.
+
+(b) Domestic entities that have any foreign Beneficial Owner holding more than twenty-five percent ownership shall disclose the identity of that Beneficial Owner before making any Campaign Contribution.
+
+(c) A violation of this Section is a criminal offense under Ordinary Statute 2004 (Criminal Code).
+
+(d) The Electoral Commission shall maintain a public list of all entities that have submitted Beneficial Owner disclosures under this Section.
+
+### Section 7: Independent Expenditures
+
+(a) Any Person may make unlimited Independent Expenditures supporting or opposing any Candidate or any referendum question.
+
+(b) An Independent Expenditure shall not be coordinated with any Candidate or any Political Party.
+
+(c) Any expenditure that is coordinated with a Candidate or Political Party shall be treated as a Campaign Contribution and shall be subject to the disclosure requirements of Section 4 of this Act.
+
+(d) The Electoral Commission shall publish standards defining what constitutes coordination. Those standards shall include: (1) any communication between the spender and the Candidate or Political Party regarding the expenditure; (2) any sharing of campaign strategy or internal polling data; and (3) any direction or request by the Candidate or Political Party regarding the content, timing, or placement of the expenditure.
+
+### Section 8: Political Party Finance
+
+(a) Every Political Party shall file an annual financial report with the Electoral Commission.
+
+(b) The annual report shall include: (1) all income from every source; (2) all expenses by category; (3) all assets held by the Party; and (4) all liabilities owed by the Party.
+
+(c) Annual reports shall be published in the public registry maintained under Section 4 of this Act.
+
+(d) Any Political Party that fails to file an annual report within ninety days after the end of the fiscal year shall lose access to public funding under Section 9 of this Act and shall lose ballot access for one election cycle.
+
+### Section 9: Public Funding
+
+(a) No public funds shall be provided to Political Parties or Candidates under this Act by default.
+
+(b) The National Council may, by a vote of two-thirds of all members, establish a system of voluntary public funding for Political Parties and Candidates.
+
+(c) Any voluntary public funding system established under this Section shall be funded exclusively from voluntary taxpayer checkoffs on annual tax returns. No taxpayer shall be compelled to fund political speech the taxpayer opposes.
+
+(d) No Political Party or Candidate shall be required to participate in any public funding system as a condition of ballot access.
+
+### Section 10: Campaign Period
+
+(a) The finance rules of this Act apply during the Campaign Period. The Campaign Period begins one hundred and eighty days before election day and ends thirty days after election day.
+
+(b) Contributions received outside the Campaign Period shall be subject to the annual disclosure requirements of Section 4 of this Act. The Disclosure Threshold applies on a per-calendar-year basis regardless of when the contribution is received.
+
+(c) The Electoral Commission shall publish the dates of each Campaign Period no later than two hundred and ten days before each national election.
+
+### Section 11: Electoral Commission Enforcement
+
+(a) The Electoral Commission, established under Organic Statute 700 (Referendum and Election Procedure Act), shall enforce this Act.
+
+(b) The Commission may audit the financial records of any Candidate, Political Party, or Political Committee at any time.
+
+(c) The Commission may investigate any complaint regarding a possible violation of this Act. The Commission shall complete its investigation within one hundred and twenty days of receiving a complaint.
+
+(d) The Commission may impose civil penalties for violations of this Act. Civil penalties shall not exceed three times the amount of the undisclosed or illegal contribution.
+
+(e) The Commission shall refer to the prosecutor any matter involving fraud, foreign contribution violations, or coordinated illegal expenditure, for criminal prosecution under Ordinary Statute 2004.
+
+### Section 12: Anti-Evasion
+
+(a) No Person shall make a Campaign Contribution in the name of another Person.
+
+(b) No employer, union, or other party shall reimburse any Person for a Campaign Contribution made by that Person.
+
+(c) No Person shall act as a conduit for Campaign Contributions. A conduit contribution occurs when one Person receives money from another Person and transfers it to a Candidate, Political Party, or Political Committee in the name of the conduit.
+
+(d) A violation of this Section is a criminal offense under Ordinary Statute 2004.
+
+(e) Any Person harmed by a violation of this Section may bring a civil action for treble damages against the violator.
+
+### Section 13: Lobbying Disclosure
+
+(a) Any Person who spends more than five hundred dollars in a calendar quarter on direct communication with government officials for the purpose of influencing legislation, regulation, or executive action shall register as a lobbyist with the Electoral Commission.
+
+(b) Registered lobbyists shall file quarterly reports including: (1) the identity of each client represented; (2) the specific issues on which lobbying was conducted; (3) the total amount spent on lobbying activities; and (4) the identity of each government official contacted.
+
+(c) Meetings between registered lobbyists and government officials shall be logged in accordance with the anti-corruption framework of the Constitution.
+
+(d) Failure to register as required by this Section, or failure to file quarterly reports, shall result in a civil penalty of one thousand dollars per day of noncompliance, up to a maximum of one hundred thousand dollars per quarter.
+
+### Section 14: Relationship to Other Law
+
+(a) Organic Statute 700 (Referendum and Election Procedure Act) governs the mechanics of elections, referenda, and the operational procedures of the Electoral Commission. This Act governs political finance.
+
+(b) Constitution, Article 4 establishes the structure of government and provides the anti-cronyism framework that this Act implements in the area of political finance.
+
+(c) Ordinary Statute 2004 (Criminal Code) provides the criminal penalties for fraud, foreign contribution violations, and coordinated illegal expenditure under this Act.
+
+(d) The anti-corruption framework of the Constitution applies to all transactions governed by this Act.
+
+### Section 15: Review
+
+(a) The National Council shall conduct a sunset review of this Act five years after the date the Act takes effect, and every five years thereafter.
+
+(b) Each review shall assess: (1) the effectiveness of the disclosure framework; (2) the enforcement of foreign contribution prohibitions; (3) the adequacy of the Disclosure Threshold; and (4) the operation of the anti-evasion provisions.
+
+(c) The National Council shall publish the results of each review. The published results shall include any proposed adjustments to the thresholds or procedures of this Act.
+
+(d) No amendment resulting from a review shall reduce the disclosure requirements or weaken the foreign contribution prohibitions of this Act without a vote of two-thirds of all members of the National Council.

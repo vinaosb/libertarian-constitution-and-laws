@@ -5,7 +5,7 @@
 <!--
   Code Level: Statute
   Volume: 6
-  Statutes: 6001-6011
+  Statutes: 6001-6013
   Language: en
   File: en/national/statutes/06-environmental-and-natural-resources.md
   Source: statutes-draft.md (split)
@@ -1516,3 +1516,255 @@ This Act shall be reviewed by the National Council not later than five years aft
 (c) Regulations issued under this Section shall be subject to the sunset requirement of Article 7, Section 11 of the Constitution. Each regulation shall be reviewed by the National Council not later than five years after issuance and shall be reissued, amended, or allowed to expire. Failure to reissue shall cause the regulation to expire.
 
 (d) Nothing in this Section or in any regulation issued under it shall limit the tort remedies available under Annex 11 or under Article 1 of the Constitution. Compliance with a regulatory threshold shall not constitute a defense to a tort action where the actual harm caused exceeds the regulatory threshold.
+
+## Statute 6012: Energy Market Act
+
+### Section 1: Purpose and Authorization
+
+(a) This Act establishes a framework for the generation, transmission, distribution, and sale of Electricity. The framework is based on competitive markets, open access, and private initiative. It is in accordance with Article 6 of the Constitution, which protects the right of every Person to engage in peaceful economic activity.
+
+(b) This Act also implements the harm prevention mandate of Constitution, Article 5(3). Generation and transmission facilities that cause Quantifiable Harm to neighboring Property or to the environment shall be subject to the environmental framework established under Statutes 6001 through 6011.
+
+### Section 2: Definitions
+
+(a) Electricity means electrical energy produced for delivery through a Transmission System or Distribution System.
+
+(b) Generator means a Person that constructs, owns, or operates a facility for the production of Electricity.
+
+(c) Distribution System Operator means a Person that owns and operates a local network for the delivery of Electricity to end users.
+
+(d) Transmission System means the network of high-voltage lines and associated equipment used for the bulk transfer of Electricity across the territory.
+
+(e) Grid Code means the technical and operational rules published by the Transmission System Operator governing the use of the Transmission System.
+
+(f) Interconnection means the physical and contractual connection of a Generator or Distribution System Operator to the Transmission System or to another Distribution System.
+
+(g) Net Metering means the practice of measuring the difference between the Electricity a Generator exports to a Distribution System and the Electricity the same Generator imports from that Distribution System over a defined period.
+
+(h) Renewable Energy means Electricity produced from wind, solar, geothermal, tidal, wave, or biomass sources.
+
+(i) Capacity Market means a centralized market or mechanism that procures generation capacity in advance of delivery to ensure system reliability.
+
+### Section 3: No Government Monopoly
+
+(a) The government shall not establish or maintain a monopoly on the generation, transmission, or distribution of Electricity.
+
+(b) Any Person may construct and operate generation facilities of any type and any capacity. Permission is not required beyond compliance with applicable environmental law under Statutes 6001 through 6011 and with applicable building codes.
+
+(c) The government shall not grant exclusive franchises for the sale or distribution of Electricity. Any Person may offer Electricity for sale to any other Person on mutually agreed terms.
+
+### Section 4: Grid Governance
+
+(a) The Transmission System Operator shall be organized as a non-profit cooperative owned by its members. Members shall be all Generators and Distribution System Operators connected to the Transmission System.
+
+(b) The Transmission System Operator shall publish a Grid Code. The Grid Code shall specify the technical standards, operating procedures, and terms of access for all users of the Transmission System.
+
+(c) The Grid Code shall provide open access to all Generators on equal and non-discriminatory terms. A Generator shall not be denied access on the basis of capacity, ownership, or source of generation.
+
+(d) The Grid Code shall be subject to review by the Administrative Court. Any Person may petition the Administrative Court to strike a provision of the Grid Code that is anti-competitive or that grants preferential treatment to one class of user over another.
+
+(e) The Transmission System Operator shall publish annual reports of its operations, finances, and any amendments to the Grid Code.
+
+### Section 5: Interconnection
+
+(a) The Transmission System Operator and each Distribution System Operator shall accept an application for Interconnection from any Generator that requests it.
+
+(b) The Transmission System Operator shall publish technical standards for Interconnection. The standards shall address safety, equipment specifications, and protection of the grid from fault currents.
+
+(c) Cost allocation for Interconnection shall follow these rules. First, the connecting party shall pay the direct cost of the connection facilities located on its own Property or on the public right of way immediately adjacent to its Property. Second, the cost of upgrades to the Transmission System or Distribution System that are required to accommodate the new connection shall be shared pro-rata by all beneficiaries of the upgrade, as determined by the Transmission System Operator. Third, the Transmission System Operator shall publish its methodology for determining beneficiaries and cost allocation.
+
+(d) The Transmission System Operator shall issue a decision on an Interconnection application within sixty days of receiving a complete application. Failure to issue a decision within sixty days shall be deemed an approval.
+
+(e) If the Transmission System Operator denies an application, it shall provide written reasons. The applicant may appeal to the Administrative Court within thirty days of the denial.
+
+### Section 6: Net Metering
+
+(a) A Generator with a nameplate capacity of not more than one megawatt may export Electricity to the Distribution System through Net Metering.
+
+(b) Compensation for exported Electricity shall be at the avoided cost. Avoided cost means the cost the Distribution System Operator would incur to purchase or generate an equivalent quantity of Electricity from the wholesale market. The Transmission System Operator shall publish the avoided cost rate quarterly.
+
+(c) The netting period shall be one year. At the end of each annual netting period, any remaining net export credit shall be settled at the avoided cost rate in effect on the settlement date.
+
+(d) There shall be no limit on the aggregate capacity of all generators participating in Net Metering within a Distribution System.
+
+(e) A Distribution System Operator shall not impose fees or charges on a Net Metering customer that it does not impose on non-exporting customers of the same class, except for reasonable costs of the metering equipment.
+
+### Section 7: Renewable Energy
+
+(a) The government shall not provide subsidies, tax credits, or other financial incentives for the generation of Renewable Energy.
+
+(b) The government shall not mandate that a Generator, retailer, or consumer purchase or use a minimum quantity of Renewable Energy.
+
+(c) The government shall not impose renewable portfolio standards, feed-in tariffs, or any other preferential pricing mechanism for Renewable Energy.
+
+(d) All generation sources shall compete on equal terms. The government shall not discriminate for or against any generation source, except through the environmental externality pricing established under Statute 6011.
+
+### Section 8: Capacity and Reliability
+
+(a) There shall be no mandatory Capacity Market. The government shall not compel Generators or load-serving entities to participate in a capacity procurement mechanism.
+
+(b) The Transmission System Operator may publish reliability standards. These standards may address minimum voltage tolerance, frequency stability, and recovery time from disturbances. Reliability standards shall be advisory. The Transmission System Operator shall not impose penalties for non-compliance with reliability standards.
+
+(c) Generators and load-serving entities may enter into voluntary capacity agreements on mutually agreed terms. Such agreements are private contracts and are not subject to government approval.
+
+(d) The government shall not mandate a reserve margin. Each load-serving entity shall be responsible for arranging its own supply adequacy.
+
+### Section 9: Retail Competition
+
+(a) Any Person may purchase Electricity from any Generator or retailer. No Person shall be required to purchase Electricity from a designated supplier.
+
+(b) There shall be no assigned service territory for the sale of Electricity. Any Person may offer Electricity for sale to any consumer within the territory.
+
+(c) A Distribution System Operator shall provide wires service only. A Distribution System Operator that also sells Electricity shall keep its wires operations and retail operations as separate accounting units. The Distribution System Operator shall publish non-discriminatory rates for wires service.
+
+(d) A consumer who requests to change Electricity provider shall be switched within thirty days of the request. The Distribution System Operator shall not delay the switch or impose switching fees.
+
+### Section 10: Safety and Environmental Compliance
+
+(a) Generation facilities shall comply with all applicable environmental law, including Statute 6001 for wildlife impacts, Statute 6003 for land use, Statute 6006 for water pollution, and Statute 6011 for greenhouse gas emissions.
+
+(b) Nuclear generation of Electricity is prohibited unless approved by a mandatory referendum held in accordance with Constitution, Article 5.
+
+(c) Hydroelectric generation shall be subject to water rights allocated under Statute 6002, Section 4.
+
+(d) Emissions from generation facilities shall comply with the air quality thresholds established under Regulation 110003.
+
+(e) A Generator shall be liable for Quantifiable Harm caused by its facilities under the general tort provisions of the Constitution and of Annex 11.
+
+### Section 11: Energy Efficiency
+
+(a) The government shall not mandate energy efficiency standards for appliances, buildings, or vehicles. Efficiency standards may be adopted voluntarily by manufacturers and builders.
+
+(b) Voluntary energy efficiency labeling may be conducted under the conformity assessment framework established by Statute 3010. A manufacturer that obtains a conformity certificate may display the corresponding label.
+
+(c) A seller of real property shall disclose the energy performance of the building at the point of sale. The disclosure shall include the following. First, the type and age of the heating and cooling systems. Second, any energy audit conducted within the preceding five years. Third, the energy rating of the building, if available.
+
+### Section 12: Strategic Reserves
+
+(a) The National Council may designate strategic energy reserves for use during a declared emergency under Constitution, Article 9. Strategic energy reserves may include stocks of petroleum products, natural gas, or other fuels.
+
+(b) Strategic energy reserves shall be funded from general revenue. No levy, tax, or surcharge on Electricity consumers shall be imposed for the purpose of funding strategic reserves.
+
+(c) Drawdown from strategic energy reserves shall be permitted only after the National Council has declared an emergency under Constitution, Article 9 and has specified the quantity and type of reserve to be released.
+
+(d) The National Council shall establish a rotation schedule for strategic energy reserves to prevent spoilage, degradation, or obsolescence of stored fuels. Fuel held in reserve shall be replaced before the end of its usable shelf life.
+
+### Section 13: Relationship to Other Law
+
+(a) Water rights for hydroelectric generation are governed by Statute 6002.
+
+(b) Greenhouse gas emissions from generation facilities are governed by Statute 6011.
+
+(c) Telecommunications infrastructure for smart grid applications is governed by Statute 4006.
+
+(d) The power of the National Council to act during emergencies is established by Constitution, Article 9.
+
+(e) The non-aggression principle and the prohibition on aggression are established by Constitution, Article 1.
+
+(f) Disputes arising under this Act may be resolved under the Investor Dispute Chamber Act (Statute 2003) where the dispute involves an investment claim against the government.
+
+### Section 14: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall pay particular attention to the following matters. First, the degree of competition in the generation and retail markets. Second, the reliability of the Transmission System and the adequacy of the Grid Code. Third, the operation of the Net Metering framework and its impact on Distribution System costs. Fourth, the effectiveness of the Interconnection process. Fifth, the management and condition of strategic energy reserves. The National Council shall publish a review report.
+
+## Statute 6013: Animal Welfare Act
+
+### Section 1: Purpose and Authorization
+
+(a) This Act establishes minimum standards for the treatment of animals. The Act is grounded in the harm prevention mandate of Constitution, Article 5(3). The non-aggression principle, as set out in Constitution, Article 1, is understood to extend to the prevention of demonstrable cruelty to sentient beings.
+
+(b) This Act does not grant legal personhood to animals. It establishes obligations for Persons who own, keep, or interact with animals.
+
+### Section 2: Definitions
+
+(a) Animal means a living non-human vertebrate.
+
+(b) Sentient Animal means an Animal that has the capacity to experience pain, distress, or suffering, as determined by the current state of scientific knowledge. For the purposes of this Act, all mammals, birds, reptiles, amphibians, and fish are presumed to be sentient.
+
+(c) Cruel Treatment means any act or omission that causes or is likely to cause unnecessary pain, suffering, or distress to a Sentient Animal.
+
+(d) Commercial Animal Activity means the breeding, raising, keeping, transporting, exhibiting, or slaughtering of animals for commercial purposes.
+
+(e) Animal Welfare Certification means a voluntary certification issued by an accredited body confirming that an animal product or a facility meets published animal welfare standards.
+
+(f) Veterinary Authority means the government body designated by the National Council to oversee animal health and welfare.
+
+### Section 3: Prohibited Cruelty
+
+(a) No Person shall intentionally inflict Cruel Treatment on a Sentient Animal.
+
+(b) The following acts are prohibited. First, beating, kicking, or striking a Sentient Animal. Second, torturing, tormenting, or mutilating a Sentient Animal. Third, depriving a Sentient Animal of food or water for a period that causes suffering. Fourth, abandoning a domesticated Sentient Animal in a place where it cannot provide for its own needs. Fifth, organizing, promoting, or profiting from animal fighting. Sixth, using a Sentient Animal as a live target for shooting or other weapons.
+
+(c) A violation of subsection (a) or (b) is a criminal offense. The court shall apply the provisions of Statute 2004 on reckless endangerment by analogy. The penalty upon conviction shall be a fine not exceeding ten thousand dollars per Sentient Animal affected, or imprisonment for a term not exceeding two years, or to both.
+
+(d) A Person who witnesses Cruel Treatment may report it to a law enforcement officer. The officer shall investigate the report within forty-eight hours.
+
+### Section 4: Commercial Animal Activity Standards
+
+(a) Persons engaged in Commercial Animal Activity shall comply with the published Animal Welfare Standards issued by the Veterinary Authority.
+
+(b) Animal Welfare Standards shall be the minimum necessary to prevent demonstrable suffering. The standards shall address the following matters. First, the space, shelter, and ventilation requirements for each species of animal. Second, the provision of feed, water, and veterinary care. Third, the handling, transport, and slaughter methods permitted. Fourth, the conditions under which animals may be confined or tethered.
+
+(c) The Veterinary Authority shall publish proposed Animal Welfare Standards and shall invite public comment for a period of not less than sixty days. The Veterinary Authority shall consider all comments received before issuing final standards.
+
+(d) Animal Welfare Standards shall be reviewed by the Veterinary Authority not less frequently than every five years.
+
+### Section 5: Certification Framework
+
+(a) Animal Welfare Certification shall be conducted by private bodies accredited under Statute 3010. The government shall not operate a certification scheme for animal welfare.
+
+(b) Certification is voluntary. No Person shall be required to obtain Animal Welfare Certification.
+
+(c) A Person that holds a valid Animal Welfare Certification may use the certification mark on its products and in its marketing materials. Misuse of a certification mark shall be treated as fraud under Statute 4004.
+
+(d) Consumer choice is the intended mechanism for improving animal welfare standards. The government shall not mandate labeling of animal welfare conditions, except for the origin of meat as required under Statute 6008.
+
+### Section 6: Veterinary Care
+
+(a) An owner of a Sentient Animal shall provide necessary veterinary care to prevent suffering. Failure to provide necessary veterinary care constitutes Cruel Treatment under Section 3.
+
+(b) A Person found liable for Cruel Treatment under Section 3 where the cause is failure to provide veterinary care shall forfeit the Sentient Animal. The forfeited animal shall be placed with a rescue organization or rehomed.
+
+(c) A licensed veterinarian may provide emergency veterinary care to any Sentient Animal in distress, regardless of the consent of the owner. The veterinarian shall make a reasonable effort to notify the owner after providing care. The cost of emergency care shall be recoverable from the owner as a civil debt.
+
+### Section 7: Animal Research
+
+(a) Research involving Sentient Animals shall be subject to review by an Institutional Animal Care and Use Committee. The committee shall include at least one veterinarian and at least one member who is not affiliated with the research institution.
+
+(b) The Institutional Animal Care and Use Committee shall apply the following principles. First, replacement: where a non-animal alternative exists and is scientifically valid, it shall be used in place of a Sentient Animal. Second, reduction: the number of Sentient Animals used shall be the minimum necessary to achieve the research objective. Third, refinement: procedures shall be designed to minimize pain, distress, and suffering.
+
+(c) Each research institution that uses Sentient Animals shall publish an annual report. The report shall include the number of Sentient Animals used, by species, the type of research conducted, and the measures taken to apply the principles in subsection (b).
+
+### Section 8: Transport
+
+(a) The transport of vertebrate animals shall be limited to a maximum duration of eight hours without a rest period. During each rest period, the animals shall be provided with water, food, and space to lie down.
+
+(b) The Veterinary Authority shall publish transport standards. The standards shall address vehicle specifications, stocking densities, temperature control, and the handling of injured or sick animals during transport.
+
+(c) Animal products imported into the territory shall meet welfare standards equivalent to those required for domestic production. The burden of proof of equivalence shall rest with the importer.
+
+### Section 9: Dangerous Animals
+
+(a) No species of Animal shall be prohibited from ownership by law. The ownership of any species shall be permitted, subject to the obligations in this Section.
+
+(b) An owner of an Animal shall be strictly liable for Quantifiable Harm caused by the Animal. The owner shall be liable regardless of whether the owner was negligent or knew of the risk posed by the Animal.
+
+(c) An owner of an Animal that exceeds a published risk threshold shall maintain insurance coverage for bodily injury and Property damage caused by the Animal. The Veterinary Authority shall publish the risk threshold and the minimum insurance amount. The minimum insurance amount shall not be less than one hundred thousand dollars.
+
+(d) A local authority shall not prohibit the ownership of any species of Animal. A local authority may regulate the construction and maintenance of enclosures for Animals that exceed the published risk threshold.
+
+### Section 10: Relationship to Other Law
+
+(a) Wildlife is governed by Statute 6001.
+
+(b) Agricultural product standards are governed by Statute 6008.
+
+(c) Conformity assessment and accreditation of certification bodies are governed by Statute 3010.
+
+(d) Criminal offenses and penalties are governed by Statute 2004.
+
+(e) The non-aggression principle is established by Constitution, Article 1.
+
+### Section 11: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall pay particular attention to the following matters. First, the effectiveness of Animal Welfare Standards in preventing demonstrable suffering. Second, the operation of the Animal Welfare Certification framework. Third, the enforcement of cruelty prohibitions and the adequacy of penalties. Fourth, the operation of the Institutional Animal Care and Use Committee review process. The National Council shall publish a review report.

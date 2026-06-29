@@ -586,7 +586,7 @@ In this Act:
 
 **(a)** "Professional Qualification" means a credential, degree, diploma, certificate, license, or other authorization. It is required to practice a profession. Professions include several fields. These are medicine, law, engineering, and architecture. They also include accountancy, dentistry, and pharmacy. They also include veterinary medicine and nursing.
 
-**(b)** "Reciprocal Jurisdiction" has the meaning given in Section 6 of the Cross-Border Enforcement and Dispute Resolution Act (Statute 2004).
+**(b)** "Reciprocal Jurisdiction" has the meaning given in Section 6 of the Civil Procedure Act (Statute 2001).
 
 **(c)** "Recognized Qualification" means a Professional Qualification that has been recognized under this Act.
 
@@ -729,3 +729,433 @@ In this Act:
 ### Section 10: Review
 
 This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall consider the number of food safety incidents, the performance of the Scientific Authority, the impact on small Food Businesses, and the cost of compliance. The National Council shall publish a review report. If the report demonstrates that any provision of this Act exceeds the minimum necessary to prevent demonstrable physical harm, that provision shall be repealed within one year of the report.
+
+## Statute 5008: Housing Tenancy Act
+
+### Section 1: Purpose and Authorization
+
+(a) This Act establishes the framework for residential tenancy relationships within the territory. The framework protects the freedom of contract between Landlords and Tenants. The framework imposes minimal obligations limited to the non-aggression principle and basic habitability.
+
+(b) This Act is authorized by Article 6, Section 2 of the Constitution. Article 6, Section 2 protects freedom of contract. This Act is also authorized by Article 5, Section 3 of the Constitution. Article 5, Section 3 authorizes collective functions limited to preventing demonstrable physical harm.
+
+(c) This Act does not create a right to housing. This Act does not require the government to provide housing. This Act does not authorize rent control, mandatory lease terms, or any restriction on the peaceful agreement between Landlords and Tenants beyond what the non-aggression principle requires.
+
+### Section 2: Definitions
+
+In this Act:
+
+**(a)** "Landlord" means a Person who owns or lawfully controls residential Premises and who transfers the right of possession to another Person under a Lease.
+
+**(b)** "Tenant" means a Person who occupies residential Premises under a Lease and who pays or is obligated to pay Rent to the Landlord.
+
+**(c)** "Lease" means a written or oral agreement by which a Landlord grants to a Tenant the right to occupy residential Premises for a defined or indefinite period in exchange for Rent.
+
+**(d)** "Rent" means any consideration, including money, goods, services, or any other form of payment, that a Tenant provides to a Landlord in exchange for the right to occupy Premises under a Lease.
+
+**(e)** "Security Deposit" means a sum of money paid by a Tenant to a Landlord at the commencement of a Lease to secure the performance of the Tenant's obligations under the Lease.
+
+**(f)** "Premises" means the residential dwelling unit that is the subject of a Lease. Premises include any fixtures, appliances, and common areas that the Landlord is obligated to maintain.
+
+**(g)** "Habitable Condition" means a state of repair in which the Premises are fit for human habitation. The Premises must provide access to potable water, functional sanitation facilities, structural integrity, electrical safety, and heating where the local climate requires it for health.
+
+### Section 3: Freedom of Contract
+
+(a) The Landlord and the Tenant may agree to any terms in a Lease that do not violate the non-aggression principle or the Constitution. No law shall restrict the terms that willing parties may agree to except as specifically provided in this Act.
+
+(b) No law shall impose rent control. No government authority shall set, limit, or regulate the amount of Rent that a Landlord may charge. Rent is determined solely by the free agreement of the parties.
+
+(c) No law shall mandate specific lease terms, durations, or renewal provisions beyond the habitability requirements of Section 4 and the procedural requirements of Sections 5, 6, 7, and 8 of this Act. The parties may agree to any lease duration, any renewal terms, and any termination conditions that do not violate the non-aggression principle.
+
+### Section 4: Habitability Standard
+
+(a) The Landlord warrants that the Premises are in Habitable Condition at the commencement of the Lease. The Landlord shall maintain the Premises in Habitable Condition throughout the duration of the Lease.
+
+(b) Habitable Condition requires all of the following. First, access to potable water for drinking, cooking, and sanitation. Second, functional sanitation facilities that safely dispose of human waste. Third, structural integrity of walls, floors, roof, and foundation such that the Premises provide shelter from the elements. Fourth, electrical wiring and fixtures that comply with published safety standards and do not present a risk of fire or electrocution. Fifth, heating capability in locations where the average winter temperature falls below five degrees Celsius for more than thirty consecutive days.
+
+(c) A breach of the habitability warranty occurs when the Premises fail to meet any requirement of subsection (b) and the Landlord fails to correct the failure within a reasonable time after receiving written notice from the Tenant. A reasonable time shall not exceed fourteen days for most conditions. A reasonable time shall not exceed twenty-four hours for conditions that pose an immediate risk to health or safety, such as lack of potable water, non-functional sanitation, or exposed electrical wiring.
+
+(d) If the Landlord fails to correct a habitability breach within a reasonable time, the Tenant may repair the condition and deduct the cost from Rent. The total deduction in any single month shall not exceed five hundred dollars. The Tenant shall provide the Landlord with written notice of the repair and a copy of the receipt before making the deduction.
+
+(e) The Tenant may not withhold Rent entirely. The Tenant may reduce Rent proportionally to the portion of the Premises rendered uninhabitable. The Tenant shall continue to pay Rent for the habitable portion of the Premises.
+
+### Section 5: Security Deposit
+
+(a) The Landlord may require a Security Deposit at the commencement of the Lease. The Security Deposit shall not exceed three months of Rent. No law shall authorize a Security Deposit greater than three months of Rent.
+
+(b) The Landlord shall hold the Security Deposit in an interest-bearing account at a regulated financial institution. The interest earned on the Security Deposit belongs to the Tenant. The Landlord shall pay the accumulated interest to the Tenant upon return of the Security Deposit.
+
+(c) The Landlord shall return the Security Deposit to the Tenant within thirty days of the termination of the Lease. The Landlord shall accompany the return with an itemized written statement of any deductions. Deductions are permitted only for unpaid Rent, damage to the Premises beyond normal wear, and cleaning costs that exceed normal wear. The Landlord bears the burden of proving the amount of each deduction.
+
+(d) If the Landlord wrongfully withholds any part of the Security Deposit, the Tenant may recover the wrongfully withheld amount plus an equal amount as additional damages. The Tenant may also recover reasonable legal costs. Wrongful withholding includes failure to return the deposit within thirty days, failure to provide an itemized statement, or deductions for items that constitute normal wear.
+
+### Section 6: Eviction Procedure
+
+(a) No Landlord may physically remove a Tenant from the Premises without a court order. No Landlord may change the locks, shut off utilities, remove the Tenant's belongings, or take any other action to force the Tenant to vacate without a court order. Such actions are self-help evictions and are prohibited.
+
+(b) The notice periods for eviction are as follows. First, ninety days written notice for non-renewal of a Lease without cause. The notice shall be given before the end of the current Lease term. Second, thirty days written notice for a material breach of the Lease by the Tenant. The notice shall state the breach with particularity and shall give the Tenant the opportunity to cure the breach. Third, seventy-two hours written notice for illegal activity on the Premises or for conduct that poses a direct threat to the safety of other occupants. Fourth, immediate court application without prior notice in cases where the Tenant poses an imminent threat of physical harm to any other Person.
+
+(c) Upon receiving notice of eviction for lease violation, the Tenant shall have the right to cure the violation within the notice period, except where the violation involves illegal activity or a threat to safety. If the Tenant cures the violation within the notice period, the notice is withdrawn.
+
+(d) The Landlord shall obtain a court order for possession before physically removing the Tenant or the Tenant's belongings. The court shall issue the order no later than thirty days after the Landlord files the eviction application, unless the Tenant contests the eviction. If the Tenant contests, the court shall hold a hearing within fourteen days of the Tenant's response.
+
+(e) A Landlord who performs a self-help eviction, meaning any act of physical removal, lock change, utility shut-off, or forcible exclusion without a court order, shall be liable to the Tenant for treble damages. Treble damages means three times the actual damages suffered by the Tenant, including the cost of temporary housing, replacement of damaged or confiscated belongings, and any other Quantifiable Harm.
+
+### Section 7: Tenant Obligations
+
+(a) The Tenant shall pay Rent in full and on time according to the terms of the Lease.
+
+(b) The Tenant shall use the Premises only for lawful purposes. The Tenant shall not use the Premises for any activity that causes Quantifiable Harm to other Persons, that violates the non-aggression principle under Article 1 of the Constitution, or that creates a nuisance to neighboring occupants.
+
+(c) The Tenant shall not intentionally damage the Premises. The Tenant shall maintain the Premises in the condition received, normal wear excepted. The Tenant shall be liable for the cost of repairing damage caused by the Tenant, the Tenant's guests, or the Tenant's permitted animals beyond normal wear.
+
+(d) The Tenant shall surrender the Premises to the Landlord at the end of the Lease in good condition, normal wear excepted. The Tenant shall remove all personal belongings from the Premises at the end of the Lease. If the Tenant abandons the Premises without removing belongings, the Landlord may dispose of the belongings after thirty days of written notice to the Tenant at the Tenant's last known address.
+
+### Section 8: Landlord Obligations
+
+(a) The Landlord shall deliver possession of the Premises to the Tenant at the commencement of the Lease. The Landlord shall deliver the Premises in Habitable Condition.
+
+(b) The Landlord shall maintain the Premises in Habitable Condition throughout the Lease as required by Section 4 of this Act.
+
+(c) The Landlord shall not interfere with the quiet enjoyment of the Premises by the Tenant. Quiet enjoyment means the Tenant's right to use the Premises without unreasonable interference from the Landlord. The Landlord shall not enter the Premises without at least forty-eight hours of written notice to the Tenant, except in cases of genuine emergency. A genuine emergency includes fire, flood, gas leak, or any condition that poses an immediate risk of serious physical harm.
+
+(d) The Landlord shall return the Security Deposit as required by Section 5 of this Act.
+
+### Section 9: Dispute Resolution
+
+(a) Disputes arising under this Act shall be resolved by private arbitration under the Civil Procedure Act (Statute 2001) as the default procedure. The parties may agree in writing to use any other dispute resolution mechanism.
+
+(b) Eviction proceedings shall follow an expedited procedure. The court shall issue a final decision within thirty days of the filing of the eviction application. The expedited procedure shall not apply to any counterclaim by the Tenant that does not directly relate to the eviction.
+
+(c) The Landlord may recover possession of the Premises through the expedited eviction procedure. The Tenant retains the right to raise a habitability breach as a defense against eviction. If the court finds that the Landlord failed to maintain the Premises in Habitable Condition, the court may reduce or deny Rent arrears owed by the Tenant for the period of the breach.
+
+### Section 10: Transitional Housing
+
+(a) No government authority shall operate public housing. No law shall authorize the construction, management, or funding of government-owned residential housing.
+
+(b) Transitional housing and shelter for Persons who lack housing shall be provided by private charitable organizations. The government shall not impede the operation of such organizations through regulation beyond what is necessary to prevent demonstrable physical harm.
+
+(c) A Landlord who provides reduced Rent to a verified low-income Tenant may claim a tax rebate. The rebate shall equal twenty percent of the Rent that the Landlord forgoes. The Landlord shall obtain verification of the Tenant's low-income status from a certified public accountant or the relevant tax authority. The rebate shall not exceed the total tax liability of the Landlord in any given year. Unused rebate amounts may not be carried forward.
+
+### Section 11: Relationship to Other Law
+
+(a) This Act implements the freedom of contract framework of Article 6, Section 2 and the harm-prevention framework of Article 5, Section 3 of the Constitution.
+
+(b) Civil disputes arising under this Act are governed by the Civil Procedure Act (Statute 2001). Criminal violations arising under this Act are governed by the Criminal Code (Statute 2004).
+
+(c) Fraud by either party in connection with a Lease is governed by the fraud provisions of the Criminal Code (Statute 2004).
+
+(d) No provision of this Act shall be construed to override the protections of the Data Protection Act (Statute 3004). Personal information collected in connection with a Lease, including financial information and identification documents, is subject to the protections of that Act.
+
+### Section 12: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall consider the operation of the habitability standard, the effect of the eviction procedure on Tenants and Landlords, the use of the tax rebate for transitional housing, and whether any provision of this Act restricts peaceful activity beyond what the non-aggression principle requires. The National Council shall publish a review report. If the report demonstrates that any provision of this Act exceeds the minimum necessary to prevent demonstrable physical harm, that provision shall be repealed within one year of the report.
+
+## Statute 5009: Disability Access and Support Act
+
+### Section 1: Purpose and Authorization
+
+(a) This Act establishes the framework for accessibility and support for Persons with Disabilities. The framework imposes limited obligations on government services and new private construction. The framework preserves the freedom of private Persons and businesses to the maximum extent consistent with the non-aggression principle.
+
+(b) This Act is authorized by Article 5, Section 3 of the Constitution. Article 5, Section 3 authorizes collective functions limited to preventing demonstrable physical harm. This Act is also authorized by Article 2, Section 1 of the Constitution. Article 2, Section 1 requires equal application of the law to all Persons.
+
+(c) This Act does not create a positive right to accessibility. This Act does not require any private Person to bear unreasonable cost for accommodation. This Act does not authorize quotas, affirmative action, or preferential treatment on the basis of disability.
+
+### Section 2: Definitions
+
+In this Act:
+
+**(a)** "Person with Disability" means a Person who has a physical, sensory, mental, or intellectual impairment that substantially limits one or more major life activities. The impairment may be permanent or temporary. A major life activity includes walking, seeing, hearing, speaking, breathing, learning, working, and caring for oneself.
+
+**(b)** "Reasonable Accommodation" means a modification or adjustment to a job, workplace, service, or facility that enables a Person with Disability to participate equally, where the modification or adjustment does not impose an undue hardship on the party required to provide it.
+
+**(c)** "Universal Design" means the design of products, environments, programs, and services that are usable by all Persons, to the greatest extent possible, without the need for adaptation or specialized design.
+
+**(d)** "Accessibility Standard" means a published technical specification that sets minimum requirements for the accessible design and construction of buildings, services, and digital platforms.
+
+**(e)** "Assistive Technology" means any device, software, equipment, or product system that is used to increase, maintain, or improve the functional capabilities of a Person with Disability. Assistive Technology includes wheelchairs, screen readers, hearing aids, prosthetic devices, communication boards, and any similar item.
+
+### Section 3: Government Accessibility
+
+(a) All government buildings, services, programs, and digital platforms shall meet the published Accessibility Standards. This obligation applies to buildings constructed before and after the effective date of this Act.
+
+(b) The Scientific Authority designated under the Food Safety Act (Statute 5007), or a successor body designated by the National Council, shall publish the Accessibility Standards. The Accessibility Standards shall cover physical access to buildings, access to government services, and access to digital platforms. The Accessibility Standards shall be published within one year of the effective date of this Act and shall be reviewed at least every five years.
+
+(c) Government bodies shall achieve compliance with the Accessibility Standards within three years of the publication of the applicable standard. Where compliance requires major structural renovation, the period may be extended to five years upon application to the National Council and a showing of good cause.
+
+(d) A Person who is denied access to a government building, service, or digital platform on the basis of non-compliance with the Accessibility Standards may bring an action in court. The court shall order compliance and may award damages equal to the cost of the accommodation that should have been provided, plus ten percent. The court may also award reasonable legal costs.
+
+### Section 4: Private Sector Accessibility
+
+(a) Buildings constructed after the effective date of this Act shall meet the minimum accessibility standards for new construction as published under Section 3. This obligation applies to residential buildings with three or more units, commercial buildings, and any building open to the public.
+
+(b) Existing buildings that were constructed before the effective date of this Act are exempt from the requirements of subsection (a). An existing building becomes subject to the requirements of subsection (a) only when it undergoes a major renovation. A major renovation means any renovation, addition, or structural modification that exceeds thirty percent of the assessed value of the building.
+
+(c) Private Persons and businesses that are not subject to subsection (a) or subsection (b) have no obligation to modify their property for accessibility. No law shall require a private Person to bear the cost of modifying existing property for accessibility, except as provided in subsection (b).
+
+### Section 5: Reasonable Accommodation in Employment
+
+(a) An employer shall provide Reasonable Accommodation to a Person with Disability unless the accommodation imposes an undue hardship on the employer. The employer shall engage in a good faith process with the Person with Disability to identify an effective accommodation.
+
+(b) Undue hardship is defined as follows. For an employer with fewer than fifty employees, undue hardship means a cost exceeding five percent of the annual payroll of the employer. For an employer with fifty or more employees, undue hardship means a cost exceeding one percent of the annual payroll of the employer. The employer bears the burden of proving undue hardship.
+
+(c) A Person with Disability who is denied Reasonable Accommodation may bring an action under the Labor and Unemployment Act (Statute 5001). The court shall order the employer to provide the accommodation if it does not impose an undue hardship. If the accommodation does impose an undue hardship, the court may order the employer to provide a partial accommodation or an alternative accommodation at a lower cost.
+
+### Section 6: Assistive Technology
+
+(a) No government authority shall be the exclusive supplier of Assistive Technology. The market for Assistive Technology shall be open to all producers, importers, and sellers.
+
+(b) Assistive Technology shall be subject to private certification under the Conformity Assessment and Accreditation Act (Statute 3010). Certification is voluntary. No law shall require a Person with Disability to use only certified Assistive Technology.
+
+(c) Import of Assistive Technology shall receive the same tariff treatment as medical devices under the Medical Products and Pharmaceuticals Act (Statute 4009). No tariff, duty, or import restriction shall apply to Assistive Technology that is available on equal terms in the market.
+
+### Section 7: Service Animals
+
+(a) A Service Animal is recognized as Assistive Technology under this Act. A Service Animal means an animal that is individually trained to perform tasks for a Person with Disability. The tasks must relate directly to the Person's disability.
+
+(b) A Person with Disability accompanied by a Service Animal shall have access to all public accommodations, including restaurants, hotels, theaters, public transportation, and government buildings. No operator of a public accommodation may deny access to a Service Animal.
+
+(c) The owner or operator of private residential property may exclude a Service Animal only on the basis of a specific, demonstrated safety concern. A general policy prohibiting animals is not a sufficient basis. The owner bears the burden of proving the specific safety concern.
+
+(d) Certification of a Service Animal is voluntary. No law shall require a Person with Disability to obtain certification, registration, or documentation for a Service Animal as a condition of access to any public accommodation.
+
+### Section 8: Sign Language and Communication
+
+(a) In any court proceeding, a Person who requires sign language interpretation or other communication support shall be provided with an interpreter at government expense. This obligation applies to criminal proceedings, civil proceedings, and administrative hearings.
+
+(b) Interpretation services outside of court proceedings, including in healthcare, education, employment, and private transactions, shall be provided on a market basis. The government shall not mandate or fund interpretation services in these settings, except where required by another provision of law.
+
+### Section 9: Anti-Discrimination in Contracting
+
+(a) No law shall require quotas, affirmative action, or preferential treatment on the basis of disability in government contracting, employment, education, or any other field.
+
+(b) Discrimination solely on the basis of disability by a government body in the provision of government services or in government contracting is prohibited. A Person with Disability who is denied a government service or a government contract solely on the basis of disability may bring an action in court.
+
+(c) Private contracting between Persons is unrestricted except as provided by the general non-aggression principle. No law shall require a private Person to contract with, hire, or do business with a Person with Disability, nor shall any law prohibit a private Person from doing so.
+
+### Section 10: Relationship to Other Law
+
+(a) This Act implements the equal application of law under Article 2, Section 1 and the harm-prevention framework of Article 5, Section 3 of the Constitution.
+
+(b) Employment disputes arising under this Act are governed by the Labor and Unemployment Act (Statute 5001). Civil disputes are governed by the Civil Procedure Act (Statute 2001). Certification of products is governed by the Conformity Assessment and Accreditation Act (Statute 3010).
+
+(c) No provision of this Act shall be construed to override the privacy protections of the Data Protection Act (Statute 3004). Medical or disability-related information is sensitive personal information under that Act.
+
+### Section 11: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall consider the operation of the Accessibility Standards, the impact of the accommodation requirements on employers, the availability and affordability of Assistive Technology, and whether any provision of this Act imposes obligations beyond what the non-aggression principle requires. The National Council shall publish a review report. If the report demonstrates that any provision of this Act exceeds the minimum necessary to prevent demonstrable physical harm, that provision shall be repealed within one year of the report.
+
+## Statute 5010: Migration Integration Act
+
+### Section 1: Purpose and Authorization
+
+(a) This Act establishes the administrative framework for the orderly integration of New Residents into the society of the territory. The framework facilitates voluntary integration. The framework does not impose integration requirements as a condition of residency or citizenship.
+
+(b) This Act is authorized by Article 8 of the Constitution. Article 8 governs citizenship and immigration. This Act provides administrative support for New Residents. This Act does not create any new rights or impose any new obligations beyond the voluntary programs described herein.
+
+### Section 2: Definitions
+
+In this Act:
+
+**(a)** "New Resident" means a Person who has been lawfully admitted to the territory for the purpose of permanent or long-term residence and who has not yet obtained citizenship.
+
+**(b)** "Integration Program" means any voluntary program, service, or activity designed to assist New Residents in acquiring language proficiency, understanding civic institutions, or accessing services in the territory. Integration Programs may be offered by government bodies or by private organizations.
+
+**(c)** "Language Proficiency" means the ability to communicate in the official language of the territory at a level sufficient for daily life, employment, and civic participation. Language Proficiency shall be assessed on a scale published by the National Council.
+
+**(d)** "Civic Knowledge Assessment" means a voluntary test that evaluates a Person's understanding of the constitutional framework, the legal system, and the civic institutions of the territory.
+
+### Section 3: Language Learning
+
+(a) The market for language instruction is free and open. No government authority shall operate language schools. No government authority shall restrict the provision of language instruction by private persons or organizations.
+
+(b) The government may issue a language learning voucher to a New Resident. The voucher shall equal the actual cost of language instruction, up to a maximum of one thousand dollars per year. The voucher shall be available for a maximum of two years from the date of the New Resident's admission. The total value of vouchers issued to a single New Resident shall not exceed two thousand dollars.
+
+(c) Vouchers shall be funded from general revenue. The National Council shall appropriate funds for vouchers as part of the annual budget. The National Council may limit the total annual expenditure on vouchers based on available revenue.
+
+(d) A voucher shall expire if unused within three years of the date of issuance. Expired vouchers may not be reissued.
+
+(e) New Residents may use vouchers with any qualified language instruction provider. A qualified provider is any Person or organization that offers language instruction in the official language of the territory and that registers with the relevant administrative body. Registration requires only the name, address, and contact information of the provider. No curriculum approval or quality standard shall be required for registration.
+
+### Section 4: Credential Bridging
+
+(a) The framework for the recognition of professional qualifications obtained outside the territory is established by the Professional Qualifications Recognition Act (Statute 5006). This Act does not duplicate that framework.
+
+(b) The Labor Market Authority shall publish a list of professions for which there is a demonstrable shortage of qualified Persons within the territory. The list shall be updated annually. The list shall identify the professions and the criteria for targeted equivalency assessment.
+
+(c) A New Resident who holds a professional qualification obtained outside the territory may apply for equivalency assessment under Statute 5006. No preferential treatment based on the country of origin of the qualification shall be granted. Equivalency shall be determined solely on the basis of the substance and scope of the qualification.
+
+### Section 5: Civic Knowledge
+
+(a) The National Council shall publish study materials for the Civic Knowledge Assessment. The study materials shall cover the constitutional framework, the structure of government, the fundamental rights protected by the Constitution, the legal system, and the basic functions of local government. The study materials shall be available at no cost in the official language and in at least two additional languages.
+
+(b) The Civic Knowledge Assessment is voluntary. No Person shall be required to take the assessment as a condition of residency, employment, or housing.
+
+(c) A passing score on the Civic Knowledge Assessment is seventy percent. A New Resident who achieves a passing score may use the result as evidence of integration in naturalization proceedings under the Citizenship and Naturalization Act (Organic Statute 705). The Citizenship and Naturalization Act shall determine the weight given to the assessment result in naturalization proceedings.
+
+### Section 6: Settlement Information
+
+(a) The government shall publish a newcomer information guide. The guide shall provide practical information for New Residents on the following topics: legal rights under the Constitution and applicable statutes, access to government services, market-based housing options, employment rights and obligations, education options for adults and children, healthcare access, transportation, and emergency services.
+
+(b) The newcomer information guide shall be published in machine-readable format. The guide shall be available at no cost. The guide shall be published in the official language and in at least two additional languages that reflect the primary languages of recent arrivals to the territory.
+
+(c) The guide shall be updated at least every two years. The National Council shall designate the administrative body responsible for maintaining and publishing the guide.
+
+### Section 7: No Mandatory Integration
+
+(a) No Person shall be required to participate in any Integration Program as a condition of obtaining or retaining residency, employment, or housing. Participation in all Integration Programs is entirely voluntary.
+
+(b) No government body shall deny any service, benefit, or protection to a New Resident on the basis that the New Resident has not participated in an Integration Program, has not achieved Language Proficiency, or has not passed the Civic Knowledge Assessment.
+
+(c) No private employer, landlord, or service provider shall be required by law to consider a Person's participation or non-participation in an Integration Program in any decision regarding employment, housing, or the provision of services.
+
+### Section 8: Community Sponsorship
+
+(a) Private organizations, including religious institutions, charitable organizations, community associations, and groups of Individuals, may sponsor New Residents. Sponsorship is voluntary. No government body shall compel any organization to sponsor a New Resident.
+
+(b) Sponsorship provides moral support, social integration assistance, and practical navigation assistance to the New Resident. The sponsor may help the New Resident with finding housing, enrolling children in school, accessing healthcare, understanding local customs, and navigating government services.
+
+(c) A sponsor has no financial liability for the New Resident beyond what the sponsor voluntarily assumes in a written agreement. No law shall impose financial obligations on a sponsor that the sponsor has not voluntarily accepted in writing.
+
+### Section 9: Data Protection
+
+(a) All personal data collected by government bodies for the purposes of this Act, including voucher records, assessment results, and settlement information requests, shall be subject to the Data Protection Act (Statute 3004).
+
+(b) No government body shall share personal data collected under this Act with law enforcement agencies, except pursuant to a judicial warrant issued by a court of competent jurisdiction. A routine administrative request from a law enforcement agency is not a judicial warrant and is not a sufficient basis for disclosure.
+
+### Section 10: Relationship to Other Law
+
+(a) This Act is ancillary to Article 8 of the Constitution and the Citizenship and Naturalization Act (Organic Statute 705). This Act does not modify the requirements for citizenship or naturalization established by Organic Statute 705.
+
+(b) The recognition of professional qualifications is governed by the Professional Qualifications Recognition Act (Statute 5006). Employment rights and obligations are governed by the Labor and Unemployment Act (Statute 5001).
+
+(c) Data protection is governed by the Data Protection Act (Statute 3004). Immigration and visa matters are governed by the Immigration and Visa Act (Statute 7010).
+
+### Section 11: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall consider the uptake of language vouchers, the use of the Civic Knowledge Assessment in naturalization proceedings, the effectiveness of the newcomer information guide, and whether any provision of this Act imposes mandatory obligations on New Residents. The National Council shall publish a review report. If the report demonstrates that any provision of this Act restricts the freedom of New Residents or imposes involuntary conditions, that provision shall be repealed within one year of the report.
+
+## Statute 5011: Asylum and Refugee Protection Act
+
+### Section 1: Purpose and Authorization
+
+(a) This Act establishes the framework for the protection of Persons seeking asylum and refugee status within the territory. The framework implements the non-aggression principle by prohibiting the return of Persons to territories where they face persecution. The framework provides fair and efficient procedures for the determination of refugee status.
+
+(b) This Act is authorized by Article 8 of the Constitution. Article 8 governs borders and citizenship. This Act is also authorized by Article 2 of the Constitution. Article 2 protects individual rights, including the right to life and the right to seek protection from persecution.
+
+(c) Non-refoulement, meaning the prohibition on returning a Person to a territory where they face persecution, is an obligation derived from the non-aggression principle. Returning a Person to persecution constitutes an act of aggression by the government. This obligation is absolute.
+
+### Section 2: Definitions
+
+In this Act:
+
+**(a)** "Asylum Seeker" means a Person who has applied for protection under this Act and whose application has not yet been finally determined. An Asylum Seeker retains this status until a final decision on the application, including the exhaustion of all available appeals.
+
+**(b)** "Refugee" means a Person who has been granted refugee status under this Act on the basis of a Well-Founded Fear of Persecution.
+
+**(c)** "Well-Founded Fear of Persecution" means a genuine and objectively reasonable fear of being subjected to serious harm on account of political opinion, religion, ethnicity, nationality, or membership in a particular social group. The fear must be both subjectively held and objectively justified by the circumstances of the Person's country of origin.
+
+**(d)** "Non-Refoulement" means the principle that no Person shall be returned, expelled, or extradited to a territory where they face a Well-Founded Fear of Persecution.
+
+**(e)** "Safe Third Country" means a country or territory that meets all of the following conditions. First, the country or territory is not the country of origin of the Person. Second, the Person would not face persecution in that country or territory. Third, the Person has access to a fair status determination procedure in that country or territory.
+
+**(f)** "Manifestly Unfounded Claim" means an application for asylum that is clearly fraudulent, that is based on circumstances that are plainly fabricated, or that relates to persecution grounds that are not recognized under this Act.
+
+### Section 3: Right to Apply
+
+(a) Any Person present at a port of entry or within the territory of the country may apply for asylum. The right to apply is not limited to Persons who have entered through lawful channels.
+
+(b) The application for asylum shall be free of charge. No fee shall be charged for filing, processing, or deciding an asylum application.
+
+(c) No penalty shall be imposed on a Person for unlawful entry into the territory if the sole purpose of the entry was to seek asylum and the Person files an application within thirty days of entry. Unlawful entry for other purposes is not excused by this provision.
+
+(d) The government shall provide application forms in the official language and in at least two additional languages. The government shall provide interpretation services at government expense during the application process for Persons who cannot communicate in the official language.
+
+### Section 4: Non-Refoulement
+
+(a) No Person shall be returned, expelled, extradited, or in any manner removed from the territory to a territory where they face a Well-Founded Fear of Persecution. This prohibition is absolute and does not admit any exception.
+
+(b) Well-Founded Fear of Persecution shall be assessed on the following grounds: political opinion, religion, ethnicity, nationality, and membership in a particular social group. Membership in a particular social group includes, but is not limited to, groups defined by gender, sexual orientation, disability, and family status.
+
+(c) The prohibition of Non-Refoulement applies regardless of the person's nationality, immigration status, criminal history, or any other factor. No national security emergency, public health emergency, diplomatic consideration, or any other circumstance justifies an exception to Non-Refoulement.
+
+(d) If there is a serious risk that returning a Person to a territory would result in that Person being subjected to torture, cruel treatment, or punishment, that risk shall be treated as equivalent to a Well-Founded Fear of Persecution for the purposes of this Section.
+
+### Section 5: Status Determination
+
+(a) The designated administrative body shall conduct a first interview with the Asylum Seeker within fifteen days of the filing of the application. The first interview shall establish the identity of the applicant, the grounds of the claim, and the factual basis for the claim.
+
+(b) The designated administrative body shall issue a decision on the application within ninety days of the filing of the application. The decision shall be in writing and shall state the reasons for the decision, including findings of fact and conclusions on each element of the claim.
+
+(c) The Asylum Seeker has the right to be represented by legal counsel at the Asylum Seeker's own expense. The government shall maintain a list of legal service providers who offer to represent Asylum Seekers free of charge. The government shall not be liable for the cost of representation that such providers offer voluntarily and without charge.
+
+(d) An interpreter shall be provided at government expense for all interviews, hearings, and proceedings related to the asylum application.
+
+(e) An Asylum Seeker who receives a negative decision may appeal to the Administrative Court within thirty days of receipt of the written decision. The appeal shall stay the removal of the Asylum Seeker pending the outcome of the appeal. The Administrative Court shall issue a decision within sixty days of the filing of the appeal.
+
+### Section 6: Rights During Pending Application
+
+(a) An Asylum Seeker whose application has been pending for sixty days without a decision may apply for a work authorization. The designated administrative body shall issue the work authorization within fifteen days of the application, unless the Asylum Seeker has been detained under subsection (e).
+
+(b) An Asylum Seeker shall have access to emergency healthcare. Emergency healthcare means treatment for conditions that pose an immediate threat to life or long-term health.
+
+(c) Minor children of an Asylum Seeker shall have access to education on the same terms as children of Citizens. Access shall not be conditioned on the status of the Asylum Seeker's application.
+
+(d) An Asylum Seeker shall have freedom of movement within the territory. No government body shall restrict the Asylum Seeker to a specific location unless the restriction is imposed under subsection (e).
+
+(e) An Asylum Seeker may be detained only upon an individualized determination by a court that the Asylum Seeker poses a flight risk or a danger to the community. The determination must be based on specific evidence relating to the individual Asylum Seeker, not on the basis of the Asylum Seeker's nationality, ethnicity, or the general circumstances of arrival. Detention shall be reviewed by a court every thirty days. An Asylum Seeker who is detained shall be informed in writing of the reasons for detention and shall have the right to challenge the detention before a court.
+
+### Section 7: Refugee Status Rights
+
+(a) A Person who has been granted refugee status shall have the following rights. First, the right to work in any occupation on the same terms as a Citizen, subject to the same qualifications and licensing requirements. Second, the right to obtain a travel document issued by the government. Third, the right to apply for permanent residency after five years of continuous residence in the territory. Fourth, the right to apply for citizenship under the Citizenship and Naturalization Act (Organic Statute 705) after seven years of continuous residence in the territory.
+
+(b) A Refugee shall have the right to family reunification for the Refugee's spouse and minor children. The designated administrative body shall process family reunification applications within ninety days. Family reunification does not extend to parents, siblings, or other relatives, who must apply through the regular immigration process.
+
+(c) A Refugee shall not be returned to the country of origin, even if conditions in that country appear to have improved. Revocation of refugee status is permitted only upon a finding, based on changed circumstances, that the Refugee no longer faces a Well-Founded Fear of Persecution. Revocation shall require a hearing before the Administrative Court.
+
+### Section 8: Safe Third Country
+
+(a) An Asylum Seeker may be returned to a Safe Third Country only where two conditions are met. First, the Asylum Seeker would not face persecution in the Safe Third Country. Second, the Asylum Seeker has access to a fair status determination procedure in the Safe Third Country.
+
+(b) The National Council shall publish a list of Safe Third Countries. The list shall be reviewed annually. A country or territory may be added to or removed from the list upon a finding by the National Council that the conditions in subsection (a) are or are not met.
+
+(c) Before returning an Asylum Seeker to a Safe Third Country, the designated administrative body shall provide the Asylum Seeker with written notice of the intended return and the reasons for it. The Asylum Seeker shall have the right to challenge the return before the Administrative Court within seven days of receiving the notice.
+
+### Section 9: Exclusion Clauses
+
+(a) Refugee status shall not be granted to a Person who falls within any of the following categories. First, a Person who has committed a crime against peace, a war crime, or a crime against humanity as defined by international law. Second, a Person who has committed a serious non-political crime outside the territory of the country of refuge prior to arrival. Third, a Person who has been guilty of acts contrary to the purposes and principles of international order, including acts of terrorism.
+
+(b) The exclusion of a Person under this Section shall be determined on a case-by-case basis. The designated administrative body shall establish the facts supporting exclusion. The Person subject to exclusion has the right to challenge the determination before the Administrative Court.
+
+(c) Exclusion under this Section does not authorize the return of the Person to a territory where they face persecution. Non-Refoulement under Section 4 remains absolute. A Person excluded from refugee status may be detained and prosecuted for the crimes listed in subsection (a), or may be offered a temporary stay subject to conditions determined by the designated administrative body.
+
+### Section 10: Fraudulent Applications
+
+(a) A Person who knowingly makes a false material statement in an application for asylum commits a criminal offense under the fraud provisions of the Criminal Code (Statute 2004). A false material statement means a statement that the Person knows to be false and that is material to the determination of the application.
+
+(b) A Person convicted of making a fraudulent application shall forfeit any benefits obtained on the basis of the fraudulent application. Forfeiture includes work authorization, access to public services obtained on the basis of the application, and any financial assistance.
+
+(c) A Person convicted of making a fraudulent application shall be barred from filing a new application for asylum for a period of ten years from the date of conviction. The bar applies regardless of any change in the Person's circumstances.
+
+### Section 11: Temporary Protection
+
+(a) The National Council may designate temporary protection for groups of Persons fleeing mass displacement. Mass displacement includes armed conflict, widespread violence, natural disaster, or any other event that causes large-scale displacement of populations. The National Council shall issue the designation by resolution.
+
+(b) Temporary protection shall be granted for an initial period of two years. The National Council may renew the protection for additional periods of two years upon a finding that the conditions causing the displacement continue to exist.
+
+(c) A Person under temporary protection shall receive work authorization immediately upon the designation. No individual status determination is required during the designated period. The Person under temporary protection shall have access to emergency healthcare and education for minor children on the same terms as an Asylum Seeker under Section 6.
+
+(d) Temporary protection shall cease upon the expiration of the designated period or upon a determination by the National Council that the conditions causing the displacement have ended. A Person whose temporary protection has ceased may apply for asylum if the Person has a Well-Founded Fear of Persecution. The application shall be evaluated under the standard procedures of this Act.
+
+### Section 12: Relationship to Other Law
+
+(a) This Act implements the protection of individual rights under Article 2 and the framework for borders and citizenship under Article 8 of the Constitution.
+
+(b) Citizenship and naturalization are governed by the Citizenship and Naturalization Act (Organic Statute 705). Immigration and visa matters are governed by the Immigration and Visa Act (Statute 7010).
+
+(c) Criminal offenses under this Act are governed by the Criminal Code (Statute 2004). Civil disputes are governed by the Civil Procedure Act (Statute 2001).
+
+(d) Data collected in connection with asylum applications is subject to the Data Protection Act (Statute 3004). The prohibition on sharing data with law enforcement under Statute 3004 applies in full.
+
+### Section 13: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall consider the number of applications received, the average processing time for status determination, the operation of the Safe Third Country provisions, the use of temporary protection, and the effectiveness of fraud prevention measures. The National Council shall publish a review report. If the report demonstrates that any provision of this Act fails to protect Persons from refoulement or imposes unnecessary burdens on genuine asylum seekers, the National Council shall amend the provision within one year of the report.

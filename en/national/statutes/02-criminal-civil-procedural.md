@@ -5,7 +5,7 @@
 <!--
   Code Level: Statute
   Volume: 2
-  Statutes: 2001-2003
+  Statutes: 2001-2007
   Language: en
   File: en/national/statutes/02-criminal-civil-procedural.md
   Source: statutes-draft.md (split)
@@ -444,3 +444,628 @@ A party may appeal a decision of the Chamber to the Constitutional Court on the 
 ### Section 14: Transitional Provisions
 
 The Constitutional Court shall constitute the initial foreign-judge roster within one year. The same deadline applies to the registrar. The registrar shall publish the initial rules of procedure. The deadline is one year of the effective date of this Act.
+
+---
+
+## Statute 2004: Criminal Code
+
+### Section 1: Purpose and Authorization
+
+(a) This Act defines criminal offenses and sentencing in the Republic. It is enacted pursuant to Article 7 of the Constitution, which establishes the framework for criminal justice derived from the non-aggression principle.
+
+(b) Criminal offenses under this Act are limited to acts that constitute aggression against property, against person, or against liberty, as those categories are derived from the non-aggression principle. No act that does not produce Quantifiable Harm to a specific victim through force or fraud shall constitute a criminal offense under this Act.
+
+(c) This Act is substantive law. It defines offenses, elements of offenses, and sentencing ranges. Criminal procedure, including arrest, investigation, prosecution, trial, and appeal, is governed by Organic Statute 701. Nothing in this Act shall be construed to alter or supplement the procedural requirements of Organic Statute 701.
+
+(d) For the purposes of this Act, a person aged twelve years or older but younger than sixteen years who commits an offense against person involving physical harm shall bear heavy criminal responsibility, subject to juvenile sentencing provisions. A rebuttable presumption of diminished capacity applies. The prosecution shall prove the person had the capacity to form the specific intent required by the offense definition. No person under the age of sixteen years shall receive an adult sentence.
+
+(e) No act that causes no Quantifiable Harm shall constitute a criminal offense. An act that violates a regulation but causes no Quantifiable Harm is an administrative infraction, subject to administrative penalties, and is not a criminal matter.
+
+### Section 2: Definitions
+
+(a) "Quantifiable Harm" has the meaning given in Article 1, Section 1 of the Constitution. For the purposes of this Act, Quantifiable Harm means harm that is measurable in money, physical injury, or loss of liberty, and that can be specifically attributed to the act of the accused.
+
+(b) "Weapon" means any object designed, made, or adapted for the purpose of inflicting serious physical injury, or any object carried or used with the intent to inflict physical injury.
+
+(c) "Armed" means carrying or having immediate access to a Weapon during the commission of an offense.
+
+(d) "Organized Criminal Organization" has the meaning given in Article 7 of the Constitution and further specified in Annex 1. It means a group of three or more persons. The group must be organized in a structure with defined roles or hierarchy. The group must exist for an extended period. Its purpose must be to commit two or more offenses derived from the non-aggression principle. The group must have access to weapons as part of the organization.
+
+(e) "Property" has the meaning given in Article 1, Section 1 of the Constitution, and includes real property, personal property, intangible property, and financial assets.
+
+(f) "Force" means the application or threat of physical power against a Person or Property sufficient to overcome resistance.
+
+(g) "Fraud" means intentional deception. The deception may take the form of a false statement, a misrepresentation, or the concealment of a material fact. The deception must be made with the purpose of inducing another Person to act to that Person's detriment. The deception must result in Quantifiable Harm.
+
+(h) "Aggression" means the initiation of force or fraud against a Person or Property.
+
+### Section 3: Offenses Against Property
+
+(a) Theft. A person commits theft who, without consent and with the intent to permanently deprive, takes or exercises control over Property belonging to another Person. Theft is punishable by restitution equal to the value of the Property taken plus costs, and by community labor of up to five hundred hours.
+
+(b) Receiving stolen Property. A person commits receiving stolen Property who, knowing the Property has been obtained by theft, receives, retains, or disposes of the Property. Receiving stolen Property is punishable by restitution equal to the value of the Property received plus costs, and by community labor of up to three hundred hours.
+
+(c) Fraud. A person commits fraud who, with intent to deceive, makes a false representation of a material fact, knowing it is false or recklessly disregarding its truth, with the purpose of inducing another Person to act, and the other Person acts in reliance on the false representation and suffers Quantifiable Harm. Fraud is punishable by restitution equal to the amount of the Quantifiable Harm plus costs, and by community labor of up to five hundred hours.
+
+(d) Vandalism. A person commits vandalism who intentionally or recklessly destroys, damages, or defaces Property belonging to another Person without consent. Vandalism is punishable by restitution equal to the cost of repair or replacement of the Property plus costs, and by community labor of up to two hundred hours.
+
+(e) Trespass. A person commits trespass who knowingly enters or remains on real Property belonging to another Person after having been given notice that entry is not permitted. Trespass is punishable by a fine of up to five hundred dollars, plus restitution for any Quantifiable Harm caused by the trespass, plus community labor of up to one hundred hours.
+
+(f) Burglary. A person commits burglary who unlawfully enters a structure or dwelling with the intent to commit theft, fraud, or vandalism inside. Burglary is punishable by restitution plus community labor of up to one thousand hours.
+
+(g) Arson. A person commits arson who intentionally sets fire to Property belonging to another Person without consent. Arson is punishable by restitution equal to the value of the Property destroyed or damaged plus costs, and by community labor of up to one thousand hours. If the arson creates a substantial risk of physical injury to any Person, the base sentence is doubled.
+
+### Section 4: Offenses Against Person
+
+(a) Assault. A person commits assault who intentionally places another Person in reasonable apprehension of imminent physical injury by means of a threat or overt act. Assault is punishable by restitution for any Quantifiable Harm plus community labor of up to two hundred hours.
+
+(b) Battery. A person commits battery who intentionally applies physical force to another Person without consent and without lawful justification, causing physical injury. Battery is punishable by restitution for medical costs and other Quantifiable Harm plus community labor of up to five hundred hours. Serious physical injury increases the base sentence. Serious physical injury means injury creating a substantial risk of death, or causing permanent disfigurement, or causing loss of function of a bodily organ. Where the battery causes serious physical injury, the base sentence is increased to community labor of up to one thousand hours.
+
+(c) Murder. A person commits murder who intentionally causes the death of another Person. Murder is punishable by restitution to the estate of the victim plus imprisonment of up to twenty-five years.
+
+(d) Manslaughter. A person commits manslaughter who unintentionally causes the death of another Person under one of the following circumstances:
+   1. The person acted with reckless disregard for an unreasonable and substantial risk of death.
+   2. The person caused death in the course of committing a separate offense against Property or liberty and the death was a foreseeable result of the offense.
+   Manslaughter is punishable by restitution to the estate of the victim plus imprisonment of up to fifteen years.
+
+(e) Negligent homicide. A person commits negligent homicide who causes the death of another Person through criminal negligence, meaning a gross deviation from the standard of care that a reasonable Person would exercise under the circumstances. Negligent homicide is punishable by restitution to the estate of the victim plus imprisonment of up to five years.
+
+(f) Kidnapping. A person commits kidnapping who, without consent and without lawful justification, confines, restrains, or removes another Person to a substantially different location with the intent to hold the Person for ransom, as a shield, or to facilitate the commission of another offense. Kidnapping is punishable by restitution plus imprisonment of up to twenty years.
+
+(g) False imprisonment. A person commits false imprisonment who, without consent and without lawful justification, intentionally confines or restrains another Person for any period of time. False imprisonment is punishable by restitution for Quantifiable Harm plus community labor of up to five hundred hours. If the confinement exceeds seventy-two hours, the base sentence is increased to imprisonment of up to ten years.
+
+(h) Threatening with a Weapon. A person commits threatening with a Weapon who, with a Weapon, intentionally places another Person in reasonable apprehension of imminent death or serious physical injury. Threatening with a Weapon is punishable by community labor of up to five hundred hours plus loss of the right to possess a Weapon for a period of ten years. The sentence shall be increased if committed in connection with another offense.
+
+### Section 5: Offenses Against Liberty
+
+(a) Coercion. A person commits coercion who, with the purpose of compelling another Person to act or to refrain from acting, threatens to commit an offense against the Person or Property of that Person or a third Person, or threatens to expose a secret tending to subject the Person to hatred, contempt, or ridicule, and the threat is accompanied by a demand for money, Property, or an act. Coercion is punishable by restitution plus community labor of up to five hundred hours.
+
+(b) Extortion. A person commits extortion who, with the purpose of obtaining Property from another Person, threatens physical injury to that Person or a third Person, or threatens to accuse that Person or a third Person of a criminal offense, or threatens to expose a secret tending to subject the Person to hatred, contempt, or ridicule, and the threatened Person delivers the Property as a result of the threat. Extortion is punishable by restitution of twice the amount obtained plus community labor of up to one thousand hours.
+
+(c) Slavery. A person commits slavery who, without lawful authority, exercises or claims any right of ownership over another Person, or compels another Person to provide labor or services through force, fraud, or the threat of physical injury. Slavery is punishable by restitution plus imprisonment of up to twenty years.
+
+(d) Human trafficking. A person commits human trafficking who recruits, transports, harbors, receives, or obtains another Person through force, fraud, or coercion for the purpose of exploitation, including forced labor, sexual exploitation, or the removal of organs. Human trafficking is punishable by restitution plus imprisonment of up to twenty-five years.
+
+### Section 6: Armed Aggravation Multiplier
+
+(a) An offense committed while Armed, as defined in Section 2, shall be treated as the armed variant of that offense. The armed variant carries twice the base sentence of the unarmed variant.
+
+(b) The armed aggravation multiplier applies regardless of whether the Weapon was displayed, used, or merely accessible to the offender during the commission of the offense.
+
+(c) The armed aggravation multiplier is separate from and independent of the Organized Crime Multiplier in Section 7. Both multipliers shall be applied where the circumstances warrant.
+
+(d) A person who uses a Weapon to cause physical injury in the course of committing any offense commits a separate offense of battery in addition to the underlying offense. The sentences shall run consecutively.
+
+### Section 7: Organized Crime Multiplier
+
+(a) An offense committed for the benefit of an Organized Criminal Organization shall carry an increased sentence. The Organized Criminal Organization is defined in Article 7 of the Constitution and Annex 1. The increased sentence equals one and one half times the base sentence of the same offense committed outside the context of organized criminal activity.
+
+(b) Membership alone in an Organized Criminal Organization is not a criminal offense. The Organized Crime Multiplier applies only upon proof of two facts. First, the person committed a specific offense. Second, the offense was committed in connection with the activities of an Organized Criminal Organization.
+
+(c) The Organized Crime Multiplier and the Armed Aggravation Multiplier are cumulative. Where an offense is both Armed and connected to an Organized Criminal Organization, both multipliers apply. The base sentence is multiplied by one and one half for organized crime. It is then multiplied by two for armed aggravation. The total multiplier is three times the base sentence.
+
+(d) Leadership of an Organized Criminal Organization. A leader who directs, controls, or organizes the criminal activities of an Organized Criminal Organization, and who personally commits or orders the commission of an offense, shall receive a sentence equal to three times the base sentence of the offense. This sentence is not subject to further multiplication under this Section.
+
+### Section 8: Restitution
+
+(a) Restitution is the primary remedy for all offenses under this Act. Every sentence for an offense under this Act shall include a restitution order requiring the offender to pay the victim the full amount of Quantifiable Harm caused by the offense.
+
+(b) The court shall determine the amount of restitution by calculating the fair market value of Property lost, destroyed, or damaged, plus the cost of medical treatment for physical injury, plus lost income resulting from the injury, plus any other documented financial loss directly caused by the offense.
+
+(c) Payment of restitution shall be ordered on a schedule proportionate to the offender's income and assets. The court shall set a monthly payment amount not to exceed twenty-five percent of the offender's disposable income. The schedule shall continue until the full amount of restitution is paid or until the maximum payment period specified in subsection (e) expires, whichever occurs first.
+
+(d) Wage garnishment. Where the offender fails to make payments in accordance with the schedule, the court may order garnishment of the offender's wages from any employer, not to exceed twenty-five percent of disposable earnings per pay period, consistent with the exemptions established by Statute 2006.
+
+(e) Maximum payment period. The court shall set a maximum payment period as follows:
+   1. For offenses against Property, the maximum payment period is five years.
+   2. For offenses against Person not resulting in death, the maximum payment period is ten years.
+   3. For offenses resulting in death, the maximum payment period is twenty years.
+   4. Upon expiration of the maximum payment period, any unpaid balance remains a civil debt enforceable under Statute 2006.
+
+(f) Restitution is owed to the victim or, if the victim is deceased, to the estate of the victim. The state shall not collect or retain any portion of restitution paid to the victim.
+
+### Section 9: Sentencing Framework
+
+(a) General principle. Imprisonment is a sentence of last resort. The court shall impose imprisonment only where the offense involves the use of a Weapon, or where the offender has been found to have the ability to pay restitution and willfully refuses to do so, or where the offense carries a mandatory minimum term of imprisonment under this Act.
+
+(b) Community labor. For offenses not involving a Weapon, the court shall sentence the offender to community labor in lieu of imprisonment, except where the offender has previously failed to complete a community labor sentence for a similar offense. Community labor shall consist of supervised work performed for the benefit of the community, for not more than forty hours per week. Failure to complete community labor without lawful excuse shall result in conversion of the remaining community labor to imprisonment at a rate of one day of imprisonment for every eight hours of uncompleted labor.
+
+(c) Maximum sentences by offense category. The following maximum sentences apply:
+   1. Murder: twenty-five years imprisonment.
+   2. Manslaughter: fifteen years imprisonment.
+   3. Kidnapping: twenty years imprisonment.
+   4. Slavery: twenty years imprisonment.
+   5. Human trafficking: twenty-five years imprisonment.
+   6. Armed robbery (armed variant of theft or burglary): fifteen years imprisonment.
+   7. Negligent homicide: five years imprisonment.
+   8. False imprisonment exceeding seventy-two hours: ten years imprisonment.
+   9. All other offenses: as specified in the applicable offense definition, not exceeding the maximum set forth in this Section.
+
+(d) Consecutive sentences. Where a person is convicted of two or more offenses arising from the same course of conduct, the court may order the sentences to run concurrently or consecutively. The total period of imprisonment shall not exceed the sum of the maximum sentences for each offense, except that no total sentence shall exceed fifty years.
+
+(e) Sentencing hearing. Before imposing sentence, the court shall conduct a sentencing hearing at which the prosecution and the convicted person may present evidence and argument regarding the appropriate sentence. The victim shall have the right to submit a written statement describing the impact of the offense. The court shall state the reasons for the sentence on the record.
+
+(f) No mandatory minimum sentences, except as follows: a person convicted of murder shall serve no fewer than fifteen years of imprisonment before becoming eligible for release. A person convicted of armed robbery shall serve no fewer than five years of imprisonment before becoming eligible for release.
+
+### Section 10: Permanent Loss of Right to Bear Arms
+
+(a) A person convicted of an offense against Person under Section 4 of this Act shall permanently lose the right to possess, carry, or acquire any Weapon. This loss of right takes effect upon entry of the conviction and shall be recorded in the public registry of firearm disqualifications maintained by the authority designated by Organic Statute 701.
+
+(b) The permanent loss of right to bear Arms under this Section is in addition to any other sentence imposed for the offense.
+
+(c) A person who, after conviction, possesses, carries, or acquires a Weapon in violation of this Section commits a separate offense punishable by imprisonment of up to five years.
+
+### Section 11: Standing to Prosecute
+
+(a) The state prosecutor shall prosecute all offenses under this Act on behalf of the Republic.
+
+(b) Private prosecution. Where the state prosecutor declines to prosecute an offense within ninety days of receiving a complaint, the victim may initiate a private prosecution before the competent court. The private prosecutor shall have the same rights and obligations as the state prosecutor in the conduct of the prosecution.
+
+(c) The state prosecutor may intervene in a private prosecution at any stage and assume control of the prosecution. The state prosecutor may also terminate a private prosecution by filing a notice of assumption, subject to the approval of the court where the court finds the assumption is in the interests of justice.
+
+(d) The state prosecutor shall provide the victim with written reasons for any decision not to prosecute within thirty days of the decision.
+
+### Section 12: Relationship to Other Law
+
+(a) Organic Statute 701 (Criminal Procedure Act). Criminal procedure, including investigation, arrest, charging, bail, trial, appeal, and post-conviction review, is governed by Organic Statute 701. This Act does not alter or supplement the procedural rules of Organic Statute 701.
+
+(b) Article 7 of the Constitution. This Act derives its authority from and is subject to the limitations of Article 7 of the Constitution. No offense defined in this Act shall criminalize conduct that is protected by the Constitution, including political speech, peaceful assembly, or the lawful possession of a Weapon.
+
+(c) Article 2 of the Constitution. The rights of the accused under Article 2 of the Constitution, including the right to remain silent, the right to counsel, the right to a jury trial, the right to confront witnesses, and the right against self-incrimination, apply in full to all prosecutions under this Act.
+
+(d) Annex 1 (Organized Crime Framework). The definition of Organized Criminal Organization and the framework for addressing organized criminal activity are specified in Annex 1. This Act applies the sentencing multiplier established in Section 7 of this Act in connection with offenses linked to an Organized Criminal Organization as defined in Annex 1.
+
+(e) Statute 2005 (Evidence Act). The admissibility of evidence in criminal proceedings is governed by Statute 2005. Nothing in this Act alters the standards of admissibility or the exclusionary rule established by Statute 2005.
+
+### Section 13: Review
+
+The National Council shall review this Act five years after its effective date and every five years thereafter. The review shall assess whether the offense definitions and sentencing ranges remain consistent with the non-aggression principle and the constitutional framework. The National Council shall publish the findings of each review.
+
+---
+
+## Statute 2005: Evidence Act
+
+### Section 1: Purpose and Authorization
+
+(a) This Act governs the admissibility, presentation, and evaluation of evidence in all judicial proceedings in the Republic. It is enacted pursuant to Article 7 of the Constitution. That Article establishes the framework for criminal justice. It is also enacted pursuant to Article 6 of the Constitution. That Article establishes the framework for civil dispute resolution.
+
+(b) This Act applies to criminal proceedings governed by Organic Statute 701, civil proceedings governed by Statute 2001, and any other judicial proceeding before a court established under Organic Statute 708.
+
+(c) The purpose of this Act is to ensure that judicial decisions are based on reliable, relevant, and lawfully obtained evidence, and to protect the rights of persons involved in judicial proceedings.
+
+### Section 2: Definitions
+
+(a) "Admissible" means evidence that is relevant, lawfully obtained, and not excluded by a rule of this Act or the Constitution.
+
+(b) "Privileged" means a communication or document that a person has the right to refuse to disclose. The person may also prevent another from disclosing it in a judicial proceeding. The right arises by virtue of a recognized privilege under Section 4 of this Act.
+
+(c) "Hearsay" means a statement, other than one made by the testifying witness while testifying at the current hearing, offered to prove the truth of the matter asserted in the statement.
+
+(d) "Best Evidence" means the original writing, recording, or photograph, or a counterpart thereof, when the content of the writing, recording, or photograph is in issue.
+
+(e) "Chain of Custody" means the documented record of the possession, handling, and location of physical evidence from the time of collection to the time of presentation at trial.
+
+(f) "Digital Evidence" means information stored or transmitted in digital form that is relevant to a fact in dispute, including electronic documents, metadata, server logs, email communications, database records, and data from mobile devices.
+
+### Section 3: Burden of Proof
+
+(a) Criminal proceedings. In criminal proceedings, the burden of proving every element of the offense beyond a reasonable doubt rests with the prosecution at all times. The burden never shifts to the accused.
+
+(b) Civil proceedings. In civil proceedings, the burden of proof rests on the party asserting the claim. The standard of proof is a preponderance of the evidence, except as provided in subsection (c) of this Section.
+
+(c) Clear and convincing evidence. In civil proceedings involving fraud, breach of fiduciary duty, claims for punitive damages, and asset forfeiture proceedings, the burden of proof is clear and convincing evidence.
+
+(d) Affirmative defenses. Where a statute or the Constitution creates an affirmative defense, the party asserting the defense bears the burden of proving the defense by a preponderance of the evidence in criminal proceedings or by clear and convincing evidence in proceedings involving the state.
+
+### Section 4: Privileges
+
+(a) Attorney-client privilege. A communication between a client and the client's attorney, made for the purpose of obtaining or providing legal advice, is privileged. The privilege belongs to the client. The privilege may be waived only by the client, and only by a voluntary, knowing, and intentional disclosure of the communication to a third party.
+
+(b) Spousal communications privilege. A confidential communication made between spouses during the marriage is privileged. Either spouse may assert or waive the privilege. The privilege survives the dissolution of the marriage as to communications made during the marriage.
+
+(c) Medical provider-patient privilege. A communication between a patient and a medical provider, made for the purpose of diagnosis or treatment, is privileged. The privilege belongs to the patient. The privilege does not extend to records of physical injury in a criminal proceeding where the patient is the victim and the physical injury is an element of the offense.
+
+(d) Clergy-penitent privilege. A confidential communication between a member of the clergy and a penitent, made in the course of religious confession or spiritual counseling, is privileged. The privilege belongs to the penitent.
+
+(e) Journalistic source protection. A journalist shall not be compelled to disclose the identity of a confidential source, unless the court finds by clear and convincing evidence that the disclosure is necessary to prevent imminent death or serious physical injury and that the information cannot be obtained from any other source.
+
+(f) Privilege against self-incrimination. No Person shall be compelled to testify against themselves in any proceeding. This privilege is derived from Article 2 of the Constitution and may not be waived by statute, regulation, or court order.
+
+(g) Waiver of privilege. A privilege under this Section is waived only by the holder of the privilege through a voluntary, knowing, and intentional disclosure of the privileged communication to a third party, or through the failure to assert the privilege in a timely manner after a court order directing disclosure. A waiver as to one communication does not constitute a waiver as to other communications.
+
+### Section 5: Documentary Evidence
+
+(a) Authenticity. A document offered as evidence shall be authenticated by evidence sufficient to support a finding that the document is what its proponent claims it to be. Authentication may be established by testimony of a witness with knowledge, by comparison with other authenticated documents, by expert opinion, or by any other method recognized as reliable.
+
+(b) Best Evidence Rule. An original document is required to prove the content of a writing, recording, or photograph. A duplicate is admissible to the same extent as the original unless a genuine question is raised about the authenticity of the original, or it would be unfair to admit the duplicate. A copy is admissible where the original is unavailable and the proponent establishes that the original was lost or destroyed through no fault of the proponent.
+
+(c) Certified copies. A copy of a public document certified by the officer having legal custody of the original is admissible without further authentication. A copy of a private document certified by a Notary Public is admissible without further authentication, subject to challenge on the ground of fraud or mistake.
+
+(d) Electronic records. Electronic records, including documents stored in digital form, emails, database entries, and data from information systems, are admissible on the same terms as paper records. The authenticity of an electronic record may be established by evidence of the system that produced the record, including system logs, access controls, and data integrity measures. The absence of a reliable system for producing or storing the record may be grounds for excluding the record.
+
+### Section 6: Witness Testimony
+
+(a) Competency. Every Person is competent to testify unless the court finds that the Person is unable to perceive, recollect, or communicate events in a manner that would assist the trier of fact. A Person who is a party to the proceedings is competent to testify. The court shall assess the competency of a child witness based on the child's ability to understand the obligation to tell the truth and to describe observed events.
+
+(b) Oath or affirmation. Before testifying, every witness shall take an oath or affirmation to tell the truth. A child who does not understand the nature of an oath may affirm in age-appropriate language that the child will tell the truth.
+
+(c) Examination sequence. The examination of a witness shall proceed in the following order:
+   1. Direct examination by the party who called the witness.
+   2. Cross-examination by the opposing party.
+   3. Redirect examination by the party who called the witness.
+   4. Recross-examination by the opposing party, with the permission of the court.
+
+(d) Scope of cross-examination. The scope of cross-examination shall cover the subject matter of the direct examination and matters affecting the credibility of the witness. The court may permit additional inquiry on new subjects raised during cross-examination.
+
+(e) Impeachment. The credibility of a witness may be attacked by any of the following means:
+   1. Evidence of a prior criminal conviction, subject to the limitations of subsection (f).
+   2. Evidence of bias, interest, or motive to misrepresent.
+   3. Evidence of prior inconsistent statements.
+   4. Evidence of reputation for untruthfulness, by testimony of other witnesses.
+
+(f) Prior criminal convictions. Evidence of a prior criminal conviction is admissible for impeachment only if the conviction is for an offense involving dishonesty or false statement, and the court determines that the probative value of the evidence outweighs its prejudicial effect. Evidence of other prior convictions is not admissible for the purpose of impeachment.
+
+### Section 7: Expert Testimony
+
+(a) Qualifications. A Person qualified as an expert by knowledge, skill, experience, training, or education may testify in the form of an opinion on matters requiring specialized knowledge beyond the understanding of an ordinary Person. The court shall determine whether the proposed witness is qualified as an expert.
+
+(b) Basis of opinion. The opinion of an expert shall be based on sufficient facts or data. The facts or data may be those perceived by or made known to the expert at or before the hearing. The expert may rely on inadmissible facts or data if they are of a type reasonably relied upon by experts in the field.
+
+(c) Reliability standard. The court shall assess the reliability of expert testimony by considering the following factors:
+   1. Whether the theory or technique has been tested.
+   2. Whether the theory or technique has been subjected to peer review and publication.
+   3. Whether the known or potential error rate of the technique is acceptable.
+   4. Whether there are standards controlling the application of the technique.
+   5. Whether the theory or technique is generally accepted within the relevant scientific, technical, or professional community.
+
+(d) Published standards. Where a Scientific Authority designated by law has published standards governing the reliability of a type of expert testimony, the court shall apply those published standards in determining admissibility.
+
+(e) Disclosure. A party who intends to call an expert witness shall disclose the identity of the expert, the subject matter of the testimony, and a summary of the expected opinion, at least thirty days before the hearing, or at such other time as the court may order.
+
+### Section 8: Chain of Custody
+
+(a) Physical evidence shall be accompanied by a Chain of Custody record documenting each person who handled the evidence, the date and time of each transfer, the location where the evidence was stored, and the condition of the evidence at each point of transfer.
+
+(b) The prosecution bears the burden of establishing the Chain of Custody by a preponderance of the evidence where the authenticity of physical evidence is in dispute.
+
+(c) A break in the Chain of Custody creates a presumption that the evidence is inadmissible. The presumption may be rebutted by evidence showing that the break did not affect the integrity or reliability of the evidence.
+
+(d) Chain of Custody records shall be available for inspection by the defense at least fourteen days before the hearing, subject to protective orders for confidential information.
+
+### Section 9: Digital Evidence
+
+(a) Digital Evidence shall be authenticated by evidence showing that the digital record is what its proponent claims it to be and that the record has not been altered since creation. Authentication may be established by hash verification, metadata analysis, testimony of a Person with knowledge of the information system, or any other method recognized as reliable.
+
+(b) Hash verification. The proponent of Digital Evidence shall, where practicable, produce a hash value of the evidence at the time of collection. The hash value shall be computed using a cryptographic hash function recognized as reliable by the designated Scientific Authority. A match between the hash value at the time of collection and the hash value at the time of presentation creates a presumption that the evidence has not been altered.
+
+(c) Metadata preservation. Metadata associated with Digital Evidence, including creation date, modification date, author information, and access records, shall be preserved at the time of collection and shall be made available to the opposing party.
+
+(d) Server logs. Server logs and other electronic records maintained by an information system shall be admissible if the party offering the evidence establishes the reliability of the system, including access controls, audit trails, and data integrity measures.
+
+(e) Cryptographic authentication. Digital Evidence authenticated by cryptographic signatures, including digital signatures and blockchain records, shall be admissible upon evidence showing the validity of the signature and the identity of the signer.
+
+### Section 10: Exclusionary Rule
+
+(a) Evidence obtained in violation of Article 2 of the Constitution or Organic Statute 701 is inadmissible in any proceeding. This exclusionary rule applies to all judicial proceedings, including criminal proceedings, civil proceedings, and administrative proceedings.
+
+(b) Fruit of the poisonous tree. Evidence derived from an initial unlawful search, seizure, arrest, or interrogation is also inadmissible. The prosecution may avoid exclusion by establishing one of three exceptions by clear and convincing evidence. First, the evidence was obtained through an independent source. Second, the evidence was discovered through means wholly unrelated to the unlawful conduct. Third, the evidence would have been discovered inevitably through lawful means.
+
+(c) The exclusionary rule does not apply to evidence obtained in good faith reliance on a court order or warrant later found to be invalid. This exception applies only if the officer who obtained the order or warrant did not knowingly provide false information. The officer must also not have acted with reckless disregard for the truth.
+
+(d) A Person aggrieved by an unlawful search or seizure may move to suppress the evidence at any time before or during the hearing. The burden of establishing that the evidence was obtained unlawfully rests on the Person seeking suppression.
+
+### Section 11: Hearsay
+
+(a) Hearsay, as defined in Section 2 of this Act, is not admissible except as provided in this Section.
+
+(b) Dying declaration. A statement made by a declarant while believing that the declarant's death was imminent, concerning the cause or circumstances of what the declarant believed to be impending death, is admissible in a criminal prosecution for homicide or in a civil proceeding.
+
+(c) Excited utterance. A statement relating to a startling event or condition made while the declarant was under the stress of the excitement that the event or condition caused is admissible.
+
+(d) Statement against interest. A statement against interest is admissible. A statement is against interest if, at the time it was made, it was so contrary to the declarant's pecuniary, proprietary, or penal interest that a reasonable Person would not have made it unless the declarant believed it to be true. A statement against penal interest that tends to expose the declarant to criminal liability has special rules in a criminal proceeding. It is not admissible if offered by the prosecution, unless the declarant is unavailable and the prosecution establishes by clear and convincing evidence that the statement is reliable.
+
+(e) Business records. A business record is admissible if four conditions are met. First, it is a record of a regularly conducted activity. Second, it was made at or near the time by a Person with knowledge. Third, it was kept in the course of a regularly conducted activity. Fourth, it is authenticated by a custodian of records or other qualified witness. This exception does not apply if the source of information or the method or circumstances of preparation indicate a lack of trustworthiness.
+
+(f) Present sense impression. A statement describing or explaining an event or condition made while the declarant was perceiving the event or condition, or immediately thereafter, is admissible.
+
+(g) Statements for medical diagnosis or treatment. A statement made for the purpose of medical diagnosis or treatment, describing medical history, past or present symptoms, pain, or sensations, or the cause thereof, is admissible.
+
+### Section 12: Relationship to Other Law
+
+(a) Organic Statute 701 (Criminal Procedure Act). The procedural rules governing the presentation of evidence in criminal proceedings are governed by Organic Statute 701. This Act governs the admissibility and evaluation of evidence in all proceedings.
+
+(b) Statute 2001 (Civil Procedure Act). The burden of proof and evidentiary standards for civil proceedings are governed by Statute 2001. This Act supplements Statute 2001 by providing detailed rules on the admissibility of evidence.
+
+(c) Statute 2004 (Criminal Code). The substantive offenses and sentencing provisions of the Criminal Code are governed by Statute 2004. This Act governs the evidence rules applicable to prosecutions under Statute 2004.
+
+(d) Article 2 of the Constitution. The exclusionary rule in Section 10 of this Act derives from Article 2 of the Constitution. No provision of this Act shall be construed to narrow the protections of Article 2 of the Constitution.
+
+### Section 13: Review
+
+The National Council shall review this Act five years after its effective date and every five years thereafter. The review shall assess whether the evidence rules remain consistent with constitutional protections and advances in technology and scientific knowledge. The National Council shall publish the findings of each review.
+
+---
+
+## Statute 2006: Judgment Enforcement Act
+
+### Section 1: Purpose and Authorization
+
+(a) This Act governs the enforcement of judgments issued by courts of the Republic. It is enacted pursuant to Article 7 of the Constitution, which establishes the framework for the administration of justice, and Article 2 of the Constitution, which guarantees the right to due process of law.
+
+(b) This Act establishes procedures for the enforcement of money judgments, possession judgments, and other court orders. It balances the right of a judgment creditor to obtain satisfaction of a valid judgment with the right of a judgment debtor to retain property necessary for subsistence.
+
+(c) Enforcement actions under this Act shall be carried out by the sheriff of the judicial district where the judgment was entered, or by such other officer as may be designated by Organic Statute 708.
+
+### Section 2: Definitions
+
+(a) "Judgment Creditor" means a Person in whose favor a judgment has been entered and who seeks to enforce the judgment.
+
+(b) "Judgment Debtor" means a Person against whom a judgment has been entered and whose Property or income is subject to enforcement.
+
+(c) "Execution" means the process by which a Judgment Creditor compels compliance with a judgment through the seizure and sale of Property, garnishment of income, or other coercive means authorized by this Act.
+
+(d) "Garnishment" means a legal process by which a third Person who owes money to the Judgment Debtor is directed to pay a portion of that money to the Judgment Creditor instead of the Judgment Debtor.
+
+(e) "Lien" means a legal claim against real Property that secures the payment of a judgment.
+
+(f) "Sheriff" means the officer designated by Organic Statute 708 to carry out enforcement actions in each judicial district.
+
+### Section 3: Time Limits
+
+(a) A judgment is valid and enforceable for a period of twenty years from the date of entry. Before the expiration of the twenty-year period, the Judgment Creditor may apply to the court for a single renewal of the judgment for an additional period of twenty years.
+
+(b) An application for renewal shall be filed within the twenty-year validity period. The court shall grant the renewal upon proof that the judgment remains unpaid in whole or in part and that the Judgment Creditor has acted with reasonable diligence to enforce the judgment.
+
+(c) Execution actions, including the seizure of Property, the recording of a Lien, or the commencement of garnishment, must commence within two years of the date of entry of the judgment. A new two-year period begins on the date of each partial satisfaction of the judgment.
+
+(d) The expiration of a judgment or the failure to commence execution within the prescribed period extinguishes the judgment as a matter of law. The Judgment Creditor may not renew an expired judgment.
+
+### Section 4: Asset Discovery
+
+(a) Within thirty days of the entry of a judgment, the Judgment Debtor shall file with the court a sworn statement listing all assets, including real Property, personal Property, bank accounts, investment accounts, and sources of income. The statement shall include the location and approximate value of each asset.
+
+(b) A Judgment Debtor who fails to file the sworn statement within the thirty-day period commits contempt of court under Section 9 of this Act.
+
+(c) A Judgment Creditor may apply to the court for an order requiring the Judgment Debtor to appear for examination under oath regarding the Judgment Debtor's assets, income, and financial obligations. The court may also order the examination of third Persons who are believed to hold Property belonging to the Judgment Debtor.
+
+(d) The court may order a third Person, including a bank, employer, or other entity, to produce records relating to the assets, income, or financial obligations of the Judgment Debtor.
+
+### Section 5: Execution on Real Property
+
+(a) Upon the filing of an abstract of judgment in the public land registry of the judicial district where the real Property is located, the judgment creates a Lien on all real Property of the Judgment Debtor in that district. The Lien has priority from the date of filing and ranks ahead of subsequent liens but behind previously recorded liens and liens for taxes.
+
+(b) The Judgment Creditor may apply to the court for an order directing the sheriff to sell the real Property subject to the Lien. The court shall issue the order if the Judgment Creditor demonstrates that the Lien remains unpaid and that the Property is not exempt under Section 10 of this Act.
+
+(c) Appraisal. Before the sale, the sheriff shall obtain an appraisal of the Property from a qualified appraiser. The appraisal shall be conducted no more than sixty days before the scheduled sale and shall be served on the Judgment Debtor at least twenty-one days before the sale.
+
+(d) Sale procedure. The sheriff shall sell the Property at public auction. Notice of the sale shall be published in a newspaper of general circulation in the judicial district at least twenty-one days before the sale and shall be posted on the Property. The minimum bid shall be not less than two-thirds of the appraised value of the Property.
+
+(e) Redemption period. The Judgment Debtor may redeem the Property by paying the full amount of the judgment plus costs and interest within ninety days after the sale. If the Judgment Debtor redeems the Property, the sale is void and the Property is restored to the Judgment Debtor.
+
+(f) Distribution of proceeds. The proceeds of the sale shall be applied in the following order:
+   1. The costs of the sale, including the sheriff's fees, appraisal costs, and publication costs.
+   2. The satisfaction of prior liens that were recorded before the judgment Lien.
+   3. The satisfaction of the judgment, including interest and costs.
+   4. Any surplus shall be paid to the Judgment Debtor.
+
+### Section 6: Execution on Personal Property
+
+(a) The sheriff may seize personal Property of the Judgment Debtor pursuant to a writ of execution issued by the court. The writ shall describe the Property to be seized and shall direct the sheriff to take the Property into custody and sell it at public auction.
+
+(b) The sheriff shall prepare an inventory of the seized Property at the time of seizure. The inventory shall be provided to the Judgment Debtor within three days of the seizure.
+
+(c) Storage costs. The sheriff shall store the seized Property at the expense of the Judgment Creditor. If the Judgment Creditor fails to reimburse storage costs, the Property may be returned to the Judgment Debtor.
+
+(d) The sheriff shall sell the seized Property at public auction. Notice of the sale shall be published at least fourteen days before the sale. The Property shall be sold to the highest bidder, provided the bid is not less than the estimated value as determined by the sheriff.
+
+(e) Exemptions for personal Property. The following personal Property is exempt from seizure and sale:
+   1. Tools, instruments, books, and equipment necessary for the trade, profession, or occupation of the Judgment Debtor, up to a total value of ten thousand dollars.
+   2. Household goods, furniture, clothing, and appliances necessary for the basic subsistence of the Judgment Debtor and the Judgment Debtor's dependents, up to a total value of five thousand dollars.
+   3. One motor vehicle, up to a value of ten thousand dollars, if the vehicle is necessary for the Judgment Debtor's employment or for the transportation of a dependent.
+
+### Section 7: Garnishment
+
+(a) Wage garnishment. The court may order the garnishment of the wages of the Judgment Debtor from any employer. The maximum amount of garnishment shall not exceed twenty-five percent of the disposable earnings of the Judgment Debtor per pay period. Disposable earnings means earnings remaining after the deduction of amounts required by law to be withheld, including taxes and mandatory social insurance contributions.
+
+(b) Bank account garnishment. The court may order a bank or financial institution holding funds belonging to the Judgment Debtor to pay the funds to the Judgment Creditor, up to the amount of the judgment, from any account in the name of the Judgment Debtor.
+
+(c) Exempt payments. The following payments are exempt from garnishment and shall not be subject to seizure under this Act:
+   1. Social security benefits.
+   2. Pension payments.
+   3. Unemployment benefits.
+   4. Disability benefits.
+   5. Payments received as workers' compensation.
+   6. Child support payments received by the Judgment Debtor for the benefit of a dependent.
+
+(d) The Judgment Debtor shall receive written notice of any garnishment order at least ten days before the garnishment takes effect. The Judgment Debtor may contest the garnishment on the ground that the funds are exempt or that the amount of garnishment exceeds the statutory limit.
+
+### Section 8: Eviction
+
+(a) Where a judgment grants possession of real Property to the Judgment Creditor, the Judgment Creditor may apply to the court for a writ of possession directing the sheriff to remove all persons occupying the Property.
+
+(b) The sheriff shall serve the occupants with a notice to vacate within thirty days of the date of service. The notice shall state that failure to vacate will result in physical removal by the sheriff.
+
+(c) If the occupants do not vacate within the thirty-day period, the sheriff shall remove the occupants and deliver possession of the Property to the Judgment Creditor. The sheriff may not use physical force against any occupant unless the occupant resists the lawful order of the sheriff.
+
+(d) Personal Property left on the premises by the occupants shall be inventoried by the sheriff and stored at the expense of the Judgment Creditor. The occupants shall have sixty days to claim the stored Property. Unclaimed Property remaining after sixty days may be sold at public auction by the sheriff, and the proceeds applied to the costs of storage and sale.
+
+### Section 9: Contempt
+
+(a) A Judgment Debtor who willfully fails to comply with a court order issued under this Act, including an order for asset disclosure, payment, or surrender of Property, commits contempt of court.
+
+(b) Upon a finding of contempt, the court may impose one or more of the following sanctions:
+   1. A fine of up to one thousand dollars per day of continued noncompliance.
+   2. Imprisonment of up to six months for repeated or persistent contempt after a prior finding of contempt and a warning that further noncompliance may result in imprisonment.
+
+(c) Imprisonment for contempt is coercive and not punitive. The Judgment Debtor shall be released upon compliance with the court order. The court shall set a purge amount, being the amount the Judgment Debtor must pay or the act the Judgment Debtor must perform to secure release.
+
+(d) Before imposing imprisonment for contempt, the court shall conduct a hearing at which the Judgment Debtor has the right to be present, to testify, and to present evidence. The court shall appoint counsel for a Judgment Debtor who cannot afford counsel in the contempt proceeding.
+
+### Section 10: Exemptions and Protections
+
+(a) Homestead exemption. The Judgment Debtor's primary residence is exempt from execution to the extent of fifty thousand dollars in equity above any liens and encumbrances on the Property. Equity means the fair market value of the Property minus the amount owed on mortgages and other recorded liens.
+
+(b) Retirement accounts. All funds held in retirement accounts, including pension funds, individual retirement accounts, and occupational savings plans established under the law of the Republic, are fully exempt from execution, garnishment, and seizure under this Act.
+
+(c) Insurance proceeds. Proceeds of life insurance policies, health insurance benefits, and disability insurance benefits payable to the Judgment Debtor or the dependents of the Judgment Debtor are fully exempt from execution, garnishment, and seizure.
+
+(d) Wages. The Judgment Debtor shall retain a minimum of seventy-five percent of disposable earnings. The maximum amount subject to garnishment is twenty-five percent of disposable earnings, as provided in Section 7 of this Act.
+
+(e) Public benefits. All public benefits paid to the Judgment Debtor, including but not limited to food assistance, housing assistance, and medical assistance, are fully exempt from execution, garnishment, and seizure.
+
+(f) Burden of claiming an exemption. The Judgment Debtor shall assert an exemption by filing a written claim with the sheriff within twenty days of the notice of execution or garnishment. The sheriff shall suspend the enforcement action upon receipt of the claim. If the Judgment Creditor disputes the exemption, the court shall determine the validity of the exemption within thirty days of the dispute.
+
+### Section 11: Relationship to Other Law
+
+(a) Statute 2001 (Civil Procedure Act). The entry of a judgment and the procedures leading to judgment are governed by Statute 2001. This Act governs the enforcement of a judgment after entry.
+
+(b) Statute 2004 (Criminal Code). Restitution orders issued as part of a criminal sentence are enforceable under this Act. The priority of restitution orders relative to civil judgments shall be determined by the date of entry.
+
+(c) Organic Statute 708 (Judiciary Organization Act). The appointment, authority, and fees of the sheriff and other enforcement officers are governed by Organic Statute 708.
+
+(d) Article 2 of the Constitution. The due process protections of Article 2 apply to all enforcement actions under this Act, including notice, hearing, and the right to contest the enforcement action.
+
+### Section 12: Review
+
+The National Council shall review this Act five years after its effective date and every five years thereafter. The review shall assess whether the exemption amounts, time limits, and procedures remain fair and effective. The National Council shall publish the findings of each review.
+
+---
+
+## Statute 2007: Notarial Acts and Authentication Act
+
+### Section 1: Purpose and Authorization
+
+(a) This Act governs the appointment, powers, discipline, and practice of Notaries Public in the Republic. It is enacted pursuant to Article 7 of the Constitution. That Article establishes the framework for the administration of justice. The Act is also enacted under the authority of the legislature to regulate professions affecting public confidence in legal instruments.
+
+(b) This Act provides for the authentication of public documents for domestic and international use, including the apostille procedure. It also provides for the certification of official translations.
+
+### Section 2: Definitions
+
+(a) "Notary Public" means a Person appointed under Section 3 of this Act to perform notarial acts, including the administration of oaths, the taking of acknowledgments, and the certification of documents.
+
+(b) "Acknowledgment" means a declaration by a Person before a Notary Public that the Person has executed a document as a voluntary act for the purposes stated in the document.
+
+(c) "Jurat" means a declaration by a Person before a Notary Public that the statements in a document are true and that the Person signed the document in the presence of the Notary Public.
+
+(d) "Protest" means a formal declaration by a Notary Public that a negotiable instrument has been presented for payment and that payment has been refused.
+
+(e) "Apostille" means a certificate issued by a designated authority. The certificate authenticates the signature and capacity of the Person who executed a public document. It is used for the purpose of presenting the document in a foreign state that is a party to the treaty governing the legalization of documents.
+
+### Section 3: Office of Notary Public
+
+(a) The Administrative Court shall appoint Notaries Public. There is no limit on the number of Notaries Public who may be appointed in the Republic.
+
+(b) A Notary Public shall serve a term of five years. The term is renewable upon application to the Administrative Court, subject to a finding that the Notary Public has complied with the requirements of this Act during the preceding term.
+
+(c) Before entering upon the duties of the office, a Notary Public shall execute a bond in the amount of twenty-five thousand dollars, issued by a surety company licensed to do business in the Republic. The bond shall be conditioned on the faithful performance of the duties of the office and shall be for the benefit of any Person injured by the misconduct or negligence of the Notary Public.
+
+(d) There is no exclusivity. Any Person who meets the qualifications may apply for appointment as a Notary Public. A Notary Public may engage in any other lawful occupation or business while serving as a Notary Public.
+
+(e) Qualifications. A Person is eligible for appointment as a Notary Public if the Person:
+   1. Is at least eighteen years of age.
+   2. Is a Citizen or a permanent resident of the Republic.
+   3. Has not been convicted of a felony or an offense involving dishonesty.
+   4. Has completed a course of instruction in notarial practice approved by the Administrative Court.
+
+(f) A Notary Public who fails to execute or renew the bond required by subsection (c) shall cease to perform notarial acts until the bond is executed.
+
+### Section 4: Powers
+
+(a) A Notary Public has the power to perform all of the following acts:
+   1. Administer oaths and affirmations.
+   2. Take acknowledgments of deeds, contracts, powers of attorney, and other instruments.
+   3. Certify copies of documents as true copies of the originals.
+   4. Protest negotiable instruments for nonacceptance or nonpayment.
+   5. Witness signatures on documents.
+   6. Take depositions and affidavits.
+
+(b) A Notary Public shall not provide legal advice, draft legal documents, or represent a Person in a legal proceeding, unless the Notary Public is also a licensed attorney. This limitation does not prevent a Notary Public from providing a standard form certificate or from explaining the nature and effect of the notarial act in general terms.
+
+### Section 5: Requirements for Notarization
+
+(a) Personal appearance. The Person whose signature is being notarized shall appear in person before the Notary Public at the time of the notarization. The Notary Public shall not notarize a signature on a document signed outside the presence of the Notary Public, except where a written acknowledgment is taken and the Person subsequently appears before the Notary Public to acknowledge the signature.
+
+(b) Identification. The Notary Public shall verify the identity of the Person by at least one of the following means:
+   1. Personal knowledge of the Person's identity over a sufficient period of time to dispel doubt.
+   2. Presentation of a government-issued identification document bearing a photograph of the Person, including a passport, national identity card, or driver license.
+   3. Verification of the Person's identity by a credible witness who personally knows the Person and who presents government-issued identification.
+
+(c) Voluntary act. The Notary Public shall determine that the Person is signing the document voluntarily and is not under duress or undue influence. If the Notary Public has reason to believe that the Person is acting under duress, the Notary Public shall refuse to perform the notarial act and shall note the refusal in the notary journal.
+
+(d) Sound mind. The Notary Public shall assess whether the Person appears to understand the nature and effect of the document being signed. If the Notary Public has reason to believe that the Person does not understand the nature and effect of the document, the Notary Public shall refuse to perform the notarial act and shall note the refusal in the notary journal.
+
+(e) Notary journal. The Notary Public shall record every notarial act in a permanent journal. The journal entry shall include the date and time of the act, the type of act, the name and identification method of the Person, a description of the document, and the fee charged. The journal shall be maintained for a period of ten years after the date of the last entry.
+
+### Section 6: Electronic Notarization
+
+(a) An electronic notarial act has the same legal effect as a paper notarial act.
+
+(b) An electronic notarial act shall be performed using a cryptographic signature that is unique to the Notary Public and that can be verified independently. The cryptographic signature shall be issued by a provider approved by the Administrative Court.
+
+(c) The Notary Public shall create a tamper-evident recording of every electronic notarial act. The recording shall include the document, the cryptographic signature, the identity verification data, and a timestamp. The recording shall be stored for a period of ten years.
+
+(d) Identity verification for electronic notarization shall be performed using two-factor authentication. The factors shall include at least two of the following:
+   1. Presentation of a government-issued identification document, verified by video or photographic means.
+   2. Knowledge-based authentication, consisting of questions based on information in the Person's credit or identity history.
+   3. Biometric verification, including fingerprint or facial recognition.
+
+### Section 7: Authentication of Public Documents
+
+(a) The Administrative Court shall serve as the designated authority for issuing apostilles on public documents of the Republic, in accordance with the treaty governing the legalization of documents (Treaty 334 in the treaty schedule annexed to the Constitution).
+
+(b) An apostille shall be issued upon application by the holder of a public document. The Administrative Court shall verify the signature and capacity of the Person who executed the document and shall affix the apostille in the form prescribed by the treaty.
+
+(c) The apostille certifies the origin of the public document. It does not certify the accuracy or legality of the content of the document.
+
+(d) Some public documents are intended for use in a foreign state that is not a party to the treaty governing the legalization of documents. In that case, the Administrative Court shall provide a chain of authentication. The chain has three steps. First, certification by the issuing authority. Second, authentication by the Administrative Court. Third, authentication by the diplomatic or consular mission of the foreign state, as required by the law of the foreign state.
+
+### Section 8: Official Translations
+
+(a) The Administrative Court shall maintain a register of court-certified translators. A Person is eligible for certification as a court-certified translator if the Person demonstrates fluency in the source and target languages and passes an examination administered by the Administrative Court.
+
+(b) A sworn translation by a court-certified translator shall be admitted in evidence without further proof of accuracy. The court may require additional proof of accuracy where a party challenges the accuracy of the translation.
+
+(c) The court-certified translator shall attach a declaration to the translation. The declaration shall state the translator's name and the languages translated. It shall state that the translation is accurate to the best of the translator's knowledge and ability. It shall state the date of the translation. The declaration shall be signed by the translator under penalty of perjury.
+
+### Section 9: Fees
+
+(a) The Administrative Court shall set the fees for notarial acts, electronic notarization, apostilles, and translations. The fees shall be published and shall not exceed the cost of providing the service plus a reasonable margin.
+
+(b) The fee schedule shall be reviewed by the Administrative Court at least once every three years and adjusted as necessary to reflect changes in the cost of providing the services.
+
+(c) A Notary Public shall not charge a fee that exceeds the fee set by the Administrative Court. A Notary Public who charges an excessive fee shall refund the excess to the Person and may be subject to discipline under Section 10.
+
+### Section 10: Discipline
+
+(a) The Administrative Court shall have jurisdiction to discipline a Notary Public for misconduct, including but not limited to the following:
+   1. Performing a notarial act without the personal appearance of the Person.
+   2. Failing to verify the identity of the Person.
+   3. Notarizing a document known to be false, fraudulent, or forged.
+   4. Providing legal advice without a license to practice law.
+   5. Charging fees in excess of the published schedule.
+   6. Failing to maintain the notary journal.
+   7. Disclosing information obtained in the course of performing notarial acts without lawful authorization.
+
+(b) Before imposing discipline, the Administrative Court shall conduct a hearing. The Notary Public shall receive written notice of the charges at least twenty-one days before the hearing and shall have the right to be present, to testify, and to be represented by counsel.
+
+(c) The Administrative Court may impose one or more of the following sanctions:
+   1. A reprimand, entered in the public record.
+   2. A fine of up to five thousand dollars.
+   3. Suspension of the Notary Public's authority for a period not exceeding two years.
+   4. Revocation of the Notary Public's authority.
+
+(d) A Notary Public who is subject to revocation or suspension may appeal the decision to the Constitutional Court within thirty days of the decision. The Constitutional Court shall review the decision for procedural fairness and for consistency with this Act and the Constitution. The Constitutional Court shall not substitute its judgment for that of the Administrative Court on questions of fact.
+
+### Section 11: Relationship to Other Law
+
+(a) Organic Statute 708 (Judiciary Organization Act). The Administrative Court is established and governed by Organic Statute 708. This Act assigns specific functions to the Administrative Court, including the appointment and discipline of Notaries Public and the issuance of apostilles.
+
+(b) Treaty 334 (Legalization of Documents). The apostille procedure in Section 7 of this Act implements the obligations of the Republic under Treaty 334, as ratified pursuant to Annex 5 of the Constitution.
+
+(c) Statute 2005 (Evidence Act). The evidentiary effect of notarized documents, sworn translations, and authenticated public documents is governed by Statute 2005.
+
+(d) Article 2 of the Constitution. The due process protections of Article 2 apply to all disciplinary proceedings under this Act.
+
+### Section 12: Review
+
+The National Council shall review this Act five years after its effective date and every five years thereafter. The review shall assess whether the notarial framework remains consistent with technological advances and international best practices. The National Council shall publish the findings of each review.
