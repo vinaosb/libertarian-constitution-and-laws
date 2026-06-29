@@ -6,24 +6,24 @@ This is a **legal drafting repository**, not a codebase. The deliverables are se
 
 | Directory / File | Contents |
 |---|---|
-| `en/national/constitution/` (8 files) | Preamble + Articles I-XIII split into 7 modular files + 00-full-constitution.md consolidated copy |
-| `en/national/annexes/` (3 files) | Annexes A-L (detailed frameworks cross-referenced to the constitution, including Regional Governance Framework) |
-| `en/national/statutes/` (7 volumes) | Statutes 1-68 (some marked `(Organic)` = require supermajority / higher amendment threshold) |
+| `en/national/constitution/` (8 files) | Preamble + Articles 1-13 split into 7 modular files + 00-full-constitution.md consolidated copy |
+| `en/national/annexes/` (3 files) | Annexes 1-12 (detailed frameworks cross-referenced to the constitution, including Regional Governance Framework) |
+| `en/national/statutes/` (7 volumes) | 63 statutes (15 organic: 3-digit 700-714; 48 ordinary: 4-digit volume-prefixed 1001-7999) |
 | `en/national/treaties/` (3 files) | Treaty implementation guide (27 international conventions, 3 priority tiers, roadmap) |
 | `en/national/regulations.md` | Executive regulations implementing statutes (tax procedures, water quality standards, air quality thresholds, food labeling, spectrum parameters, customs valuation) |
 | `en/regional/model-statutes/` (5 files) | Model regional legislation (education delivery, healthcare delivery, transport coordination, watershed management, fire response) |
 | `en/local/model-ordinances/` (9 files) | Model local authority ordinances (governance, waste collection, streets, fire coordination, zoning, privatization transition) |
 
-Legal hierarchy (Annex J, Section 2): Constitution and Annexes are supreme. Below them, in descending order: treaties, organic statutes, ordinary statutes, regional legislation, regulations, and local ordinances.
+Legal hierarchy (Annex 10(2)): Constitution and Annexes are supreme. Below them, in descending order: treaties, organic statutes, ordinary statutes, regional legislation, regulations, and local ordinances.
 
 ## Where the truth lives
 
-- **`.sisyphus/plans/libertarian-constitution.md`** — Master requirements spec. Contains the full interview summary, every user-approved design decision, and the Definition of Done. **Read this before any substantive question about intent.** Any conflict between this and a draft, the plan wins.
-- **`.sisyphus/notepads/drafting/learnings.md`** — Decision log per drafting wave. Documents structure choices, style compliance, and key decisions for each Article/Statute/Annex. Check here before re-deriving why something is written a certain way.
-- **`.sisyphus/boulder.json`** — Tracks the active plan and session history. Do not hand-edit.
-- **`.sisyphus/evidence/`** — QA review outputs (cross-ref validation, numbering, definition audits) per task.
+- **`.sisyphus/plans/libertarian-constitution.md`**, Master requirements spec. Contains the full interview summary, every user-approved design decision, and the Definition of Done. **Read this before any substantive question about intent.** Any conflict between this and a draft, the plan wins.
+- **`.sisyphus/notepads/drafting/learnings.md`**, Decision log per drafting wave. Documents structure choices, style compliance, and key decisions for each Article/Statute/Annex. Check here before re-deriving why something is written a certain way.
+- **`.sisyphus/boulder.json`**, Tracks the active plan and session history. Do not hand-edit.
+- **`.sisyphus/evidence/`**, QA review outputs (cross-ref validation, numbering, definition audits) per task.
 
-## Drafting conventions (MANDATORY — easy to violate silently)
+## Drafting conventions (MANDATORY, easy to violate silently)
 
 These are repo-specific style rules, enforced across all seven document groups. Violations have been caught and fixed in every prior wave.
 
@@ -54,14 +54,15 @@ These are repo-specific style rules, enforced across all seven document groups. 
 - **"No law shall..."** = prohibition on the legislature
 
 ### Defined terms
-- Capitalize defined terms on every use after first definition in Article I, Section 1: Aggression, Person, Individual, Citizen, Property, Quantifiable Harm, Peaceful Activity, Adult, National Security, District, Vertical Property Extent, and institution names (Constitutional Court, National Council, Fiscal Council, Electoral Commission, etc.).
+- Capitalize defined terms on every use after first definition in Article 1(1): Aggression, Person, Individual, Citizen, Property, Quantifiable Harm, Peaceful Activity, Adult, National Security, District, Vertical Property Extent, and institution names (Constitutional Court, National Council, Fiscal Council, Electoral Commission, etc.).
 - When "non-aggression principle" is used, it is always spelled out and lowercased (it is a principle, not a defined Proper Noun term).
 
 ### Cross-reference format
-- Within the constitution: `Article V, Section 3` (never `Art V §3`).
-- From another document to the constitution: `Constitution, Article V, Section 3`.
-- To an annex: `Annex B, Section 2`.
-- To a statute: `Section 15 of the Criminal Procedure Act (Statute 2)`.
+- Within the constitution: `Article 5(3)` (never `Art 5 §3`).
+- From another document to the constitution: `Constitution, Article 5(3)`.
+- To an annex: `Annex 2(2)`.
+- To an organic statute: `Organic Statute 701(15)`.
+- To an ordinary statute: `Ordinary Statute 1001(3)`.
 
 ### Placeholders
 - `[TO BE DETERMINED BY ADOPTING COUNTRY]` is the standard placeholder for country-specific blanks (preamble, land borders, official language, national capital, ratification procedure). Preserve this exact string; do not invent values.
@@ -88,4 +89,4 @@ The repository uses a modular framework architecture where parameterized content
 
 - Before drafting or amending any clause, read the corresponding section of `learnings.md` (organized by drafting wave) to see why the current wording was chosen.
 - After any change that adds/removes/moves a section, run a cross-reference check across all three documents (Article/Annex/Statute numbers and `Section X of ...` citations). The `evidence/` folder shows the format of past validation passes.
-- Do not introduce a new acronym, country reference, Latin term, or dash to "improve readability" — these are explicit rejections, not oversights.
+- Do not introduce a new acronym, country reference, Latin term, or dash to "improve readability"; these are explicit rejections, not oversights.

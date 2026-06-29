@@ -16,7 +16,7 @@ This Act coordinates regional transport infrastructure. It covers regional roads
 
 ### Section 2: Regional Roads
 
-(a) The Regional Council shall maintain an inventory of regional roads. For this Act, a regional road is a road that connects two or more Local Authorities within the region and is not designated as national infrastructure under Annex 10, Section 4.
+(a) The Regional Council shall maintain an inventory of regional roads. For this Act, a regional road is a road that connects two or more Local Authorities within the region and is not designated as national infrastructure under Annex 10(4).
 
 (b) Regional roads shall be maintained by private operators under contract with the Regional Council. Funding shall come from regional user fees, including tolls, and from the regional share of national tax revenue.
 

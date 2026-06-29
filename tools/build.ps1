@@ -22,7 +22,7 @@ param(
 )
 
 $RepoRoot = Resolve-Path "$PSScriptRoot\.."
-$BuildDir = Join-Path $RepoRoot "build" $Lang
+$BuildDir = Join-Path (Join-Path $RepoRoot "build") $Lang
 
 # Source files in legal document order
 $Sources = @(
@@ -76,10 +76,10 @@ function Invoke-DirectPandoc {
         New-Item -ItemType Directory -Path $OutputDir -Force | Out-Null
     }
 
-    $Template = Join-Path $RepoRoot "templates" "legal-book.tex"
-    $Config = Join-Path $RepoRoot "config" "en.yaml"
-    $Bibliography = Join-Path $RepoRoot "references" "en-references.bib"
-    $Csl = Join-Path $RepoRoot "assets" "csl" "legal.csl"
+    $Template = Join-Path (Join-Path $RepoRoot "templates") "legal-book.tex"
+    $Config = Join-Path (Join-Path $RepoRoot "config") "en.yaml"
+    $Bibliography = Join-Path (Join-Path $RepoRoot "references") "en-references.bib"
+    $Csl = Join-Path (Join-Path (Join-Path $RepoRoot "assets") "csl") "legal.csl"
 
     $resolvedSources = $SourceFiles | ForEach-Object { Join-Path $RepoRoot $_ }
 

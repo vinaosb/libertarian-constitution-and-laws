@@ -12,7 +12,7 @@
 
 ### Section 1: Purpose
 
-This Act applies Statute 5003 within the region. It administers the education voucher system. It administers the transition of public schools to private operation under Constitution, Article 5, Section 10. It coordinates education services for residents of the region.
+This Act applies Statute 5003 within the region. It administers the education voucher system. It administers the transition of public schools to private operation under Constitution, Article 5(10). It coordinates education services for residents of the region.
 
 ### Section 2: Voucher Administration
 
@@ -26,11 +26,11 @@ This Act applies Statute 5003 within the region. It administers the education vo
 
 ### Section 3: Transitional Privatization
 
-(a) The Regional Council shall carry out the transfer of public schools to private operation within the region. It shall meet the deadline established by Constitution, Article 5, Section 10.
+(a) The Regional Council shall carry out the transfer of public schools to private operation within the region. It shall meet the deadline established by Constitution, Article 5(10).
 
 (b) The Regional Council shall publish a transition plan within one year of the establishment of the region. The plan shall identify each public school. It shall state the proposed disposition of each school, whether by sale, lease, or conversion. It shall state the timeline.
 
-(c) Proceeds from the sale or lease of public school assets shall be deposited in the general fund of the national government, in accordance with Constitution, Article 5, Section 10.
+(c) Proceeds from the sale or lease of public school assets shall be deposited in the general fund of the national government, in accordance with Constitution, Article 5(10).
 
 ### Section 4: Special Needs
 

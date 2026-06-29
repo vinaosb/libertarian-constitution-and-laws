@@ -17,18 +17,10 @@ See [AGENTS.md](AGENTS.md) for agent-specific workspace guidance.
 |-----------|----------|--------|
 | [en/](en/) | English | Complete |
 
-## Documents
+## Quick Links
 
-National-level legal texts are available in the root directory:
-
-- [Constitution](constitution-draft.md) -- Preamble and Articles I-XIII
-- [Annexes](annexes-draft.md) -- Annexes A-L
-- [Statutes](statutes-draft.md) -- Statutes 1-68
-- [Treaties](treaties-draft.md) -- Treaty implementation guide
-- [Regulations](regulations-draft.md) -- Executive regulations
-- [Regional model legislation](regional-draft.md)
-- [Local model ordinances](local-draft.md)
-
-## Legal Numbering
-
-Digit count encodes hierarchy level. See [docs/LEGAL-NUMBERING.md](docs/LEGAL-NUMBERING.md) for the full reference.
+- **Legal Code System**: [docs/LEGAL-NUMBERING.md](docs/LEGAL-NUMBERING.md)
+- **English index**: [en/README.md](en/README.md)
+- **Modular framework**: [docs/FRAMEWORK-ARCHITECTURE.md](docs/FRAMEWORK-ARCHITECTURE.md)
+- **Translation guide**: [docs/TRANSLATION-GUIDE.md](docs/TRANSLATION-GUIDE.md)
+- **PDF build**: See [Makefile](Makefile) or run `pwsh tools/build.ps1`

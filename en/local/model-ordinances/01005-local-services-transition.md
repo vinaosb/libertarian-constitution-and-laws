@@ -12,13 +12,13 @@
 
 ### Section 1: Privatization Schedule
 
-(a) The Local Authority shall implement the transition of government services to private provision. The transition shall be consistent with Article 5 of the Constitution and with Article 6, Section 9. The following rules apply.
+(a) The Local Authority shall implement the transition of government services to private provision. The transition shall be consistent with Article 5 of the Constitution and with Article 6(9). The following rules apply.
 
 | Service group | Governing rule |
 |---|---|
 | waste management | the timelines and procedures established by the Waste Management and Circular Economy Act (Statute 6006) |
-| fire protection | the timelines and procedures established by Constitution, Article 5, Section 7 |
-| other services that the private sector can provide | Constitution, Article 5, Section 1 and Constitution, Article 12, Section 8 |
+| fire protection | the timelines and procedures established by Constitution, Article 5(7) |
+| other services that the private sector can provide | Constitution, Article 5(1) and Constitution, Article 12(8) |
 
 (b) The Local Authority shall publish an annual privatization progress report. The report shall identify each service, its current status, and the timeline for completion.
 
@@ -41,6 +41,6 @@
 
 | Matter | Rule |
 |---|---|
-| governing rule | public school assets shall be disposed of in accordance with Constitution, Article 5, Section 10 |
+| governing rule | public school assets shall be disposed of in accordance with Constitution, Article 5(10) |
 | no delay | no Local Authority shall delay disposition pending regional creation |
 | proceeds | all proceeds shall be deposited in the general fund of the national government |

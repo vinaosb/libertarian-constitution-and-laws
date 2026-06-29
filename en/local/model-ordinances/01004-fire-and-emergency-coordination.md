@@ -14,7 +14,7 @@
 
 | Matter | Rule |
 |---|---|
-| fire protection model | fire protection shall be provided on a market basis through private fire companies and insurance, as established by Constitution, Article 5, Section 7 |
+| fire protection model | fire protection shall be provided on a market basis through private fire companies and insurance, as established by Constitution, Article 5(7) |
 | Local department limit | the Local Authority shall not operate a fire department except during the transitional period |
 | registry | the Local Authority shall maintain a registry of private fire companies serving the Local area and their service boundaries |
 
@@ -31,14 +31,14 @@
 
 | Matter | Rule |
 |---|---|
-| authority | during the transitional period under Constitution, Article 5, Section 7, the Local Authority may run a transitional Local fire service |
+| authority | during the transitional period under Constitution, Article 5(7), the Local Authority may run a transitional Local fire service |
 | end point | this authority ends when private coverage reaches eighty percent of the population |
-| funding | the transitional fire service shall be funded from the Local land value fee authorized by Annex 10, Section 5 |
+| funding | the transitional fire service shall be funded from the Local land value fee authorized by Annex 10(5) |
 | scale-down | the service shall be reduced annually as private coverage expands |
 | operations | operational services shall be contracted to private providers where feasible |
 | public report | the Local Authority shall publish an annual report on the percentage of the population covered by private fire companies |
 | Audit Office report | the Local Authority shall also report that percentage to the Audit Office |
-| purpose of report | the report shall support the certification required by Constitution, Article 5, Section 7 |
+| purpose of report | the report shall support the certification required by Constitution, Article 5(7) |
 
 ### Section 4: Emergency Dispatch
 

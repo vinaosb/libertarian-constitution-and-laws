@@ -14,7 +14,7 @@
 
 | Matter | Rule |
 |---|---|
-| inventory | the Local Authority shall maintain an inventory of local streets, sidewalks, and access roads within Local boundaries, as established by Annex 10, Section 3, item (b) |
+| inventory | the Local Authority shall maintain an inventory of local streets, sidewalks, and access roads within Local boundaries, as established by Annex 10(3), item (b) |
 | maintenance model | local streets shall be maintained by private operators under contract with the Local Authority |
 | funding | user fees, parking charges where applicable, and the Local share of national tax revenue |
 | inter-city roads and highways | these are subject to mandatory privatization under Article 5 of the Constitution and are not the responsibility of the Local Authority |

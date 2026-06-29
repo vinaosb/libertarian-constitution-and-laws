@@ -12,7 +12,7 @@
 
 ### Section 1: Purpose
 
-This Act coordinates fire response and wildfire management across Local boundaries within the region. It complements the Forest Stewardship and Wildfire Act (Statute 6003). It also complements the transition rules for fire service in Constitution, Article 5, Section 7.
+This Act coordinates fire response and wildfire management across Local boundaries within the region. It complements the Forest Stewardship and Wildfire Act (Statute 6003). It also complements the transition rules for fire service in Constitution, Article 5(7).
 
 ### Section 2: Mutual Aid
 
@@ -30,8 +30,8 @@ This Act coordinates fire response and wildfire management across Local boundari
 
 ### Section 4: Transitional Fire Service
 
-(a) The Regional Council shall monitor the transition from Local fire service to private fire companies under Constitution, Article 5, Section 7.
+(a) The Regional Council shall monitor the transition from Local fire service to private fire companies under Constitution, Article 5(7).
 
 (b) The Council shall report to the Audit Office on the status of private coverage within each Local Authority of the region.
 
-(c) This report is for the certification required by Constitution, Article 5, Section 7.
+(c) This report is for the certification required by Constitution, Article 5(7).

@@ -18,7 +18,7 @@
 
 (c) Elections shall be held concurrently with national elections. The Electoral Commission shall administer Local elections under the same rules that govern national elections.
 
-(d) No officer, director, or shareholder holding more than ten percent of any single employer within the Local Authority may hold elected Local office during that employment or ownership. The same rule shall continue for two years after that employment or ownership ends. This is required by Annex 10, Section 6, item 3.
+(d) No officer, director, or shareholder holding more than ten percent of any single employer within the Local Authority may hold elected Local office during that employment or ownership. The same rule shall continue for two years after that employment or ownership ends. This is required by Annex 10(6), item 3.
 
 ### Section 2: Local Executive
 

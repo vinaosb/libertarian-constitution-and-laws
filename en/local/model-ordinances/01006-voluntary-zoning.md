@@ -12,7 +12,7 @@
 
 ### Section 1: Zoning Optional
 
-(a) The Local Authority may adopt zoning ordinances regulating the use of land within Local boundaries, as authorized by Annex 10, Section 3, item (c). No national mandate shall require the Local Authority to adopt zoning.
+(a) The Local Authority may adopt zoning ordinances regulating the use of land within Local boundaries, as authorized by Annex 10(3), item (c). No national mandate shall require the Local Authority to adopt zoning.
 
 (b) If adopted, zoning shall be based on the principle of nuisance prevention, not social engineering. Zoning shall restrict only uses that cause Quantifiable Harm to neighboring properties.
 
