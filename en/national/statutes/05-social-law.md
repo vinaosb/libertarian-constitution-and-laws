@@ -627,3 +627,105 @@ A Person practicing under a Recognized Qualification shall be subject to strict 
 ### Section 8: Review
 
 This Act shall be reviewed by the National Council not later than five years after its effective date, with particular attention to the number of recognitions granted, the performance of equivalency assessments. The number of Reciprocal Jurisdictions designated. The National Council shall publish a review report.
+
+---
+
+## Statute 5007: Food Safety Act
+
+### Section 1: Purpose and Authorization
+
+(a) This Act establishes the framework for food safety within the territory. The framework prevents demonstrable physical harm caused by unsafe food. The framework does not restrict peaceful activity beyond the minimum necessary to prevent such harm.
+
+(b) This Act is authorized by Article 5, Section 3 of the Constitution. Article 5, Section 3 authorizes collective functions limited to preventing demonstrable physical harm. This Act is also authorized by Article 6, Section 8 of the Constitution. Article 6, Section 8 authorizes market regulation limited to non-aggression principle enforcement.
+
+(c) This Act does not create a positive right to food. This Act does not require the government to provide food. This Act does not require any Person to provide food to another Person.
+
+### Section 2: Definitions
+
+In this Act:
+
+**(a)** "Food" means any substance that a Person intends or reasonably expects to be used for human consumption. Food includes beverages, chewing gum, and any substance incorporated into food during preparation. Food does not include live animals unless prepared for sale, cosmetics, medicines, or tobacco.
+
+**(b)** "Food Business" means any Person that carries out any activity related to food. The activity may include preparation, processing, manufacture, packaging, storage, transportation, distribution, handling, offering for sale, or importing.
+
+**(c)** "Unsafe Food" means Food that satisfies either of two conditions. First, the Food is injurious to health. Second, the Food is unfit for human consumption.
+
+**(d)** "Injurious to Health" means likely to cause demonstrable physical harm. The harm must be quantifiable. Likelihood shall be assessed using the best available scientific evidence.
+
+**(e)** "Scientific Authority" means the body designated under Section 3 of this Act.
+
+**(f)** "Critical Control Point" means a point, step, or procedure in a food process. At that point, a control measure can be applied. The control measure must be essential to prevent or eliminate a food safety hazard. The control measure may also reduce a hazard to an acceptable level.
+
+### Section 3: The Scientific Authority
+
+(a) The National Council shall designate a Scientific Authority. The Scientific Authority shall consist of experts in food safety, toxicology, microbiology, and nutrition.
+
+(b) The Scientific Authority shall be independent of the executive branch. Its members shall serve fixed terms of seven years. Members may not be reappointed. Members may be removed only for demonstrated misconduct by the Constitutional Court.
+
+(c) The Scientific Authority shall publish its scientific opinions and the evidence supporting them. All opinions shall be accessible to the public in machine-readable format at no cost.
+
+(d) The Scientific Authority shall not restrict any food product unless it publishes, in advance, a written opinion supported by scientific evidence demonstrating that the product is unsafe. Any restriction shall specify the exact hazard and the exact threshold at which the hazard becomes demonstrable.
+
+(e) Any Person affected by a Scientific Authority opinion may challenge the opinion in the Administrative Court. The Administrative Court may set aside the opinion if the opinion lacks scientific basis or if the opinion exceeds the scope of this Act.
+
+### Section 4: Food Safety Standards
+
+(a) No Food Business shall place Unsafe Food on the market.
+
+(b) A Food Business shall identify and control hazards in its processes. The hazards shall be identified using Hazard Analysis and Critical Control Points methodology or an equivalent methodology approved by the Scientific Authority.
+
+(c) Detailed certification requirements shall be prescribed by Regulation 500702. The regulation is issued under this Act.
+
+### Section 5: Food Labeling
+
+(a) No Food Business shall sell Food without a label that enables the purchaser to make an informed decision about the safety and composition of the Food.
+
+(b) Detailed labeling requirements shall be prescribed by Regulation 500701. The regulation is issued under this Act.
+
+(c) The labeling requirements shall be limited to information that prevents demonstrable physical harm. The requirements shall not extend to aesthetic, marketing, or promotional information.
+
+### Section 6: Strict Liability for Unsafe Food
+
+(a) A Food Business shall be strictly liable for Quantifiable Harm caused by Unsafe Food that the Food Business placed on the market.
+
+(b) Strict liability under this Section applies regardless of fault. The Food Business is liable even if it exercised all reasonable care. The only defenses available are:
+
+1. the Unsafe Food was not placed on the market by the Food Business.
+2. the Quantifiable Harm did not result from the Unsafe Food.
+3. the Quantifiable Harm resulted from a deviation by the final seller, outside the control of the Food Business, that made the Food unsafe.
+
+(c) Liability under this Section is in addition to any criminal liability under the Criminal Code (Statute 2004) for fraud, endangerment, or other non-aggression principle violations.
+
+(d) Damages shall compensate the injured Person fully for Quantifiable Harm. Damages shall include medical expenses, lost income, and compensation for demonstrable pain and suffering calculated by the court.
+
+### Section 7: Import Controls
+
+(a) Imported Food shall meet the same standards as Food produced within the territory. The standards include the requirements of Sections 4, 5, and 6 of this Act.
+
+(b) The Scientific Authority may designate a Reciprocal Jurisdiction. A Reciprocal Jurisdiction is a jurisdiction whose food safety standards are substantially equivalent to those of this territory. Food from a Reciprocal Jurisdiction may enter the territory without additional inspection.
+
+(c) Food from a jurisdiction that is not a Reciprocal Jurisdiction shall be subject to risk-based inspection. The Scientific Authority shall publish the risk-based inspection methodology. No inspection may delay the entry of Food beyond seventy-two hours unless the Scientific Authority publishes, in writing, a specific scientific basis for the delay.
+
+### Section 8: Relationship to Other Law
+
+(a) This Act implements the harm-prevention framework of Article 5, Section 3 of the Constitution. No provision of this Act shall be construed to authorize regulation beyond the minimum necessary to prevent demonstrable physical harm.
+
+(b) Accreditation functions referenced in this Act are performed by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010).
+
+(c) Regulation 500701 and Regulation 500702 are issued under this Act. The regulations shall be consistent with the principles of this Act.
+
+(d) This Act does not authorize the government to license Food Businesses. The occupational licensing prohibition of Article 6, Section 10 of the Constitution applies in full.
+
+(e) This Act does not authorize the government to impose price controls, production quotas, marketing orders, or any restriction on the peaceful production, distribution, or sale of Food beyond what is necessary to prevent demonstrable physical harm.
+
+### Section 9: Penalties
+
+(a) A Food Business that places Unsafe Food on the market shall be liable to a civil penalty. The penalty shall not exceed the greater of two values. First, the total revenue that the Food Business derived from the Unsafe Food. Second, the total medical expenses incurred by all injured Persons. The penalty shall be paid into the general fund, and shall not be used for any purpose other than reducing the tax burden of Persons who paid the tax.
+
+(b) A Person who knowingly and intentionally places Unsafe Food on the market shall be guilty of an offense under the Criminal Code (Statute 2004). The offense is fraud where the Person made a specific false statement about the safety of the Food. The offense is reckless endangerment where the Person was aware of the risk and disregarded it.
+
+(c) Any Person may bring a civil action against a Food Business for Unsafe Food. The Person need not show special injury. The court may dismiss actions that fail to state a plausible claim of Quantifiable Harm.
+
+### Section 10: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall consider the number of food safety incidents, the performance of the Scientific Authority, the impact on small Food Businesses, and the cost of compliance. The National Council shall publish a review report. If the report demonstrates that any provision of this Act exceeds the minimum necessary to prevent demonstrable physical harm, that provision shall be repealed within one year of the report.

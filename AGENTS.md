@@ -12,7 +12,7 @@ This is a **legal drafting repository**, not a codebase. The deliverables are se
 | `en/national/treaties/` (3 files) | Treaty implementation guide (27 international conventions, 3 priority tiers, roadmap) |
 | `en/national/regulations.md` | Executive regulations implementing statutes (tax procedures, water quality standards, air quality thresholds, food labeling, spectrum parameters, customs valuation) |
 | `en/regional/model-statutes/` (5 files) | Model regional legislation (education delivery, healthcare delivery, transport coordination, watershed management, fire response) |
-| `en/local/model-ordinances/` (9 files) | Model local authority ordinances (governance, waste collection, streets, fire coordination, zoning, privatization transition) |
+| `en/local/model-ordinances/` (9 files) | Model local authority ordinances (governance, waste collection, streets, fire coordination, zoning, services transition, drinking water, wastewater, district heating) |
 
 Legal hierarchy (Annex 10(2)): Constitution and Annexes are supreme. Below them, in descending order: treaties, organic statutes, ordinary statutes, regional legislation, regulations, and local ordinances.
 
@@ -22,6 +22,8 @@ Legal hierarchy (Annex 10(2)): Constitution and Annexes are supreme. Below them,
 - **`.sisyphus/notepads/drafting/learnings.md`**, Decision log per drafting wave. Documents structure choices, style compliance, and key decisions for each Article/Statute/Annex. Check here before re-deriving why something is written a certain way.
 - **`.sisyphus/boulder.json`**, Tracks the active plan and session history. Do not hand-edit.
 - **`.sisyphus/evidence/`**, QA review outputs (cross-ref validation, numbering, definition audits) per task.
+- **`.sisyphus/drafts/`**, QA-gated drafting workspace. `gates/` holds gate definitions and checks; `baselines/` holds snapshot references for comparison between drafting waves.
+- **`docs/`**, Supporting documentation index (see `docs/README.md`). Key files: `CONVENTIONS.md` (six core design principles, volume-to-category mapping), `LEGAL-NUMBERING.md` (digit-count hierarchy, conflict resolution, governance matrix), `FRAMEWORK-ARCHITECTURE.md` (modular composition model), `TRANSLATION-GUIDE.md`, `GLOSSARY.md`, `RATIFICATION-GUIDE.md`, `MIGRATION-ROADMAP.md`.
 
 ## Drafting conventions (MANDATORY, easy to violate silently)
 
@@ -80,6 +82,8 @@ These are repo-specific style rules, enforced across all seven document groups. 
 ### Legal Code System
 
 The legal code uses a digit-count hierarchy: each digit position represents a level in the legal order. See `docs/LEGAL-NUMBERING.md` for the full specification.
+
+**Statute volume mapping caution.** Two organizing principles apply to statutes and they do not always align. Statute numbers follow functional category ranges defined in `docs/CONVENTIONS.md` Section 6 (1001 to 1999 foundations, 2001 to 2999 rights, 3001 to 3999 criminal, 4001 to 4999 commerce, 5001 to 5999 infrastructure, 6001 to 6999 social, 7001 to 7999 security). Volume files in `en/national/statutes/` group statutes by traditional legal subject instead (criminal, commercial, financial, environmental). When placing a new statute, verify the number against the category range in `CONVENTIONS.md` and place the file in the matching subject volume.
 
 ### Modular Framework
 
