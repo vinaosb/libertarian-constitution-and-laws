@@ -34,7 +34,7 @@ Any government function that the private sector can provide must be privatized. 
 
 **(a) Exclusive constitutional function.** National defense against foreign armed threats is an exclusive constitutional function that may not be privatized. The Republic shall maintain armed forces for the sole purpose of self-defense and the defense of allies bound by mutual defense treaty ratified under Article 11.
 
-**(b) Universal militia service.** All Citizens shall complete an initial period of militia training lasting sixteen weeks, with no distinction based on sex. Militia service is organized in three age tiers:
+**(b) Universal security service.** All Citizens shall complete an initial period of service in the armed forces or police force lasting sixteen weeks, with no distinction based on sex. The armed forces include land forces, naval forces, air forces, and cyber forces. The security service obligation also encompasses the police force and the border guard. Security service is organized in three age tiers:
 
 **Tier A (ages 18 through 23):** Annual refresher training.
 
@@ -42,15 +42,15 @@ Any government function that the private sector can provide must be privatized. 
 
 **Tier C (ages 31 through 40):** Biennial refresher training.
 
-A militia member may keep a service weapon at home only while current on refresher training requirements. Psychological evaluation of militia members is required only upon criminal charge, not on a periodic basis.
+A service member may keep a service weapon at home only while current on refresher training requirements. Psychological evaluation of service members is required only upon criminal charge, not on a periodic basis.
 
-**(c) Alternative service.** A Citizen who objects to bearing arms on grounds of conscience shall complete a period of civilian alternative service equal in duration to the militia training obligation. A Citizen whose medical condition limits participation in standard militia training shall complete alternative service appropriate to the limitation, as certified by military medical or psychological officers. Medical exemptions are granted only upon certification by military medical or psychological officers.
+**(c) Alternative service.** A Citizen who objects to bearing arms on grounds of conscience shall complete a period of civilian alternative service equal in duration to the security service obligation. A Citizen whose medical condition limits participation in standard security service shall complete alternative service appropriate to the limitation, as certified by military medical or psychological officers. Medical exemptions are granted only upon certification by military medical or psychological officers.
 
-**(d) Career military.** Service in the career military is voluntary. No person shall be compelled to serve in the career military against their will.
+**(d) Career service.** Service in the standing career armed forces is voluntary. Service in the standing career police force is voluntary. Service in the standing career border guard is voluntary. No Person shall be compelled to serve in any career security force against their will.
 
-**(e) Cyber defense.** The legislature shall provide by statute for a cyber defense militia as a parallel track to conventional militia service. Cyber defense militia members shall receive training in the defense of government and critical infrastructure against cyberattack. Additional provisions governing the cyber defense militia are set forth in Annex 2.
+**(e) Cyber defense.** The legislature shall provide by statute for a cyber defense service as a parallel track to conventional security service. Cyber defense service members shall receive training in the defense of government and critical infrastructure against cyberattack. Additional provisions governing the cyber defense service are set forth in Annex 2.
 
-**(f) Medical exemptions.** Only military medical or psychological officers may grant medical exemptions from militia training. No other authority may issue medical exemptions.
+**(f) Medical exemptions.** Only military medical or psychological officers may grant medical exemptions from security service training. Police medical officers may grant medical exemptions from police service training. No other authority may issue medical exemptions.
 
  **(g)** The Republic may participate in collective security actions authorized by the United Nations Security Council, provided that: (1) such participation is approved by a three-fifths majority of the legislature; (2) the commitment of forces is proportionate to the threat; and (3) the Republic may withdraw from such participation at any time by majority vote of the legislature.
 
@@ -58,7 +58,7 @@ A militia member may keep a service weapon at home only while current on refresh
 
 ### Section 3. Constitutional Defense of Democratic Order
 
-**(a) No guardianship doctrine.** The armed forces, militia, police, intelligence services, and any person bearing state-issued arms shall have no constitutional role as guardian of the constitutional order. They shall have no constitutional role as protector of the constitutional order. They shall have no constitutional role as arbiter of the constitutional order. They shall have no constitutional role as overseer of the constitutional order.
+**(a) No guardianship doctrine.** The armed forces, militia, police, intelligence services, and any Person bearing state-issued arms shall have no constitutional role as guardian of the constitutional order. They shall have no constitutional role as protector of the constitutional order. They shall have no constitutional role as arbiter of the constitutional order. They shall have no constitutional role as overseer of the constitutional order.
 
 Their function is exclusively operational. Their function is under civilian command. Their function is within the scope authorized by law.
 
@@ -85,13 +85,13 @@ It also results in prohibition on future military service.
 
 **(d) Oath to the Constitution.** All military, police, intelligence, and security personnel shall swear an oath to defend this Constitution against all enemies, foreign and domestic.
 They shall also swear to obey only lawful orders consistent with this Constitution.
-No person bearing state-issued arms may obey an order that is manifestly unconstitutional.
+No Person bearing state-issued arms may obey an order that is manifestly unconstitutional.
 The duty to refuse unlawful orders is affirmative and non-delegable.
 
-A manifestly unconstitutional order is one that a reasonable person in the recipient's position would recognize as violating the express terms of this Constitution.
+A manifestly unconstitutional order is one that a Reasonable Person in the recipient's position would recognize as violating the express terms of this Constitution.
 Refusal to obey such an order is a complete defense to any charge of insubordination.
 
-**(e) High treason against the constitutional order.** Any person commits the crime of high treason against the constitutional order when that person uses armed force. The person may also use unauthorized exercise of military powers. The person may also use unauthorized exercise of security powers. When doing so, the person attempts any of the following:
+**(e) High treason against the constitutional order.** Any Person commits the crime of high treason against the constitutional order when that Person uses armed force. The Person may also use unauthorized exercise of military powers. The Person may also use unauthorized exercise of security powers. When doing so, the Person attempts any of the following:
 
 **(1)** overthrow this Constitution;
 **(1)** suspend this Constitution;
@@ -113,9 +113,9 @@ They include the National Prosperity Fund Board.
 
 **(4)** coerce any constitutional organ into exercising its powers under duress.
 
-For purposes of this section, "any person" includes private military contractors. It also includes government-contracted security personnel. It also includes any person armed at government expense. It also includes any person performing security functions on behalf of any government entity.
+For purposes of this section, "any Person" includes private military contractors. It also includes government-contracted security personnel. It also includes any Person armed at government expense. It also includes any Person performing security functions on behalf of any government entity.
 
-Unconstitutional seizure of power also includes the installation of a government through systematic foreign interference with the electoral process. The Constitutional Court must verify such interference upon petition by any three Local Authorities. The Court shall apply a strict standard. The interference must have been material to the election outcome. The interference must have been conducted by a foreign state. The interference must have been at the direction of a foreign state.
+Unconstitutional seizure of power also includes the installation of a government through systematic foreign interference with the electoral process. The Constitutional Court must verify such interference upon petition by any three local Authorities. The Court shall apply a strict standard. The interference must have been material to the election outcome. The interference must have been conducted by a foreign state. The interference must have been at the direction of a foreign state.
 
 Political advocacy, protest, civil disobedience, electoral campaigns, and advocacy for constitutional change under Article 11 shall never constitute high treason. This includes mass demonstrations. This is true regardless of the political context. This is true regardless of the scale of public disruption. This is true regardless of any incidental confrontation with law enforcement. Only the organized, armed, and deliberate seizure of state power falls within this provision.
 
@@ -130,17 +130,17 @@ This duty applies only when all of the following conditions are met:
 
 **(3)** the resistance ceases immediately upon restoration of constitutional order.
 
-If any constitutional organ is operating under duress, threat, or control by persons who have seized power unconstitutionally, all constitutional organs are deemed unable to function for purposes of this provision.
+If any constitutional organ is operating under duress, threat, or control by Persons who have seized power unconstitutionally, all constitutional organs are deemed unable to function for purposes of this provision.
 This applies regardless of whether some individual institutions continue nominal operations.
 Acts of resistance under this provision shall not constitute any criminal offense.
 
 **(g) Automatic international consequences.** The Republic shall include in all bilateral and multilateral treaties an anti-coup clause providing that:
 
-**(1)** unconstitutional seizure of power by any person or group constitutes a material breach triggering automatic suspension of treaty benefits;
+**(1)** unconstitutional seizure of power by any Person or group constitutes a material breach triggering automatic suspension of treaty benefits;
 
 **(2)** the legitimate constitutional government or its representatives retains standing to act on behalf of the Republic internationally regardless of factual control; and
 
-**(3)** no person or group that has seized power unconstitutionally may access state assets, accounts, or treaty benefits.
+**(3)** no Person or group that has seized power unconstitutionally may access state assets, accounts, or treaty benefits.
 
 The legislature shall provide by statute for automatic request for suspension from international organizations upon any unconstitutional seizure.
 It shall also provide for freezing of Republic assets held abroad against unauthorized access.
@@ -158,9 +158,9 @@ The state shall maintain police forces for response and investigation of crimina
 Licensed private investigation firms may investigate crimes on behalf of victims.
 They may gather evidence to the criminal standard.
 They may present evidence to prosecutors and courts.
-They may make citizen's arrests with supporting evidence.
+They may make Citizen's arrests with supporting evidence.
 State police remain the default and fallback authority.
-Competing private security firms may operate. Their jurisdiction is over client property only. They must have mandatory liability insurance requirements.
+Competing private security firms may operate. Their jurisdiction is over client Property only. They shall bear strict liability for Quantifiable Harm caused by their operations. The legislature may require proof of financial responsibility by statute, but no law shall require liability insurance where equivalent financial assurance is demonstrated.
 
 ### Section 5. Courts
 
@@ -170,15 +170,15 @@ The state shall maintain courts for contract enforcement and defense of natural 
 
 **(a) Inter-city and highway roads.** Inter-city and highway roads shall be privatized within ten years of the adoption of this Constitution. The legislature shall provide for build-operate-transfer arrangements and transition rules by statute.
 
-**(b) Urban and Local roads.** Streets, sidewalks, and local access roads within Local boundaries are the responsibility of the Local Authority. A Local Authority may maintain such roads directly or contract maintenance to private operators, funded from Local land value fee revenue. A Local Authority may not impose tolls on urban roads. Funding for urban roads comes exclusively from the land value fee and general Local revenue.
+**(b) Urban and local roads.** Streets, sidewalks, and local access roads within local boundaries are the responsibility of the Local Authority. A Local Authority may maintain such roads directly or contract maintenance to private operators, funded from local land value fee revenue. A Local Authority may not impose tolls on urban roads. Funding for urban roads comes exclusively from the land value fee and general local revenue.
 
 ### Section 7. Fire Protection
 
-Fire protection shall be provided on a market basis through insurance and strict liability. Property owners bear full tort liability for fire spread to neighboring properties. No forced service obligation applies to private fire protection companies. The legislature may provide by statute for a centralized dispatch system. It may also provide a mechanism for billing non-subscribers at premium rates. Until private fire protection services achieve coverage of at least eighty percent of the population, a Local Authority may provide fire protection services. Coverage of eighty percent must be certified annually by the Audit Office. Such services are funded from the Local land value fee. The Local Authority shall contract operational services to private providers where feasible. This transitional authority expires upon certification of eighty percent private coverage.
+Fire protection shall be provided on a market basis through insurance and strict liability. Property owners bear full tort liability for fire spread to neighboring Properties. No forced service obligation applies to private fire protection companies. The legislature may provide by statute for a centralized dispatch system. It may also provide a mechanism for billing non-subscribers at premium rates. A Local Authority may provide fire protection services only during a transitional period. The transitional period ends on the earlier of two dates. The first is the date on which eighty percent of Properties within the Local Authority are within the published response time of at least one Private Fire Company, as certified annually by the Audit Office under statute. The second is the mandatory privatization deadline applicable under Article 12, except to the extent that Article 12(17) suspends that deadline. Such transitional services are funded from the local land value fee. The Local Authority shall contract operational services to private providers when at least one private provider is available. This transitional authority expires immediately upon the earlier date.
 
 ### Section 8. Border Policy
 
-The Republic shall maintain open borders. Entry does not require prior authorization. Registration with the Republic is a prerequisite for employment. It is also a prerequisite for property acquisition. It is also a prerequisite for participation in statutory programs. Registration is not a condition of entry.
+The Republic shall maintain open borders. Entry does not require prior authorization. Registration with the Republic is a prerequisite for employment. It is also a prerequisite for Property acquisition. It is also a prerequisite for participation in statutory programs. Registration is not a condition of entry.
 
 ### Section 9. Currency Board
 
@@ -203,28 +203,28 @@ The legislature shall enact the voucher and tax-rebate framework within one year
 
 **(a) Authorized programs.** The legislature may establish statutory programs by statute. These programs cover healthcare. They cover retirement savings. They cover unemployment insurance. These programs are collective-function exceptions. They are not entitlements.
 
-**(b) Healthcare.** The legislature may establish a healthcare system. The system may provide individual savings accounts. It may provide subsidized insurance. It may provide a safety net for indigent persons. All such components are subject to an opt-out guarantee under subsection (d).
+**(b) Healthcare.** The legislature may establish a healthcare system. The system may provide individual savings accounts. It may provide subsidized insurance. It may provide a safety net for indigent Persons. All such components are subject to an opt-out guarantee under subsection (d).
 
-**(c) Retirement savings.** The legislature may establish a three-pillar retirement system. The system consists of three pillars. Pillar A is a tax-funded basic pension for eligible persons. Pillar B is an individual savings account. It is funded from the worker's own compensation through default enrollment. Pillar C is voluntary private savings. The initial statutory contribution rate for Pillar B may not exceed ten percent of compensation. Employers may offer voluntary matching contributions. No mandate applies. Pillar B accounts are individual property. The government may not seize or redirect Pillar B accounts.
+**(c) Retirement savings.** The legislature may establish a three-pillar retirement system. The system consists of three pillars. Pillar A is a tax-funded basic pension for eligible Persons. Pillar B is an individual savings account. It is funded from the worker's own compensation through default enrollment. Pillar C is voluntary private savings. The initial statutory contribution rate for Pillar B may not exceed ten percent of compensation. Employers may offer voluntary matching contributions. No mandate applies. Pillar B accounts are individual Property. The government may not seize or redirect Pillar B accounts.
 
 **(c-1) Unemployment insurance.** The legislature may establish by statute a framework for unemployment insurance provided exclusively through private unemployment mutuals operating under default enrollment.
 A worker may opt out of the private unemployment insurance system at any time.
 Opting out waives access to any last-resort unemployment assistance funded from general revenue.
 
-Accounts held by a worker within a private unemployment mutual are the portable property of the worker.
+Accounts held by a worker within a private unemployment mutual are the portable Property of the worker.
 No mutual may impose a penalty, fee, or delay on the transfer of a worker's account to another mutual.
 
 Unemployment insurance under this subsection is not an individual-account program.
 It is not counted toward the combined individual-account contribution limit in subsection (g).
 
-Contributions paid into a private unemployment mutual are held in accounts that are the property of the contributing worker within the mutual.
+Contributions paid into a private unemployment mutual are held in accounts that are the Property of the contributing worker within the mutual.
 The government may not seize or redirect them.
 
 **(d) Opt-out guarantee.** Two categories of opt-out are recognized:
 
 Safety-net programs, including any redistributive tax-funded component, shall not impose compulsory participation. Opt-out shall always be available, waiving safety-net access only.
 
-Individual-account programs, including worker-funded savings accounts, operate under default enrollment. Accounts are individual property that the government may not seize or redirect. Opt-out is available by statute and waives safety-net access only. Contributions cease upon opt-out.
+Individual-account programs, including worker-funded savings accounts, operate under default enrollment. Accounts are individual Property that the government may not seize or redirect. Opt-out is available by statute and waives safety-net access only. Contributions cease upon opt-out.
 
 **(e) Individual-account exclusions from spending cap.** The following programs are the exclusive and exhaustive list of individual-account programs excluded from the peacetime spending cap of fifteen percent of gross domestic product:
 
@@ -258,5 +258,4 @@ Total combined safety-net expenditure may not exceed two percent of gross domest
 
 If projected expenditure exceeds this ceiling, benefits are proportionally reduced for all recipients. Benefits may not be reduced below the five-year rolling average of the basic needs basket cost. The average is adjusted for inflation. Any statutory change to the eligibility threshold requires three-fifths vote of the National Assembly. The ceiling may not be raised without constitutional amendment.
 
-**(i) Civil registration and parental duty.** The legislature may provide by statute for civil registration of marriages, births, and deaths. Such registration serves as an administrative record. The legislature may provide for enforcement of parental duty of care toward minor children. The duty is derived from a guardian's voluntary assumption of responsibility creating dependency. Neglect of such duty constitutes aggression by omission against a dependent unable to self-defend. No government definition of family structure shall exist. No benefits or penalties based on family composition shall exist.
----
+**(i) Civil registration and parental duty.** The legislature may provide by statute for civil registration of marriages, births, and deaths. Such registration serves as an administrative record. The legislature may provide for enforcement of parental duty of care toward minor children. The duty is derived from a guardian's voluntary assumption of responsibility creating dependency. Neglect of such duty constitutes Aggression by omission against a dependent unable to self-defend. No government definition of family structure shall exist. No benefits or penalties based on family composition shall exist.

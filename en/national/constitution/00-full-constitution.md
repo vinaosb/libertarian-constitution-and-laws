@@ -16,7 +16,6 @@
 
 [TO BE DETERMINED BY ADOPTING COUNTRY]
 
----
 
 ## Article 1: Foundational Principles
 
@@ -27,7 +26,7 @@ For the purposes of this Constitution, the following terms have the meanings set
 **(a) Aggression** means any of the following:
 
 1. The initiation of physical force against the person or property of another.
-2. A threat of physical force against the person or property of another. A threat qualifies when a reasonable person would perceive an immediate and credible risk of harm. The reasonable person is placed in the position of the threatened party.
+2. A threat of physical force against the person or property of another. A threat qualifies when a Reasonable Person would perceive an immediate and credible risk of harm. The Reasonable Person is placed in the position of the threatened party.
 3. Fraud.
 
 Fraud means a knowing false representation of a material fact. The representation must be made with intent to induce reliance. It must cause measurable financial loss to the victim. Initiation means force that is not a defensive response. The response may be to prior force or to an imminent threat.
@@ -71,33 +70,33 @@ National Security does not include political dissent. It does not include journa
 
 **(3) Groundwater.** The property owner may extract reasonable amounts of groundwater for use on the overlying land. Extraction for off-site commercial sale is a tort when it depletes the supply of neighboring properties. The tort applies when such depletion causes Quantifiable Harm, such as well failure or subsidence. Each overlying landowner holds a proportional claim to aquifer recharge. The claim is based on the principle of proportional shared rights. The proportions rest on land ownership above the aquifer. The legislature may regulate groundwater extraction by statute within the framework of this Article. Commercial-scale extractors shall file extraction reports as prescribed by statute.
 
-**(k) District** means a geographically contiguous area of the Republic. The area is established by statute for electoral representation. It comprises approximately equal population as required by Article 4, Section 4(b). The legislature shall establish and maintain districts by organic statute. Districts are subject to review by the Constitutional Court. The review is for compliance with the equal-population requirement.
+**(k) District** means a geographically contiguous area of the Republic. The area is established by statute for electoral representation. Each District elects not fewer than three and not more than seven legislators by the Single Transferable Vote, as provided in Article 4(4)(b). The area comprises approximately equal population as required by Article 4(4)(b). The legislature shall establish and maintain Districts by organic statute. Districts are subject to review by the Constitutional Court. The review is for compliance with the equal-population requirement.
 
-**(l) Reasonable person** means a hypothetical person of ordinary intelligence, prudence, and judgment. Such a person exercises reasonable care under the circumstances known to or reasonably available to that person.
+**(l) Reasonable Person** means a hypothetical person of ordinary intelligence, prudence, and judgment. Such a person exercises reasonable care under the circumstances known to or reasonably available to that person.
 
 ### Section 2. Non-Aggression Principle
 
-The non-aggression principle is the foundational axiom of this Constitution. No person shall initiate or threaten physical force against the person or property of another, and no person shall commit fraud. Every person has the right to respond with proportional force to defend against aggression. The state must not commit aggression against any person.
+The non-aggression principle is the foundational axiom of this Constitution. No Person shall initiate or threaten physical force against the Person or Property of another, and no Person shall commit fraud. Every Person has the right to respond with proportional force to defend against Aggression. The state must not commit Aggression against any Person.
 
-A person acts in self-defense when they use force that is necessary and proportionate to stop ongoing aggression or to prevent imminent aggression. The use of force in self-defense must cease when the aggression ceases or the threat is neutralized. Retaliatory force, meaning force applied after aggression has ended and no imminent threat remains, is itself aggression.
+A Person acts in self-defense when they use force that is necessary and proportionate to stop ongoing Aggression or to prevent imminent Aggression. The use of force in self-defense must cease when the Aggression ceases or the threat is neutralized. Retaliatory force, meaning force applied after Aggression has ended and no imminent threat remains, is itself Aggression.
 
-Speech, including criticism, condemnation, or advocacy directed at the government, its officers, or any other person, does not constitute aggression. The non-aggression principle governs conduct between persons and between persons and the state, but it does not restrict expression of ideas, opinions, or beliefs regardless of their content.
+Speech, including criticism, condemnation, or advocacy directed at the government, its officers, or any other Person, does not constitute Aggression. The non-aggression principle governs conduct between Persons and between Persons and the state, but it does not restrict expression of ideas, opinions, or beliefs regardless of their content.
 
 ### Section 3. Self-Ownership
 
 Every individual has an inherent right to ownership of their own body. The same right covers their mind. It covers their labor. This right is anterior to government. It is not created by this Constitution. The Constitution recognizes this right. It does not grant it.
 
-No person shall claim ownership over any individual. The same prohibition applies to the fruits of that individual's labor. This applies to the state as well. An exception exists when ownership is through the individual's voluntary consent. Another exception exists when ownership is expressly authorized by this Constitution. An individual's consent to any action affecting their person must be informed. It must be voluntary. It must be specific. Consent obtained through fraud is not valid consent. The same applies to consent obtained through coercion. The same applies to consent obtained through material deception.
+No Person shall claim ownership over any individual. The same prohibition applies to the fruits of that individual's labor. This applies to the state as well. An exception exists when ownership is through the individual's voluntary consent. Another exception exists when ownership is expressly authorized by this Constitution. An individual's consent to any action affecting their Person must be informed. It must be voluntary. It must be specific. Consent obtained through fraud is not valid consent. The same applies to consent obtained through coercion. The same applies to consent obtained through material deception.
 
 The right to labor includes several rights. It includes the right to enter into contracts for the exchange of labor. It includes the right to refuse to labor. It includes the right to dispose of the proceeds of labor as the individual sees fit. These rights are subject only to contractual obligations. They are also subject to statutes enacted under this Constitution.
 
 ### Section 4. Negative Rights
 
-All rights recognized by this Constitution are negative rights. They are freedoms from interference by the state or by other persons. No person has a claim enforceable against any other person or against the state that requires another to provide a positive good, service, or resource.
+All rights recognized by this Constitution are negative rights. They are freedoms from interference by the state or by other Persons. No Person has a claim enforceable against any other Person or against the state that requires another to provide a positive good, service, or resource.
 
-The right to property, for example, means that no person or state may wrongfully take or interfere with rightfully held property. It does not create an obligation on any other person or on the state to provide property. The right to liberty means that no person or state may wrongfully confine or restrain an individual. It does not create an obligation on any other person or on the state to provide means of exercise.
+The right to Property, for example, means that no Person or state may wrongfully take or interfere with rightfully held Property. It does not create an obligation on any other Person or on the state to provide Property. The right to liberty means that no Person or state may wrongfully confine or restrain an individual. It does not create an obligation on any other Person or on the state to provide means of exercise.
 
-Any statute, regulation, or government action that compels one person to provide a good, service, or resource to another person is void unless expressly authorized by this Constitution as a collective function of government.
+Any statute, regulation, or government action that compels one Person to provide a good, service, or resource to another Person is void unless expressly authorized by this Constitution as a collective function of government.
 
 ### Section 5. Government by Permission
 
@@ -108,7 +107,7 @@ Every individual may act freely except where this Constitution or a statute enac
 ### Section 6. Taxation as Collective Function
 
 Taxation under this Constitution is a lawful trade for collective functions.
-It does not count as aggression.
+It does not count as Aggression.
 Taxes shall be levied only to fund the powers that this Constitution gives to the government.
 No tax shall be levied for a purpose beyond those listed powers.
 
@@ -142,57 +141,56 @@ The national capital shall be: [TO BE DETERMINED BY ADOPTING COUNTRY].
 
 This Constitution shall come into force through the following procedure: [TO BE DETERMINED BY ADOPTING COUNTRY].
 
----
 
 ## Article 2: Rights Catalog
 
-All rights set forth in this Article are negative rights. They impose duties of non-interference on the state and on other persons. They do not create positive obligations on any person or on the state to provide goods, services, or resources.
+All rights set forth in this Article are negative rights. They impose duties of non-interference on the state and on other Persons. They do not create positive obligations on any Person or on the state to provide goods, services, or resources.
 
 ### Section 1. Right to Life
 
-**(a) General right to life.** No person shall be deprived of life by the state or by any other person. This section does not prohibit the use of lethal force in lawful self-defense as described in Article 1, Section 2.
+**(a) General right to life.** No Person shall be deprived of life by the state or by any other Person. This section does not prohibit the use of lethal force in lawful self-defense as described in Article 1(2).
 
-**(b) Death penalty restricted to extreme continuing danger.** The state may impose the penalty of death only upon a person convicted of a criminal offense that constitutes Aggression against the person of another.
+**(b) Death penalty restricted to extreme continuing danger.** The state may impose the penalty of death only upon a Person convicted of a criminal offense that constitutes Aggression against the Person of another.
 It may do so only after a separate judicial determination under subsections (c), (d), and (e) of this section.
-That determination must find that the convicted person poses a continuing danger.
-The danger must be so great that even forced labor under confinement cannot be safely required of that person.
+That determination must find that the convicted Person poses a continuing danger.
+The danger must be so great that even forced labor under confinement cannot be safely required of that Person.
 
 The legislature may restrict or abolish the death penalty by statute.
-The legislature may not expand the death penalty to any offense that does not constitute Aggression against the person.
+The legislature may not expand the death penalty to any offense that does not constitute Aggression against the Person.
 The legislature also may not authorize the death penalty without the separate dangerousness determination required by this section.
 
 A sentence of death may be imposed only when the jury has rendered a verdict of guilty by at least ten of twelve jurors.
-This is provided in Article 7, Section 6(b)(1).
+This is provided in Article 7(6)(b)(1).
 
-**(c) Operational definition of continuing danger.** A convicted person poses a continuing danger within the meaning of subsection (b) only when the prosecution proves it beyond a reasonable doubt.
+**(c) Operational definition of continuing danger.** A convicted Person poses a continuing danger within the meaning of subsection (b) only when the prosecution proves it beyond a reasonable doubt.
 The proof must be made at a separate dangerousness hearing.
 This hearing must be held after the determination of guilt.
-The prosecution must prove that the convicted person satisfies one or more of the following conditions:
+The prosecution must prove that the convicted Person satisfies one or more of the following conditions:
 
-**(1)** The convicted person has the demonstrated ability to direct criminal operations from confinement, including through intermediaries, coded communication, or coercion of other persons.
+**(1)** The convicted Person has the demonstrated ability to direct criminal operations from confinement, including through intermediaries, coded communication, or coercion of other Persons.
 
-**(2)** The convicted person exercises continuing influence over outside accomplices. This also covers co-conspirators. It also covers members of a criminal organization. The influence is such that confinement does not prevent further Aggression. That includes the direction of further Aggression. It includes coordination of further Aggression. It includes commission of further Aggression.
+**(2)** The convicted Person exercises continuing influence over outside accomplices. This also covers co-conspirators. It also covers members of a criminal organization. The influence is such that confinement does not prevent further Aggression. That includes the direction of further Aggression. It includes coordination of further Aggression. It includes commission of further Aggression.
 
-**(3)** The convicted person has demonstrated success in evading containment. This includes success through escape. It includes corruption of custodial staff. It includes manipulation of internal facility systems. It also includes prior continuation of criminal operations during a period of confinement.
+**(3)** The convicted Person has demonstrated success in evading containment. This includes success through escape. It includes corruption of custodial staff. It includes manipulation of internal facility systems. It also includes prior continuation of criminal operations during a period of confinement.
 
 **(d) Procedural safeguards for the dangerousness determination.** At the dangerousness hearing required by subsection (b), the following safeguards apply:
 
-**(1)** The convicted person has the right to counsel. The convicted person also has the right to present evidence. The person has the right to cross-examine witnesses. The person has the right to compel the attendance of witnesses.
+**(1)** The convicted Person has the right to counsel. The convicted Person also has the right to present evidence. The Person has the right to cross-examine witnesses. The Person has the right to compel the attendance of witnesses.
 
-**(2)** The prosecution must prove beyond a reasonable doubt that no containment mechanism available to the state can neutralize the threat that the convicted person poses.
+**(2)** The prosecution must prove beyond a reasonable doubt that no containment mechanism available to the state can neutralize the threat that the convicted Person poses.
 Available mechanisms include solitary confinement. They include communication restriction. They include supervised labor. They include internal separation from accomplices. They include continuous monitoring.
 
 **(3)** The court shall receive expert testimony on the feasibility of containment.
-The court shall also receive expert testimony on the organizational position and operational capacity of the convicted person.
+The court shall also receive expert testimony on the organizational position and operational capacity of the convicted Person.
 The court shall further receive expert testimony on the realistic risk of further Aggression.
 
 **(4)** The prosecution shall present on the record an individualized exploration of each potentially effective containment mechanism. The prosecution shall also state the reasons that each mechanism is insufficient.
 
-**(5)** The convicted person shall be sentenced to imprisonment with forced labor under Article 7, Section 5 unless and until the court makes the finding required by this subsection.
+**(5)** The convicted Person shall be sentenced to imprisonment with forced labor under Article 7(5) unless and until the court makes the finding required by this subsection.
 
 **(6)** The verdict of the dangerousness hearing is subject to automatic appellate review by the Court of Appeal. It is also subject to review by the Constitutional Court upon granting of discretionary review.
 
-**(e) Periodic reassessment.** A person sentenced to death under this section shall have the sentence reviewed by the court that imposed it. The review shall occur at intervals of not more than three years from the date of sentence. A successor court of competent jurisdiction may conduct the review. The sentence shall also be reviewed at any time upon petition by the convicted person. The petition must present newly discovered evidence relevant to continuing danger. If the reviewing court finds that the prosecution no longer meets the burden required by subsection (d), the sentence of death shall be vacated. The convicted person shall then be resentenced. The resentencing is to imprisonment with forced labor under Article 7, Section 5.
+**(e) Periodic reassessment.** A Person sentenced to death under this section shall have the sentence reviewed by the court that imposed it. The review shall occur at intervals of not more than three years from the date of sentence. A successor court of competent jurisdiction may conduct the review. The sentence shall also be reviewed at any time upon petition by the convicted Person. The petition must present newly discovered evidence relevant to continuing danger. If the reviewing court finds that the prosecution no longer meets the burden required by subsection (d), the sentence of death shall be vacated. The convicted Person shall then be resentenced. The resentencing is to imprisonment with forced labor under Article 7(5).
 
 **(f) Monetary restitution as primary criminal sanction.** In all criminal cases, monetary restitution to the victim is the primary and default criminal sanction.
 The state must not impose a sentence of imprisonment when monetary enforcement is sufficient to repair the Quantifiable Harm caused by the offense. Monetary enforcement includes monetary restitution. It includes monetary penalties. It includes wage garnishment. It includes other monetary enforcement.
@@ -202,9 +200,9 @@ The legislature shall establish by statute the structure of monetary penalties.
 The legislature shall also establish the procedures for enforcing restitution.
 The legislature shall further establish the criteria under which monetary sanctions are insufficient and imprisonment may be imposed.
 
-**(g) Imprisonment with mandatory labor.** A sentence of imprisonment may be imposed only in the circumstances specified in Article 7, Section 5.
-Every person imprisoned under this Constitution shall perform productive work during the period of confinement.
-That work shall cover the operating costs of that person's own incarceration.
+**(g) Imprisonment with mandatory labor.** A sentence of imprisonment may be imposed only in the circumstances specified in Article 7(5).
+Every Person imprisoned under this Constitution shall perform productive work during the period of confinement.
+That work shall cover the operating costs of that Person's own incarceration.
 These costs include housing, food, clothing, medical care, security, and facility operations.
 
 No taxpayer revenue shall fund the operating costs of prison facilities.
@@ -215,34 +213,34 @@ The second is the cost of guarding prisoners who, by reason of medical incapacit
 The legislature shall establish by statute the framework for prison labor.
 That framework shall include wage rates. It shall include working conditions. It shall include anti-competition safeguards. It shall include product restrictions. It shall include revenue distribution. It shall include graduated confinement levels.
 
-**(h) Prohibition of private prisons.** No private person may own a confinement facility. The same applies to any private entity. The same applies to any private organization. This covers prisons. It covers jails. It covers detention facilities. It covers work camps. It covers any other facility used for confinement of persons convicted of criminal offenses. No such facility may be operated by any private person. The same applies to management. The same applies to administration. This applies to private entities. It applies to private organizations.
+**(h) Prohibition of private prisons.** No private Person may own a confinement facility. The same applies to any private entity. The same applies to any private organization. This covers prisons. It covers jails. It covers detention facilities. It covers work camps. It covers any other facility used for confinement of Persons convicted of criminal offenses. No such facility may be operated by any private Person. The same applies to management. The same applies to administration. This applies to private entities. It applies to private organizations.
 
 All such facilities shall be owned, operated, managed, and administered exclusively by the state.
 
 The legislature shall establish by statute the transition of any existing privately operated facility to state operation.
-The legislature shall also establish the criminal liability of any private person or entity that enters into a contract for the operation of a confinement facility.
+The legislature shall also establish the criminal liability of any private Person or entity that enters into a contract for the operation of a confinement facility.
 The legislature shall further establish the procedures for ensuring that all state-operated facilities comply with the requirements of this Constitution.
 
 This prohibition does not extend to contracts for medical, mental health, educational, or vocational services provided within a state-operated facility.
 However, the security, custody, and discipline of prisoners remain exclusively under state authority.
 
-**(i) Method of execution.** A sentence of death shall be carried out in accordance with procedures established by statute. The procedures must minimize suffering. They must preserve the dignity of the person sentenced. The legislature shall prescribe the specific methods of execution authorized.
+**(i) Method of execution.** A sentence of death shall be carried out in accordance with procedures established by statute. The procedures must minimize suffering. They must preserve the dignity of the Person sentenced. The legislature shall prescribe the specific methods of execution authorized.
 
 ### Section 2. Right to Liberty
 
-No law shall restrict any Peaceful Activity by any person. Every person may act freely so long as their conduct does not constitute Aggression. The state may restrict the liberty of a person only under the following conditions:
+No law shall restrict any Peaceful Activity by any Person. Every Person may act freely so long as their conduct does not constitute Aggression. The state may restrict the liberty of a Person only under the following conditions:
 
 **(a)** upon conviction for a crime, through a sentence imposed after due process of law;
 
 **(b)** pursuant to a judicial warrant supported by probable cause, as provided in Section 15 of this Article; or
 
-**(c)** when a person poses an imminent threat to the life or safety of another. Any such restriction may last only for the duration necessary to neutralize that threat. It is subject to post-hoc judicial review within seventy-two hours as provided in Section 15.
+**(c)** when a Person poses an imminent threat to the life or safety of another. Any such restriction may last only for the duration necessary to neutralize that threat. It is subject to post-hoc judicial review within seventy-two hours as provided in Section 15.
 
 No regulation shall restrict a Peaceful Activity. The same applies to licensing requirements. The same applies to permit conditions. The same applies to administrative orders. This is unless this Constitution expressly authorizes that restriction. It also applies when a statute enacted under this Constitution expressly authorizes that restriction. The burden of proving that a restriction on liberty is authorized rests with the government. When the scope of an asserted government power over liberty is in dispute, one interpretation shall prevail. That is the interpretation that preserves the broadest individual liberty.
 
 ### Section 3. Right to Property
 
-No person shall be deprived of Property by the state except under the following conditions:
+No Person shall be deprived of Property by the state except under the following conditions:
 
 **(a)** upon conviction for a crime, through a sentence imposed after due process of law;
 
@@ -260,15 +258,15 @@ No government authority shall seize, freeze, or place a lien on Property without
 
 ### Section 4. Freedom of Speech
 
-Every person has the absolute right to express ideas. Every person has the absolute right to express opinions. Every person has the absolute right to express beliefs. Every person has the absolute right to express information. This applies through any medium. No law shall restrict speech. No law shall restrict publication. No law shall restrict broadcast. No law shall restrict any other form of expression. The state must not censor. The state must not suppress. The state must not punish. The state must not impose civil liability for speech. This applies regardless of content. This applies regardless of offensiveness. This applies regardless of truthfulness. This is except as provided in subsection (a).
+Every Person has the absolute right to express ideas. Every Person has the absolute right to express opinions. Every Person has the absolute right to express beliefs. Every Person has the absolute right to express information. This applies through any medium. No law shall restrict speech. No law shall restrict publication. No law shall restrict broadcast. No law shall restrict any other form of expression. The state must not censor. The state must not suppress. The state must not punish. The state must not impose civil liability for speech. This applies regardless of content. This applies regardless of offensiveness. This applies regardless of truthfulness. This is except as provided in subsection (a).
 
-**(a) Restrictions between private persons.** A person who makes a specific false statement about another person, with specific intent to cause harm, and who thereby causes Quantifiable Harm to that person, is liable for that harm under general tort law. This limitation applies only to disputes between private persons or between private entities. It does not apply to speech directed at the government, public officers, or matters of public concern.
+**(a) Restrictions between private Persons.** A Person who makes a specific false statement about another Person, with specific intent to cause harm, and who thereby causes Quantifiable Harm to that Person, is liable for that harm under general tort law. This limitation applies only to disputes between private Persons or between private entities. It does not apply to speech directed at the government, public officers, or matters of public concern.
 
-**(b) Classified information.** Disclosure of classified national security information by a person who has contractually accepted clearance obligations is a breach of contractual trust and a security offense under statute. This provision is not a restriction on speech. It enforces a voluntary contractual obligation undertaken in exchange for access to classified material. No journalist, publisher, or member of the public who receives or publishes classified information is subject to any criminal or civil liability for that receipt or publication.
+**(b) Classified information.** Disclosure of classified National Security information by a Person who has contractually accepted clearance obligations is a breach of contractual trust and a security offense under statute. This provision is not a restriction on speech. It enforces a voluntary contractual obligation undertaken in exchange for access to classified material. No journalist, publisher, or member of the public who receives or publishes classified information is subject to any criminal or civil liability for that receipt or publication.
 
 **(c) No prior restraint.** No court or government authority shall issue an order restraining publication of any material before publication occurs. No government authority shall require prior approval, license, or registration as a condition of publication.
 
-**(d) Intellectual property exception.** Intellectual property rights established by statute under Article 6 are a permissible limitation on the reproduction and distribution of expressive works, but shall not restrict criticism, commentary, news reporting, parody, satire, or any other form of expression that does not serve as a market substitute for the original work.
+**(d) Intellectual Property exception.** Intellectual Property rights established by statute under Article 6 are a permissible limitation on the reproduction and distribution of expressive works, but shall not restrict criticism, commentary, news reporting, parody, satire, or any other form of expression that does not serve as a market substitute for the original work.
 
 The protections of this section extend to all forms of expression including but not limited to written text, spoken word, visual art, music, digital media, symbols, and nonviolent conduct intended to convey a message.
 
@@ -276,88 +274,88 @@ The protections of this section extend to all forms of expression including but 
 
 No law shall restrict the right of an Adult to keep, carry, or use arms. This right extends to all weapons suitable for personal defense and to militia weapons as specified in Annex 2. The government may restrict the carrying of arms within government buildings by legislative authorization. Personal weapon ownership must not be forfeited, suspended, or conditioned upon any permit, license, or registration requirement.
 
-Arms in this Section comprise two categories. Personal defense arms, including handguns, rifles, shotguns, and individual melee weapons, are fully protected. They are protected in keeping. They are protected in carrying. They are protected in use. Military-system arms, including crew-served weapons, armored vehicles, artillery, and other heavy military equipment, are protected in ownership as Property. This is under Section 3 of this Article. The carrying or operation of military-system arms in public places is an inherently dangerous activity. It is subject to authorization under Article 6, Section 11. It is treated as an activity presenting a measurable risk of physical harm to others. No law shall require the registration, surrender, or confiscation of military-system arms on the ground of their military category alone.
+Arms in this Section comprise two categories. Personal defense arms, including handguns, rifles, shotguns, and individual melee weapons, are fully protected. They are protected in keeping. They are protected in carrying. They are protected in use. Military-system arms, including crew-served weapons, armored vehicles, artillery, and other heavy military equipment, are protected in ownership as Property. This is under Section 3 of this Article. The carrying or operation of military-system arms in public places is an inherently dangerous activity. It is subject to authorization under Article 6(11). It is treated as an activity presenting a measurable risk of physical harm to others. No law shall require the registration, surrender, or confiscation of military-system arms on the ground of their military category alone.
 
-No weapon may be seized from any person, and no person may be suspended from possessing weapons, without a criminal charge. An exception exists for an emergency judicial weapon hold, which an independent court may issue upon a finding of imminent threat of serious physical harm, for a maximum period of thirty days, subject to judicial review as specified in Annex 2.
+No weapon may be seized from any Person, and no Person may be suspended from possessing weapons, without a criminal charge. An exception exists for an emergency judicial weapon hold, which an independent court may issue upon a finding of imminent threat of serious physical harm, for a maximum period of thirty days, subject to judicial review as specified in Annex 2.
 
-During a lawful arrest or detention, a law enforcement officer may temporarily secure weapons from the immediate possession of the person arrested or detained for the safety of the officer, the detained person, and the public. Weapons so secured shall be inventoried and held in safekeeping. The weapons shall be returned to the person upon release from custody if no criminal charge is filed within seventy-two hours, or shall be handled in accordance with Annex 2, Section 9, if a criminal charge is filed. The temporary securing of weapons under this paragraph does not constitute a seizure within the meaning of the preceding paragraph.
+During a lawful arrest or detention, a law enforcement officer may temporarily secure weapons from the immediate possession of the Person arrested or detained for the safety of the officer, the detained Person, and the public. Weapons so secured shall be inventoried and held in safekeeping. The weapons shall be returned to the Person upon release from custody if no criminal charge is filed within seventy-two hours, or shall be handled in accordance with Annex 2(9), if a criminal charge is filed. The temporary securing of weapons under this paragraph does not constitute a seizure within the meaning of the preceding paragraph.
 
-An Adult convicted of a crime that constitutes Aggression against the person of another shall permanently forfeit the right to bear arms. This forfeiture applies only upon conviction and sentencing by a court of competent jurisdiction.
+An Adult convicted of a crime that constitutes Aggression against the Person of another shall permanently forfeit the right to bear arms. This forfeiture applies only upon conviction and sentencing by a court of competent jurisdiction.
 
-No authority may seize or restrict a person's weapons on the ground that the person is not medically fit to possess them. Medical fitness is not a basis for disarmament in the absence of a criminal conviction.
+No authority may seize or restrict a Person's weapons on the ground that the Person is not medically fit to possess them. Medical fitness is not a basis for disarmament in the absence of a criminal conviction.
 
 ### Section 6. Right to Encryption
 
-No law shall compel any person to disclose an encryption key. No law shall compel any person to disclose a password. No law shall compel any person to disclose a passphrase. No law shall compel any person to disclose any other means of decrypting data. No court may order the disclosure of encryption credentials as a condition of any proceeding. No government authority may require that any product be designed with a backdoor. No government authority may require that any product be designed with a master key. No government authority may require that any product be designed with key escrow. No government authority may require that any product be designed with any other mechanism that reduces the security of encryption against unauthorized access. The same applies to any service. The same applies to any system.
+No law shall compel any Person to disclose an encryption key. No law shall compel any Person to disclose a password. No law shall compel any Person to disclose a passphrase. No law shall compel any Person to disclose any other means of decrypting data. No court may order the disclosure of encryption credentials as a condition of any proceeding. No government authority may require that any product be designed with a backdoor. No government authority may require that any product be designed with a master key. No government authority may require that any product be designed with key escrow. No government authority may require that any product be designed with any other mechanism that reduces the security of encryption against unauthorized access. The same applies to any service. The same applies to any system.
 
-Every person has the right to use encryption of any strength and through any method to protect their communications, data, and Property. The state must not penalize, restrict, or discourage the use of strong encryption.
+Every Person has the right to use encryption of any strength and through any method to protect their communications, data, and Property. The state must not penalize, restrict, or discourage the use of strong encryption.
 
 ### Section 7. Digital Rights
 
-**(a) Digital signatures.** A digital signature that meets the standards prescribed by statute shall have the same legal effect as a handwritten signature for all purposes under law. No person or government authority may refuse to accept a valid digital signature on the ground that it is not handwritten.
+**(a) Digital signatures.** A digital signature that meets the standards prescribed by statute shall have the same legal effect as a handwritten signature for all purposes under law. No Person or government authority may refuse to accept a valid digital signature on the ground that it is not handwritten.
 
 **(b) Machine-readable government data.** All laws shall be maintained in a machine-readable format. They shall be interoperable. They shall be accessible without proprietary software. All budgets shall be maintained in a machine-readable format. They shall be interoperable. They shall be accessible without proprietary software. All contracts shall be maintained in a machine-readable format. They shall be interoperable. They shall be accessible without proprietary software. All regulations shall be maintained in a machine-readable format. They shall be interoperable. They shall be accessible without proprietary software. All court judgments shall be maintained in a machine-readable format. They shall be interoperable. They shall be accessible without proprietary software. All other government documents shall be maintained in a machine-readable format. They shall be interoperable. They shall be accessible without proprietary software. The legislature shall establish by statute the technical standards for machine-readable government data.
 
-**(c) Data portability.** Every person has the right to obtain a copy of all personal data held by any government authority in a structured, commonly used, and machine-readable format, and to transmit that data to another controller without hindrance.
+**(c) Data portability.** Every Person has the right to obtain a copy of all personal data held by any government authority in a structured, commonly used, and machine-readable format, and to transmit that data to another controller without hindrance.
 
 **(d) Online voting.** The legislature may authorize voting through secure digital means by statute. Any statute establishing online voting must ensure voter authentication, ballot secrecy, auditability, and resilience against tampering.
 
-**(e) Algorithmic accountability.** No government authority may make a coercive decision affecting the rights, Property, or legal standing of any person through an automated algorithmic process without providing that person with a meaningful explanation of the decision and access to human review upon request.
+**(e) Algorithmic accountability.** No government authority may make a coercive decision affecting the rights, Property, or legal standing of any Person through an automated algorithmic process without providing that Person with a meaningful explanation of the decision and access to human review upon request.
 
 **(f) Data freedom between private parties.** No law shall restrict voluntary consensual data processing between private parties. Individuals may share, transfer, sell, or license their personal data to any willing recipient.
 
 ### Section 8. Future-Proofing Rights
 
-**(a) Neural and cognitive privacy.** No person or government authority may access, record, alter, or interfere with a person's neural activity, cognitive processes, or brain data without that person's specific, informed, and revocable consent.
+**(a) Neural and cognitive privacy.** No Person or government authority may access, record, alter, or interfere with a Person's neural activity, cognitive processes, or brain data without that Person's specific, informed, and revocable consent.
 No judicial warrant, statute, or executive act may allow forced continuous neural monitoring.
 A judicial warrant for access to specific neural data may be issued only in the course of an active criminal investigation.
 It may be issued only upon a showing of probable cause that the specific data sought is evidence of a crime.
 It may be issued only for the narrow purpose of getting that specific data.
 
-**(b) Genetic autonomy.** Every person has the right to control their own genetic material. No person or government authority may collect, analyze, store, or use a person's genetic information without that person's informed and specific consent. No person may be discriminated against on the basis of their genetic information. Genetic information obtained through a criminal investigation is subject to the same restrictions on use as apply to other personal data under statute.
+**(b) Genetic autonomy.** Every Person has the right to control their own genetic material. No Person or government authority may collect, analyze, store, or use a Person's genetic information without that Person's informed and specific consent. No Person may be discriminated against on the basis of their genetic information. Genetic information obtained through a criminal investigation is subject to the same restrictions on use as apply to other personal data under statute.
 
-**(c) Digital identity control.** Every person has the right to control their digital identity. No government authority may assign, withhold, revoke, or condition a digital identity credential except as expressly authorized by this Constitution or by statute. A person may not be required to use a government-issued digital identity to access private services or to exercise any right under this Constitution.
+**(c) Digital identity control.** Every Person has the right to control their digital identity. No government authority may assign, withhold, revoke, or condition a digital identity credential except as expressly authorized by this Constitution or by statute. A Person may not be required to use a government-issued digital identity to access private services or to exercise any right under this Constitution.
 
-### Section 9. Militia Service
+### Section 9. Security Service
 
-**(a) Universal obligation.** Defense of the Republic is the responsibility of all Citizens. Every Citizen shall serve in the militia as prescribed in this section and in Annex 2. This obligation is entrenched. The legislature may not enact any law that exempts an entire class of persons from militia service on the basis of sex, race, ethnicity, religion, or any other characteristic. The legislature may adjust service requirements by statute within the framework of this section but may not eliminate the universal obligation.
+**(a) Universal obligation.** Defense of the Republic is the responsibility of all Citizens. Every Citizen shall serve in the armed forces or police force as prescribed in this section and in Annex 2. The armed forces include land forces, naval forces, air forces, and cyber forces. The security service obligation also encompasses the police force and the border guard. This obligation is entrenched. The legislature may not enact any law that exempts an entire class of Persons from security service on the basis of sex, race, ethnicity, religion, or any other characteristic. The legislature may adjust service requirements by statute within the framework of this section but may not eliminate the universal obligation.
 
-**(b) Equality of service.** Militia service is sex-neutral. All Citizens are subject to the same service obligations regardless of sex.
+**(b) Equality of service.** Security service is sex-neutral. All Citizens are subject to the same service obligations regardless of sex.
 
-**(c) Age-based service tiers.** Citizens shall serve in militia capacity according to age-based tiers as specified in Annex 2. Initial training, refresher training schedules, and service obligations shall be established by statute in accordance with Annex 2.
+**(c) Age-based service tiers.** Citizens shall serve in security service capacity according to age-based tiers as specified in Annex 2. Initial training, refresher training schedules, and service obligations shall be established by statute in accordance with Annex 2.
 
-**(d) Cyber defense track.** Citizens who hold qualifying information technology or cybersecurity certifications, as specified in Annex 2, may fulfill their militia obligation through cyber defense service. The total service obligation for cyber defense militia members shall be equivalent to the total service obligation for members serving in other militia capacities.
+**(d) Cyber defense track.** Citizens who hold qualifying information technology or cybersecurity certifications, as specified in Annex 2, may fulfill their security service obligation through cyber defense service. The total service obligation for cyber defense service members shall be equivalent to the total service obligation for members serving in other security service capacities.
 
-**(e) Conscientious objectors.** A Citizen who objects to military service on grounds of conscience may fulfill their service obligation through civilian alternative service of equal duration. The legislature shall define the forms of civilian alternative service by statute. Civilian alternative service must not be assigned as punishment. It must serve a genuine public benefit.
+**(e) Conscientious objectors.** A Citizen who objects to service in the armed forces or police force on grounds of conscience may fulfill their service obligation through civilian alternative service of equal duration. The legislature shall define the forms of civilian alternative service by statute. Civilian alternative service must not be assigned as punishment. It must serve a genuine public benefit.
 
-**(f) Medically limited alternative service.** A Citizen assessed by a military medical authority as physically incapable of military service but capable of civic contribution may be directed to civilian alternative service of equal duration. The legislature shall implement this provision by statute.
+**(f) Medically limited alternative service.** A Citizen assessed by a military medical authority as physically incapable of service in the armed forces or police force but capable of civic contribution may be directed to civilian alternative service of equal duration. The legislature shall implement this provision by statute.
 
-**(g) Career military.** Service in the standing career military is voluntary. No person shall be compelled to serve in the career military against their will.
+**(g) Career service.** Service in the standing career armed forces is voluntary. Service in the standing career police force is voluntary. Service in the standing career border guard is voluntary. No Person shall be compelled to serve in any career security force against their will.
 
-**(h) Medical exemptions.** Exemptions from militia service on medical grounds shall be granted only by military medical officers or military psychologists. No civilian authority may grant a medical exemption from militia service.
+**(h) Medical exemptions.** Exemptions from security service on medical grounds shall be granted only by military medical officers or military psychologists. No civilian authority may grant a medical exemption from security service.
 
-**(i) Personal weapon.** A Citizen's personal militia weapon shall be kept at the Citizen's residence only while the Citizen is actively completing required refresher training. Storage and handling requirements for personal militia weapons are specified in Annex 2.
+**(i) Personal weapon.** A Citizen's personal service weapon shall be kept at the Citizen's residence only while the Citizen is actively completing required refresher training. Storage and handling requirements for personal service weapons are specified in Annex 2.
 
-**(j) Psychological evaluation.** A psychological evaluation of a militia member may be conducted only upon a criminal charge against that member. No blanket or periodic psychological evaluation may be required as a condition of militia service.
+**(j) Psychological evaluation.** A psychological evaluation of a security service member may be conducted only upon a criminal charge against that member. No blanket or periodic psychological evaluation may be required as a condition of security service.
 
-### Section 10. Cyber Defense Militia
+### Section 10. Cyber Defense Service
 
-Citizens who meet their militia duty through the cyber defense track shall serve in a role that boosts defense against cyberattacks.
-Cyber defense militia members shall keep readiness roles in civilian information systems.
+Citizens who meet their security service duty through the cyber defense track shall serve in a role that boosts defense against cyberattacks.
+Cyber defense service members shall keep readiness roles in civilian information systems.
 They shall also keep readiness roles in civilian networks.
 They shall also keep readiness roles in civilian digital infrastructure.
 These roles are set out in Annex 2.
-The legislature shall set by statute the qualifying tests for cyber defense militia service.
-The legislature shall also set the rules for how cyber defense militia members work with civilian infrastructure.
+The legislature shall set by statute the qualifying tests for cyber defense service.
+The legislature shall also set the rules for how cyber defense service members work with civilian infrastructure.
 The legislature shall further set the command structure for use during a cyber defense emergency.
 
-### Section 11. Militia Employment Protection
+### Section 11. Security Service Employment Protection
 
-No employer shall terminate an employee for fulfilling militia service obligations. No employer shall demote an employee for fulfilling militia service obligations. No employer shall deny promotion opportunity to an employee for fulfilling militia service obligations. No employer shall reduce compensation to an employee for fulfilling militia service obligations. No employer shall otherwise penalize an employee for fulfilling militia service obligations. This also applies to cyber defense service obligations. This also applies to civilian alternative service obligations under Section 9 of this Article.
+No employer shall terminate an employee for fulfilling security service obligations. No employer shall demote an employee for fulfilling security service obligations. No employer shall deny promotion opportunity to an employee for fulfilling security service obligations. No employer shall reduce compensation to an employee for fulfilling security service obligations. No employer shall otherwise penalize an employee for fulfilling security service obligations. This also applies to cyber defense service obligations. This also applies to civilian alternative service obligations under Section 9 of this Article.
 
 An employer who violates this provision is liable to the affected employee for all losses caused by the violation. The employer is also liable for statutory damages as prescribed by law.
 
-During a period of militia service, the employer shall continue the employee's salary and benefits. This also applies during alternative service. This also applies during refresher training. The defense budget shall subsidize the employer's salary continuation costs as prescribed by statute. The legislature shall establish by statute the rate of subsidy. The legislature shall establish the procedures for claiming reimbursement. The legislature shall establish the duration of salary continuation obligations.
+During a period of security service, the employer shall continue the employee's salary and benefits. This also applies during alternative service. This also applies during refresher training. The defense budget shall subsidize the employer's salary continuation costs as prescribed by statute. The legislature shall establish by statute the rate of subsidy. The legislature shall establish the procedures for claiming reimbursement. The legislature shall establish the duration of salary continuation obligations.
 
 ### Section 12. Prohibition of Civil Asset Forfeiture
 
@@ -369,42 +367,42 @@ No government official shall have qualified immunity from suit for any action ta
 This ban is entrenched.
 It may not be changed by statute.
 Every government official is personally liable for any wrongful act done in the course of official duties.
-The liability is to the same extent as a private person would be liable for the same act.
-The defenses open to a government official in a civil case are the same defenses open to any private person.
+The liability is to the same extent as a private Person would be liable for the same act.
+The defenses open to a government official in a civil case are the same defenses open to any private Person.
 No extra defense of official immunity shall be recognized.
 
 ### Section 14. Government Liability
 
-**(a) No sovereign immunity.** The government has no sovereign immunity from suit. The government and its officials are liable on the same terms as private persons for wrongful acts.
+**(a) No sovereign immunity.** The government has no sovereign immunity from suit. The government and its officials are liable on the same terms as private Persons for wrongful acts.
 
 **(b) Three-tier liability standard.** Liability for wrongful acts by government officials or agencies shall be determined according to the following tiers:
 
 
-(1)** Intentional or reckless acts.** When a government official intentionally or recklessly violates the rights of a person, that official is personally liable for all damages caused. The court shall award treble damages for intentional or reckless violations. The state is jointly and severally liable with the official.
+(1)** Intentional or reckless acts.** When a government official intentionally or recklessly violates the rights of a Person, that official is personally liable for all damages caused. The court shall award treble damages for intentional or reckless violations. The state is jointly and severally liable with the official.
 
 **(2)** Negligent acts in good faith.** When a government official acts negligently but in good faith, the state is liable for compensatory damages. The official is not personally liable under this tier.
 
 **(3)** Acts within lawful authority later found unconstitutional.** When a government official acts within the scope of authority as it existed at the time, and a court later determines that the underlying authority was unconstitutional, the state is exclusively liable for compensation. The official is not personally liable.
 
-**(c) Claims fund.** The government shall maintain a claims fund for the payment of judgments and settlements arising under this section. The legislature shall establish by statute the annual appropriation to the claims fund. The annual appropriation must not be reduced below the total amount of claims paid by the fund in the preceding fiscal year.
+**(c) Claims fund.** The government shall maintain a claims fund for the payment of judgments and settlements arising under this section. The legislature shall establish by statute the annual appropriation to the claims fund. The annual appropriation shall be not less than the amount certified by the Fiscal Council as necessary to satisfy projected judgments and settlements for the next fiscal year, plus a prudent reserve for payment timing risk.
 
 **(d) Government Claims Division.** An Administrative Court shall maintain a specialized Government Claims Division to hear claims against the government under this section. The legislature shall establish by statute the procedures, jurisdiction, and staffing of the Government Claims Division.
 
 ### Section 15. Search and Seizure
 
-**(a) Warrant requirement.** No government authority shall search the person, papers, effects, communications, digital data, or Property of any person, nor shall any government authority seize any such items, without a judicial warrant based upon probable cause. The warrant must specifically describe the place to be searched and the items or data to be seized. General warrants are void.
+**(a) Warrant requirement.** No government authority shall search the Person, papers, effects, communications, digital data, or Property of any Person, nor shall any government authority seize any such items, without a judicial warrant based upon probable cause. The warrant must specifically describe the place to be searched and the items or data to be seized. General warrants are void.
 
-**(b) Imminent threat exception.** When a law enforcement officer has probable cause to believe that a person poses an imminent threat to the life or safety of another, the officer may conduct a warrantless search or seizure to neutralize that threat. The officer must report the warrantless action to an independent court within seventy-two hours. The court shall review the action for probable cause and legal justification. If the court finds no probable cause, all evidence obtained shall be excluded from any proceeding.
+**(b) Imminent threat exception.** When a law enforcement officer has probable cause to believe that a Person poses an imminent threat to the life or safety of another, the officer may conduct a warrantless search or seizure to neutralize that threat. The officer must report the warrantless action to an independent court within seventy-two hours. The court shall review the action for probable cause and legal justification. If the court finds no probable cause, all evidence obtained shall be excluded from any proceeding.
 
 **(c) Digital search specificity.** A warrant to search digital data must specify the types of data to be searched and the time period covered. The government may not compel a service provider or technology company to search its entire database of user data in response to a warrant. Bulk collection of communications, metadata, or digital records is prohibited.
 
-**(d) Administrative inspection warrants.** For licensed activities classified as Tier 2 by statute, the government may conduct inspections pursuant to an administrative warrant issued by the Administrative Court. The standard for issuing an administrative inspection warrant and the scope of inspections authorized under such warrants shall be established by statute. Inspections may also be conducted with the informed and voluntary consent of the person in control of the premises.
+**(d) Administrative inspection warrants.** For licensed activities classified as Tier 2 by statute, the government may conduct inspections pursuant to an administrative warrant issued by the Administrative Court. The standard for issuing an administrative inspection warrant and the scope of inspections authorized under such warrants shall be established by statute. Inspections may also be conducted with the informed and voluntary consent of the Person in control of the premises.
 
-**(e) Publication of court judgments.** All court judgments shall be published in the official legal database within the deadline established by statute. Anonymization of a published judgment is permitted in the following cases: when the judgment involves a minor, when the judgment concerns a sexual offense, or when publication would create a demonstrated concrete safety or privacy risk to identifiable persons. Anonymization must not extend to the legal reasoning or holdings of the court.
+**(e) Publication of court judgments.** All court judgments shall be published in the official legal database within the deadline established by statute. Anonymization of a published judgment is permitted in the following cases: when the judgment involves a minor, when the judgment concerns a sexual offense, or when publication would create a demonstrated concrete safety or privacy risk to identifiable Persons. Anonymization must not extend to the legal reasoning or holdings of the court.
 
 ### Section 16. Transparency
 
-**(a) Public by default.** All government information is public by default. Any person may request access to any government document. The same applies to any record. The same applies to any data. This applies regardless of the requester's identity. It applies regardless of citizenship. It applies regardless of stated purpose.
+**(a) Public by default.** All government information is public by default. Any Person may request access to any government document. The same applies to any record. The same applies to any data. This applies regardless of the requester's identity. It applies regardless of citizenship. It applies regardless of stated purpose.
 
 **(b) Narrow exemptions.** Exemptions to public access shall be narrowly defined by statute and shall include only the following:
 
@@ -412,7 +410,7 @@ No extra defense of official immunity shall be recognized.
 
 **(2)** proprietary trade secrets submitted to the government by private parties; or
 
-**(3)** information classified as national security information under the intelligence annex.
+**(3)** information classified as National Security information under the intelligence annex.
 
 An exemption under this subsection must be narrowly tailored. The government bears the burden of demonstrating that disclosure of a specific document would cause the harm identified in the applicable exemption. Partial disclosure is required when the exempt portions can be redacted. This applies when redaction does not undermine the exemption.
 
@@ -422,17 +420,16 @@ An exemption under this subsection must be narrowly tailored. The government bea
 
 **(e) Proactive publication.** The government shall proactively publish certain categories of information without the need for a request. These categories include budgets. They include contracts. They include salaries of government officials. They include audit reports. They include regulations. Proactive publication shall occur within the deadlines established by statute.
 
-**(f) No blanket official secrets.** No statute may create a general category of "official secrets" that is exempt from disclosure. No executive action may do so. Criminal penalties for the disclosure of government information may apply only to certain material. That material is classified national security information as defined in the intelligence annex. Disclosure of other government information is not a criminal offense. This applies to information that is embarrassing to officials. It applies to information that is damaging to government interests.
+**(f) No blanket official secrets.** No statute may create a general category of "official secrets" that is exempt from disclosure. No executive action may do so. Criminal penalties for the disclosure of government information may apply only to certain material. That material is classified National Security information as defined in the intelligence annex. Disclosure of other government information is not a criminal offense. This applies to information that is embarrassing to officials. It applies to information that is damaging to government interests.
 
 ### Section 17. Open Standards
 
 The government shall use open technical standards for all information technology systems used in the provision of public services. The same applies to data formats. It applies to communication protocols. It applies to software interfaces. Open standards are standards that are publicly documented. They must be free of licensing restrictions on implementation. They must also be maintained by a transparent and consensus-based process.
 
-Every person has the right to obtain a copy of their personal data held by any government authority. The copy must be in an open standard format. Every person also has the right to export that data to any system of their choosing. The government must not use proprietary formats that prevent data export. It must not use lock-in mechanisms that prevent data export. It must not use vendor-specific interfaces that prevent interoperability.
+Every Person has the right to obtain a copy of their personal data held by any government authority. The copy must be in an open standard format. Every Person also has the right to export that data to any system of their choosing. The government must not use proprietary formats that prevent data export. It must not use lock-in mechanisms that prevent data export. It must not use vendor-specific interfaces that prevent interoperability.
 
-The legislature shall establish by statute the technical requirements for open standards compliance. The legislature shall also establish the procedures for data export. It shall establish the remedies available to persons denied access to their data in open standard formats.
+The legislature shall establish by statute the technical requirements for open standards compliance. The legislature shall also establish the procedures for data export. It shall establish the remedies available to Persons denied access to their data in open standard formats.
 
----
 
 ## Article 3: Graduated Age of Majority
 
@@ -446,7 +443,7 @@ Rights and legal capacity under this Constitution are not binary at the age of m
 
 **(b)** Criminal liability. The individual is subject to criminal liability for offenses. The prosecution bears the burden of proving that the individual understood the wrongfulness of the conduct. Diminished capacity is a rebuttable presumption at this tier, meaning the individual may present evidence of impaired judgment, but the prosecution may rebut that presumption with evidence of the individual's maturity, intent, and circumstances.
 
-**(c)** No adult sentencing. An individual at this tier must not be sentenced to imprisonment in an adult facility, must not receive a sentence that exceeds the maximum term for an Adult convicted of the same offense, and must not be sentenced to death under any circumstance.
+**(c)** No Adult sentencing. An individual at this tier must not be sentenced to imprisonment in an Adult facility, must not receive a sentence that exceeds the maximum term for an Adult convicted of the same offense, and must not be sentenced to death under any circumstance.
 
 **(d)** Protective provisions. Court proceedings involving an individual at this tier shall be conducted with accommodations appropriate to the individual's age and developmental maturity, as prescribed by statute.
 
@@ -456,7 +453,7 @@ Rights and legal capacity under this Constitution are not binary at the age of m
 
 **(b)** Broader criminal liability. The diminished capacity presumption continues to apply but carries a lower evidentiary weight. The prosecution may rebut the presumption by a preponderance of the evidence.
 
-**(c)** No adult sentencing. The prohibition on adult sentencing continues to apply at this tier. The individual must not be sentenced to imprisonment in an adult facility.
+**(c)** No Adult sentencing. The prohibition on Adult sentencing continues to apply at this tier. The individual must not be sentenced to imprisonment in an Adult facility.
 
 **Tier Three: Age Sixteen.** An individual aged sixteen years or older has the following legal capacities in addition to those at Tiers One and Two:
 
@@ -464,13 +461,13 @@ Rights and legal capacity under this Constitution are not binary at the age of m
 
 **(b)** Full employment. The light work limitation no longer applies. The individual may engage in unrestricted employment on the same terms as an Adult, including employment in hazardous occupations, subject only to the protections that apply to all workers under statute.
 
-**(c)** Criminal liability. The individual is subject to the same criminal liability as an Adult. The diminished capacity presumption no longer applies. Sentencing must follow the standards applicable to Adults, except that a sentence of imprisonment must not be served in an adult facility until the individual reaches the age of eighteen.
+**(c)** Criminal liability. The individual is subject to the same criminal liability as an Adult. The diminished capacity presumption no longer applies. Sentencing must follow the standards applicable to Adults, except that a sentence of imprisonment must not be served in an Adult facility until the individual reaches the age of eighteen.
 
-**Tier Four: Full Majority.** At age eighteen, an individual becomes an Adult as defined in Article 1, Section 1. All constitutional rights, all contractual capacities, all criminal liabilities, and all civic capacities attach in full. No tier-based restriction survives the attainment of full majority.
+**Tier Four: Full Majority.** At age eighteen, an individual becomes an Adult as defined in Article 1(1). All constitutional rights, all contractual capacities, all criminal liabilities, and all civic capacities attach in full. No tier-based restriction survives the attainment of full majority.
 
 ### Section 2. Graduated Employment Capacity
 
-**(a)** Light work. An individual aged fourteen or fifteen may engage only in light work. Light work means work that does not threaten the health, safety, or schooling of the individual and that does not interfere with compulsory education requirements. The legislature shall define the criteria for light work by ordinary statute, including maximum daily and weekly working hours, prohibited tasks, and required rest periods.
+**(a)** Light work. An individual aged fourteen or fifteen may engage only in light work. Light work means work that does not threaten the health, safety, or schooling of the individual and that does not interfere with the educational arrangements made by the parents or guardians of the individual. The legislature shall define the criteria for light work by ordinary statute, including maximum daily and weekly working hours, prohibited tasks, and required rest periods.
 
 **(b)** Employment contracts. An individual at Tier Two may enter into an employment contract without parental consent, provided the employment satisfies the light work criteria. An employer who employs a Tier Two individual in work that exceeds the light work criteria is liable for any harm caused to the individual and is subject to statutory penalties as prescribed by law.
 
@@ -479,12 +476,11 @@ Rights and legal capacity under this Constitution are not binary at the age of m
 ### Section 3. Construction
 
 When this Constitution or a statute enacted under it uses the term "Adult," the rights and capacities described apply only to individuals who have reached Tier Four.
-When a provision applies to "persons" or "individuals" generally, it applies at all age tiers.
+When a provision applies to "Persons" or "individuals" generally, it applies at all age tiers.
 This is subject to the capacity limitations set forth in this Article.
 
-Where a conflict exists between a provision applicable to persons generally and the tier-specific limitations in this Article, the tier-specific limitations govern. This applies to individuals who have not reached full majority.
+Where a conflict exists between a provision applicable to Persons generally and the tier-specific limitations in this Article, the tier-specific limitations govern. This applies to individuals who have not reached full majority.
 
----
 
 ## Article 4: Government Structure
 
@@ -498,21 +494,21 @@ Where a conflict exists between a provision applicable to persons generally and 
 
 **National Council:** overseen by two mechanisms. First, the legislature through constructive vote of no confidence. Second, through budget authority and investigation. Third, the Constitutional Court through constitutionality review of executive action. Fourth, removal for constitutional violation.
 
-**Legislature:** overseen by two mechanisms. First, citizens through referendum. Second, through initiative and recall. Third, the Constitutional Court through abstract review of enacted laws. Fourth, through constitutionality determinations.
+**Legislature:** overseen by two mechanisms. First, Citizens through referendum. Second, through initiative and recall. Third, the Constitutional Court through abstract review of enacted laws. Fourth, through constitutionality determinations.
 
-**Constitutional Court:** overseen by two mechanisms. First, multi-actor appointment requiring both National Council nomination and legislature confirmation by two-thirds. Second, citizen petition for review of Court actions, with removal by an independent judicial tribunal.
+**Constitutional Court:** overseen by two mechanisms. First, multi-actor appointment requiring both National Council nomination and legislature confirmation by two-thirds. Second, Citizen petition for review of Court actions, with removal by an independent judicial tribunal.
 
-**Fiscal Council:** overseen by two mechanisms. First, the Constitutional Court upon citizen petition challenging Fiscal Council compliance. Second, the Audit Office through operational audit.
+**Fiscal Council:** overseen by two mechanisms. First, the Constitutional Court upon Citizen petition challenging Fiscal Council compliance. Second, the Audit Office through operational audit.
 
-**Audit Office:** overseen by two mechanisms. First, the legislature through two-thirds confirmation of its head and budget approval. Second, the Constitutional Court upon citizen petition.
+**Audit Office:** overseen by two mechanisms. First, the legislature through two-thirds confirmation of its head and budget approval. Second, the Constitutional Court upon Citizen petition.
 
-**National Prosperity Fund:** overseen by three mechanisms. First, the Fiscal Council through annual compliance audit. Second, an independent international audit firm engaged on contract. Third, citizen petition to the Constitutional Court.
+**National Prosperity Fund:** overseen by three mechanisms. First, the Fiscal Council through annual compliance audit. Second, an independent international audit firm engaged on contract. Third, Citizen petition to the Constitutional Court.
 
-**Currency Board:** overseen by three mechanisms. First, daily public disclosure of reserve composition and mark-to-market valuations. Second, the Fiscal Council through periodic review. Third, the Constitutional Court upon citizen petition.
+**Currency Board:** overseen by three mechanisms. First, daily public disclosure of reserve composition and mark-to-market valuations. Second, the Fiscal Council through periodic review. Third, the Constitutional Court upon Citizen petition.
 
 **Financial Intelligence Unit:** overseen by two mechanisms. First, the Audit Office through operational audit. Second, the Constitutional Court through removal for cause.
 
-**Electoral Commission:** overseen by two mechanisms. First, the Constitutional Court with standing for any citizen to challenge electoral proceedings. Second, mandatory independent observation of all elections with published observation reports.
+**Electoral Commission:** overseen by two mechanisms. First, the Constitutional Court with standing for any Citizen to challenge electoral proceedings. Second, mandatory independent observation of all elections with published observation reports.
 
 **Emergency powers:** overseen by three mechanisms. First, escalating referendum requirements. Second, Constitutional Court factual-basis review. Third, an absolute one-hundred-eighty-day hard sunset.
 
@@ -522,15 +518,11 @@ Where a conflict exists between a provision applicable to persons generally and 
 
 **(a) Multi-party system.** An unlimited number of political parties may form, organize, and compete. No government approval is required to form a political party. No restriction on party ideology, platform, or position on the political spectrum shall be imposed. Freedom of association extends in full to political organization.
 
-**(b) Electoral threshold.** A political party must receive at least three percent of the national vote to qualify for legislative seats allocated under the proportional representation tier. This threshold applies only to the proportional allocation and does not affect district seats.
+**(b) No public funding of political parties.** Political parties shall fund themselves through voluntary contributions. All donations exceeding the statutory threshold, all expenditures, and all membership records shall be published publicly within ten days of receipt or expenditure.
 
-**(c) Open list proportional representation.** On ballots for proportional representation seats, voters may select individual candidates within a party list, not only the party itself. The legislature shall establish by organic statute the method for ranking candidates within party lists based on voter preference.
+**(c) Free mandate.** Each legislator votes according to individual conscience and is not bound by any party instruction or whip. A legislator who switches party affiliation during a term retains the seat. The seat belongs to the voters who elected the legislator, not to the party. Recall is the voters' mechanism, not the party's.
 
-**(d) No public funding of political parties.** Political parties shall fund themselves through voluntary contributions. All donations exceeding the statutory threshold, all expenditures, and all membership records shall be published publicly within ten days of receipt or expenditure.
-
-**(e) Free mandate.** Each legislator votes according to individual conscience and is not bound by any party instruction or whip. A legislator who switches party affiliation during a term retains the seat. The seat belongs to the voters who elected the legislator, not to the party. Recall is the voters' mechanism, not the party's.
-
-**(f) Party affiliation for anti-domination purposes.** For purposes of the National Council limitation on party representation, two or more political organizations are treated as a single party when they share forty percent or greater overlap in any of the following:
+**(d) Party affiliation for anti-domination purposes.** For purposes of the National Council limitation on party representation, two or more political organizations are treated as a single party when they share forty percent or greater overlap in any of the following:
 
 **(1)** donors contributing above the statutory threshold,
 
@@ -540,17 +532,17 @@ Where a conflict exists between a provision applicable to persons generally and 
 
 **(4)** coordinated voting instructions or joint campaign materials.
 
-The Electoral Commission shall determine party affiliation based on published objective criteria. Any person may challenge a party's independent status in the Administrative Court.
+The Electoral Commission shall determine party affiliation based on published objective criteria. Any Person may challenge a party's independent status in the Administrative Court.
 
-**(g) Oath of office.** All elected officials, appointed officers, judges, auditors, and militia officers shall, before assuming office, affirm or swear to uphold and defend this Constitution. The oath shall be: "I swear (or affirm) to uphold and defend this Constitution, to act only in the interest of the People, and to faithfully execute the duties of my office." Affirmation is equally valid to swearing, and no religious test may be imposed. A false oath is subject to prosecution for perjury.
+**(e) Oath of office.** All elected officials, appointed officers, judges, auditors, and militia officers shall, before assuming office, affirm or swear to uphold and defend this Constitution. The oath shall be: "I swear (or affirm) to uphold and defend this Constitution, to act only in the interest of the people, and to faithfully execute the duties of my office." Affirmation is equally valid to swearing, and no religious test may be imposed. A false oath is subject to prosecution for perjury.
 
 ### Section 3. National Council
 
 **(a) Collective executive.** The executive power of the Republic is vested in a National Council consisting of five members. The Council exercises executive power collectively. No single member may exercise executive power unilaterally except as expressly provided in this Article. The Council shall decide all matters by majority vote of its members present, provided that at least three members are present.
 
-**(b) Election and term.** The legislature shall elect the members of the National Council. Each member serves a term of five years. Members may be re-elected. No person may serve as a member of the National Council for more than two full terms. No person may be nominated to the National Council after attaining the age of seventy-five years.
+**(b) Election and term.** Each standing committee established under Section 11 of this Article shall elect one member of the National Council for the portfolio corresponding to that committee. The election shall occur within fourteen days of the first meeting of the legislature following a general election. Each member serves a term of five years. Members may be re-elected. No Person may serve as a member of the National Council for more than two full terms. No Person may be nominated to the National Council after attaining the age of seventy-five years.
 
-**(c) Portfolios.** The Council shall allocate the following portfolios among its members: (1) Foreign Affairs, (2) Security, encompassing defense, militia, cyber militia, police, and border control, (3) Justice, encompassing courts and constitutional review administration, (4) Finance, encompassing the currency board, treasury, tax collection, and fiscal council liaison, and (5) General Administration, encompassing digital state services, procurement, elections, civil service, and statutory program administration.
+**(c) Portfolios.** The Council shall allocate the following portfolios among its members: (1) Foreign Affairs, (2) Security, encompassing defense, militia, cyber militia, police, and border control, (3) Justice, encompassing courts and constitutional review administration, (4) Finance, encompassing the currency board, treasury, tax collection, and Fiscal Council liaison, and (5) General Administration, encompassing digital state services, procurement, elections, civil service, and statutory program administration.
 
 **(d) Anti-domination.** No more than two members of the National Council may belong to the same political party or to political organizations that are treated as a single party under Section 2 of this Article. Geographic diversity shall be maintained: at least three statutorily defined geographic regions shall be represented among the Council's membership. Geographic regions for this purpose are defined by statute solely for electoral and administrative diversity, and do not constitute a governmental tier.
 
@@ -573,13 +565,13 @@ The Electoral Commission shall determine party affiliation based on published ob
 
 **(a) Unicameral structure.** The legislative power of the Republic is vested in a unicameral legislature. Legislators serve terms of five years.
 
-**(b) Mixed-member electoral system.** The legislature shall consist of 101 seats. Fifty-one seats shall be elected from single-member districts by first-past-the-post. The remaining fifty seats shall be elected from party lists by open-list proportional representation, with votes distributed among qualifying parties receiving at least three percent of the national vote. Vacancies in district seats shall be filled by by-election within sixty days. Vacancies in list seats shall be filled by the next candidate on the same party list. Independent legislators who vacate their seats shall trigger a by-election. No special election shall be held if fewer than six months remain before the next general election.
+**(b) Single Transferable Vote electoral system.** The legislature shall consist of one hundred five seats. Seats shall be elected from multi-member Districts by the Single Transferable Vote. Each District shall elect not fewer than three and not more than seven members. The number of Districts and the members elected per District shall be set by organic statute within the range fixed by this subsection. Voters may rank individual candidates in order of preference, mark a single party default preference, or both. Where a voter marks both, the individual rankings shall take priority and the party default preference shall fill only the remaining unranked positions. The party default candidate ordering shall be determined by the first preference votes each candidate receives from direct-ranking ballots. The counting method, surplus transfer rules, party default expansion procedures, and exclusion procedures shall be prescribed by organic statute. Vacancies shall be filled by by-election within sixty days. A vacancy shall also be filled by the next highest-ranked continuing candidate from the most recent election if that candidate consented in writing to serve. No special election shall be held if fewer than six months remain before the next general election.
 
 **(c) Legislative process.** Legislation shall proceed through the following stages:
 
-**(1)** First reading: introduction of the bill, immediate publication, and referral to committee.
+**(1)** First reading: introduction of the bill, immediate publication, and referral to the appropriate standing committee under Section 11 of this Article.
 
-**(2)** Committee stage: review, public hearings, and amendments. The committee must report the bill to the floor within the deadline prescribed by statute. Failure to report within the deadline causes the bill to proceed to the floor automatically.
+**(2)** Standing committee stage: review, public hearings, and amendments. The standing committee must report the bill to the floor within the deadline prescribed by statute. Failure to report within the deadline causes the bill to proceed to the floor automatically.
 
 **(3)** Second reading: floor debate and amendment.
 
@@ -587,7 +579,7 @@ The Electoral Commission shall determine party affiliation based on published ob
 
 **(d) Anti-rider provision.** Every bill must be germane to its title and subject. Provisions unrelated to the stated subject of a bill are void and severable. No omnibus bundling of unrelated provisions is permitted.
 
-**(e) Citizen initiative.** Bills may be introduced not only by legislators and by the National Council, but also by citizen initiative. A citizen initiative requires signatures from five percent of registered voters, collected over a period of one hundred eighty days from publication of the proposed bill text, with signatures from at least three Local Authorities. The Electoral Commission shall verify signatures within thirty days. A verified initiative is introduced as if by a legislator and enters the standard three-reading process. If the legislature rejects the initiative or amends it beyond recognition, the proponents may demand a referendum by collecting an additional two percent of voter signatures within sixty days of the rejection.
+**(e) Citizen initiative.** Bills may be introduced not only by legislators and by the National Council, but also by Citizen initiative. A Citizen initiative requires signatures from five percent of registered voters, collected over a period of one hundred eighty days from publication of the proposed bill text, with signatures from at least three local Authorities. The Electoral Commission shall verify signatures within thirty days. A verified initiative is introduced as if by a legislator and enters the standard three-reading process. If the legislature rejects the initiative or amends it beyond recognition, the proponents may demand a referendum by collecting an additional two percent of voter signatures within sixty days of the rejection.
 
 **(f) Executive role in legislation.** The National Council may veto a bill within the statutory window following passage. The legislature may override the veto by an absolute majority of all seated members, not only those present. If the Council does not act within the statutory window, the bill becomes law without executive action. No pocket veto is permitted. The Council may exercise a line-item veto on budget bills only.
 
@@ -633,19 +625,19 @@ The Electoral Commission shall determine party affiliation based on published ob
 
 **(e) Jurisdiction.** The Constitutional Court has exclusive jurisdiction over the following:
 
-**(1)** Abstract review. Before a bill takes effect, the National Council, one-third of the legislature, or any three Local Authorities may petition the Court within fifteen days of passage. The bill is suspended pending review.
+**(1)** Abstract review. Before a bill takes effect, the National Council, one-third of the legislature, or any three local Authorities may petition the Court within fifteen days of passage. The bill is suspended pending review.
 
-**(2)** Concrete review. After a law takes effect, any person with standing may challenge its constitutionality. Ordinary courts shall refer constitutional questions to the Constitutional Court and must not invalidate statutes on their own authority.
+**(2)** Concrete review. After a law takes effect, any Person with standing may challenge its constitutionality. Ordinary courts shall refer constitutional questions to the Constitutional Court and must not invalidate statutes on their own authority.
 
 **(3)** Entrenched clause challenges. The Court has exclusive jurisdiction to determine whether a proposed or enacted constitutional amendment violates an entrenched clause. Any amendment that violates an entrenched clause is void from inception.
 
 **(4)** Legislative systematic violation injunctions. When the legislature systematically enacts laws that violate this Constitution, the Court may issue injunctions compelling compliance.
 
-**(5)** Inter-governmental disputes. The Constitutional Court has exclusive jurisdiction over disputes between Local Authorities and the national government, and over disputes between Local Authorities. In any such dispute, a presumption of subsidiarity applies. The national government bears the burden of proving that its action falls within its exclusive competence and that no less centralized alternative is available.
+**(5)** Inter-governmental disputes. The Constitutional Court has exclusive jurisdiction over disputes between local Authorities and the national government, and over disputes between local Authorities. In any such dispute, a presumption of subsidiarity applies. The national government bears the burden of proving that its action falls within its exclusive competence and that no less centralized alternative is available.
 
 **(f) Binding precedent.** Decisions of the Constitutional Court are binding precedent on all courts. No court shall depart from Constitutional Court precedent except upon a subsequent Constitutional Court decision overruling or distinguishing the prior precedent.
 
-**(g) Standing.** Any natural person, any citizen, the legislature, and the Fiscal Council have standing to bring proceedings before the Constitutional Court. No political question doctrine exists. Every constitutional dispute is justiciable.
+**(g) Standing.** Any natural Person, any Citizen, the legislature, and the Fiscal Council have standing to bring proceedings before the Constitutional Court. No political question doctrine exists. Every constitutional dispute is justiciable.
 
 **(h) Rules of procedure.** The full panel of nine justices shall hear abstract review proceedings. A panel of three justices shall hear concrete review proceedings. The Court shall render a decision on abstract review within sixty days of filing. The Court shall render a decision on concrete review within ninety days of filing. If a three-justice panel is equally divided, the matter shall be re-heard by the full panel of nine justices within thirty days.
 
@@ -661,7 +653,7 @@ The Electoral Commission shall determine party affiliation based on published ob
 
 **(b) Separation from constitutional review.** Constitutional review is the exclusive jurisdiction of the Constitutional Court. The Supreme Court may not invalidate statutes. When a question of constitutional interpretation arises in proceedings before the Supreme Court or any lower court, the court shall refer the question to the Constitutional Court and shall suspend proceedings pending the Constitutional Court's determination.
 
-**(c) Administrative Court.** A separate Administrative Court with regional divisions co-located with District Courts shall review all government action, including permits, licensing decisions, regulatory enforcement actions, tax assessments, and administrative decisions. Any person has standing to challenge government action that affects their rights. Appeals from the Administrative Court on points of law go to the Supreme Court. The Administrative Court shall maintain a specialized Government Claims Division for claims against the government under Article 2.
+**(c) Administrative Court.** A separate Administrative Court with regional divisions co-located with District Courts shall review all government action, including permits, licensing decisions, regulatory enforcement actions, tax assessments, and administrative decisions. Any Person has standing to challenge government action that affects their rights. Appeals from the Administrative Court on points of law go to the Supreme Court. The Administrative Court shall maintain a specialized Government Claims Division for claims against the government under Article 2.
 
 **(d) Small Claims Court.** Claims below the monetary threshold prescribed by statute shall proceed in Small Claims Court. No legal representation is required. Procedure is simplified. The losing party pays the prevailing party's costs, capped at the statutory maximum. Appeal from Small Claims Court to District Court is limited to points of law and must be filed within the deadline prescribed by statute. No factual re-litigation is permitted on appeal.
 
@@ -671,7 +663,7 @@ The Electoral Commission shall determine party affiliation based on published ob
 
 **(g) Specialized divisions.** No separate court systems shall be established outside the general judiciary. The general courts may maintain specialized divisions for commercial matters, family and juvenile matters, administrative matters, and tax matters, provided that each division operates within the same court structure, under the same rules of procedure, and with judges drawn from the general judiciary. No specialized division shall have exclusive jurisdiction over any matter that could be heard by a general court.
 
-**(h) Judicial removal.** Judges other than Constitutional Court justices may be removed by a two-thirds vote of the legislature upon recommendation of a judicial conduct commission. The judicial conduct commission shall include citizen members selected by sortition alongside legal professionals. Grounds for removal are incapacity, misconduct, or violation of constitutional rights.
+**(h) Judicial removal.** Judges other than Constitutional Court justices may be removed by a two-thirds vote of the legislature upon recommendation of a judicial conduct commission. The judicial conduct commission shall include Citizen members selected by sortition alongside legal professionals. Grounds for removal are incapacity, misconduct, or violation of constitutional rights.
 
 **(i) Independent prosecution.** The Director of Public Prosecutions shall be appointed by Constitutional Court nomination and legislature confirmation for a non-renewable seven-year term. If the office is vacant, the most senior prosecutor shall serve as acting Director. If no nomination is made within sixty days of the vacancy, or if the legislature has not confirmed a nominee within ninety days of nomination, the most senior prosecutor continues as acting Director until the office is filled. After three consecutive sixty-day periods without a confirmed Director, whether because no nomination is made or because nominations are not confirmed, an independent selection committee constituted by the Audit Office shall appoint the Director from among qualified prosecutors. The Director may not be instructed by the National Council or any executive officer on individual cases. All other prosecutors are subject to prosecutorial independence as prescribed by statute.
 ### Section 7. Fiscal Council
@@ -692,7 +684,7 @@ The Electoral Commission shall determine party affiliation based on published ob
 
 **(4)** Trigger automatic fiscal correction when spending deviates from constitutional limits, as prescribed by statute.
 
-**(e) Publication.** All certifications, analyses, models, and reports produced by the Fiscal Council shall be published promptly upon completion.
+**(e) Publication.** All certifications, analyses, models, and reports produced by the Fiscal Council shall be published within ten business days of completion in the official gazette and on a publicly accessible digital registry.
 
 **(f) Compulsory action on petition.** Upon petition by any fifty Citizens, the Fiscal Council shall issue a public compliance determination on any matter within its duties under this Section within thirty days of the petition. A failure or refusal by the Fiscal Council to act on a matter within its duties is itself reviewable by the Constitutional Court upon petition by any Citizen, and the Constitutional Court may order the Fiscal Council to perform the required function.
 
@@ -700,19 +692,31 @@ The Electoral Commission shall determine party affiliation based on published ob
 
 **(a) Audit Office.** An independent audit office shall audit all government spending. This includes national spending. It includes local spending. It includes spending by state-owned enterprises. The head of the Audit Office is appointed by the legislature. Appointment requires confirmation by a two-thirds vote. The term is non-renewable and lasts seven years. The audit office shall publish an annual audit report. The audit office may block illegal government decrees before they take effect. It may refer violations for criminal prosecution.
 
-**(b) Electoral Commission.** An independent electoral commission shall administer all elections and referendums. The commission shall be composed of members from multiple political backgrounds. It shall operate on a fixed budget independent of the executive. Commissioners serve seven-year non-renewable terms. Any citizen may challenge electoral proceedings in the Constitutional Court within thirty days. All elections shall be subject to independent observation. Observation reports shall be published.
+**(b) Electoral Commission.** An independent Electoral Commission shall administer all elections and referendums. The commission shall be composed of members from multiple political backgrounds. It shall operate on a fixed budget independent of the executive. Commissioners serve seven-year non-renewable terms. Any Citizen may challenge electoral proceedings in the Constitutional Court within thirty days. All elections shall be subject to independent observation. Observation reports shall be published.
 
-**(c) Anti-gerrymandering.** Electoral districts for single-member seats shall be drawn by an independent redistricting commission. The commission shall use a published mathematical method based on census data. Criteria for district boundaries apply in priority order. First is equal population within two percent. Second is geographic contiguity. Third is respect for Local boundaries. Fourth is compactness. District boundaries must not consider incumbent residence. They must not consider party registration. They must not consider voting history. They must not consider demographic composition. Redistricting occurs after every census. No mid-decade redistricting is permitted.
+**(c) Anti-gerrymandering.** Electoral Districts shall be drawn by an independent redistricting commission. The commission shall use a published mathematical method based on census data. Criteria for district boundaries apply in priority order. First is equal population within two percent. Second is geographic contiguity. Third is respect for local boundaries. Fourth is compactness. District boundaries must not consider incumbent residence. They must not consider party registration. They must not consider voting history. They must not consider demographic composition. Redistricting occurs after every census. No mid-decade redistricting is permitted.
 
 **(d) Merit civil service.** An independent civil service commission shall oversee recruitment, promotion, and discipline of civil servants. Commissioners serve seven-year non-renewable terms. Appointment to civil service positions above the grade prescribed by statute shall be based on merit examination. No partisan appointment is permitted above the defined grade. Senior civil service officers shall be subject to rotation. They are subject to a three-year cooling-off period before engaging in political activity. The same period applies before private employment in a related sector.
 
 **(e) Financial Intelligence Unit.** A Financial Intelligence Unit shall operate under the administrative housing of the Audit Office. It shall maintain operational independence. The unit is subject to operational audit by the Audit Office. Removal of the unit's leadership requires Constitutional Court approval for cause.
 
+**(f) Civil service compensation.** The total annual compensation of any public official shall not exceed the following multiples of the median annual national income as certified by the Fiscal Council. A member of the National Council shall not exceed three times the median annual national income. A justice of the Constitutional Court shall not exceed two and one half times the median annual national income. Any other judge shall not exceed two times the median annual national income. The head of any independent institution under this Section shall not exceed two times the median annual national income. A civil servant at the highest career grade shall not exceed two times the median annual national income. No full-time public employee shall receive total annual compensation of less than one half of the median annual national income. Compensation shall consist of a base salary and a performance bonus. The base salary shall be not less than seventy-five percent of the maximum total compensation for the position. The performance bonus shall be not more than twenty-five percent of the maximum total compensation. The performance bonus shall be tied to objective indicators established by the civil service commission. The indicators shall include national economic indicators, departmental output indicators, and individual performance indicators. The legislature shall establish by organic statute the detailed compensation structure, indicator methodology, and annual certification procedures.
+
+**(g) Career progression.** The civil service shall be organized into four career levels. Each level shall contain three or four steps. Promotion within a level shall be based on annual performance evaluation by the civil service commission. Promotion between levels shall be by competitive examination administered by the civil service commission. A promotion between levels is conditional. A civil servant who scores below standard for two consecutive evaluation cycles at a promoted level may be returned to the previous level at the highest step. The civil service commission shall approve any demotion. The demoted civil servant may appeal to the Administrative Court. The legislature shall establish by organic statute the career ladder structure, promotion criteria, evaluation methodology, and demotion procedures.
+
+**(h) Anti-nepotism.** No two members of the same nuclear family shall serve in the same government office. Nuclear family includes spouse, parent, child, sibling, parent by marriage, child by marriage, and sibling by marriage. No nuclear family member shall serve in a supervisory relationship over another nuclear family member within any government department. Violation of this subsection requires reassignment of the more recently hired person. Reassignment shall preserve the career level and compensation of the reassigned person. The civil service commission shall enforce this subsection.
+
+**(i) Anti-dynasty.** No two members of the same nuclear family shall hold elected office at the national level at the same time. The same prohibition applies to elected office at the regional level. The same prohibition applies to elected office at the local level in jurisdictions exceeding twenty-five thousand registered voters. This subsection does not prohibit family members from holding the same office at different times. Candidates for elected office shall disclose on the ballot whether any nuclear family member holds elected office. The disclosure shall state the office held and the family relationship. The Electoral Commission shall verify the disclosures.
+
+**(j) Performance-based dismissal.** Every new civil servant shall serve a probationary period of three years. During the probationary period, the civil service commission may dismiss the civil servant without cause. After the probationary period, no civil servant shall be dismissed except for cause. Cause includes sustained failure to meet published performance standards after a documented improvement period of six months. The civil service commission shall rank civil servants annually within each career level. The bottom five percent of performers in each level shall be placed on a documented improvement period. If the improvement period is not successfully completed, the civil servant shall be dismissed. If the dismissal rate in any department exceeds eight percent in any year, the Audit Office shall conduct an independent audit. The audit shall verify that dismissals are based on performance and not on political motivation. The legislature shall establish by organic statute the performance metrics, evaluation procedures, improvement period requirements, and audit triggers.
+
+**(k) Civil service recruitment pipeline.** Recruitment to the civil service shall be drawn from Citizens who have completed the service obligation under Article 5(2). Only Citizens who achieve a Phase One evaluation score of four or higher on a five-point scale shall be eligible for civil service offers. The total number of civil service offers in any annual cycle shall not exceed five percent of the relevant service cohort. The civil service commission shall administer competitive examinations for selection within the eligible pool. The civil service commission shall exclude candidates who have a nuclear family member already serving in the same government office.
+
 ### Section 9. Direct Democracy
 
-**(a) Optional referendum.** Citizens may trigger a binding referendum on any enacted ordinary or organic statute. They must collect signatures from five percent of registered voters within ninety days of enactment. Signatures must come from at least three Local Authorities. If the referendum passes by a simple majority of valid votes and turnout exceeds forty percent, the law is repealed. Repeal referendums are binary yes-or-no votes. No counter-proposal is permitted for repeal referendums. For any statute affecting taxation, regulatory obligations, or property rights, upon certification by the Electoral Commission that the signature threshold has been met, the statute shall be suspended. It shall not take effect. If already in effect, it shall be stayed. This suspension lasts until the referendum result is certified. If the referendum results in repeal, the statute shall be void from inception. If the referendum results in retention, the statute shall take full effect from the date of certification. During the first five years following the effective date of this Constitution, the optional referendum under this subsection shall not apply to certain laws. These include budget and appropriations laws. They include laws implementing treaties ratified under Annex 5. They include laws enacted under a declared emergency under Article 9. They include privatization decrees issued under Article 12.
+**(a) Optional referendum.** Citizens may trigger a binding referendum on any enacted ordinary or organic statute. They must collect signatures from five percent of registered voters within ninety days of enactment. Signatures must come from at least three local Authorities. If the referendum passes by a simple majority of valid votes and turnout exceeds forty percent, the law is repealed. Repeal referendums are binary yes-or-no votes. No counter-proposal is permitted for repeal referendums. For any statute affecting taxation, regulatory obligations, or Property rights, upon certification by the Electoral Commission that the signature threshold has been met, the statute shall be suspended. It shall not take effect. If already in effect, it shall be stayed. This suspension lasts until the referendum result is certified. If the referendum results in repeal, the statute shall be void from inception. If the referendum results in retention, the statute shall take full effect from the date of certification. During the first five years following the effective date of this Constitution, the optional referendum under this subsection shall not apply to certain laws. These include budget and appropriations laws. They include laws implementing treaties ratified under Annex 5. They include laws enacted under a declared emergency under Article 9. They include privatization decrees issued under Article 12.
 
-**(b) Counter-proposal mechanism.** For citizen initiatives proposing new law, if a referendum is triggered, the legislature may offer one modified counter-proposal within thirty days. Voters receive a single ballot with three options: (1) the original initiative, (2) the counter-proposal, and (3) reject both. Voters mark preferences in order. If no option achieves a majority, second preferences of the lowest-ranked option are redistributed. Plurality wins after redistribution.
+**(b) Counter-proposal mechanism.** For Citizen initiatives proposing new law, if a referendum is triggered, the legislature may offer one modified counter-proposal within thirty days. Voters receive a single ballot with three options: (1) the original initiative, (2) the counter-proposal, and (3) reject both. Voters mark preferences in order. If no option achieves a majority, second preferences of the lowest-ranked option are redistributed. Plurality wins after redistribution.
 
 **(c) Advisory referendum.** Three percent of registered voters may petition for a non-binding advisory referendum on any matter of public policy. The petition must be submitted to the Electoral Commission with the required signatures verified by the Commission.
 
@@ -720,7 +724,7 @@ If the petition meets the signature threshold, the Electoral Commission shall pl
 
 **(d) Referendum types and thresholds.**
 
-Constitutional amendment: trigger per Article 11. Passing requires a majority of valid votes plus a majority of Local Authorities. Quorum is majority voter turnout.
+Constitutional amendment: trigger per Article 11. Passing requires a majority of valid votes plus a majority of local Authorities. Quorum is majority voter turnout.
 
 Optional referendum for law repeal: trigger by five percent signatures within ninety days. Passing requires a simple majority of valid votes. Binding if turnout exceeds forty percent, otherwise advisory.
 
@@ -732,17 +736,17 @@ Citizen initiative for new law: trigger by five percent signatures to introduce.
 
 **(e) Referendum dates.** A maximum of four referendum dates per year shall be scheduled for ordinary referendums. Time-bound referendums whose scheduling is mandated by this Constitution, including emergency continuation referendums, emergency extension referendums, and secession referendums under Article 10, are exempt from the four-date limit and shall be scheduled within the deadline prescribed by the provision that requires them.
 
-**(f) Recall.** Voters may recall a legislator by petition of ten percent of the legislator's constituents, followed by a referendum.
+**(f) Recall.** Voters may recall a legislator by petition of ten percent of the registered electorate of the legislator's District, followed by a referendum. In Districts electing more than one legislator, the petition must name the specific legislator sought to be recalled.
 
 **(g) Removal of legislators.** The legislature may expel a member by a two-thirds vote upon the member's criminal conviction or ethics violation.
 
-**(h) Automatic removal upon felony conviction.** Any elected official, appointed officer, judge, auditor, or militia officer who is convicted of a criminal offense constituting Aggression against the person of another and sentenced to imprisonment exceeding one year is automatically removed from office upon the finality of the conviction. No separate removal proceeding is required. Removal under this subsection does not preclude criminal prosecution, and criminal prosecution does not preclude removal under this subsection. Double jeopardy protections are not implicated by the concurrent operation of criminal proceedings and removal under this subsection.
+**(h) Automatic removal upon felony conviction.** Any elected official, appointed officer, judge, auditor, or militia officer who is convicted of a criminal offense constituting Aggression against the Person of another and sentenced to imprisonment exceeding one year is automatically removed from office upon the finality of the conviction. No separate removal proceeding is required. Removal under this subsection does not preclude criminal prosecution, and criminal prosecution does not preclude removal under this subsection. Double jeopardy protections are not implicated by the concurrent operation of criminal proceedings and removal under this subsection.
 
 ### Section 10. Anti-Backsliding and Electoral Integrity
 
 **(a) Entrenched electoral rules.** Rules governing elections may be amended only by a three-fourths legislative supermajority. This includes the electoral system. This includes district boundaries. This includes voting procedures. This includes referendum mechanisms. The amendment also requires a binding referendum. No change to electoral rules shall take effect within twelve months of any scheduled election.
 
-**(b) No guardian doctrine.** The armed forces shall have no constitutional role as guardian. The same applies to militia. The same applies to police. The same applies to intelligence services. The same applies to any person bearing state-issued arms. They have no role as protector. They have no role as arbiter. They have no role as overseer of the constitutional order. Their function is exclusively operational. This applies under civilian command. This applies within the scope authorized by law. Any doctrine purporting to authorize military or security forces to protect the constitutional order is void. Any order purporting this is void. Any instruction purporting this is void. This applies when they act independently of the elected civilian government. Such conduct also constitutes high treason.
+**(b) No guardian doctrine.** The armed forces shall have no constitutional role as guardian. The same applies to militia. The same applies to police. The same applies to intelligence services. The same applies to any Person bearing state-issued arms. They have no role as protector. They have no role as arbiter. They have no role as overseer of the constitutional order. Their function is exclusively operational. This applies under civilian command. This applies within the scope authorized by law. Any doctrine purporting to authorize military or security forces to protect the constitutional order is void. Any order purporting this is void. Any instruction purporting this is void. This applies when they act independently of the elected civilian government. Such conduct also constitutes high treason.
 
 **(c) Military mission limitation.** The sole constitutional mission of the armed forces is external defense against foreign armed threats.
 No military unit may be deployed for domestic law enforcement, crowd control, border enforcement, or internal security.
@@ -753,11 +757,32 @@ Failure to authorize requires immediate withdrawal.
 
 **(d) Political neutrality of armed forces.** Active-duty military personnel may not hold elected or appointed government office. They may not engage in political party activity. They may not make public political statements in uniform or invoking military rank. They may not serve in any political advisory role. Career military personnel must resign their commission at least twelve months before seeking any political office. Violation results in immediate dismissal. It also results in prohibition on future military service.
 
-**(e) Duty to refuse unlawful orders.** No person bearing state-issued arms may obey an order that is manifestly unconstitutional. A manifestly unconstitutional order is one that a reasonable person in the recipient's position would recognize as violating the express terms of this Constitution. Refusal to obey such an order is a complete defense to any charge of insubordination.
+**(e) Duty to refuse unlawful orders.** No Person bearing state-issued arms may obey an order that is manifestly unconstitutional. A manifestly unconstitutional order is one that a Reasonable Person in the recipient's position would recognize as violating the express terms of this Constitution. Refusal to obey such an order is a complete defense to any charge of insubordination.
 
 **(f) No guardianship clause.** This Constitution contains no guardianship clause. No doctrine of guardianship, tutelage, or supra-constitutional guardianship of any institution, branch, or body of government is recognized. All government authority derives exclusively from this Constitution as adopted and amended by the procedures set forth in this Constitution. No institution may claim authority to override, suspend, or act outside this Constitution on the ground of protecting the constitutional order.
 
----
+### Section 11. Standing Committees of the Legislature
+
+**(a) Establishment.** The legislature shall maintain five standing committees, each corresponding to one portfolio of the National Council as enumerated in Section 3(c) of this Article. The standing committees are: (1) Foreign Affairs Committee, (2) Security Committee, (3) Justice Committee, (4) Finance Committee, and (5) General Administration Committee.
+
+**(b) Composition.** Each standing committee shall consist of twenty-one members. Each committee shall be divided into three drafting subcommittees of seven members each. The National Council may, by majority vote, reorganize the drafting subcommittees within each standing committee, provided that each drafting subcommittee continues to consist of seven members and continues to comply with the diversity requirements of this Section.
+
+**(c) Diversity.** When three or more political parties are represented in the legislature, each standing committee and each drafting subcommittee shall include members of at least three political parties. No single political party shall hold more than ten seats on any standing committee. No single political party shall hold more than three seats on any drafting subcommittee.
+
+**(d) Allocation.** The allocation of seats on standing committees and drafting subcommittees among political parties shall be conducted by the Sainte-Laguë method prescribed in Organic Statute 700(13). Ties shall be resolved by public lot conducted by the Electoral Commission.
+
+**(e) Fallback for party dominance.** If a single political party holds fifty-three or more seats in the legislature, the cap on seats per party in subsection (c) is suspended for that legislative term. The three-party minimum remains in effect.
+
+**(f) Fallback for party scarcity.** If fewer than three political parties are represented in the legislature, the three-party minimum in subsection (c) is suspended for that legislative term. The cap on seats per party remains in effect.
+
+**(g) Independents.** Legislators not affiliated with any registered political party do not count toward the three-party minimum. They may serve on standing committees and drafting subcommittees. They shall be allocated by lot among the remaining seats after party allocations are completed.
+
+**(h) Committee chairs.** Each standing committee shall elect a chair from among its members. The chair shall serve for one year and may not serve consecutive terms as chair. No legislator may chair more than one standing committee during a single legislative term.
+
+**(i) Open amendments.** Any member of a standing committee may propose amendments to any bill under consideration by that committee. The chair may not block consideration of an amendment. Any five members of a standing committee may force a committee vote on any matter within fifteen days of the demand.
+
+**(j) Decisions.** Standing committees and drafting subcommittees shall decide by simple majority of their members. A standing committee recommends action to the full legislature. A standing committee does not possess the authority to block legislation from proceeding to the floor, subject to the reporting deadline in Section 4(c)(2) of this Article.
+
 
 ## Article 5: Collective Functions
 
@@ -783,7 +808,7 @@ Any government function that the private sector can provide must be privatized. 
 
 **(a) Exclusive constitutional function.** National defense against foreign armed threats is an exclusive constitutional function that may not be privatized. The Republic shall maintain armed forces for the sole purpose of self-defense and the defense of allies bound by mutual defense treaty ratified under Article 11.
 
-**(b) Universal militia service.** All Citizens shall complete an initial period of militia training lasting sixteen weeks, with no distinction based on sex. Militia service is organized in three age tiers:
+**(b) Universal security service.** All Citizens shall complete an initial period of service in the armed forces or police force lasting sixteen weeks, with no distinction based on sex. The armed forces include land forces, naval forces, air forces, and cyber forces. The security service obligation also encompasses the police force and the border guard. Security service is organized in three age tiers:
 
 **Tier A (ages 18 through 23):** Annual refresher training.
 
@@ -791,15 +816,15 @@ Any government function that the private sector can provide must be privatized. 
 
 **Tier C (ages 31 through 40):** Biennial refresher training.
 
-A militia member may keep a service weapon at home only while current on refresher training requirements. Psychological evaluation of militia members is required only upon criminal charge, not on a periodic basis.
+A service member may keep a service weapon at home only while current on refresher training requirements. Psychological evaluation of security service members is required only upon criminal charge, not on a periodic basis.
 
-**(c) Alternative service.** A Citizen who objects to bearing arms on grounds of conscience shall complete a period of civilian alternative service equal in duration to the militia training obligation. A Citizen whose medical condition limits participation in standard militia training shall complete alternative service appropriate to the limitation, as certified by military medical or psychological officers. Medical exemptions are granted only upon certification by military medical or psychological officers.
+**(c) Alternative service.** A Citizen who objects to bearing arms on grounds of conscience shall complete a period of civilian alternative service equal in duration to the security service obligation. A Citizen whose medical condition limits participation in standard security service shall complete alternative service appropriate to the limitation, as certified by military medical or psychological officers. Medical exemptions are granted only upon certification by military medical or psychological officers.
 
-**(d) Career military.** Service in the career military is voluntary. No person shall be compelled to serve in the career military against their will.
+**(d) Career service.** Service in the standing career armed forces is voluntary. Service in the standing career police force is voluntary. Service in the standing career border guard is voluntary. No Person shall be compelled to serve in any career security force against their will.
 
-**(e) Cyber defense.** The legislature shall provide by statute for a cyber defense militia as a parallel track to conventional militia service. Cyber defense militia members shall receive training in the defense of government and critical infrastructure against cyberattack. Additional provisions governing the cyber defense militia are set forth in Annex 2.
+**(e) Cyber defense.** The legislature shall provide by statute for a cyber defense service as a parallel track to conventional security service. Cyber defense service members shall receive training in the defense of government and critical infrastructure against cyberattack. Additional provisions governing the cyber defense service are set forth in Annex 2.
 
-**(f) Medical exemptions.** Only military medical or psychological officers may grant medical exemptions from militia training. No other authority may issue medical exemptions.
+**(f) Medical exemptions.** Only military medical or psychological officers may grant medical exemptions from security service training. Police medical officers may grant medical exemptions from police service training. No other authority may issue medical exemptions.
 
  **(g)** The Republic may participate in collective security actions authorized by the United Nations Security Council, provided that: (1) such participation is approved by a three-fifths majority of the legislature; (2) the commitment of forces is proportionate to the threat; and (3) the Republic may withdraw from such participation at any time by majority vote of the legislature.
 
@@ -807,7 +832,7 @@ A militia member may keep a service weapon at home only while current on refresh
 
 ### Section 3. Constitutional Defense of Democratic Order
 
-**(a) No guardianship doctrine.** The armed forces, militia, police, intelligence services, and any person bearing state-issued arms shall have no constitutional role as guardian of the constitutional order. They shall have no constitutional role as protector of the constitutional order. They shall have no constitutional role as arbiter of the constitutional order. They shall have no constitutional role as overseer of the constitutional order.
+**(a) No guardianship doctrine.** The armed forces, militia, police, intelligence services, and any Person bearing state-issued arms shall have no constitutional role as guardian of the constitutional order. They shall have no constitutional role as protector of the constitutional order. They shall have no constitutional role as arbiter of the constitutional order. They shall have no constitutional role as overseer of the constitutional order.
 
 Their function is exclusively operational. Their function is under civilian command. Their function is within the scope authorized by law.
 
@@ -834,13 +859,13 @@ It also results in prohibition on future military service.
 
 **(d) Oath to the Constitution.** All military, police, intelligence, and security personnel shall swear an oath to defend this Constitution against all enemies, foreign and domestic.
 They shall also swear to obey only lawful orders consistent with this Constitution.
-No person bearing state-issued arms may obey an order that is manifestly unconstitutional.
+No Person bearing state-issued arms may obey an order that is manifestly unconstitutional.
 The duty to refuse unlawful orders is affirmative and non-delegable.
 
-A manifestly unconstitutional order is one that a reasonable person in the recipient's position would recognize as violating the express terms of this Constitution.
+A manifestly unconstitutional order is one that a Reasonable Person in the recipient's position would recognize as violating the express terms of this Constitution.
 Refusal to obey such an order is a complete defense to any charge of insubordination.
 
-**(e) High treason against the constitutional order.** Any person commits the crime of high treason against the constitutional order when that person uses armed force. The person may also use unauthorized exercise of military powers. The person may also use unauthorized exercise of security powers. When doing so, the person attempts any of the following:
+**(e) High treason against the constitutional order.** Any Person commits the crime of high treason against the constitutional order when that Person uses armed force. The Person may also use unauthorized exercise of military powers. The Person may also use unauthorized exercise of security powers. When doing so, the Person attempts any of the following:
 
 **(1)** overthrow this Constitution;
 **(1)** suspend this Constitution;
@@ -862,9 +887,9 @@ They include the National Prosperity Fund Board.
 
 **(4)** coerce any constitutional organ into exercising its powers under duress.
 
-For purposes of this section, "any person" includes private military contractors. It also includes government-contracted security personnel. It also includes any person armed at government expense. It also includes any person performing security functions on behalf of any government entity.
+For purposes of this section, "any Person" includes private military contractors. It also includes government-contracted security personnel. It also includes any Person armed at government expense. It also includes any Person performing security functions on behalf of any government entity.
 
-Unconstitutional seizure of power also includes the installation of a government through systematic foreign interference with the electoral process. The Constitutional Court must verify such interference upon petition by any three Local Authorities. The Court shall apply a strict standard. The interference must have been material to the election outcome. The interference must have been conducted by a foreign state. The interference must have been at the direction of a foreign state.
+Unconstitutional seizure of power also includes the installation of a government through systematic foreign interference with the electoral process. The Constitutional Court must verify such interference upon petition by any three local Authorities. The Court shall apply a strict standard. The interference must have been material to the election outcome. The interference must have been conducted by a foreign state. The interference must have been at the direction of a foreign state.
 
 Political advocacy, protest, civil disobedience, electoral campaigns, and advocacy for constitutional change under Article 11 shall never constitute high treason. This includes mass demonstrations. This is true regardless of the political context. This is true regardless of the scale of public disruption. This is true regardless of any incidental confrontation with law enforcement. Only the organized, armed, and deliberate seizure of state power falls within this provision.
 
@@ -879,17 +904,17 @@ This duty applies only when all of the following conditions are met:
 
 **(3)** the resistance ceases immediately upon restoration of constitutional order.
 
-If any constitutional organ is operating under duress, threat, or control by persons who have seized power unconstitutionally, all constitutional organs are deemed unable to function for purposes of this provision.
+If any constitutional organ is operating under duress, threat, or control by Persons who have seized power unconstitutionally, all constitutional organs are deemed unable to function for purposes of this provision.
 This applies regardless of whether some individual institutions continue nominal operations.
 Acts of resistance under this provision shall not constitute any criminal offense.
 
 **(g) Automatic international consequences.** The Republic shall include in all bilateral and multilateral treaties an anti-coup clause providing that:
 
-**(1)** unconstitutional seizure of power by any person or group constitutes a material breach triggering automatic suspension of treaty benefits;
+**(1)** unconstitutional seizure of power by any Person or group constitutes a material breach triggering automatic suspension of treaty benefits;
 
 **(2)** the legitimate constitutional government or its representatives retains standing to act on behalf of the Republic internationally regardless of factual control; and
 
-**(3)** no person or group that has seized power unconstitutionally may access state assets, accounts, or treaty benefits.
+**(3)** no Person or group that has seized power unconstitutionally may access state assets, accounts, or treaty benefits.
 
 The legislature shall provide by statute for automatic request for suspension from international organizations upon any unconstitutional seizure.
 It shall also provide for freezing of Republic assets held abroad against unauthorized access.
@@ -907,9 +932,9 @@ The state shall maintain police forces for response and investigation of crimina
 Licensed private investigation firms may investigate crimes on behalf of victims.
 They may gather evidence to the criminal standard.
 They may present evidence to prosecutors and courts.
-They may make citizen's arrests with supporting evidence.
+They may make Citizen's arrests with supporting evidence.
 State police remain the default and fallback authority.
-Competing private security firms may operate. Their jurisdiction is over client property only. They must have mandatory liability insurance requirements.
+Competing private security firms may operate. Their jurisdiction is over client Property only. They shall bear strict liability for Quantifiable Harm caused by their operations. The legislature may require proof of financial responsibility by statute, but no law shall require liability insurance where equivalent financial assurance is demonstrated.
 
 ### Section 5. Courts
 
@@ -919,15 +944,15 @@ The state shall maintain courts for contract enforcement and defense of natural 
 
 **(a) Inter-city and highway roads.** Inter-city and highway roads shall be privatized within ten years of the adoption of this Constitution. The legislature shall provide for build-operate-transfer arrangements and transition rules by statute.
 
-**(b) Urban and Local roads.** Streets, sidewalks, and local access roads within Local boundaries are the responsibility of the Local Authority. A Local Authority may maintain such roads directly or contract maintenance to private operators, funded from Local land value fee revenue. A Local Authority may not impose tolls on urban roads. Funding for urban roads comes exclusively from the land value fee and general Local revenue.
+**(b) Urban and local roads.** Streets, sidewalks, and local access roads within local boundaries are the responsibility of the Local Authority. A Local Authority may maintain such roads directly or contract maintenance to private operators, funded from local land value fee revenue. A Local Authority may not impose tolls on urban roads. Funding for urban roads comes exclusively from the land value fee and general local revenue.
 
 ### Section 7. Fire Protection
 
-Fire protection shall be provided on a market basis through insurance and strict liability. Property owners bear full tort liability for fire spread to neighboring properties. No forced service obligation applies to private fire protection companies. The legislature may provide by statute for a centralized dispatch system. It may also provide a mechanism for billing non-subscribers at premium rates. Until private fire protection services achieve coverage of at least eighty percent of the population, a Local Authority may provide fire protection services. Coverage of eighty percent must be certified annually by the Audit Office. Such services are funded from the Local land value fee. The Local Authority shall contract operational services to private providers where feasible. This transitional authority expires upon certification of eighty percent private coverage.
+Fire protection shall be provided on a market basis through insurance and strict liability. Property owners bear full tort liability for fire spread to neighboring Properties. No forced service obligation applies to private fire protection companies. The legislature may provide by statute for a centralized dispatch system. It may also provide a mechanism for billing non-subscribers at premium rates. A Local Authority may provide fire protection services only during a transitional period. The transitional period ends on the earlier of two dates. The first is the date on which eighty percent of Properties within the Local Authority are within the published response time of at least one Private Fire Company, as certified annually by the Audit Office under statute. The second is the mandatory privatization deadline applicable under Article 12, except to the extent that Article 12(17) suspends that deadline. Such transitional services are funded from the local land value fee. The Local Authority shall contract operational services to private providers when at least one private provider is available. This transitional authority expires immediately upon the earlier date.
 
 ### Section 8. Border Policy
 
-The Republic shall maintain open borders. Entry does not require prior authorization. Registration with the Republic is a prerequisite for employment. It is also a prerequisite for property acquisition. It is also a prerequisite for participation in statutory programs. Registration is not a condition of entry.
+The Republic shall maintain open borders. Entry does not require prior authorization. Registration with the Republic is a prerequisite for employment. It is also a prerequisite for Property acquisition. It is also a prerequisite for participation in statutory programs. Registration is not a condition of entry.
 
 ### Section 9. Currency Board
 
@@ -952,28 +977,28 @@ The legislature shall enact the voucher and tax-rebate framework within one year
 
 **(a) Authorized programs.** The legislature may establish statutory programs by statute. These programs cover healthcare. They cover retirement savings. They cover unemployment insurance. These programs are collective-function exceptions. They are not entitlements.
 
-**(b) Healthcare.** The legislature may establish a healthcare system. The system may provide individual savings accounts. It may provide subsidized insurance. It may provide a safety net for indigent persons. All such components are subject to an opt-out guarantee under subsection (d).
+**(b) Healthcare.** The legislature may establish a healthcare system. The system may provide individual savings accounts. It may provide subsidized insurance. It may provide a safety net for indigent Persons. All such components are subject to an opt-out guarantee under subsection (d).
 
-**(c) Retirement savings.** The legislature may establish a three-pillar retirement system. The system consists of three pillars. Pillar A is a tax-funded basic pension for eligible persons. Pillar B is an individual savings account. It is funded from the worker's own compensation through default enrollment. Pillar C is voluntary private savings. The initial statutory contribution rate for Pillar B may not exceed ten percent of compensation. Employers may offer voluntary matching contributions. No mandate applies. Pillar B accounts are individual property. The government may not seize or redirect Pillar B accounts.
+**(c) Retirement savings.** The legislature may establish a three-pillar retirement system. The system consists of three pillars. Pillar A is a tax-funded basic pension for eligible Persons. Pillar B is an individual savings account. It is funded from the worker's own compensation through default enrollment. Pillar C is voluntary private savings. The initial statutory contribution rate for Pillar B may not exceed ten percent of compensation. Employers may offer voluntary matching contributions. No mandate applies. Pillar B accounts are individual Property. The government may not seize or redirect Pillar B accounts.
 
 **(c-1) Unemployment insurance.** The legislature may establish by statute a framework for unemployment insurance provided exclusively through private unemployment mutuals operating under default enrollment.
 A worker may opt out of the private unemployment insurance system at any time.
 Opting out waives access to any last-resort unemployment assistance funded from general revenue.
 
-Accounts held by a worker within a private unemployment mutual are the portable property of the worker.
+Accounts held by a worker within a private unemployment mutual are the portable Property of the worker.
 No mutual may impose a penalty, fee, or delay on the transfer of a worker's account to another mutual.
 
 Unemployment insurance under this subsection is not an individual-account program.
 It is not counted toward the combined individual-account contribution limit in subsection (g).
 
-Contributions paid into a private unemployment mutual are held in accounts that are the property of the contributing worker within the mutual.
+Contributions paid into a private unemployment mutual are held in accounts that are the Property of the contributing worker within the mutual.
 The government may not seize or redirect them.
 
 **(d) Opt-out guarantee.** Two categories of opt-out are recognized:
 
 Safety-net programs, including any redistributive tax-funded component, shall not impose compulsory participation. Opt-out shall always be available, waiving safety-net access only.
 
-Individual-account programs, including worker-funded savings accounts, operate under default enrollment. Accounts are individual property that the government may not seize or redirect. Opt-out is available by statute and waives safety-net access only. Contributions cease upon opt-out.
+Individual-account programs, including worker-funded savings accounts, operate under default enrollment. Accounts are individual Property that the government may not seize or redirect. Opt-out is available by statute and waives safety-net access only. Contributions cease upon opt-out.
 
 **(e) Individual-account exclusions from spending cap.** The following programs are the exclusive and exhaustive list of individual-account programs excluded from the peacetime spending cap of fifteen percent of gross domestic product:
 
@@ -1007,8 +1032,7 @@ Total combined safety-net expenditure may not exceed two percent of gross domest
 
 If projected expenditure exceeds this ceiling, benefits are proportionally reduced for all recipients. Benefits may not be reduced below the five-year rolling average of the basic needs basket cost. The average is adjusted for inflation. Any statutory change to the eligibility threshold requires three-fifths vote of the National Assembly. The ceiling may not be raised without constitutional amendment.
 
-**(i) Civil registration and parental duty.** The legislature may provide by statute for civil registration of marriages, births, and deaths. Such registration serves as an administrative record. The legislature may provide for enforcement of parental duty of care toward minor children. The duty is derived from a guardian's voluntary assumption of responsibility creating dependency. Neglect of such duty constitutes aggression by omission against a dependent unable to self-defend. No government definition of family structure shall exist. No benefits or penalties based on family composition shall exist.
----
+**(i) Civil registration and parental duty.** The legislature may provide by statute for civil registration of marriages, births, and deaths. Such registration serves as an administrative record. The legislature may provide for enforcement of parental duty of care toward minor children. The duty is derived from a guardian's voluntary assumption of responsibility creating dependency. Neglect of such duty constitutes Aggression by omission against a dependent unable to self-defend. No government definition of family structure shall exist. No benefits or penalties based on family composition shall exist.
 
 ## Article 6: Economic Framework
 
@@ -1040,7 +1064,7 @@ No law shall criminalize consensual conduct between competent Adults that causes
 
 ### Section 5. Right to Work
 
-No person shall be compelled to join or fund any association as a condition of employment or economic activity. Employment is at-will by default.
+No Person shall be compelled to join or fund any association as a condition of employment or economic activity. Employment is at-will by default.
 
 ### Section 6. Property Rights
 
@@ -1052,7 +1076,7 @@ A government action that causes a substantial reduction in the value of Property
 
 ### Section 8. Currency Board Cross-Reference
 
-The Currency Board is set up under Article 5, Section 9.
+The Currency Board is set up under Article 5(9).
 The legislature shall provide by statute for a banking resolution fund paid for by bank levies.
 The legislature shall also provide a bail-in hierarchy.
 Under that hierarchy, shareholders bear losses before creditors.
@@ -1079,17 +1103,17 @@ That certificate shall meet any degree or skill test rule under this Section.
 
 All government authorization of economic activity follows a three-tier system.
 
-**(a) Tier 1: Registration (default).** A person intending to operate an economic activity shall notify the government. The registration is recorded within five business days. No substantive review and no approval are required. All activities not classified as Tier 2 or Tier 3 fall under Tier 1.
+**(a) Tier 1: Registration (default).** A Person intending to operate an economic activity shall notify the government. The registration is recorded within five business days. No substantive review and no approval are required. All activities not classified as Tier 2 or Tier 3 fall under Tier 1.
 
-**(b) Tier 2: Standards-Based License.** A Tier 2 license is required only for activities where failure to meet published objective standards creates a measurable risk of physical harm or financial loss exceeding the statutory threshold to persons other than the operator. Published objective standards apply. Any applicant meeting the standards receives a license within thirty days. Denial requires written reasons and is subject to judicial review. No Tier 2 license may be conditioned on membership in any association, completion of any specific educational program, or any criterion not directly related to the published objective safety or financial standard. The financial loss threshold for Tier 2 qualification may not be set below seven times the national median annual income per incident. The legislature may raise but not lower this floor.
+**(b) Tier 2: Standards-Based License.** A Tier 2 license is required only for activities where failure to meet published objective standards creates a measurable risk of physical harm or financial loss exceeding the statutory threshold to Persons other than the operator. Published objective standards apply. Any applicant meeting the standards receives a license within thirty days. Denial requires written reasons and is subject to judicial review. No Tier 2 license may be conditioned on membership in any association, completion of any specific educational program, or any criterion not directly related to the published objective safety or financial standard. The financial loss threshold for Tier 2 qualification may not be set below seven times the national median annual income per incident. The legislature may raise but not lower this floor.
 
-The addition of any activity to the Tier 2 list requires: (1) government demonstration by clear and convincing evidence that the activity creates measurable risk of physical harm or financial loss exceeding the statutory threshold to persons other than the operator; (2) published economic analysis demonstrating that less restrictive alternatives are insufficient; (3) three-fifths vote of the National Assembly; and (4) a ten-year sunset on each Tier 2 listing, after which reauthorization requires a fresh demonstration of necessity and three-fifths vote of the National Assembly. Any person may challenge a Tier 2 classification in the Administrative Court.
+The addition of any activity to the Tier 2 list requires: (1) government demonstration by clear and convincing evidence that the activity creates measurable risk of physical harm or financial loss exceeding the statutory threshold to Persons other than the operator; (2) published economic analysis demonstrating that less restrictive alternatives are insufficient; (3) three-fifths vote of the National Assembly; and (4) a ten-year sunset on each Tier 2 listing, after which reauthorization requires a fresh demonstration of necessity and three-fifths vote of the National Assembly. Any Person may challenge a Tier 2 classification in the Administrative Court.
 
 **(c) Tier 3: Competitive Authorization.** A Tier 3 authorization is required only for resources where physical or legal constraints limit concurrent operators to fewer than three. The exhaustive list of such resources includes radio spectrum, public rights-of-way, and natural monopoly infrastructure. Allocation is by transparent market mechanism such as auction or competitive tender. Exclusivity requires two-thirds legislative vote and published economic analysis. No discretionary selection on subjective criteria is permitted.
 
-**(d) Burden of proof.** The government must demonstrate by clear and convincing evidence that an activity requires Tier 2 or Tier 3 classification. Any person may challenge classification in court.
+**(d) Burden of proof.** The government must demonstrate by clear and convincing evidence that an activity requires Tier 2 or Tier 3 classification. Any Person may challenge classification in court.
 
-**(e) Anti-cronyism safeguards.** All authorizations shall be published within ten days of issuance. Renewal criteria shall be published before the initial grant. No authorization grants immunity from competition. Any affected person has standing for judicial review. Authorization term limits are set by statute.
+**(e) Anti-cronyism safeguards.** All authorizations shall be published within ten days of issuance. Renewal criteria shall be published before the initial grant. No authorization grants immunity from competition. Any affected Person has standing for judicial review. Authorization term limits are set by statute.
 
 **(f) Critical infrastructure operating licenses.** For natural monopoly infrastructure including power grids, water systems, ports, and airports, the legislature may authorize build-operate-transfer arrangements. Terminal compensation is based on actual capital recovery only. No replacement cost or market value is included in terminal payments. Mandatory open access to competitors on published cost-oriented terms is required.
 
@@ -1107,11 +1131,11 @@ No law may require use of a specific arbitration provider.
 
 ### Section 13. Taxation
 
-**(a) Primary revenue base.** A consumption tax, levied on the final sale of goods and services to the end consumer, shall be the primary source of national revenue. The consumption tax base shall encompass every retail transaction of goods and services within the Republic, including transactions settled in cash and transactions by persons not otherwise registered for any tax purpose, so that every participant in the economy contributes. No exemption, reduced rate, or zero rate shall be enacted for any category of goods, services, person, industry, or region.
+**(a) Primary revenue base.** A consumption tax, levied on the final sale of goods and services to the end consumer, shall be the primary source of national revenue. The consumption tax base shall encompass every retail transaction of goods and services within the Republic, including transactions settled in cash and transactions by Persons not otherwise registered for any tax purpose, so that every participant in the economy contributes. No exemption, reduced rate, or zero rate shall be enacted for any category of goods, services, Person, industry, or region.
 
-**(b) Flat income tax.** A flat income tax shall be levied on natural persons and on legal entities. The rate applicable to natural persons and the rate applicable to legal entities shall be identical, and the rules governing the computation of taxable income shall be the same for all taxpayers. No graduated rate, bracket, or preferential rate shall apply to any person, industry, region, or category of income, except the consumption tax credit established in subsection (d). Retained or reinvested earnings of legal entities are taxed at zero percent. Tax on entity earnings shall become due only upon distribution.
+**(b) Flat income tax.** A flat income tax shall be levied on natural Persons and on legal entities. The rate applicable to natural Persons and the rate applicable to legal entities shall be identical, and the rules governing the computation of taxable income shall be the same for all taxpayers. No graduated rate, bracket, or preferential rate shall apply to any Person, industry, region, or category of income, except the consumption tax credit established in subsection (d). Retained or reinvested earnings of legal entities are taxed at zero percent. Tax on entity earnings shall become due only upon distribution.
 
-**(c) Constitutional rate cap.** The consumption tax rate and the flat income tax rate shall each be set by statute. Neither rate may exceed twenty percent. The legislature may lower either rate by ordinary statute at any time. An increase to either rate requires a three-fifths vote of the National Assembly. The flat income tax rate shall be identical as between natural persons and legal entities. The consumption tax rate and the flat income tax rate need not be identical to each other.
+**(c) Constitutional rate cap.** The consumption tax rate and the flat income tax rate shall each be set by statute. Neither rate may exceed twenty percent. The legislature may lower either rate by ordinary statute at any time. An increase to either rate requires a three-fifths vote of the National Assembly. The flat income tax rate shall be identical as between natural Persons and legal entities. The consumption tax rate and the flat income tax rate need not be identical to each other.
 
 **(d) Consumption tax credit.** Consumption tax paid by a taxpayer during a fiscal year shall be creditable against that taxpayer's income tax liability for the same fiscal year. The credit may not exceed the income tax liability. No refund shall be paid for any credit in excess of liability, and no negative tax shall result. Unused credit may be carried forward for up to five fiscal years. No interest shall accrue on carried-forward credit. The legislature shall provide by statute the procedures for credit verification, including a certified digital receipt generated for every consumption transaction.
 
@@ -1119,7 +1143,7 @@ No law may require use of a specific arbitration provider.
 
 **(f) Prohibited national taxes.** No law shall impose, at the national level: (1) a payroll tax; (2) a wealth tax; (3) an estate tax; (4) an inheritance tax; or (5) a gift tax. The national government shall derive its revenue exclusively from the consumption tax, the flat income tax, user fees authorized under Section 14, and the national land value fee authorized under Section 15.
 
-**(g) Land value fee preserved.** The land value fee established under Section 15 is a source of revenue for Local government pursuant to Annex 10, Section 5, and is not a wealth tax. The prohibitions in subsection (f) shall not apply to the land value fee.
+**(g) Land value fee preserved.** The land value fee established under Section 15 is a source of revenue for local government pursuant to Annex 10(5), and is not a wealth tax. The prohibitions in subsection (f) shall not apply to the land value fee.
 
 **(h) Five-year reconfirmation.** The consumption tax rate and the flat income tax rate set by statute shall each be subject to a five-year reconfirmation requirement. Failure to reconfirm by the end of a five-year cycle shall not alter the rate. The previously confirmed rate shall continue in force until the legislature reconfirms or changes it by statute.
 
@@ -1141,7 +1165,7 @@ User fees for government services shall meet all of the following conditions:
 
 **(e)** Total user-fee revenue deposited in the general fund may not exceed four percent of total government revenue in any fiscal year.
 
-**(f)** The legislature may by statute designate specified cost-recovery institutions as revolving-fund institutions. Such institutions may include the national accreditation body. They may include the customs documentation authority. They may include the courts. They may include the investor dispute chamber. They may include the public registries of intellectual property. They may include the public registries of real property. They may include the public registries of business entities.
+**(f)** The legislature may by statute designate specified cost-recovery institutions as revolving-fund institutions. Such institutions may include the national accreditation body. They may include the customs documentation authority. They may include the courts. They may include the investor dispute chamber. They may include the public registries of intellectual property. They may include the public registries of real Property. They may include the public registries of business entities.
 
 A revolving-fund institution shall hold the fees it collects in a ring-fenced fund. This fund is used exclusively to meet the verified reasonable cost of providing its services. The following safeguards apply:
 
@@ -1155,24 +1179,24 @@ A revolving-fund institution shall hold the fees it collects in a ring-fenced fu
 
 **(5)** the Fiscal Council shall certify the fee schedule. The Fiscal Council may reduce any fee it finds to exceed verified reasonable cost.
 
-**(g)** Fees shall be waived for any person who demonstrates indigence to the standard set by statute.
+**(g)** Fees shall be waived for any Person who demonstrates indigence to the standard set by statute.
 This applies in any proceeding before a court or the Constitutional Court.
-This also applies for any constitutional challenge brought under Article 7, Section 10.
-No person shall be denied access to a court or to the Constitutional Court on the ground of inability to pay a fee.
+This also applies for any constitutional challenge brought under Article 7(10).
+No Person shall be denied access to a court or to the Constitutional Court on the ground of inability to pay a fee.
 
 **(h)** Revenue held in ring-fenced revolving funds under subsection (f) is pass-through revenue and is excluded from the calculation of the four-percent ceiling in subsection (e).
 
 ### Section 15. Land Value Fee
 
-**(a) Rate limits.** The national land value fee rate may not exceed one and one-half percent of assessed unimproved land value per annum. Local land value fee rates may not exceed one percent. Combined national and Local rates may not exceed two and one-half percent. If combined rates would exceed two and one-half percent, the Local rate is reduced proportionally to meet the combined cap. The national rate applies uniformly and is not affected by Local rate choices.
+**(a) Rate limits.** The national land value fee rate may not exceed one and one-half percent of assessed unimproved land value per year. local land value fee rates may not exceed one percent. Combined national and local rates may not exceed two and one-half percent. If combined rates would exceed two and one-half percent, the local rate is reduced proportionally to meet the combined cap. The national rate applies uniformly and is not affected by local rate choices.
 
 **(b) Valuation.** Valuation is performed by an independent authority using a published algorithmic method based on comparable unimproved land transactions. No discretionary assessment is permitted.
 
-**(c) Revenue use.** Revenue from the land value fee may be used only for road and infrastructure maintenance, land registration and cadastral services, and general Local administration. No land value fee revenue may be transferred to the national treasury or used for unrelated purposes.
+**(c) Revenue use.** Revenue from the land value fee may be used only for road and infrastructure maintenance, land registration and cadastral services, and general local administration. No land value fee revenue may be transferred to the national treasury or used for unrelated purposes.
 
 ### Section 16. Anti-Cronyism
 
-**(a) Law of general application.** All laws shall be of general application. No law may target a specific person, company, industry, or region.
+**(a) Law of general application.** All laws shall be of general application. No law may target a specific Person, company, industry, or region.
 
 **(b) Government guarantee cap.** Total government guarantees of private-sector debt, both explicit and implicit, may not exceed five percent of gross domestic product. Every guarantee must be scored at its actuarial expected cost and counted against the spending cap in the year issued, as determined by the Fiscal Council. Annual public disclosure of all outstanding guarantees with probability-weighted cost estimates is required. No guarantee may be issued for a project that qualifies for build-operate-transfer privatization or private financing without guarantee.
 
@@ -1182,7 +1206,7 @@ No person shall be denied access to a court or to the Constitutional Court on th
 
 ### Section 17. Intellectual Property Minimalism
 
-Intellectual property protections shall not exceed international treaty minimums without two-thirds legislative supermajority.
+Intellectual Property protections shall not exceed international treaty minimums without two-thirds legislative supermajority.
 
 ### Section 18. Defense Procurement
 
@@ -1190,7 +1214,7 @@ The government may offer time-limited prize payments for solutions to identified
 
 The government may also enter advance market commitments. Under such commitments, the government commits to purchase a specified number of units meeting published specifications at a set price. This commitment is awarded to the first to deliver. No lending, no subsidies, and no ongoing exclusive relationship is permitted.
 
-All procurement must follow the law of general application. For major platforms including ships, aircraft, and satellites, the legislature may authorize multi-year procurement contracts via competitive bidding. These contracts require enhanced anti-corruption safeguards. Those safeguards include independent technical review. They also include milestone payments. They also include public reporting, as set by statutory threshold.
+All procurement must follow the law of general application. For major platforms including ships, aircraft, and satellites, the legislature may authorize multi-year procurement contracts through competitive bidding. These contracts require enhanced anti-corruption safeguards. Those safeguards include independent technical review. They also include milestone payments. They also include public reporting, as set by statutory threshold.
 
 ### Section 19. Export Competitiveness
 
@@ -1207,7 +1231,7 @@ Investments registered under a ten-year stabilization program are guaranteed reg
 
 **(c) Exclusions from the spending cap.** The following are excluded from the spending cap: (1) individual-account transfers, including healthcare savings accounts, subsidized health insurance accounts, and Pillar B retirement savings accounts, which are private Property of the account holder; (2) court-ordered judgments for violations of constitutional rights, which are constitutional obligations and not discretionary spending; and (3) pass-through spending from ring-fenced revolving funds held by cost-recovery institutions designated under Section 14, subsection (6), being fee revenue collected and held solely to meet the verified reasonable cost of the services that generated the fees and not exceeding that verified reasonable cost in any fiscal year.
 
-**(d) Court-ordered policy liabilities.** Court-ordered judgments for breach of contract, regulatory takings, and ordinary negligence torts are included within the spending cap. If total court-ordered policy liabilities exceed one-half of one percent of gross domestic product in any fiscal year, the Fiscal Council shall certify and the legislature must appropriate a supplementary claims fund allocation within sixty days. The government claims fund floor may not be reduced below the higher of the prior year's total claims paid or the three-year rolling average of claims paid.
+**(d) Court-ordered policy liabilities.** Court-ordered judgments for breach of contract, regulatory takings, and ordinary negligence torts are included within the spending cap. If total court-ordered policy liabilities exceed one-half of one percent of gross domestic product in any fiscal year, the Fiscal Council shall certify and the legislature must appropriate a supplementary claims fund allocation within sixty days. Any claims fund floor for such liabilities shall be based on the Fiscal Council's forward-looking estimate of projected liabilities and payment timing risk for the next fiscal year. It shall not be keyed automatically to prior-year payouts.
 
 **(e) Escape clause.** During a declared emergency under Article 9 or when gross domestic product contracts by more than one percent, the debt brake and spending cap may be exceeded with a mandatory amortization schedule over five to ten years. The Fiscal Council certifies escape activation independently.
 
@@ -1317,49 +1341,50 @@ Second, judicial authorization for data access.
 Third, beneficial ownership inquiries under the conditions stated in the preceding paragraph.
 
 Fourth, purpose limitation to the prevention and detection of fraud, coercion, theft, money laundering, terrorist financing, and proliferation financing.
----
 
 ## Article 7: Criminal Justice
 
 ### Section 1. Criminal Categories
 
-All criminal offenses are derived from the non-aggression principle set forth in Article 1, Section 2. Only conduct that constitutes Aggression, or that causes Quantifiable Harm as defined in Article 1, Section 1, may be criminalized. No Peaceful Activity may be criminalized. The criminal categories are as follows:
+All criminal offenses are derived from the non-aggression principle set forth in Article 1(2). Only conduct that constitutes Aggression, or that causes Quantifiable Harm as defined in Article 1(1), may be criminalized. No Peaceful Activity may be criminalized. The criminal categories are as follows:
 
-**(a) Crimes against property.** Theft is the unlawful taking of Property of another with intent to permanently deprive the owner. Fraud is a knowing false representation of a material fact with intent to induce reliance, causing financial loss to the victim. Vandalism is the intentional destruction or damage of Property of another. Trespass is the unlawful physical intrusion upon the Property of another after the owner has withdrawn consent.
+**(a) Crimes against Property.** Theft is the unlawful taking of Property of another with intent to permanently deprive the owner. Fraud is a knowing false representation of a material fact with intent to induce reliance, causing financial loss to the victim. Vandalism is the intentional destruction or damage of Property of another. Trespass is the unlawful physical intrusion upon the Property of another after the owner has withdrawn consent.
 
-**(b) Crimes against person.** Assault is the intentional act that places another person in reasonable apprehension of imminent harmful or offensive physical contact. Battery is the intentional infliction of harmful or offensive physical contact upon another person. Homicide is the unlawful killing of another person. Kidnapping is the unlawful confinement or abduction of another person.
+**(b) Crimes against Person.** Assault is the intentional act that places another Person in reasonable apprehension of imminent harmful or offensive physical contact. Battery is the intentional infliction of harmful or offensive physical contact upon another Person. Homicide is the unlawful killing of another Person. Kidnapping is the unlawful confinement or abduction of another Person.
 
-**(c) Crimes against liberty.** Coercion is the use or threat of force to compel a person to act or refrain from acting against their will. Slavery is the holding of a person in a condition of forced labor or servitude through force, threat of force, or fraud.
+**(c) Crimes against liberty.** Coercion is the use or threat of force to compel a Person to act or refrain from acting against their will. Slavery is the holding of a Person in a condition of forced labor or servitude through force, threat of force, or fraud.
 
-**(d) Attempt and conspiracy.** An attempt to commit a criminal offense is itself a criminal offense when the accused has taken a substantial step toward commission of the offense and possesses the intent to complete the offense. Mere preparation that does not constitute a substantial step is not criminal. Conspiracy to commit a criminal offense requires an agreement between two or more persons to commit the offense and an overt act in furtherance of the agreement. The legislature shall establish by statute the specific requirements for what constitutes a substantial step and an overt act.
+**(d) Attempt and conspiracy.** An attempt to commit a criminal offense is itself a criminal offense when the accused has taken a substantial step toward commission of the offense and possesses the intent to complete the offense. Mere preparation that does not constitute a substantial step is not criminal. Conspiracy to commit a criminal offense requires an agreement between two or more Persons to commit the offense and an overt act in furtherance of the agreement. The legislature shall establish by statute the specific requirements for what constitutes a substantial step and an overt act.
+
+**(e) Crimes against Public Trust.** A public official who uses the powers of office for private gain commits Aggression against the Property of every person who is taxed to fund the office. The legislature shall define by organic statute the specific offenses, graduated penalties, corporate liability rules, enforcement mechanisms, and whistleblower protections. The status of being a public official at the time of the offense is a sentencing aggravator. Any sentence imposed on a public official for an offense under this Article shall be increased by fifty percent above the base sentence. This increase applies in addition to any other aggravation multiplier under this Article. For offenses under this subsection, the wage garnishment limitation in Section 5(e)(1) shall not apply. Instead, the legislature may authorize garnishment of up to thirty percent of gross earnings above the minimum compensation floor established by Article 4(8)(f).
 
 ### Section 2. Elements of Criminal Offenses
 
-Every criminal offense must include all of the following quantifiable elements: (a) a specific act constituting Aggression; (b) measurable Quantifiable Harm resulting from the act; and (c) a required mental state as defined by statute. The legislature shall specify the required mental state for each offense. The categories are intent, knowledge, recklessness, and negligence. The category applies as appropriate to the nature and severity of the offense. No person may be convicted of a criminal offense unless the prosecution proves each element beyond a reasonable doubt. If any element is not proven, the verdict shall be acquittal.
+Every criminal offense must include all of the following quantifiable elements: (a) a specific act constituting Aggression; (b) measurable Quantifiable Harm resulting from the act; and (c) a required mental state as defined by statute. The legislature shall specify the required mental state for each offense. The categories are intent, knowledge, recklessness, and negligence. The statute defining each offense shall specify which category applies. No Person may be convicted of a criminal offense unless the prosecution proves each element beyond a reasonable doubt. If any element is not proven, the verdict shall be acquittal.
 
 ### Section 3. Armed Aggravation
 
-When a person commits a criminal offense while armed with a weapon, the offense is deemed aggravated. A weapon for purposes of this section means any object carried or used with intent to cause or threaten physical harm. This includes firearms, bladed instruments, blunt instruments, and any other object used in a manner capable of causing physical injury. Armed aggravation increases the maximum penalty for the underlying offense. The increase is by the multiplier set by statute. The legislature shall prescribe the multiplier. It may not exceed double the maximum penalty for the unarmed version of the same offense.
+When a Person commits a criminal offense while armed with a weapon, the offense is deemed aggravated. A weapon for purposes of this section means any object carried or used with intent to cause or threaten physical harm. This includes firearms, bladed instruments, blunt instruments, and any other object used in a manner capable of causing physical injury. Armed aggravation increases the maximum penalty for the underlying offense. The increase is by the multiplier set by statute. The legislature shall prescribe the multiplier. It may not exceed double the maximum penalty for the unarmed version of the same offense.
 
 ### Section 4. Harm-Scale Sentencing for Property Crimes
 
-**(a) Threshold.** A property crime may qualify for imprisonment under this section. The Quantifiable Harm from the crime must exceed five times the national median annual income. The median income is certified annually by the Fiscal Council. When the threshold is exceeded, the court may impose a sentence of imprisonment. The sentence is on a sliding scale proportional to the harm caused. Imprisonment may be imposed regardless of whether the offense was armed. The legislature shall establish by statute the sliding scale. The scale shall provide for increasing terms of imprisonment as the harm rises above the threshold. The scale includes a maximum term set by statute.
+**(a) Threshold.** A Property crime may qualify for imprisonment under this section. The Quantifiable Harm from the crime must exceed five times the national median annual income. The median income is certified annually by the Fiscal Council. When the threshold is exceeded, the court may impose a sentence of imprisonment. The sentence is on a sliding scale proportional to the harm caused. Imprisonment may be imposed regardless of whether the offense was armed. The legislature shall establish by statute the sliding scale. The scale shall provide for increasing terms of imprisonment as the harm rises above the threshold. The scale includes a maximum term set by statute.
 
-**(b) Financial disclosure.** Upon conviction for a property crime causing Quantifiable Harm exceeding the threshold, the convicted person shall make a disclosure to the court. The disclosure shall cover all assets. It shall cover liabilities. It shall cover income sources. It shall cover financial interests. The burden of proving full disclosure rests with the prosecution. The prosecution may presume that undisclosed assets exist. The prosecution may compel production of financial records. This applies to any institution holding assets of the convicted person. Asset tracing by the court is authorized upon conviction above the threshold. The same applies to asset tracing by its appointed officer. Failure to comply with disclosure obligations is a separate criminal offense.
+**(b) Financial disclosure.** Upon conviction for a Property crime causing Quantifiable Harm exceeding the threshold, the convicted Person shall make a disclosure to the court. The disclosure shall cover all assets. It shall cover liabilities. It shall cover income sources. It shall cover financial interests. The burden of proving full disclosure rests with the prosecution. The prosecution may presume that undisclosed assets exist. The prosecution may compel production of financial records. This applies to any institution holding assets of the convicted Person. Asset tracing by the court is authorized upon conviction above the threshold. The same applies to asset tracing by its appointed officer. Failure to comply with disclosure obligations is a separate criminal offense.
 
 ### Section 5. Sentencing Principles
 
 **(a) Restitution and monetary penalties primary.** Restitution to the victim is the primary purpose and default sanction in all criminal cases.
-The court shall order the convicted person to pay full restitution to each victim for all Quantifiable Harm proven at trial.
+The court shall order the convicted Person to pay full restitution to each victim for all Quantifiable Harm proven at trial.
 Restitution orders are enforceable as civil judgments.
-They enjoy priority over all other claims against the property of the convicted person except prior recorded liens.
+They enjoy priority over all other claims against the Property of the convicted Person except prior recorded liens.
 
-In addition to restitution, the court may impose monetary penalties. The penalties shall be scaled to the gravity of the offense. They shall also be scaled to the financial means of the convicted person.
+In addition to restitution, the court may impose monetary penalties. The penalties shall be scaled to the gravity of the offense. They shall also be scaled to the financial means of the convicted Person.
 The legislature shall establish by statute the structure of monetary penalties.
 That structure may include day-fines or income-based fines, tiered by offense gravity, with payment plans and default mechanisms.
 
 Restitution may include compensation for medical costs.
-It may also include property repair or replacement.
+It may also include Property repair or replacement.
 It may also include lost income.
 It may also include other proven financial losses from the offense.
 
@@ -1367,13 +1392,13 @@ It may also include other proven financial losses from the offense.
 
 **(1)** when the offense involved armed aggravation under Section 3;
 
-**(2)** when the offense was a property crime exceeding the harm threshold under Section 4;
+**(2)** when the offense was a Property crime exceeding the harm threshold under Section 4;
 
-**(3)** when the offense constitutes a violent crime against the person, including assault, battery, homicide, kidnapping, or coercion; or
+**(3)** when the offense constitutes a violent crime against the Person, including assault, battery, homicide, kidnapping, or coercion; or
 
-**(4)** when the convicted person, after a court finding of verified ability to pay, has willfully failed to pay restitution as ordered.
+**(4)** when the convicted Person, after a court finding of verified ability to pay, has willfully failed to pay restitution as ordered.
 
-Every person imprisoned under this Article shall perform productive labor during the period of confinement in accordance with subsection (c).
+Every Person imprisoned under this Article shall perform productive labor during the period of confinement in accordance with subsection (c).
 
 Imprisonment must not be imposed when other options are enough to repair the harm.
 Those options include monetary penalties, wage garnishment, supervised payment plans, or community labor.
@@ -1387,19 +1412,19 @@ This alternative applies to offenders whose offenses do not fall within paragrap
 Community labor shall be productive work that benefits the community.
 It shall be assigned through a system established by statute that avoids competing with private enterprise.
 
-**(c) Prison labor principle.** Every person sentenced to imprisonment shall work during the period of confinement.
-The work shall cover the operating costs of that person's own incarceration.
+**(c) Prison labor principle.** Every Person sentenced to imprisonment shall work during the period of confinement.
+The work shall cover the operating costs of that Person's own incarceration.
 These costs include housing, food, clothing, medical care, security, and facility maintenance.
 
 Prison labor shall be organized according to the following principles:
 
-**(1)** Work assignments shall be voluntary where possible. Involuntary assignment is permitted only for prisoners who refuse voluntary work without a documented medical or security reason, or who are ineligible for voluntary assignments.
+**(1)** Work assignments shall be voluntary. Involuntary assignment is permitted only for prisoners who refuse voluntary work without a documented medical or security reason, or who are ineligible for voluntary assignments.
 
 **(2)** Prisoners shall be paid tiered wages calibrated to skill level and productivity. The wages shall be set at not less than fifty percent and not more than seventy percent of the market rate for equivalent labor outside the facility.
 
-**(3)** Prison industries shall not directly compete with private enterprise. The legislature shall prescribe the anti-competition safeguards required to enforce this principle.
+**(3)** Prison industries shall not receive subsidy, exclusive privilege, or below-cost advantage over private enterprise. The legislature shall prescribe the anti-distortion safeguards required to enforce this principle.
 
-**(4)** The products of prison labor shall be sold only through government contracts, partnerships with nonprofit organizations, or export markets. They shall not be sold in domestic private retail markets.
+**(4)** The products and services of prison labor may be sold in any lawful market on the same terms that apply to private sellers.
 
 **(5)** Revenue generated by prison labor shall be distributed as follows:
 
@@ -1429,11 +1454,11 @@ The legislature shall also prescribe the procedures for review of level assignme
 
 **(e) Restitution enforcement.** Restitution orders and monetary penalties imposed under this Article are enforceable through the following mechanisms:
 
-**(1)** wage garnishment of up to twenty-five percent of the convicted person's income from all sources, including wages, salary, commissions, and independent contractor earnings;
+**(1)** wage garnishment of up to twenty-five percent of the convicted Person's income from all sources, including wages, salary, commissions, and independent contractor earnings;
 
-**(2)** liens on real and personal Property of the convicted person, with priority superior to all subsequently recorded claims;
+**(2)** liens on real and personal Property of the convicted Person, with priority superior to all subsequently recorded claims;
 
-**(3)** asset tracing and production orders compelling the convicted person to disclose all assets, liabilities, income sources, and financial interests; and
+**(3)** asset tracing and production orders compelling the convicted Person to disclose all assets, liabilities, income sources, and financial interests; and
 
 **(4)** such other enforcement mechanisms as the legislature may prescribe by statute.
 
@@ -1467,10 +1492,34 @@ These bans apply to all criminal laws regardless of form.
 This includes statutes, regulations, and administrative orders.
 The legislature may pass laws that cut penalties or decriminalize conduct with retroactive effect.
 
-**(h) Implementation.** The legislature shall put this Section into effect through the Criminal Procedure Act (Organic Statute 701).
+**(h) Restitution components and formula.** Restitution shall be calculated as the sum of direct Quantifiable Harm and measurable incidental harm, multiplied by any statutory multiplier applicable to the offense. Restitution shall include all of the following measurable components:
+
+**(1) Direct harm:** the cost to repair or replace damaged Property, medical costs, and other direct losses.
+
+**(2) Incidental harm:** lost wages calculated at the victim's verified daily income, costs of substitute services, relocation expenses, and other measurable costs caused by the offense.
+
+**(3) Treatment costs:** the cost of psychological or psychiatric treatment prescribed by a certified professional for trauma caused by the offense, payable directly to the treatment provider until the prescribed treatment plan is complete.
+
+**(4) Aggregate restitution:** the total restitution amount may exceed the direct harm. The total shall reflect the full measurable cost of restoring the victim to the condition the victim would have been in without the offense.
+
+**(i) Layered repair for violent crimes against the Person.** For violent crimes against the Person, including rape, sexual assault, aggravated assault, kidnapping, and torture, restitution shall follow all applicable layers set forth in this subsection. The layers are cumulative. They apply in addition to any other penalty authorized by this Article.
+
+**(1) Comprehensive restitution.** The offender shall pay comprehensive restitution as defined in subsection (h).
+
+**(2) Imprisonment with labor.** The offender shall work during imprisonment. Prison wages shall be paid to the victim until restitution is satisfied.
+
+**(3) Post-release garnishment.** After release, the court shall order wage garnishment. The garnishment shall continue until the restitution debt is fully paid.
+
+**(4) Non-dischargeable debt.** Restitution owed under this subsection shall not be discharged in bankruptcy. The debt shall follow the offender until fully paid.
+
+**(5) Surrogate payment.** If the offender is indigent and cannot pay, the victim compensation fund shall pay the treatment costs under subsection (h)(3). The fund shall then pursue the offender for reimbursement.
+
+**(j) Implementation.** The legislature shall put this Section into effect through the Criminal Procedure Act (Organic Statute 701).
 That Act shall set the sentencing framework.
 It shall set the monetary penalty structure.
 It shall set the restitution enforcement procedures.
+It shall set the restitution components and formula under subsection (h).
+It shall set the layered repair framework for violent crimes under subsection (i).
 It shall set the prison labor framework.
 It shall set the graduated confinement levels.
 It shall set the dangerousness determination procedures.
@@ -1478,7 +1527,7 @@ It shall set the rules for how sentencing works with the jury verdict rules of S
 
 ### Section 6. Jury Trial
 
-**(a) Right to jury trial.** Every person charged with a criminal offense carrying a potential sentence of imprisonment shall have the right to trial by jury. The legislature may extend the right to jury trial to other offenses by statute. The jury shall be drawn from a representative cross-section of the community. No person may be excluded from jury service on the basis of race, ethnicity, sex, religion, political opinion, or economic status, except that jurors must be Citizens of the Republic and must meet age requirements as set by statute. The legislature shall establish by statute the procedures for jury selection, including the number of jurors and the grounds for challenge.
+**(a) Right to jury trial.** Every Person charged with a criminal offense carrying a potential sentence of imprisonment shall have the right to trial by jury. The legislature may extend the right to jury trial to other offenses by statute. The jury shall be drawn from a representative cross-section of the community. No Person may be excluded from jury service on the basis of race, ethnicity, sex, religion, political opinion, or economic status, except that jurors must be Citizens of the Republic and must meet age requirements as set by statute. The legislature shall establish by statute the procedures for jury selection, including the number of jurors and the grounds for challenge.
 
 **(b) Verdict requirements.** A jury in a criminal trial shall consist of twelve members. The minimum number of affirmative votes required for a verdict of guilty varies according to the gravity of the offense charged:
 
@@ -1492,15 +1541,15 @@ It shall set the rules for how sentencing works with the jury verdict rules of S
 
 Where the jury convicts with fewer than twelve affirmative votes, the maximum permissible sentence shall be reduced proportionally to the ratio of conviction votes to the total number of jurors, as prescribed by statute. A unanimous verdict of twelve of twelve jurors authorizes the full statutory maximum sentence. If the jury does not reach the minimum affirmative votes required for the offense charged, but does reach the minimum required for a lesser included offense, the verdict shall be guilty of the lesser included offense, with the penalty determined in accordance with the proportional reduction rule of this subsection. If the jury does not reach the minimum affirmative votes for any offense on which it was instructed, the verdict shall be acquittal, and the accused shall not be retried for the same offense. A mistrial may be declared only for procedural inability to complete deliberation, such as juror illness, misconduct, or death, and not for failure to reach a verdict threshold.
 
-**(c) Judge determines penalty.** Upon a verdict of guilty, the judge shall determine the sentence within the range prescribed by statute. The jury does not participate in sentencing. The judge shall consider the harm caused, the mental state of the convicted person, prior convictions if any, and any mitigating or aggravating circumstances presented at sentencing.
+**(c) Judge determines penalty.** Upon a verdict of guilty, the judge shall determine the sentence within the range prescribed by statute. The jury does not participate in sentencing. The judge shall consider the harm caused, the mental state of the convicted Person, prior convictions if any, and any mitigating or aggravating circumstances presented at sentencing.
 
-**(d) No bills of attainder.** No law shall declare a specific person or group of persons guilty of a criminal offense without a trial. No legislature may impose punishment on a specific person or group without the procedural safeguards of this Article. Any law that targets a specific person or identifiable group for criminal punishment without trial is void from inception.
+**(d) No bills of attainder.** No law shall declare a specific Person or group of Persons guilty of a criminal offense without a trial. No legislature may impose punishment on a specific Person or group without the procedural safeguards of this Article. Any law that targets a specific Person or identifiable group for criminal punishment without trial is void from inception.
 
 ### Section 7. Criminal Procedure Guarantees
 
-Every person accused of a criminal offense has the following rights:
+Every Person accused of a criminal offense has the following rights:
 
-**(a) Speedy and public trial.** The accused has the right to a trial that commences within the deadline set by statute. No person shall be held for trial without prompt adjudication. The trial shall be public. The court may close proceedings to the public only upon a showing that open proceedings would create a substantial and specific risk of prejudice to the fairness of the trial.
+**(a) Speedy and public trial.** The accused has the right to a trial that commences within the deadline set by statute. No Person shall be held for trial without prompt adjudication. The trial shall be public. The court may close proceedings to the public only upon a showing that open proceedings would create a substantial and specific risk of prejudice to the fairness of the trial.
 
 **(b) Informed of charges.** The accused shall be informed of the nature and cause of the accusation with sufficient specificity to enable preparation of a defense. A vague or general charge that does not identify the specific act and the specific legal provision alleged to have been violated is insufficient.
 
@@ -1508,43 +1557,43 @@ Every person accused of a criminal offense has the following rights:
 
 **(d) Compulsory process for defense.** The accused has the right to compulsory process for obtaining witnesses in the accused's favor. The court shall issue subpoenas for defense witnesses upon request. No fee may be charged for the issuance of such subpoenas.
 
-**(e) Effective assistance of counsel.** The accused has the right to the assistance of counsel for the accused's defense. Court-appointed counsel at public expense shall be provided only when the accused is indigent as determined by statute and the charge carries a potential sentence of imprisonment. A person who is not indigent or who is charged with an offense not carrying potential imprisonment shall secure counsel at the accused's own expense. Court-appointed counsel must not be assigned to a person who is financially able to retain counsel.
+**(e) Effective assistance of counsel.** The accused has the right to the assistance of counsel for the accused's defense. Court-appointed counsel at public expense shall be provided only when the accused is indigent as determined by statute and the charge carries a potential sentence of imprisonment. A Person who is not indigent or who is charged with an offense not carrying potential imprisonment shall secure counsel at the accused's own expense. Court-appointed counsel must not be assigned to a Person who is financially able to retain counsel.
 
-**(f) No compelled self-incrimination.** No person shall be compelled to be a witness against himself or herself in any criminal proceeding. No criminal penalty, adverse inference, or comment on the silence of the accused may be permitted at trial. Compelled statements obtained in violation of this right are inadmissible.
+**(f) No compelled self-incrimination.** No Person shall be compelled to be a witness against himself or herself in any criminal proceeding. No criminal penalty, adverse inference, or comment on the silence of the accused may be permitted at trial. Compelled statements obtained in violation of this right are inadmissible.
 
-**(g) No double jeopardy.** No person shall be tried twice for the same conduct. After a verdict of acquittal, no retrial for the same offense or for any lesser included offense is permitted. After a conviction, retrial is permitted only upon appeal by the convicted person. If the conviction is reversed on appeal, retrial is permitted unless the reversal was based on insufficiency of evidence. The legislature shall define by statute what constitutes the same offense for purposes of this provision.
+**(g) No double jeopardy.** No Person shall be tried twice for the same conduct. After a verdict of acquittal, no retrial for the same offense or for any lesser included offense is permitted. After a conviction, retrial is permitted only upon appeal by the convicted Person. If the conviction is reversed on appeal, retrial is permitted unless the reversal was based on insufficiency of evidence. The legislature shall define by statute what constitutes the same offense for purposes of this provision.
 
-**(h) Presumption of innocence.** Every person accused of a criminal offense is presumed innocent until proven guilty beyond a reasonable doubt. The burden of proof rests on the prosecution at all times. The accused bears no burden of proving innocence.
+**(h) Presumption of innocence.** Every Person accused of a criminal offense is presumed innocent until proven guilty beyond a reasonable doubt. The burden of proof rests on the prosecution at all times. The accused bears no burden of proving innocence.
 
-**(i) Right to bail.** Every person accused of a criminal offense has the right to be released on bail pending trial, except when the court finds by clear and convincing evidence that the accused presents a specific and articulable risk of flight or a specific and articulable danger to the life or physical safety of an identified person. The court must state its factual findings on the record. Pretrial detention under this exception is subject to judicial review every thirty days. The accused or the prosecution may petition for review at any time. When the review finds that the basis for detention no longer exists, the accused shall be released on bail.
+**(i) Right to bail.** Every Person accused of a criminal offense has the right to be released on bail pending trial, except when the court finds by clear and convincing evidence that the accused presents a specific and articulable risk of flight or a specific and articulable danger to the life or physical safety of an identified Person. The court must state its factual findings on the record. Pretrial detention under this exception is subject to judicial review every thirty days. The accused or the prosecution may petition for review at any time. When the review finds that the basis for detention no longer exists, the accused shall be released on bail.
 
- **(j) Exclusionary rule.** Evidence obtained through a violation of the rights set forth in this Article or in Article 2 is inadmissible in any criminal proceeding. This prohibition applies regardless of the nature or seriousness of the charge. An exception exists when the exclusion of evidence would create an imminent and specific danger to the life or physical safety of an identified person. The prosecution bears the burden of proving that the imminent danger exception applies. The legislature shall define by statute the scope and application of this exception.
+ **(j) Exclusionary rule.** Evidence obtained through a violation of the rights set forth in this Article or in Article 2 is inadmissible in any criminal proceeding. This prohibition applies regardless of the nature or seriousness of the charge. An exception exists when the exclusion of evidence would create an imminent and specific danger to the life or physical safety of an identified Person. The prosecution bears the burden of proving that the imminent danger exception applies. The legislature shall define by statute the scope and application of this exception.
 
- **(k) Review of detention.** Any person detained by government authority, or on their behalf, may petition the court for a review of the legality of the detention. The detaining authority must produce the person and justify the detention within forty-eight hours. If the court finds the detention unlawful, it shall order immediate release.
+ **(k) Review of detention.** Any Person detained by government authority, or on their behalf, may petition the court for a review of the legality of the detention. The detaining authority must produce the Person and justify the detention within forty-eight hours. If the court finds the detention unlawful, it shall order immediate release.
 
 ### Section 8. Organized Crime Pretrial Detention Exception
 
-When a person is charged under the organized crime fast-track rules set out in Annex 1, pretrial detention is subject to court review every ninety days instead of every thirty days.
-This longer review period applies only to persons charged under organized crime rules as defined in Annex 1.
+When a Person is charged under the organized crime fast-track rules set out in Annex 1, pretrial detention is subject to court review every ninety days instead of every thirty days.
+This longer review period applies only to Persons charged under organized crime rules as defined in Annex 1.
 
-The prosecution must prove by clear and convincing evidence that the charged person is part of a criminal group as defined in Annex 1.
-The prosecution must also prove that the person poses a specific danger to named persons.
+The prosecution must prove by clear and convincing evidence that the charged Person is part of a criminal group as defined in Annex 1.
+The prosecution must also prove that the Person poses a specific danger to named Persons.
 The prosecution must further prove that no lesser step than pretrial detention will work.
 All other rules of Section 7 of this Article apply in full.
 
 ### Section 9. Administrative Due Process
 
-**(a) Written reasons.** Every government decision that affects the rights, Property, or legal standing of any person shall be accompanied by written reasons sufficient to inform the person of the basis for the decision. A decision issued without written reasons is voidable upon challenge in the Administrative Court. The written reasons must identify the specific factual findings, the legal provisions or standards applied, and the reasoning connecting the facts to the conclusion. A person affected by a government decision may request clarification of the written reasons within the deadline set by statute.
+**(a) Written reasons.** Every government decision that affects the rights, Property, or legal standing of any Person shall be accompanied by written reasons sufficient to inform the Person of the basis for the decision. A decision issued without written reasons is voidable upon challenge in the Administrative Court. The written reasons must identify the specific factual findings, the legal provisions or standards applied, and the reasoning connecting the facts to the conclusion. A Person affected by a government decision may request clarification of the written reasons within the deadline set by statute.
 
-**(b) Fair hearing.** No adverse government action shall be taken against any person without a fair hearing. The person affected is entitled to notice of the proposed action, a meaningful opportunity to present evidence and argument, and an impartial decision-maker. The person affected is entitled to be represented by counsel of the person's choice at the person's own expense. The hearing must be conducted at a reasonable time and place, and the person must receive sufficient advance notice to prepare a response. The legislature shall establish by statute the specific procedures for administrative hearings, including time limits for each stage. This subsection does not preclude immediate government action without prior hearing where the government demonstrates that the action is necessary to prevent ongoing fraud or a serious and imminent risk to public health or safety, provided that a hearing shall be held within fifteen days of the action and the affected person may obtain immediate judicial review of the action.
+**(b) Fair hearing.** No adverse government action shall be taken against any Person without a fair hearing. The Person affected is entitled to notice of the proposed action, a meaningful opportunity to present evidence and argument, and an impartial decision-maker. The Person affected is entitled to be represented by counsel of the Person's choice at the Person's own expense. The hearing must be conducted at a reasonable time and place, and the Person must receive sufficient advance notice to prepare a response. The legislature shall establish by statute the specific procedures for administrative hearings, including time limits for each stage. This subsection does not preclude immediate government action without prior hearing where the government demonstrates that the action is necessary to prevent ongoing fraud or a serious and imminent risk to public health or safety, provided that a hearing shall be held within fifteen days of the action and the affected Person may obtain immediate judicial review of the action.
 
-**(c) Public and reviewable acts.** All government administrative acts are public and subject to review by the courts. No government agency may act in secret except as provided in the national security exemptions under Article 2, Section 16. A person affected by any administrative act may challenge that act in the Administrative Court regardless of whether the person has suffered special injury. The scope of review includes both the legality of the act and whether the act was arbitrary, capricious, or unsupported by substantial evidence.
+**(c) Public and reviewable acts.** All government administrative acts are public and subject to review by the courts. No government agency may act in secret except as provided in the National Security exemptions under Article 2(16). A Person affected by any administrative act may challenge that act in the Administrative Court regardless of whether the Person has suffered special injury. The scope of review includes both the legality of the act and whether the act was arbitrary, capricious, or unsupported by substantial evidence.
 
-**(d) Acts outside competence are void.** Any government act that exceeds the constitutional or statutory competence of the acting authority is void from inception. No legal effect may flow from an act taken outside competence. A void act produces no rights, obligations, or consequences for any person. Reliance on a void government act does not create a defense to any legal action. Any person may challenge the competence of a government act in the Administrative Court. The court shall determine competence as a question of law, applying the standards set forth in Article 1, Section 5.
+**(d) Acts outside competence are void.** Any government act that exceeds the constitutional or statutory competence of the acting authority is void from inception. No legal effect may flow from an act taken outside competence. A void act produces no rights, obligations, or consequences for any Person. Reliance on a void government act does not create a defense to any legal action. Any Person may challenge the competence of a government act in the Administrative Court. The court shall determine competence as a question of law, applying the standards set forth in Article 1(5).
 
-**(e) Access to personal information.** Every person has the right to access all information held by any government authority about that person. The government shall provide access within the deadline set by statute. Access may be denied only on grounds specified in Article 2, Section 16, and the denial is subject to judicial review. The person may request correction of inaccurate information. If the authority refuses to correct the information, the person may require the authority to attach a statement of the person's position to the record.
+**(e) Access to personal information.** Every Person has the right to access all information held by any government authority about that Person. The government shall provide access within the deadline set by statute. Access may be denied only on grounds specified in Article 2(16), and the denial is subject to judicial review. The Person may request correction of inaccurate information. If the authority refuses to correct the information, the Person may require the authority to attach a statement of the Person's position to the record.
 
-**(f) Ombudsman.** An independent ombudsman, as established under Article 4, Section 6, shall investigate administrative complaints, recommend corrective action, and publish findings. The ombudsman may act on the ombudsman's own initiative or upon complaint by any person. All government agencies must cooperate with ombudsman investigations and provide requested information within the deadline set by statute. The ombudsman shall publish an annual report summarizing complaints received, investigations conducted, and recommendations made.
+**(f) Ombudsman.** An independent ombudsman, as established under Article 4(6), shall investigate administrative complaints, recommend corrective action, and publish findings. The ombudsman may act on the ombudsman's own initiative or upon complaint by any Person. All government agencies must cooperate with ombudsman investigations and provide requested information within the deadline set by statute. The ombudsman shall publish an annual report summarizing complaints received, investigations conducted, and recommendations made.
 
 ### Section 10. Standing to Challenge Government Action
 
@@ -1556,23 +1605,22 @@ No government agency, bureau, commission, or any other executive or administrati
 
 ### Section 12. Right to Resist Unlawful Government Violence
 
-**(a) Defense available.** When a person uses force against a government agent or officer, the defense of resistance to unlawful government violence is available. This applies when all of the following conditions are met. First, the government act against which force was used was objectively unconstitutional under the express terms of this Constitution. Second, the person reasonably believed, at the time force was used, that the government act posed an imminent threat of physical harm to that person. The threat could also be to another identified person. Third, the force used was the minimum necessary to neutralize the threat.
+**(a) Defense available.** When a Person uses force against a government agent or officer, the defense of resistance to unlawful government violence is available. This applies when all of the following conditions are met. First, the government act against which force was used was objectively unconstitutional under the express terms of this Constitution. Second, the Person reasonably believed, at the time force was used, that the government act posed an imminent threat of physical harm to that Person. The threat could also be to another identified Person. Third, the force used was the minimum necessary to neutralize the threat.
 
 **(b) Burden of proof.** When the defense of resistance to unlawful government violence is raised, the burden rests on the prosecution. The prosecution must disprove beyond a reasonable doubt that any one of the conditions in subsection (a) was met. If the prosecution fails to disprove any condition, the defense applies. The accused is acquitted.
 
-**(c) No reprisal.** No person who successfully raises the defense under this section may be subject to disciplinary action on account of the lawful use of force against an unconstitutional government act. They may not be subject to administrative sanction on account of the lawful use of force against an unconstitutional government act. They may not be subject to adverse government action on account of the lawful use of force against an unconstitutional government act. The government bears the burden of demonstrating that any subsequent adverse action was based on grounds unrelated to the lawful resistance.
+**(c) No reprisal.** No Person who successfully raises the defense under this section may be subject to disciplinary action on account of the lawful use of force against an unconstitutional government act. They may not be subject to administrative sanction on account of the lawful use of force against an unconstitutional government act. They may not be subject to adverse government action on account of the lawful use of force against an unconstitutional government act. The government bears the burden of demonstrating that any subsequent adverse action was based on grounds unrelated to the lawful resistance.
 
----
 
 ## Article 8: Citizenship and Immigration
 
 ### Section 1. Birthright Citizenship
 
-Every person born within the territory of the Republic acquires citizenship at birth. Every person born abroad also acquires citizenship at birth. This applies when at least one parent is a Citizen of the Republic at the time of birth. The legislature may establish by statute the procedures for recording birthright citizenship. The same applies to documenting birthright citizenship.
+Every Person born within the territory of the Republic acquires citizenship at birth. Every Person born abroad also acquires citizenship at birth. This applies when at least one parent is a Citizen of the Republic at the time of birth. The legislature may establish by statute the procedures for recording birthright citizenship. The same applies to documenting birthright citizenship.
 
 ### Section 2. Naturalization
 
-The legislature shall set by organic statute the process for a person who is not a Citizen by birth to gain citizenship through naturalization.
+The legislature shall set by organic statute the process for a Person who is not a Citizen by birth to gain citizenship through naturalization.
 The naturalization process shall be set by statute.
 It may include rules for residence.
 It may include rules for knowledge of the constitutional order.
@@ -1582,37 +1630,36 @@ The legislature shall set processing timelines and appeal steps for denied natur
 
 ### Section 3. Open Borders with Registration
 
-**(a) Freedom of entry.** No person shall be denied entry to the territory of the Republic on the basis of nationality, citizenship, or absence of citizenship. Entry does not require prior authorization, visa, or government approval. This right is subject only to the exceptions set forth in subsection (b).
+**(a) Freedom of entry.** No Person shall be denied entry to the territory of the Republic on the basis of nationality, citizenship, or absence of citizenship. Entry does not require prior authorization, visa, or government approval. This right is subject only to the exceptions set forth in subsection (b).
 
-**(b) Limited exceptions.** Entry may be denied when a person poses a specific threat. The threat is to the life or physical safety of an identified person within the Republic. Entry may also be denied when the person has been convicted of a criminal offense. The offense carries a sentence of imprisonment in the Republic. The person is subject to an active sentence. The government bears the burden of proving the basis for denial. This proof must be by clear and convincing evidence. A person denied entry may challenge the denial in the Administrative Court.
+**(b) Limited exceptions.** Entry may be denied when a Person poses a specific threat. The threat is to the life or physical safety of an identified Person within the Republic. Entry may also be denied when the Person has been convicted of a criminal offense. The offense carries a sentence of imprisonment in the Republic. The Person is subject to an active sentence. The government bears the burden of proving the basis for denial. This proof must be by clear and convincing evidence. A Person denied entry may challenge the denial in the Administrative Court.
 
-**(b-1) Entry screening.** The government may conduct entry screening at the point of entry, including identity verification, criminal-record verification through international databases, and health screening for communicable diseases. Screening shall be conducted promptly and shall not constitute denial of entry within the meaning of subsection (b). A person may be held at the point of entry for a maximum of forty-eight hours pending screening results. If screening is not completed within forty-eight hours, the person shall be admitted and may complete any remaining registration requirements under subsection (c).
+**(b-1) Entry screening.** The government may conduct entry screening at the point of entry, including identity verification, criminal-record verification through international databases, and health screening for communicable diseases. Screening shall be conducted promptly and shall not constitute denial of entry within the meaning of subsection (b). A Person may be held at the point of entry for a maximum of forty-eight hours pending screening results. If screening is not completed within forty-eight hours, the Person shall be admitted and may complete any remaining registration requirements under subsection (c).
 
-**(c) Registration.** Registration with the Republic is not mandatory for entry. Registration is a prerequisite for employment, as authorized by statute, for the recording of Property acquisition, and for access to statutory programs under Article 5, Section 11. The legislature shall establish by statute the procedures for registration, including the timeline for registration after entry.
+**(c) Registration and right to work.** An individual is presumed entitled to engage in lawful employment absent a disqualifying criminal conviction. Registration with the state is voluntary and is not a prerequisite for lawful employment. An employer may hire any individual who provides proof of identity and attests under penalty of perjury to having no disqualifying criminal conviction. Registration remains a prerequisite for: (a) recording title to real Property; (b) access to statutory programs including healthcare savings accounts and pension accounts; (c) voting in elections and referenda. Failure to register does not constitute an offense and shall not be penalized. The legislature shall establish by statute the procedures for registration, including the timeline for registration after entry.
 
-**(c)(1) Non-registration and removal.** Failure to register shall not constitute a ground for removal from the territory. A person who fails to register shall be subject to civil penalties as prescribed by statute and shall be barred from employment, property recording, and statutory programs until registration is completed. Removal from the territory shall be permitted only upon conviction of a qualifying criminal offense as prescribed by statute, or upon a judicial finding, subject to due process and the right of appeal, that the person poses a specific and articulable threat to the life or physical safety of an identified person within the Republic.
+**(c)(1) Non-registration and removal.** Failure to register shall not constitute a ground for removal from the territory. A Person who fails to register shall be barred from Property recording and statutory programs until registration is completed, but shall not be barred from employment. No civil or criminal penalty may be imposed for failure to register. Removal from the territory shall be permitted only upon conviction of a qualifying criminal offense as prescribed by statute, or upon a judicial finding, subject to due process and the right of appeal, that the Person poses a specific and articulable threat to the life or physical safety of an identified Person within the Republic.
 
 ### Section 4. Dual Citizenship
 
-A Citizen of the Republic may hold citizenship of another state simultaneously. No person shall be required to renounce foreign citizenship as a condition of acquiring Republic citizenship. The same applies to retaining Republic citizenship. The Republic shall treat dual Citizens identically to sole Citizens for all purposes. This applies under this Constitution. It applies under statute. No adverse legal consequence may attach to the holding of dual citizenship.
+A Citizen of the Republic may hold citizenship of another state simultaneously. No Person shall be required to renounce foreign citizenship as a condition of acquiring Republic citizenship. The same applies to retaining Republic citizenship. The Republic shall treat dual Citizens identically to sole Citizens for all purposes. This applies under this Constitution. It applies under statute. No adverse legal consequence may attach to the holding of dual citizenship.
 
 ### Section 5. Extradition
 
 **(a) Treaty or reciprocity required.** Extradition from the Republic shall be permitted only pursuant to a treaty ratified in accordance with Article 11 or on the basis of reciprocity confirmed by the National Council. No extradition shall occur in the absence of either a treaty or confirmed reciprocity.
 
-**(b) Double criminality.** A person shall not be extradited unless the conduct for which extradition is requested constitutes a criminal offense under the law of both jurisdictions. The first jurisdiction is the Republic. The second is the requesting state. The conduct must carry a penalty of imprisonment in both jurisdictions. Political, administrative, or regulatory offenses that are not criminal in the Republic do not satisfy the double criminality requirement.
+**(b) Double criminality.** A Person shall not be extradited unless the conduct for which extradition is requested constitutes a criminal offense under the law of both jurisdictions. The first jurisdiction is the Republic. The second is the requesting state. The conduct must carry a penalty of imprisonment in both jurisdictions. Political, administrative, or regulatory offenses that are not criminal in the Republic do not satisfy the double criminality requirement.
 
-**(c) Political offense exception.** No person shall be extradited for a political offense. A political offense includes any act of political speech. It includes political association. It includes political advocacy. It includes political expression. The act must be protected by the rights catalog in Article 2 of this Constitution. The determination of whether an offense is political shall be made by the court hearing the extradition request. No executive determination may override a judicial finding that the offense is political.
+**(c) Political offense exception.** No Person shall be extradited for a political offense. A political offense includes any act of political speech. It includes political association. It includes political advocacy. It includes political expression. The act must be protected by the rights catalog in Article 2 of this Constitution. The determination of whether an offense is political shall be made by the court hearing the extradition request. No executive determination may override a judicial finding that the offense is political.
 
-**(d) No extradition to face death penalty or torture.** No person shall be extradited in two situations. The first situation is when the requesting state may impose the death penalty. The second situation is when there is a substantial risk that the extradited person will be subjected to torture. The same applies when there is a substantial risk of cruel, inhuman, or degrading treatment. This prohibition may be overcome in one way. The requesting state must provide a written and binding guarantee. The guarantee must state that the death penalty will not be sought. It must state that the death penalty will not be imposed. It must state that the death penalty will not be carried out. The guarantee must also state that the person will not be subjected to torture. It must cover cruel, inhuman, or degrading treatment. The court shall evaluate the adequacy of such guarantees.
+**(d) No extradition to face death penalty or torture.** No Person shall be extradited in two situations. The first situation is when the requesting state may impose the death penalty. The second situation is when there is a substantial risk that the extradited Person will be subjected to torture. The same applies when there is a substantial risk of cruel, inhuman, or degrading treatment. This prohibition may be overcome in one way. The requesting state must provide a written and binding guarantee. The guarantee must state that the death penalty will not be sought. It must state that the death penalty will not be imposed. It must state that the death penalty will not be carried out. The guarantee must also state that the Person will not be subjected to torture. It must cover cruel, inhuman, or degrading treatment. The court shall evaluate the adequacy of such guarantees.
 
-**(e) No extradition for constitutionally protected acts.** No person shall be extradited for conduct that is protected by the rights catalog in Article 2 of this Constitution. Extradition is prohibited in one situation. That situation is when the underlying conduct would not constitute a criminal offense under the law of the Republic because it is protected activity under this Constitution. This applies regardless of the status of the conduct under the law of the requesting state.
+**(e) No extradition for constitutionally protected acts.** No Person shall be extradited for conduct that is protected by the rights catalog in Article 2 of this Constitution. Extradition is prohibited in one situation. That situation is when the underlying conduct would not constitute a criminal offense under the law of the Republic because it is protected activity under this Constitution. This applies regardless of the status of the conduct under the law of the requesting state.
 
 **(f) Citizen extradition.** The executive may not extradite a Citizen of the Republic without prior judicial authorization from a court of competent jurisdiction. The court shall conduct a hearing at which the Citizen may challenge the extradition request on any ground set forth in this section. The court shall issue a written decision with findings of fact and conclusions of law. The Citizen may appeal the decision to the Court of Appeal and then to the Supreme Court on points of law.
 
-**(g) Statutory procedures.** The legislature shall establish by organic statute the detailed procedures for processing extradition requests, including time limits for executive action, judicial review, notification of the person sought, and the rights of the person during extradition proceedings. No extradition shall be carried out while judicial proceedings are pending.
+**(g) Statutory procedures.** The legislature shall establish by organic statute the detailed procedures for processing extradition requests, including time limits for executive action, judicial review, notification of the Person sought, and the rights of the Person during extradition proceedings. No extradition shall be carried out while judicial proceedings are pending.
 
----
 ## Article 9: Emergency Powers
 
 ### Section 1. Declaration of Emergency
@@ -1645,7 +1692,7 @@ Demographic projections, population trends, or long-term fiscal sustainability c
 
 **(1)** Freedom of speech, freedom of the press, and the right to express political opinion without government restraint.
 
-**(2)** The right to due process of law, including notice and a fair hearing before deprivation of life, liberty, or property.
+**(2)** The right to due process of law, including notice and a fair hearing before deprivation of life, liberty, or Property.
 
 **(3)** The right to challenge the lawfulness of any detention before a court of competent jurisdiction.
 
@@ -1657,7 +1704,7 @@ No emergency declaration, executive order, or legislative act may abridge these 
 
 **(b) Limited suspensions for quarantine and evacuation.** During a state of emergency declared for natural disaster or epidemic, the government may temporarily restrict freedom of movement and freedom of assembly. This restriction is permitted solely for the purpose of implementing quarantine, isolation, or evacuation measures necessary to protect human life. Any such restriction must be narrowly tailored to a specific geographic area and a specific public health or safety threat. Restrictions under this subsection may be imposed only in increments of thirty days. Each successive thirty-day period must be renewed by the National Council.
 
-**(c) Compensation.** Any person who suffers loss of Property, business income, or liberty as a result of emergency measures shall be entitled to full compensation. Compensation shall be paid from general revenue within ninety days of the loss. The burden of proof for establishing the amount of loss shall rest with the government.
+**(c) Compensation.** Any Person who suffers loss of Property, business income, or liberty as a result of emergency measures shall be entitled to full compensation. Compensation shall be paid from general revenue within ninety days of the loss. The burden of proof for establishing the amount of loss shall rest with the government.
 
 **(d) Prohibition on discrimination.** No emergency measure may discriminate on the basis of race, ethnicity, sex, religion, political opinion, national origin, or citizenship status.
 
@@ -1673,15 +1720,15 @@ No emergency declaration, executive order, or legislative act may abridge these 
 
 **(a) Initial period.** A state of emergency declared for natural disaster, epidemic, or systemic risk shall be in effect for an initial period not exceeding ninety cumulative days from the date of declaration.
 
-**(b) Emergency referendum.** On or before the ninetieth cumulative day of the emergency, the government shall conduct an emergency referendum on whether to continue the emergency. Continuation requires approval by three-fifths of votes cast. The referendum shall present voters with a clear question on continuation. It shall also include a summary of the emergency measures in effect. The referendum shall be conducted using expedited procedures established by the electoral commission. All eligible voters must have a meaningful opportunity to participate. The government shall publish an accounting of all emergency measures adopted during the initial period. This accounting shall include their scope, cost, and effect on rights. It shall be published no later than fourteen days before the referendum.
+**(b) Emergency referendum.** On or before the ninetieth cumulative day of the emergency, the government shall conduct an emergency referendum on whether to continue the emergency. Continuation requires approval by three-fifths of votes cast. The referendum shall present voters with a clear question on continuation. It shall also include a summary of the emergency measures in effect. The referendum shall be conducted using expedited procedures established by the Electoral Commission. All eligible voters must have a meaningful opportunity to participate. The government shall publish an accounting of all emergency measures adopted during the initial period. This accounting shall include their scope, cost, and effect on rights. It shall be published no later than fourteen days before the referendum.
 
 **(c) First renewal.** If the referendum approves continuation by three-fifths of votes cast, the emergency may be renewed. The renewal is for one additional period. The period may not exceed ninety cumulative days. This brings the total duration from day ninety to day one hundred eighty. No renewal referendum may be combined with any other election. No renewal referendum may be combined with any other referendum. The ballot shall state the specific measures to be continued. The ballot shall also state the date upon which the renewed emergency shall automatically expire. This applies if not further renewed.
 
 **(d) Absolute hard sunset.** No state of emergency declared for natural disaster may remain in effect for more than one hundred eighty cumulative days. The same applies to epidemic. The same applies to systemic risk. One exception exists. The legislature may extend a non-war emergency by one additional period. The period may not exceed ninety cumulative days. This requires a three-fifths majority vote of the National Assembly. It also requires approval by a binding referendum. The referendum shall be conducted under expedited procedures. The Constitutional Court shall review the factual basis for any extension. This is upon petition by any fifty Citizens. The Court shall order the immediate expiration of the extension. This applies if the conditions justifying the emergency no longer exist. After the maximum cumulative duration, including any permitted extension, all emergency powers automatically expire. All emergency measures automatically expire. All executive orders issued under the declaration automatically expire. The expiration is immediate. The expiration is irrevocable. No further extension beyond the single permitted extension is authorized under any circumstances.
 
-**(e) Prohibition on resetting the clock.** The one hundred eighty-day limit is per-event, not per-government-term. No legislative resolution, executive order, or other governmental act may reset the one hundred eighty-day clock by declaring a new phase, new wave, or new stage of the same underlying event. A completely new emergency declaration may be issued only upon a new, distinct triggering event that is separate and distinguishable from the prior emergency. A new emergency declaration issued within three hundred sixty-five days of the expiration of a prior declaration shall be presumed to relate to the same underlying event. The government bears the burden of demonstrating by clear and convincing evidence that the new triggering event is genuinely independent of the prior emergency. This presumption may not be waived. The Constitutional Court shall review every new declaration issued within three hundred sixty-five days of a prior declaration automatically and without the need for a petition. The Court also retains its standing to review upon petition by any fifty Citizens or any three Local Authorities.
+**(e) Prohibition on resetting the clock.** The one hundred eighty-day limit is per-event, not per-government-term. No legislative resolution, executive order, or other governmental act may reset the one hundred eighty-day clock by declaring a new phase, new wave, or new stage of the same underlying event. A completely new emergency declaration may be issued only upon a new, distinct triggering event that is separate and distinguishable from the prior emergency. A new emergency declaration issued within three hundred sixty-five days of the expiration of a prior declaration shall be presumed to relate to the same underlying event. The government bears the burden of demonstrating by clear and convincing evidence that the new triggering event is genuinely independent of the prior emergency. This presumption may not be waived. The Constitutional Court shall review every new declaration issued within three hundred sixty-five days of a prior declaration automatically and without the need for a petition. The Court also retains its standing to review upon petition by any fifty Citizens or any three local Authorities.
 
-**(f) Constitutional Court review of extended declarations.** The Constitutional Court shall review the factual basis of any emergency declaration exceeding ninety cumulative days upon petition by any three Local Authorities. The Constitutional Court shall determine whether the conditions that justified the original declaration continue to exist and whether the emergency measures in effect remain proportionate to the actual threat. If the Constitutional Court finds that the conditions no longer exist or that the measures are disproportionate, it shall order the immediate expiration of the declaration and all associated measures.
+**(f) Constitutional Court review of extended declarations.** The Constitutional Court shall review the factual basis of any emergency declaration exceeding ninety cumulative days upon petition by any three local Authorities. The Constitutional Court shall determine whether the conditions that justified the original declaration continue to exist and whether the emergency measures in effect remain proportionate to the actual threat. If the Constitutional Court finds that the conditions no longer exist or that the measures are disproportionate, it shall order the immediate expiration of the declaration and all associated measures.
 
 **(g) Alternative statutory framework for epidemics.** Nothing in this Section prevents the legislature from addressing epidemics through ordinary legislation, including an Infectious Disease Act, rather than through emergency powers. Any statutory framework for epidemic response shall incorporate the safeguards set forth in Section 6 of this Article. The legislature may designate specific statutory provisions as the primary response mechanism for future epidemics, thereby avoiding the need for repeated emergency declarations. Such designation requires two-thirds legislative supermajority and shall be subject to Constitutional Court review for compliance with the rights catalog in Article 2.
 
@@ -1695,7 +1742,7 @@ No emergency declaration, executive order, or legislative act may abridge these 
 
 **(d) Subsequent renewals by supermajority.** Every subsequent renewal after the first renewal requires approval by three-fifths of votes cast in a referendum. The referendum shall be held before each renewal period. Each renewal period shall not exceed ninety cumulative days.
 
-**(e) Constitutional Court proportionality review.** The Constitutional Court shall review every war emergency declaration. The Court shall assess not merely whether armed conflict exists. It shall also assess whether each specific emergency measure is proportionate to the actual threat. The measure must be necessary because ordinary legislative authority is genuinely insufficient. The Constitutional Court shall order the immediate expiration of any emergency measure that fails this test. A measure fails the test when it is not demonstrably connected to the conduct of active combat operations. It also fails when it is not connected to the defense of the Republic against armed attack. Review shall be conducted upon petition by any fifty Citizens or any three Local Authorities. Review shall occur at least once every one hundred eighty cumulative days.
+**(e) Constitutional Court proportionality review.** The Constitutional Court shall review every war emergency declaration. The Court shall assess not merely whether armed conflict exists. It shall also assess whether each specific emergency measure is proportionate to the actual threat. The measure must be necessary because ordinary legislative authority is genuinely insufficient. The Constitutional Court shall order the immediate expiration of any emergency measure that fails this test. A measure fails the test when it is not demonstrably connected to the conduct of active combat operations. It also fails when it is not connected to the defense of the Republic against armed attack. Review shall be conducted upon petition by any fifty Citizens or any three local Authorities. Review shall occur at least once every one hundred eighty cumulative days.
 
 **(f) Annual legislative reauthorization.** The legislature shall reauthorize a war emergency by three-fifths supermajority at least once every calendar year. If the legislature fails to reauthorize before the anniversary of the original declaration, the war emergency expires thirty days after the deadline. No grace period or extension applies.
 
@@ -1703,7 +1750,7 @@ No emergency declaration, executive order, or legislative act may abridge these 
 
 **(h) Strict proportionality review of all war measures.** All emergency measures adopted during a war emergency are subject to strict proportionality review by the Constitutional Court. Review is available upon petition by any Person. The Constitutional Court shall evaluate three things. First, it shall evaluate whether each measure is suitable to the military threat. Second, it shall evaluate whether each measure is necessary to that threat. Third, it shall evaluate whether each measure is proportionate to that threat. The Court shall order the immediate expiration of any measure that fails this test.
 
-**(i) Termination upon cessation of hostilities.** The Constitutional Court may certify that armed conflict has ceased. The Court may issue such certification on its own motion. It may also issue certification upon petition by any Person. It may also issue certification upon petition by any three Local Authorities. The moment the Court certifies cessation, all war emergency powers expire within thirty days. This applies regardless of any prior authorization. It applies regardless of any referendum approval. It applies regardless of any legislative reauthorization.
+**(i) Termination upon cessation of hostilities.** The Constitutional Court may certify that armed conflict has ceased. The Court may issue such certification on its own motion. It may also issue certification upon petition by any Person. It may also issue certification upon petition by any three local Authorities. The moment the Court certifies cessation, all war emergency powers expire within thirty days. This applies regardless of any prior authorization. It applies regardless of any referendum approval. It applies regardless of any legislative reauthorization.
 
 **(j) Domestic military deployment restriction.** During a war emergency, military deployment within the Republic is limited to certain geographic zones. The first zone is where actual combat operations are occurring. The second zone is where there is a specific, credible threat of enemy attack within seventy-two hours. The National Council must certify such a threat. No domestic military deployment for general law enforcement is authorized under any circumstances. This covers crowd control and internal security. It applies during war emergencies as well. This prohibition may not be suspended or waived by any authority.
 
@@ -1778,7 +1825,6 @@ The government shall publish the Court's findings.
 
 **(d) Emergency powers not precedent.** The adoption or use of emergency powers under this Article shall not serve as precedent for the expansion of government authority outside of a declared emergency. No statutory interpretation may rely on emergency practice to construe the scope of ordinary government powers.
 
----
 ## Article 10: Secession
 
 ### Section 1. Right to Secede
@@ -1833,13 +1879,12 @@ The statute shall provide that secession takes effect no earlier than one year a
 
 **(b) Dispute resolution.** Any dispute arising from secession shall be submitted to binding arbitration. This includes disputes over debt allocation, infrastructure, boundaries, or contractual rights. The parties must first attempt to resolve the dispute through negotiation within one year. The arbitration procedure and the selection of arbitrators shall be governed by the organic statute enacted under Section 3.
 
----
 
 ## Article 11: Amendment Process
 
 ### Section 1. Amendment Authority and Scope
 
-**(a) Source of amendment power.** This Constitution may be amended only by the procedures set forth in this Article. No amendment may be adopted by ordinary legislation, executive order, judicial decision, or any other means not expressly provided in this Constitution. The amendment power is reserved to the People acting through referendum.
+**(a) Source of amendment power.** This Constitution may be amended only by the procedures set forth in this Article. No amendment may be adopted by ordinary legislation, executive order, judicial decision, or any other means not expressly provided in this Constitution. The amendment power is reserved to the people acting through referendum.
 
 **(b) Scope of amendable provisions.** All provisions of this Constitution are amendable except the entrenched clauses listed in Section 4. The list of entrenched clauses is exhaustive. No provision not listed in Section 4 is entrenched.
 
@@ -1871,7 +1916,7 @@ The statute shall provide that secession takes effect no earlier than one year a
 
 **(4) Legislative amendments only.** This override procedure applies only to amendments proposed by the legislature under Section 2(a).
 
-**(5) Citizen-initiated amendments.** For citizen-initiated amendments under Section 2(b), a different rule applies. If the Court refuses certification, the citizens' initiative committee may petition the legislature to consider an override vote. The override must meet the same three-fourths threshold. It must meet the same dual certification requirement.
+**(5) Citizen-initiated amendments.** For Citizen-initiated amendments under Section 2(b), a different rule applies. If the Court refuses certification, the Citizens' initiative committee may petition the legislature to consider an override vote. The override must meet the same three-fourths threshold. It must meet the same dual certification requirement.
 
 ### Section 4. Entrenched Clauses
 
@@ -1880,14 +1925,14 @@ They may not be changed, suspended, or removed by any means.
 Any attempt to change, suspend, or remove an entrenched clause is void from the start.
 It has no legal effect.
 
-**(1) Non-Aggression Principle.** The rule that no person or entity may start or threaten physical force against the person or property of another, or commit fraud, as set out in Article 1, Section 2.
+**(1) Non-Aggression Principle.** The rule that no Person or entity may start or threaten physical force against the Person or Property of another, or commit fraud, as set out in Article 1(2).
 
-**(2) Negative rights only.** The rule that this Constitution gives negative rights only, as set out in Article 1, Section 4.
+**(2) Negative rights only.** The rule that this Constitution gives negative rights only, as set out in Article 1(4).
 Government may not create positive entitlements as constitutional rights.
 
 **(3) Government by permission, individuals by default.** The rule that government power exists only where this Constitution gives it.
 Individuals keep all rights and freedoms not given up.
-This is set out in Article 1, Section 5.
+This is set out in Article 1(5).
 
 **(4) Rights catalog expandability.** The rule that the rights catalog in Article 2 may be made bigger but never cut back, lessened, or narrowed by amendment.
 
@@ -1900,15 +1945,15 @@ It includes the double-majority passage rule.
 **(6) Entrenched clause provision.** This Section 4 and the entrenchment of each clause listed in this section.
 This includes the ban on changing any entrenched clause.
 
-**(7) Jury trial for criminal cases.** The right to trial by jury in all criminal cases, as guaranteed by Article 7, Section 6.
+**(7) Jury trial for criminal cases.** The right to trial by jury in all criminal cases, as guaranteed by Article 7(6).
 
-**(8) Universal militia service.** The obligation of all Citizens to serve in the militia without distinction based on sex, with initial training of sixteen weeks and age-based tiered refresher training as set forth in Article 5, Section 2. This entrenchment prohibits weakening the militia obligation to exclude categories of persons. It prohibits reducing training duration below sixteen weeks. It prohibits extending service beyond the age limits or scope authorized by Article 5, Section 2.
+**(8) Universal security service.** The obligation of all Citizens to serve in the armed forces or police force without distinction based on sex, with initial training of sixteen weeks and age-based tiered refresher training as set forth in Article 5(2). This entrenchment prohibits weakening the security service obligation to exclude categories of Persons. It prohibits reducing training duration below sixteen weeks. It prohibits extending service beyond the age limits or scope authorized by Article 5(2).
 
-**(9) No civil asset forfeiture.** The prohibition on civil asset forfeiture, meaning administrative forfeiture of property without judicial process and without a criminal conviction, as set forth in Article 7. This entrenchment does not preclude judicial asset forfeiture under Annex 1. This applies where there is a criminal predicate conviction. There must be a separate judicial proceeding with notice, hearing, and appeal. There must be post-acquittal return of the property with compensation.
+**(9) No civil asset forfeiture.** The prohibition on civil asset forfeiture, meaning administrative forfeiture of Property without judicial process and without a criminal conviction, as set forth in Article 2(12). This entrenchment does not preclude judicial asset forfeiture under Annex 1. This applies where there is a criminal predicate conviction. There must be a separate judicial proceeding with notice, hearing, and appeal. There must be post-acquittal return of the Property with compensation.
 
 **(10) No qualified immunity.** The prohibition on qualified immunity for government officials, as set forth in Article 2.
 
-**(11) Anti-coup provisions.** The provisions of Article 5, Section 3, are entrenched. These include: the prohibition on guardianship doctrine. These include: the definition and penalty for high treason against the constitutional order. These include: the prohibition on amnesty for high treason except by referendum. These include: the limitation of military mission to external defense. These include: the duty to resist unconstitutional seizure of power. These include: whistleblower protection for reporting unconstitutional seizure of power.
+**(11) Anti-coup provisions.** The provisions of Article 5(3) are entrenched. These include: the prohibition on guardianship doctrine. These include: the definition and penalty for high treason against the constitutional order. These include: the prohibition on amnesty for high treason except by referendum. These include: the limitation of military mission to external defense. These include: the duty to resist unconstitutional seizure of power. These include: whistleblower protection for reporting unconstitutional seizure of power.
 
 **(12) Rights catalog inviolability.** The rights enumerated in Article 2 may not be diminished, restricted, or abrogated by constitutional amendment. Any amendment that diminishes, restricts, or abrogates a right recognized in Article 2 is void from inception and without legal effect, regardless of whether the amendment satisfies the procedural requirements of this Article 11. This clause reinforces and makes explicit the protection established by clause (4) of this Section.
 
@@ -1916,7 +1961,7 @@ This includes the ban on changing any entrenched clause.
 
 **(a) Double-majority requirement.** A proposed constitutional amendment passes when it receives: (1) a majority of valid votes cast in the referendum; and (2) a majority of eligible voters in at least one-half of all districts. Both requirements must be met. Failure to meet either requirement results in rejection.
 
-**(b) Voter turnout quorum.** Voter turnout must exceed fifty percent of eligible voters nationally for the referendum result to be valid. If turnout does not meet the quorum, the amendment fails. No proposed amendment may be resubmitted under the same or substantially similar form within the cooling period prescribed in Article 12, Section 11.
+**(b) Voter turnout quorum.** Voter turnout must exceed fifty percent of eligible voters nationally for the referendum result to be valid. If turnout does not meet the quorum, the amendment fails. No proposed amendment may be resubmitted under the same or substantially similar form within the cooling period prescribed in Article 12(11).
 
 **(c) Campaign period.** The Electoral Commission shall provide for a campaign period of not less than ninety days between the certification of a proposed amendment and the date of the referendum. During the campaign period, both supporters and opponents of the amendment shall have equal access to public information channels at government expense. The government shall publish an independent assessment of the legal and practical effects of the proposed amendment no later than thirty days before the referendum.
 
@@ -1948,15 +1993,14 @@ This includes the ban on changing any entrenched clause.
 
 **(a) Treaty ratification requirement.** Treaties shall be ratified under the tiered procedures established in Annex 5. Where this Constitution or Annex 5 assigns a higher threshold, the higher threshold controls. Treaties that create mutual defense obligations shall additionally require a majority referendum if Annex 5 does not already require a higher threshold.
 
-**(b) Treaty consistency.** No treaty may be ratified if it conflicts with this Constitution. The Constitutional Court shall review any treaty submitted for ratification upon petition by one-third of the legislature, the Fiscal Council, or any three Local Authorities. If the Court finds a conflict, the treaty may not be ratified unless the Constitution is first amended to accommodate it.
+**(b) Treaty consistency.** No treaty may be ratified if it conflicts with this Constitution. The Constitutional Court shall review any treaty submitted for ratification upon petition by one-third of the legislature, the Fiscal Council, or any three local Authorities. If the Court finds a conflict, the treaty may not be ratified unless the Constitution is first amended to accommodate it.
 
----
 
 ## Article 12: Transition
 
 ### Section 1. Reception of Existing Law
 
-**(a) Continuation of existing law.** All laws in force immediately before the effective date of this Constitution remain in force. This applies to the extent that they are not inconsistent with this Constitution. Existing law shall be interpreted in a manner consistent with this Constitution where possible.
+**(a) Continuation of existing law.** All laws in force immediately before the effective date of this Constitution remain in force. This applies to the extent that they are not inconsistent with this Constitution. Existing law shall be interpreted in a manner consistent with this Constitution.
 
 **(b) Preservation of rights.** Nothing in this Article shall be construed to diminish any right guaranteed by this Constitution during the transition period. All constitutional rights are effective from the date of adoption of this Constitution.
 
@@ -1966,7 +2010,7 @@ This includes the ban on changing any entrenched clause.
 
 **(b) Publication of void laws.** The Constitutional Court shall publish, within ninety days of the effective date, a list of laws that are manifestly inconsistent with the entrenched clauses. The list shall specify the provision of each law and the entrenched clause with which it conflicts. The list is binding on all courts and government bodies.
 
-**(c) Manifestly inconsistent categories.** Laws falling within the following categories are presumed manifestly inconsistent. First, laws authorizing government-initiated physical force against persons or property without due process. Second, laws creating positive entitlements as constitutional rights. Third, laws denying jury trial in criminal cases. Fourth, laws authorizing civil asset forfeiture without judicial process. Fifth, laws granting qualified immunity to government officials.
+**(c) Manifestly inconsistent categories.** Laws falling within the following categories are presumed manifestly inconsistent. First, laws authorizing government-initiated physical force against Persons or Property without due process. Second, laws creating positive entitlements as constitutional rights. Third, laws denying jury trial in criminal cases. Fourth, laws authorizing civil asset forfeiture without judicial process. Fifth, laws granting qualified immunity to government officials.
 
 ### Section 3. Tiered Transition Review
 
@@ -2003,12 +2047,12 @@ This includes the ban on changing any entrenched clause.
 ### Section 7. Common Law Reception
 
 Common law rules received in the Republic's legal tradition stay in force to the extent they are in line with this Constitution.
-For matters not covered by statute or constitutional provision, courts shall apply common law rules that are in line with the non-aggression principle set out in Article 1, Section 2 and the rights catalog set out in Article 2.
+For matters not covered by statute or constitutional provision, courts shall apply common law rules that are in line with the non-aggression principle set out in Article 1(2) and the rights catalog set out in Article 2.
 Courts may not apply common law rules that go against this Constitution.
 
 ### Section 8. Mandatory Privatization
 
-**(a) Privatization obligation.** The legislature shall privatize all government functions that the private sector can provide. This requirement is set in Article 5, Section 1. The legislature shall enact a privatization schedule. The schedule must be enacted within one year of the effective date of this Constitution.
+**(a) Privatization obligation.** The legislature shall privatize all government functions that the private sector can provide. This requirement is set in Article 5(1). The legislature shall enact a privatization schedule. The schedule must be enacted within one year of the effective date of this Constitution.
 
 **(b) Ten-year deadline.** All mandatory privatization under this Section shall be completed within ten years of the effective date of this Constitution. The legislature shall report annually to the Fiscal Council on the progress of privatization. The Fiscal Council shall publish an annual assessment. The assessment covers whether the privatization schedule is being met.
 
@@ -2016,7 +2060,7 @@ Courts may not apply common law rules that go against this Constitution.
 
 ### Section 9. Currency Board Establishment
 
-**(a) Establishment deadline.** The legislature shall establish the Currency Board within one year of the effective date of this Constitution. The Currency Board is prescribed in Article 5, Section 9. Until the Currency Board is established, the existing monetary authority shall continue to operate. The existing monetary authority shall take no action inconsistent with the monetary framework prescribed in Article 5, Section 9. The same applies to Article 6, Section 8.
+**(a) Establishment deadline.** The legislature shall establish the Currency Board within one year of the effective date of this Constitution. The Currency Board is prescribed in Article 5(9). Until the Currency Board is established, the existing monetary authority shall continue to operate. The existing monetary authority shall take no action inconsistent with the monetary framework prescribed in Article 5(9). The same applies to Article 6(8).
 
 **(b) Conversion rate.** Within sixty days of the adoption of this Constitution, the transition commission shall establish a conversion rate. The rate converts the predecessor currency to the new currency. The conversion rate shall be based on the currency board's anchor currency exchange rate at the time of adoption.
 
@@ -2034,7 +2078,7 @@ Courts may not apply common law rules that go against this Constitution.
 
 **(e) Reserve-adequacy plan.** The transition commission shall publish a reserve-adequacy plan. The plan must be published within sixty days of the effective date of this Constitution. The plan shall select from the sources set forth in subsection (d). The plan shall estimate the reserve shortfall. It shall state the path to full backing. It shall identify any conditions attached to external support. The Fiscal Council shall certify the adequacy of the plan. Certification must occur before the Currency Board commences issuance of the national currency. The selection of sources shall be reviewed annually. This applies until full backing is achieved. The selection shall be reported to the legislature.
 
-**(f) Deferral period.** During any deferral period, a transitional measure applies. The deferral period is when issuance of the national currency is deferred under this Section. The requirement of Article 5, Section 9, subsection (a), is suspended. That requirement is that the Currency Board serve as the sole monetary authority. The requirement that the Currency Board shall issue currency is also suspended. The suspension is a transitional measure. The designated foreign currency or currencies shall be lawful legal tender within the Republic. This applies until the Currency Board commences issuance of the national currency. Upon commencement of issuance, Article 5, Section 9, applies in full. The designated foreign currency ceases to be legal tender. An exception exists as the legislature may provide by organic statute. The legislature may provide for a transitional overlap period. That period may not exceed ninety days.
+**(f) Deferral period.** During any deferral period, a transitional measure applies. The deferral period is when issuance of the national currency is deferred under this Section. The requirement of Article 5(9)(a) is suspended. That requirement is that the Currency Board serve as the sole monetary authority. The requirement that the Currency Board shall issue currency is also suspended. The suspension is a transitional measure. The designated foreign currency or currencies shall be lawful legal tender within the Republic. This applies until the Currency Board commences issuance of the national currency. Upon commencement of issuance, Article 5(9) applies in full. The designated foreign currency ceases to be legal tender. An exception exists as the legislature may provide by organic statute. The legislature may provide for a transitional overlap period. That period may not exceed ninety days.
 
 ### Section 10. Graduated Implementation of Age of Majority
 
@@ -2078,15 +2122,15 @@ The existing National Council continues to exercise all executive authority. It 
 
 **(1) Deadline.** Within thirty days of the effective date of this Constitution, the existing National Council shall appoint an interim Electoral Commission consisting of five members.
 
-**(2) Qualifications.** Members shall be chosen from among retired judges. Members may also be chosen from senior civil servants with electoral administration experience. Members may also be chosen from persons of recognized civic standing.
+**(2) Qualifications.** Members shall be chosen from among retired judges. Members may also be chosen from senior civil servants with electoral administration experience. Members may also be chosen from Persons of recognized civic standing.
 
 **(3) Mandate.** The interim Electoral Commission shall organize the first national elections. The elections must occur within one hundred twenty days of its appointment.
 
-**(4) Dissolution.** The interim Electoral Commission dissolves upon the confirmation of the permanent Electoral Commission. The confirmation is by the first legislature under Organic Statute 700, Section 10. No member of the interim Electoral Commission may serve on the permanent Electoral Commission.
+**(4) Dissolution.** The interim Electoral Commission dissolves upon the confirmation of the permanent Electoral Commission. The confirmation is by the first legislature under Organic Statute 700(10). No member of the interim Electoral Commission may serve on the permanent Electoral Commission.
 
 **(b) Interim Constitutional Court.**
 
-**(1) Deadline.** Within forty-five days of the effective date of this Constitution, the transition commission shall approve interim justices to the Constitutional Court. The transition commission is established under Article 12, Section 4. Approval requires a two-thirds vote of its members.
+**(1) Deadline.** Within forty-five days of the effective date of this Constitution, the transition commission shall approve interim justices to the Constitutional Court. The transition commission is established under Article 12(4). Approval requires a two-thirds vote of its members.
 
 **(2) Qualifications.** Interim justice candidates shall be drawn from among retired judges. Candidates may also be drawn from senior legal practitioners of at least fifteen years' standing. Candidates may also be drawn from law professors of recognized distinction.
 
@@ -2094,15 +2138,15 @@ The existing National Council continues to exercise all executive authority. It 
 
 **(4) Jurisdiction.** The interim Court has full constitutional jurisdiction.
 
-**(5) Term.** Interim justices serve until the first legislature confirms permanent justices under Article 4, Section 5. Service under this subsection is no longer than eighteen months. The first legislature shall confirm permanent justices within twelve months of convening.
+**(5) Term.** Interim justices serve until the first legislature confirms permanent justices under Article 4(5). Service under this subsection is no longer than eighteen months. The first legislature shall confirm permanent justices within twelve months of convening.
 
-**(6) Review of interim precedents.** All precedents on constitutional interpretation established by the interim Constitutional Court shall be automatically reviewed. The review is conducted by the permanent Constitutional Court. It must occur within the first one hundred eighty days of operation. Any interim precedent may be overruled by a simple majority vote of the permanent Court. Interim precedents not specifically overruled within this one-hundred-eighty-day period retain binding force. Such force applies under Article 4, Section 5(f).
+**(6) Review of interim precedents.** All precedents on constitutional interpretation established by the interim Constitutional Court shall be automatically reviewed. The review is conducted by the permanent Constitutional Court. It must occur within the first one hundred eighty days of operation. Any interim precedent may be overruled by a simple majority vote of the permanent Court. Interim precedents not specifically overruled within this one-hundred-eighty-day period retain binding force. Such force applies under Article 4(5)(f).
 
 **(7) Predecessor court fallback.** If the interim Constitutional Court is not constituted within forty-five days of adoption, the highest court of the predecessor jurisdiction shall exercise the functions of the Constitutional Court. The same applies during any period in which neither the interim nor the permanent Constitutional Court is seated. The predecessor court shall apply this Constitution as the supreme law. This continues until the Constitutional Court is constituted under the procedures established by this Section.
 
 ### Section 15. Interim Executive Authority
 
-Until the first National Council is constituted, the persons holding executive authority in the predecessor government shall exercise the powers of the National Council under this Constitution.
+Until the first National Council is constituted, the Persons holding executive authority in the predecessor government shall exercise the powers of the National Council under this Constitution.
 They must act in accordance with its provisions.
 They may exercise only those powers expressly granted herein.
 Such interim authority terminates upon the election and seating of the first National Council.
@@ -2110,11 +2154,11 @@ This election and seating shall occur no later than one hundred eighty days afte
 
 ### Section 16. Professional and Accreditation Transition
 
-**(a) Foreign accreditation equivalence.** For a period of ten years from the effective date of this Constitution, any accreditation issued by a body recognized under the laws of a jurisdiction shall be treated as equivalent. The jurisdiction must maintain a reciprocal system of accreditation. This equivalence applies to certification. It also applies to professional qualification. The equivalent accreditation is to the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010). This provision enables the certification of auditors. It enables the certification of actuaries. It enables the certification of assessors. It enables the certification of inspectors. It enables the certification of other professionals. It applies during the period in which the domestic accreditation infrastructure is being established.
+**(a) Foreign accreditation equivalence.** For a period of ten years from the effective date of this Constitution, any accreditation issued by a body recognized under the laws of a jurisdiction shall be treated as equivalent. The jurisdiction must maintain a reciprocal system of accreditation. This equivalence applies to certification. It also applies to professional qualification. The equivalent accreditation is to the National Accreditation Body under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010). This provision enables the certification of auditors. It enables the certification of actuaries. It enables the certification of assessors. It enables the certification of inspectors. It enables the certification of other professionals. It applies during the period in which the domestic accreditation infrastructure is being established.
 
 (b) Foreign professional practice. For a period of ten years from the effective date, any Person holding a professional qualification may practice that profession within the territory. The qualification must be recognized in a jurisdiction with a comparable professional standards regime. No domestic qualification is required. That Person remains subject to the same strict liability for harm as a domestic practitioner.
 
-(c) Foreign arbitrators. For a period of ten years from the effective date, any Person accredited as an arbitrator by a recognized international arbitration institution may serve as an arbitrator in proceedings under the Civil Procedure Act (Statute 2001). No domestic accreditation is required.
+(c) Foreign arbitrators. For a period of ten years from the effective date, any Person accredited as an arbitrator by a recognized international arbitration institution may serve as an arbitrator in proceedings under the Civil Procedure Act (Ordinary Statute 2001). No domestic accreditation is required.
 
 (d) Sunset. The transitional equivalence under this Section expires ten years after the effective date. By that time, the domestic accreditation infrastructure shall be fully operational.
 
@@ -2130,7 +2174,7 @@ This election and seating shall occur no later than one hundred eighty days afte
 
 ### Section 18. Land Value Assessment Transition
 
-Until a comprehensive cadastral survey of the territory is completed, the land value fee shall be assessed at a flat rate per hectare. The fee is established by Article 6, Section 15. The rate is set by land-use category. The survey shall be targeted for completion within seven years of the effective date. The flat rates shall be published by the National Council. They shall be uniform within each category. The categories shall include, at minimum, urban land. They shall include agricultural land. They shall include industrial land. They shall include land designated as wilderness or conservation. Upon completion of the cadastral survey, the full algorithmic valuation method shall apply. The method is set in Article 6, Section 15.
+Until a comprehensive cadastral survey of the territory is completed, the land value fee shall be assessed at a flat rate per hectare. The fee is established by Article 6(15). The rate is set by land-use category. The survey shall be targeted for completion within seven years of the effective date. The flat rates shall be published by the National Council. They shall be uniform within each category. The categories shall include, at minimum, urban land. They shall include agricultural land. They shall include industrial land. They shall include land designated as wilderness or conservation. Upon completion of the cadastral survey, the full algorithmic valuation method shall apply. The method is set in Article 6(15).
 
 ### Section 19. Regional Governance Deferral
 
@@ -2142,31 +2186,31 @@ The legislature shall prioritize the enactment of statutes in the following orde
 
 **(a) First ninety days.** During this period, the legislature shall enact the following statutes:
 
-Statutes 1 through 3 shall establish governance and elections, criminal procedure, and revenue.
+Organic Statutes 700, 701, and 702 shall establish governance and elections, criminal procedure, and revenue.
 Organic Statute 705 shall establish citizenship.
-Statute 3001 shall establish intellectual property.
-Statute 7004 shall establish property registration.
+Ordinary Statute 3001 shall establish intellectual property.
+Ordinary Statute 7004 shall establish Property registration.
 Organic Statute 711 shall establish business entities.
-Statute 2001 shall establish civil procedure and arbitration.
+Ordinary Statute 2001 shall establish civil procedure and arbitration.
 
 **(b) First year.** During this period, the legislature shall enact the following statutes:
 
-Statutes 4 and 5 shall establish healthcare and pension.
-Statute 5001 shall establish labor.
+Organic Statutes 703 and 704 shall establish healthcare and pension.
+Ordinary Statute 5001 shall establish labor.
 Organic Statute 707 shall establish authorization and market access.
-Statute 3003 shall establish consumer protection.
-Statute 3005 shall establish competition.
-Statute 7005 shall establish transport.
+Ordinary Statute 3003 shall establish consumer protection.
+Ordinary Statute 3005 shall establish competition.
+Ordinary Statute 7005 shall establish transport.
 Organic Statute 709 shall establish financial integrity.
-Statute 4001 shall establish banking resolution.
-Statutes 39 through 41 shall establish accreditation, customs, and the investor dispute chamber.
+Ordinary Statute 4001 shall establish banking resolution.
+Ordinary Statutes 3010, 4002, and 2003 shall establish accreditation, customs, and the investor dispute chamber.
 
 **(c) First three years.** During this period, the legislature shall enact trade-enabling statutes.
-These are Statutes 53 through 62.
+These are Ordinary Statutes 4003, 4004, 4005, 3011, 3012, 4006, 7010, 5007, 6012, and 3013.
 These statutes shall cover securities, insurance, negotiable instruments, maritime commercial law, aviation commerce, telecommunications, immigration, food safety, energy, and electronic commerce.
 
 **(d) As capacity develops.** During this period, the legislature shall enact environmental statutes.
-These are Statutes 42 through 52.
+These are Ordinary Statutes 6001 through 6011.
 These statutes shall cover wildlife through carbon cap-and-trade.
 The legislature shall also enact any remaining statutes not listed above.
 
@@ -2181,7 +2225,7 @@ Finally, it shall achieve environmental protection.
 
 ### Section 1. Rights Conflict Resolution
 
-When the exercise of one person's right directly prevents the exercise of another person's right, the following principles apply. Both rights must be recognized by this Constitution.
+When the exercise of one Person's right directly prevents the exercise of another Person's right, the following principles apply. Both rights must be recognized by this Constitution.
 
 **(a)** A right to be free from Aggression prevails over a right to engage in Peaceful Activity when the exercise of the Peaceful Activity causes Quantifiable Harm.
 
@@ -2199,7 +2243,7 @@ The party seeking to restrict the other's right bears the burden of proof.
 
 **(c) Rights construed broadly.** The rights set forth in this Constitution shall be construed broadly in favor of the right-holder. Exceptions and limitations on rights shall be construed narrowly. The enumeration of certain rights in this Constitution shall not be construed to deny or disparage other rights retained by the people.
 
-**(d) Self-executing constitutional prohibitions.** Every prohibition, duty, and limitation stated in this Constitution is self-executing and enforceable in court. Any person with standing may seek declaratory, injunctive, or other appropriate relief to prevent or remedy a constitutional violation, and the Constitutional Court may order any relief necessary to give effect to this Constitution.
+**(d) Self-executing constitutional prohibitions.** Every prohibition, duty, and limitation stated in this Constitution is self-executing and enforceable in court. Any Person with standing may seek declaratory, injunctive, or other appropriate relief to prevent or remedy a constitutional violation, and the Constitutional Court may order any relief necessary to give effect to this Constitution.
 
 ### Section 3. Capital Mobility and Liquidity
 
@@ -2213,7 +2257,7 @@ The party seeking to restrict the other's right bears the burden of proof.
 
 ### Section 4. International Sanctions Compliance
 
-The National Council shall implement binding sanctions adopted under the United Nations Security Council. Implementation shall occur within forty-eight hours of their adoption. The National Council shall maintain a public registry of designated persons and entities subject to such sanctions. A designated Person may challenge the designation before the Constitutional Court. The challenge may be on the ground that the Person is incorrectly identified. It may also be on the ground that the underlying Security Council resolution is not binding. Asset freezes and travel bans imposed under this Section shall apply only to persons and entities on the United Nations Consolidated List. They shall not be extended to other persons by domestic decision. No autonomous national sanctions shall be imposed on persons or entities not designated by the United Nations. An exception exists as provided by treaty.
+The National Council shall implement binding sanctions adopted under the United Nations Security Council. Implementation shall occur within forty-eight hours of their adoption. The National Council shall maintain a public registry of designated Persons and entities subject to such sanctions. A designated Person may challenge the designation before the Constitutional Court. The challenge may be on the ground that the Person is incorrectly identified. It may also be on the ground that the underlying Security Council resolution is not binding. Asset freezes and travel bans imposed under this Section shall apply only to Persons and entities on the United Nations Consolidated List. They shall not be extended to other Persons by domestic decision. No autonomous national sanctions shall be imposed on Persons or entities not designated by the United Nations. An exception exists as provided by treaty.
 
 ### Section 5. Plain Language Requirement
 

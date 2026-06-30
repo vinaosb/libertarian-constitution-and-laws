@@ -40,7 +40,7 @@ No law shall criminalize consensual conduct between competent Adults that causes
 
 ### Section 5. Right to Work
 
-No person shall be compelled to join or fund any association as a condition of employment or economic activity. Employment is at-will by default.
+No Person shall be compelled to join or fund any association as a condition of employment or economic activity. Employment is at-will by default.
 
 ### Section 6. Property Rights
 
@@ -52,7 +52,7 @@ A government action that causes a substantial reduction in the value of Property
 
 ### Section 8. Currency Board Cross-Reference
 
-The Currency Board is set up under Article 5, Section 9.
+The Currency Board is set up under Article 5(9).
 The legislature shall provide by statute for a banking resolution fund paid for by bank levies.
 The legislature shall also provide a bail-in hierarchy.
 Under that hierarchy, shareholders bear losses before creditors.
@@ -79,17 +79,17 @@ That certificate shall meet any degree or skill test rule under this Section.
 
 All government authorization of economic activity follows a three-tier system.
 
-**(a) Tier 1: Registration (default).** A person intending to operate an economic activity shall notify the government. The registration is recorded within five business days. No substantive review and no approval are required. All activities not classified as Tier 2 or Tier 3 fall under Tier 1.
+**(a) Tier 1: Registration (default).** A Person intending to operate an economic activity shall notify the government. The registration is recorded within five business days. No substantive review and no approval are required. All activities not classified as Tier 2 or Tier 3 fall under Tier 1.
 
-**(b) Tier 2: Standards-Based License.** A Tier 2 license is required only for activities where failure to meet published objective standards creates a measurable risk of physical harm or financial loss exceeding the statutory threshold to persons other than the operator. Published objective standards apply. Any applicant meeting the standards receives a license within thirty days. Denial requires written reasons and is subject to judicial review. No Tier 2 license may be conditioned on membership in any association, completion of any specific educational program, or any criterion not directly related to the published objective safety or financial standard. The financial loss threshold for Tier 2 qualification may not be set below seven times the national median annual income per incident. The legislature may raise but not lower this floor.
+**(b) Tier 2: Standards-Based License.** A Tier 2 license is required only for activities where failure to meet published objective standards creates a measurable risk of physical harm or financial loss exceeding the statutory threshold to Persons other than the operator. Published objective standards apply. Any applicant meeting the standards receives a license within thirty days. Denial requires written reasons and is subject to judicial review. No Tier 2 license may be conditioned on membership in any association, completion of any specific educational program, or any criterion not directly related to the published objective safety or financial standard. The financial loss threshold for Tier 2 qualification may not be set below seven times the national median annual income per incident. The legislature may raise but not lower this floor.
 
-The addition of any activity to the Tier 2 list requires: (1) government demonstration by clear and convincing evidence that the activity creates measurable risk of physical harm or financial loss exceeding the statutory threshold to persons other than the operator; (2) published economic analysis demonstrating that less restrictive alternatives are insufficient; (3) three-fifths vote of the National Assembly; and (4) a ten-year sunset on each Tier 2 listing, after which reauthorization requires a fresh demonstration of necessity and three-fifths vote of the National Assembly. Any person may challenge a Tier 2 classification in the Administrative Court.
+The addition of any activity to the Tier 2 list requires: (1) government demonstration by clear and convincing evidence that the activity creates measurable risk of physical harm or financial loss exceeding the statutory threshold to Persons other than the operator; (2) published economic analysis demonstrating that less restrictive alternatives are insufficient; (3) three-fifths vote of the National Assembly; and (4) a ten-year sunset on each Tier 2 listing, after which reauthorization requires a fresh demonstration of necessity and three-fifths vote of the National Assembly. Any Person may challenge a Tier 2 classification in the Administrative Court.
 
 **(c) Tier 3: Competitive Authorization.** A Tier 3 authorization is required only for resources where physical or legal constraints limit concurrent operators to fewer than three. The exhaustive list of such resources includes radio spectrum, public rights-of-way, and natural monopoly infrastructure. Allocation is by transparent market mechanism such as auction or competitive tender. Exclusivity requires two-thirds legislative vote and published economic analysis. No discretionary selection on subjective criteria is permitted.
 
-**(d) Burden of proof.** The government must demonstrate by clear and convincing evidence that an activity requires Tier 2 or Tier 3 classification. Any person may challenge classification in court.
+**(d) Burden of proof.** The government must demonstrate by clear and convincing evidence that an activity requires Tier 2 or Tier 3 classification. Any Person may challenge classification in court.
 
-**(e) Anti-cronyism safeguards.** All authorizations shall be published within ten days of issuance. Renewal criteria shall be published before the initial grant. No authorization grants immunity from competition. Any affected person has standing for judicial review. Authorization term limits are set by statute.
+**(e) Anti-cronyism safeguards.** All authorizations shall be published within ten days of issuance. Renewal criteria shall be published before the initial grant. No authorization grants immunity from competition. Any affected Person has standing for judicial review. Authorization term limits are set by statute.
 
 **(f) Critical infrastructure operating licenses.** For natural monopoly infrastructure including power grids, water systems, ports, and airports, the legislature may authorize build-operate-transfer arrangements. Terminal compensation is based on actual capital recovery only. No replacement cost or market value is included in terminal payments. Mandatory open access to competitors on published cost-oriented terms is required.
 
@@ -107,11 +107,11 @@ No law may require use of a specific arbitration provider.
 
 ### Section 13. Taxation
 
-**(a) Primary revenue base.** A consumption tax, levied on the final sale of goods and services to the end consumer, shall be the primary source of national revenue. The consumption tax base shall encompass every retail transaction of goods and services within the Republic, including transactions settled in cash and transactions by persons not otherwise registered for any tax purpose, so that every participant in the economy contributes. No exemption, reduced rate, or zero rate shall be enacted for any category of goods, services, person, industry, or region.
+**(a) Primary revenue base.** A consumption tax, levied on the final sale of goods and services to the end consumer, shall be the primary source of national revenue. The consumption tax base shall encompass every retail transaction of goods and services within the Republic, including transactions settled in cash and transactions by Persons not otherwise registered for any tax purpose, so that every participant in the economy contributes. No exemption, reduced rate, or zero rate shall be enacted for any category of goods, services, Person, industry, or region.
 
-**(b) Flat income tax.** A flat income tax shall be levied on natural persons and on legal entities. The rate applicable to natural persons and the rate applicable to legal entities shall be identical, and the rules governing the computation of taxable income shall be the same for all taxpayers. No graduated rate, bracket, or preferential rate shall apply to any person, industry, region, or category of income, except the consumption tax credit established in subsection (d). Retained or reinvested earnings of legal entities are taxed at zero percent. Tax on entity earnings shall become due only upon distribution.
+**(b) Flat income tax.** A flat income tax shall be levied on natural Persons and on legal entities. The rate applicable to natural Persons and the rate applicable to legal entities shall be identical, and the rules governing the computation of taxable income shall be the same for all taxpayers. No graduated rate, bracket, or preferential rate shall apply to any Person, industry, region, or category of income, except the consumption tax credit established in subsection (d). Retained or reinvested earnings of legal entities are taxed at zero percent. Tax on entity earnings shall become due only upon distribution.
 
-**(c) Constitutional rate cap.** The consumption tax rate and the flat income tax rate shall each be set by statute. Neither rate may exceed twenty percent. The legislature may lower either rate by ordinary statute at any time. An increase to either rate requires a three-fifths vote of the National Assembly. The flat income tax rate shall be identical as between natural persons and legal entities. The consumption tax rate and the flat income tax rate need not be identical to each other.
+**(c) Constitutional rate cap.** The consumption tax rate and the flat income tax rate shall each be set by statute. Neither rate may exceed twenty percent. The legislature may lower either rate by ordinary statute at any time. An increase to either rate requires a three-fifths vote of the National Assembly. The flat income tax rate shall be identical as between natural Persons and legal entities. The consumption tax rate and the flat income tax rate need not be identical to each other.
 
 **(d) Consumption tax credit.** Consumption tax paid by a taxpayer during a fiscal year shall be creditable against that taxpayer's income tax liability for the same fiscal year. The credit may not exceed the income tax liability. No refund shall be paid for any credit in excess of liability, and no negative tax shall result. Unused credit may be carried forward for up to five fiscal years. No interest shall accrue on carried-forward credit. The legislature shall provide by statute the procedures for credit verification, including a certified digital receipt generated for every consumption transaction.
 
@@ -119,7 +119,7 @@ No law may require use of a specific arbitration provider.
 
 **(f) Prohibited national taxes.** No law shall impose, at the national level: (1) a payroll tax; (2) a wealth tax; (3) an estate tax; (4) an inheritance tax; or (5) a gift tax. The national government shall derive its revenue exclusively from the consumption tax, the flat income tax, user fees authorized under Section 14, and the national land value fee authorized under Section 15.
 
-**(g) Land value fee preserved.** The land value fee established under Section 15 is a source of revenue for Local government pursuant to Annex 10, Section 5, and is not a wealth tax. The prohibitions in subsection (f) shall not apply to the land value fee.
+**(g) Land value fee preserved.** The land value fee established under Section 15 is a source of revenue for local government pursuant to Annex 10(5), and is not a wealth tax. The prohibitions in subsection (f) shall not apply to the land value fee.
 
 **(h) Five-year reconfirmation.** The consumption tax rate and the flat income tax rate set by statute shall each be subject to a five-year reconfirmation requirement. Failure to reconfirm by the end of a five-year cycle shall not alter the rate. The previously confirmed rate shall continue in force until the legislature reconfirms or changes it by statute.
 
@@ -141,7 +141,7 @@ User fees for government services shall meet all of the following conditions:
 
 **(e)** Total user-fee revenue deposited in the general fund may not exceed four percent of total government revenue in any fiscal year.
 
-**(f)** The legislature may by statute designate specified cost-recovery institutions as revolving-fund institutions. Such institutions may include the national accreditation body. They may include the customs documentation authority. They may include the courts. They may include the investor dispute chamber. They may include the public registries of intellectual property. They may include the public registries of real property. They may include the public registries of business entities.
+**(f)** The legislature may by statute designate specified cost-recovery institutions as revolving-fund institutions. Such institutions may include the national accreditation body. They may include the customs documentation authority. They may include the courts. They may include the investor dispute chamber. They may include the public registries of intellectual property. They may include the public registries of real Property. They may include the public registries of business entities.
 
 A revolving-fund institution shall hold the fees it collects in a ring-fenced fund. This fund is used exclusively to meet the verified reasonable cost of providing its services. The following safeguards apply:
 
@@ -155,24 +155,24 @@ A revolving-fund institution shall hold the fees it collects in a ring-fenced fu
 
 **(5)** the Fiscal Council shall certify the fee schedule. The Fiscal Council may reduce any fee it finds to exceed verified reasonable cost.
 
-**(g)** Fees shall be waived for any person who demonstrates indigence to the standard set by statute.
+**(g)** Fees shall be waived for any Person who demonstrates indigence to the standard set by statute.
 This applies in any proceeding before a court or the Constitutional Court.
-This also applies for any constitutional challenge brought under Article 7, Section 10.
-No person shall be denied access to a court or to the Constitutional Court on the ground of inability to pay a fee.
+This also applies for any constitutional challenge brought under Article 7(10).
+No Person shall be denied access to a court or to the Constitutional Court on the ground of inability to pay a fee.
 
 **(h)** Revenue held in ring-fenced revolving funds under subsection (f) is pass-through revenue and is excluded from the calculation of the four-percent ceiling in subsection (e).
 
 ### Section 15. Land Value Fee
 
-**(a) Rate limits.** The national land value fee rate may not exceed one and one-half percent of assessed unimproved land value per annum. Local land value fee rates may not exceed one percent. Combined national and Local rates may not exceed two and one-half percent. If combined rates would exceed two and one-half percent, the Local rate is reduced proportionally to meet the combined cap. The national rate applies uniformly and is not affected by Local rate choices.
+**(a) Rate limits.** The national land value fee rate may not exceed one and one-half percent of assessed unimproved land value per year. local land value fee rates may not exceed one percent. Combined national and local rates may not exceed two and one-half percent. If combined rates would exceed two and one-half percent, the local rate is reduced proportionally to meet the combined cap. The national rate applies uniformly and is not affected by local rate choices.
 
 **(b) Valuation.** Valuation is performed by an independent authority using a published algorithmic method based on comparable unimproved land transactions. No discretionary assessment is permitted.
 
-**(c) Revenue use.** Revenue from the land value fee may be used only for road and infrastructure maintenance, land registration and cadastral services, and general Local administration. No land value fee revenue may be transferred to the national treasury or used for unrelated purposes.
+**(c) Revenue use.** Revenue from the land value fee may be used only for road and infrastructure maintenance, land registration and cadastral services, and general local administration. No land value fee revenue may be transferred to the national treasury or used for unrelated purposes.
 
 ### Section 16. Anti-Cronyism
 
-**(a) Law of general application.** All laws shall be of general application. No law may target a specific person, company, industry, or region.
+**(a) Law of general application.** All laws shall be of general application. No law may target a specific Person, company, industry, or region.
 
 **(b) Government guarantee cap.** Total government guarantees of private-sector debt, both explicit and implicit, may not exceed five percent of gross domestic product. Every guarantee must be scored at its actuarial expected cost and counted against the spending cap in the year issued, as determined by the Fiscal Council. Annual public disclosure of all outstanding guarantees with probability-weighted cost estimates is required. No guarantee may be issued for a project that qualifies for build-operate-transfer privatization or private financing without guarantee.
 
@@ -182,7 +182,7 @@ No person shall be denied access to a court or to the Constitutional Court on th
 
 ### Section 17. Intellectual Property Minimalism
 
-Intellectual property protections shall not exceed international treaty minimums without two-thirds legislative supermajority.
+Intellectual Property protections shall not exceed international treaty minimums without two-thirds legislative supermajority.
 
 ### Section 18. Defense Procurement
 
@@ -190,7 +190,7 @@ The government may offer time-limited prize payments for solutions to identified
 
 The government may also enter advance market commitments. Under such commitments, the government commits to purchase a specified number of units meeting published specifications at a set price. This commitment is awarded to the first to deliver. No lending, no subsidies, and no ongoing exclusive relationship is permitted.
 
-All procurement must follow the law of general application. For major platforms including ships, aircraft, and satellites, the legislature may authorize multi-year procurement contracts via competitive bidding. These contracts require enhanced anti-corruption safeguards. Those safeguards include independent technical review. They also include milestone payments. They also include public reporting, as set by statutory threshold.
+All procurement must follow the law of general application. For major platforms including ships, aircraft, and satellites, the legislature may authorize multi-year procurement contracts through competitive bidding. These contracts require enhanced anti-corruption safeguards. Those safeguards include independent technical review. They also include milestone payments. They also include public reporting, as set by statutory threshold.
 
 ### Section 19. Export Competitiveness
 
@@ -207,7 +207,7 @@ Investments registered under a ten-year stabilization program are guaranteed reg
 
 **(c) Exclusions from the spending cap.** The following are excluded from the spending cap: (1) individual-account transfers, including healthcare savings accounts, subsidized health insurance accounts, and Pillar B retirement savings accounts, which are private Property of the account holder; (2) court-ordered judgments for violations of constitutional rights, which are constitutional obligations and not discretionary spending; and (3) pass-through spending from ring-fenced revolving funds held by cost-recovery institutions designated under Section 14, subsection (6), being fee revenue collected and held solely to meet the verified reasonable cost of the services that generated the fees and not exceeding that verified reasonable cost in any fiscal year.
 
-**(d) Court-ordered policy liabilities.** Court-ordered judgments for breach of contract, regulatory takings, and ordinary negligence torts are included within the spending cap. If total court-ordered policy liabilities exceed one-half of one percent of gross domestic product in any fiscal year, the Fiscal Council shall certify and the legislature must appropriate a supplementary claims fund allocation within sixty days. The government claims fund floor may not be reduced below the higher of the prior year's total claims paid or the three-year rolling average of claims paid.
+**(d) Court-ordered policy liabilities.** Court-ordered judgments for breach of contract, regulatory takings, and ordinary negligence torts are included within the spending cap. If total court-ordered policy liabilities exceed one-half of one percent of gross domestic product in any fiscal year, the Fiscal Council shall certify and the legislature must appropriate a supplementary claims fund allocation within sixty days. Any claims fund floor for such liabilities shall be based on the Fiscal Council's forward-looking estimate of projected liabilities and payment timing risk for the next fiscal year. It shall not be keyed automatically to prior-year payouts.
 
 **(e) Escape clause.** During a declared emergency under Article 9 or when gross domestic product contracts by more than one percent, the debt brake and spending cap may be exceeded with a mandatory amortization schedule over five to ten years. The Fiscal Council certifies escape activation independently.
 
@@ -317,4 +317,3 @@ Second, judicial authorization for data access.
 Third, beneficial ownership inquiries under the conditions stated in the preceding paragraph.
 
 Fourth, purpose limitation to the prevention and detection of fraud, coercion, theft, money laundering, terrorist financing, and proliferation financing.
----

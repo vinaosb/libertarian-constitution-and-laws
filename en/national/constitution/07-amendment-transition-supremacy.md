@@ -14,7 +14,7 @@
 
 ### Section 1. Amendment Authority and Scope
 
-**(a) Source of amendment power.** This Constitution may be amended only by the procedures set forth in this Article. No amendment may be adopted by ordinary legislation, executive order, judicial decision, or any other means not expressly provided in this Constitution. The amendment power is reserved to the People acting through referendum.
+**(a) Source of amendment power.** This Constitution may be amended only by the procedures set forth in this Article. No amendment may be adopted by ordinary legislation, executive order, judicial decision, or any other means not expressly provided in this Constitution. The amendment power is reserved to the people acting through referendum.
 
 **(b) Scope of amendable provisions.** All provisions of this Constitution are amendable except the entrenched clauses listed in Section 4. The list of entrenched clauses is exhaustive. No provision not listed in Section 4 is entrenched.
 
@@ -46,7 +46,7 @@
 
 **(4) Legislative amendments only.** This override procedure applies only to amendments proposed by the legislature under Section 2(a).
 
-**(5) Citizen-initiated amendments.** For citizen-initiated amendments under Section 2(b), a different rule applies. If the Court refuses certification, the citizens' initiative committee may petition the legislature to consider an override vote. The override must meet the same three-fourths threshold. It must meet the same dual certification requirement.
+**(5) Citizen-initiated amendments.** For Citizen-initiated amendments under Section 2(b), a different rule applies. If the Court refuses certification, the Citizens' initiative committee may petition the legislature to consider an override vote. The override must meet the same three-fourths threshold. It must meet the same dual certification requirement.
 
 ### Section 4. Entrenched Clauses
 
@@ -55,14 +55,14 @@ They may not be changed, suspended, or removed by any means.
 Any attempt to change, suspend, or remove an entrenched clause is void from the start.
 It has no legal effect.
 
-**(1) Non-Aggression Principle.** The rule that no person or entity may start or threaten physical force against the person or property of another, or commit fraud, as set out in Article 1, Section 2.
+**(1) Non-Aggression Principle.** The rule that no Person or entity may start or threaten physical force against the Person or Property of another, or commit fraud, as set out in Article 1(2).
 
-**(2) Negative rights only.** The rule that this Constitution gives negative rights only, as set out in Article 1, Section 4.
+**(2) Negative rights only.** The rule that this Constitution gives negative rights only, as set out in Article 1(4).
 Government may not create positive entitlements as constitutional rights.
 
 **(3) Government by permission, individuals by default.** The rule that government power exists only where this Constitution gives it.
 Individuals keep all rights and freedoms not given up.
-This is set out in Article 1, Section 5.
+This is set out in Article 1(5).
 
 **(4) Rights catalog expandability.** The rule that the rights catalog in Article 2 may be made bigger but never cut back, lessened, or narrowed by amendment.
 
@@ -75,15 +75,15 @@ It includes the double-majority passage rule.
 **(6) Entrenched clause provision.** This Section 4 and the entrenchment of each clause listed in this section.
 This includes the ban on changing any entrenched clause.
 
-**(7) Jury trial for criminal cases.** The right to trial by jury in all criminal cases, as guaranteed by Article 7, Section 6.
+**(7) Jury trial for criminal cases.** The right to trial by jury in all criminal cases, as guaranteed by Article 7(6).
 
-**(8) Universal militia service.** The obligation of all Citizens to serve in the militia without distinction based on sex, with initial training of sixteen weeks and age-based tiered refresher training as set forth in Article 5, Section 2. This entrenchment prohibits weakening the militia obligation to exclude categories of persons. It prohibits reducing training duration below sixteen weeks. It prohibits extending service beyond the age limits or scope authorized by Article 5, Section 2.
+**(8) Universal security service.** The obligation of all Citizens to serve in the armed forces or police force without distinction based on sex, with initial training of sixteen weeks and age-based tiered refresher training as set forth in Article 5(2). This entrenchment prohibits weakening the security service obligation to exclude categories of Persons. It prohibits reducing training duration below sixteen weeks. It prohibits extending service beyond the age limits or scope authorized by Article 5(2).
 
-**(9) No civil asset forfeiture.** The prohibition on civil asset forfeiture, meaning administrative forfeiture of property without judicial process and without a criminal conviction, as set forth in Article 7. This entrenchment does not preclude judicial asset forfeiture under Annex 1. This applies where there is a criminal predicate conviction. There must be a separate judicial proceeding with notice, hearing, and appeal. There must be post-acquittal return of the property with compensation.
+**(9) No civil asset forfeiture.** The prohibition on civil asset forfeiture, meaning administrative forfeiture of Property without judicial process and without a criminal conviction, as set forth in Article 2(12). This entrenchment does not preclude judicial asset forfeiture under Annex 1. This applies where there is a criminal predicate conviction. There must be a separate judicial proceeding with notice, hearing, and appeal. There must be post-acquittal return of the Property with compensation.
 
 **(10) No qualified immunity.** The prohibition on qualified immunity for government officials, as set forth in Article 2.
 
-**(11) Anti-coup provisions.** The provisions of Article 5, Section 3, are entrenched. These include: the prohibition on guardianship doctrine. These include: the definition and penalty for high treason against the constitutional order. These include: the prohibition on amnesty for high treason except by referendum. These include: the limitation of military mission to external defense. These include: the duty to resist unconstitutional seizure of power. These include: whistleblower protection for reporting unconstitutional seizure of power.
+**(11) Anti-coup provisions.** The provisions of Article 5(3) are entrenched. These include: the prohibition on guardianship doctrine. These include: the definition and penalty for high treason against the constitutional order. These include: the prohibition on amnesty for high treason except by referendum. These include: the limitation of military mission to external defense. These include: the duty to resist unconstitutional seizure of power. These include: whistleblower protection for reporting unconstitutional seizure of power.
 
 **(12) Rights catalog inviolability.** The rights enumerated in Article 2 may not be diminished, restricted, or abrogated by constitutional amendment. Any amendment that diminishes, restricts, or abrogates a right recognized in Article 2 is void from inception and without legal effect, regardless of whether the amendment satisfies the procedural requirements of this Article 11. This clause reinforces and makes explicit the protection established by clause (4) of this Section.
 
@@ -91,7 +91,7 @@ This includes the ban on changing any entrenched clause.
 
 **(a) Double-majority requirement.** A proposed constitutional amendment passes when it receives: (1) a majority of valid votes cast in the referendum; and (2) a majority of eligible voters in at least one-half of all districts. Both requirements must be met. Failure to meet either requirement results in rejection.
 
-**(b) Voter turnout quorum.** Voter turnout must exceed fifty percent of eligible voters nationally for the referendum result to be valid. If turnout does not meet the quorum, the amendment fails. No proposed amendment may be resubmitted under the same or substantially similar form within the cooling period prescribed in Article 12, Section 11.
+**(b) Voter turnout quorum.** Voter turnout must exceed fifty percent of eligible voters nationally for the referendum result to be valid. If turnout does not meet the quorum, the amendment fails. No proposed amendment may be resubmitted under the same or substantially similar form within the cooling period prescribed in Article 12(11).
 
 **(c) Campaign period.** The Electoral Commission shall provide for a campaign period of not less than ninety days between the certification of a proposed amendment and the date of the referendum. During the campaign period, both supporters and opponents of the amendment shall have equal access to public information channels at government expense. The government shall publish an independent assessment of the legal and practical effects of the proposed amendment no later than thirty days before the referendum.
 
@@ -123,15 +123,14 @@ This includes the ban on changing any entrenched clause.
 
 **(a) Treaty ratification requirement.** Treaties shall be ratified under the tiered procedures established in Annex 5. Where this Constitution or Annex 5 assigns a higher threshold, the higher threshold controls. Treaties that create mutual defense obligations shall additionally require a majority referendum if Annex 5 does not already require a higher threshold.
 
-**(b) Treaty consistency.** No treaty may be ratified if it conflicts with this Constitution. The Constitutional Court shall review any treaty submitted for ratification upon petition by one-third of the legislature, the Fiscal Council, or any three Local Authorities. If the Court finds a conflict, the treaty may not be ratified unless the Constitution is first amended to accommodate it.
+**(b) Treaty consistency.** No treaty may be ratified if it conflicts with this Constitution. The Constitutional Court shall review any treaty submitted for ratification upon petition by one-third of the legislature, the Fiscal Council, or any three local Authorities. If the Court finds a conflict, the treaty may not be ratified unless the Constitution is first amended to accommodate it.
 
----
 
 ## Article 12: Transition
 
 ### Section 1. Reception of Existing Law
 
-**(a) Continuation of existing law.** All laws in force immediately before the effective date of this Constitution remain in force. This applies to the extent that they are not inconsistent with this Constitution. Existing law shall be interpreted in a manner consistent with this Constitution where possible.
+**(a) Continuation of existing law.** All laws in force immediately before the effective date of this Constitution remain in force. This applies to the extent that they are not inconsistent with this Constitution. Existing law shall be interpreted in a manner consistent with this Constitution.
 
 **(b) Preservation of rights.** Nothing in this Article shall be construed to diminish any right guaranteed by this Constitution during the transition period. All constitutional rights are effective from the date of adoption of this Constitution.
 
@@ -141,7 +140,7 @@ This includes the ban on changing any entrenched clause.
 
 **(b) Publication of void laws.** The Constitutional Court shall publish, within ninety days of the effective date, a list of laws that are manifestly inconsistent with the entrenched clauses. The list shall specify the provision of each law and the entrenched clause with which it conflicts. The list is binding on all courts and government bodies.
 
-**(c) Manifestly inconsistent categories.** Laws falling within the following categories are presumed manifestly inconsistent. First, laws authorizing government-initiated physical force against persons or property without due process. Second, laws creating positive entitlements as constitutional rights. Third, laws denying jury trial in criminal cases. Fourth, laws authorizing civil asset forfeiture without judicial process. Fifth, laws granting qualified immunity to government officials.
+**(c) Manifestly inconsistent categories.** Laws falling within the following categories are presumed manifestly inconsistent. First, laws authorizing government-initiated physical force against Persons or Property without due process. Second, laws creating positive entitlements as constitutional rights. Third, laws denying jury trial in criminal cases. Fourth, laws authorizing civil asset forfeiture without judicial process. Fifth, laws granting qualified immunity to government officials.
 
 ### Section 3. Tiered Transition Review
 
@@ -178,12 +177,12 @@ This includes the ban on changing any entrenched clause.
 ### Section 7. Common Law Reception
 
 Common law rules received in the Republic's legal tradition stay in force to the extent they are in line with this Constitution.
-For matters not covered by statute or constitutional provision, courts shall apply common law rules that are in line with the non-aggression principle set out in Article 1, Section 2 and the rights catalog set out in Article 2.
+For matters not covered by statute or constitutional provision, courts shall apply common law rules that are in line with the non-aggression principle set out in Article 1(2) and the rights catalog set out in Article 2.
 Courts may not apply common law rules that go against this Constitution.
 
 ### Section 8. Mandatory Privatization
 
-**(a) Privatization obligation.** The legislature shall privatize all government functions that the private sector can provide. This requirement is set in Article 5, Section 1. The legislature shall enact a privatization schedule. The schedule must be enacted within one year of the effective date of this Constitution.
+**(a) Privatization obligation.** The legislature shall privatize all government functions that the private sector can provide. This requirement is set in Article 5(1). The legislature shall enact a privatization schedule. The schedule must be enacted within one year of the effective date of this Constitution.
 
 **(b) Ten-year deadline.** All mandatory privatization under this Section shall be completed within ten years of the effective date of this Constitution. The legislature shall report annually to the Fiscal Council on the progress of privatization. The Fiscal Council shall publish an annual assessment. The assessment covers whether the privatization schedule is being met.
 
@@ -191,7 +190,7 @@ Courts may not apply common law rules that go against this Constitution.
 
 ### Section 9. Currency Board Establishment
 
-**(a) Establishment deadline.** The legislature shall establish the Currency Board within one year of the effective date of this Constitution. The Currency Board is prescribed in Article 5, Section 9. Until the Currency Board is established, the existing monetary authority shall continue to operate. The existing monetary authority shall take no action inconsistent with the monetary framework prescribed in Article 5, Section 9. The same applies to Article 6, Section 8.
+**(a) Establishment deadline.** The legislature shall establish the Currency Board within one year of the effective date of this Constitution. The Currency Board is prescribed in Article 5(9). Until the Currency Board is established, the existing monetary authority shall continue to operate. The existing monetary authority shall take no action inconsistent with the monetary framework prescribed in Article 5(9). The same applies to Article 6(8).
 
 **(b) Conversion rate.** Within sixty days of the adoption of this Constitution, the transition commission shall establish a conversion rate. The rate converts the predecessor currency to the new currency. The conversion rate shall be based on the currency board's anchor currency exchange rate at the time of adoption.
 
@@ -209,7 +208,7 @@ Courts may not apply common law rules that go against this Constitution.
 
 **(e) Reserve-adequacy plan.** The transition commission shall publish a reserve-adequacy plan. The plan must be published within sixty days of the effective date of this Constitution. The plan shall select from the sources set forth in subsection (d). The plan shall estimate the reserve shortfall. It shall state the path to full backing. It shall identify any conditions attached to external support. The Fiscal Council shall certify the adequacy of the plan. Certification must occur before the Currency Board commences issuance of the national currency. The selection of sources shall be reviewed annually. This applies until full backing is achieved. The selection shall be reported to the legislature.
 
-**(f) Deferral period.** During any deferral period, a transitional measure applies. The deferral period is when issuance of the national currency is deferred under this Section. The requirement of Article 5, Section 9, subsection (a), is suspended. That requirement is that the Currency Board serve as the sole monetary authority. The requirement that the Currency Board shall issue currency is also suspended. The suspension is a transitional measure. The designated foreign currency or currencies shall be lawful legal tender within the Republic. This applies until the Currency Board commences issuance of the national currency. Upon commencement of issuance, Article 5, Section 9, applies in full. The designated foreign currency ceases to be legal tender. An exception exists as the legislature may provide by organic statute. The legislature may provide for a transitional overlap period. That period may not exceed ninety days.
+**(f) Deferral period.** During any deferral period, a transitional measure applies. The deferral period is when issuance of the national currency is deferred under this Section. The requirement of Article 5(9)(a) is suspended. That requirement is that the Currency Board serve as the sole monetary authority. The requirement that the Currency Board shall issue currency is also suspended. The suspension is a transitional measure. The designated foreign currency or currencies shall be lawful legal tender within the Republic. This applies until the Currency Board commences issuance of the national currency. Upon commencement of issuance, Article 5(9) applies in full. The designated foreign currency ceases to be legal tender. An exception exists as the legislature may provide by organic statute. The legislature may provide for a transitional overlap period. That period may not exceed ninety days.
 
 ### Section 10. Graduated Implementation of Age of Majority
 
@@ -253,15 +252,15 @@ The existing National Council continues to exercise all executive authority. It 
 
 **(1) Deadline.** Within thirty days of the effective date of this Constitution, the existing National Council shall appoint an interim Electoral Commission consisting of five members.
 
-**(2) Qualifications.** Members shall be chosen from among retired judges. Members may also be chosen from senior civil servants with electoral administration experience. Members may also be chosen from persons of recognized civic standing.
+**(2) Qualifications.** Members shall be chosen from among retired judges. Members may also be chosen from senior civil servants with electoral administration experience. Members may also be chosen from Persons of recognized civic standing.
 
 **(3) Mandate.** The interim Electoral Commission shall organize the first national elections. The elections must occur within one hundred twenty days of its appointment.
 
-**(4) Dissolution.** The interim Electoral Commission dissolves upon the confirmation of the permanent Electoral Commission. The confirmation is by the first legislature under Organic Statute 700, Section 10. No member of the interim Electoral Commission may serve on the permanent Electoral Commission.
+**(4) Dissolution.** The interim Electoral Commission dissolves upon the confirmation of the permanent Electoral Commission. The confirmation is by the first legislature under Organic Statute 700(10). No member of the interim Electoral Commission may serve on the permanent Electoral Commission.
 
 **(b) Interim Constitutional Court.**
 
-**(1) Deadline.** Within forty-five days of the effective date of this Constitution, the transition commission shall approve interim justices to the Constitutional Court. The transition commission is established under Article 12, Section 4. Approval requires a two-thirds vote of its members.
+**(1) Deadline.** Within forty-five days of the effective date of this Constitution, the transition commission shall approve interim justices to the Constitutional Court. The transition commission is established under Article 12(4). Approval requires a two-thirds vote of its members.
 
 **(2) Qualifications.** Interim justice candidates shall be drawn from among retired judges. Candidates may also be drawn from senior legal practitioners of at least fifteen years' standing. Candidates may also be drawn from law professors of recognized distinction.
 
@@ -269,15 +268,15 @@ The existing National Council continues to exercise all executive authority. It 
 
 **(4) Jurisdiction.** The interim Court has full constitutional jurisdiction.
 
-**(5) Term.** Interim justices serve until the first legislature confirms permanent justices under Article 4, Section 5. Service under this subsection is no longer than eighteen months. The first legislature shall confirm permanent justices within twelve months of convening.
+**(5) Term.** Interim justices serve until the first legislature confirms permanent justices under Article 4(5). Service under this subsection is no longer than eighteen months. The first legislature shall confirm permanent justices within twelve months of convening.
 
-**(6) Review of interim precedents.** All precedents on constitutional interpretation established by the interim Constitutional Court shall be automatically reviewed. The review is conducted by the permanent Constitutional Court. It must occur within the first one hundred eighty days of operation. Any interim precedent may be overruled by a simple majority vote of the permanent Court. Interim precedents not specifically overruled within this one-hundred-eighty-day period retain binding force. Such force applies under Article 4, Section 5(f).
+**(6) Review of interim precedents.** All precedents on constitutional interpretation established by the interim Constitutional Court shall be automatically reviewed. The review is conducted by the permanent Constitutional Court. It must occur within the first one hundred eighty days of operation. Any interim precedent may be overruled by a simple majority vote of the permanent Court. Interim precedents not specifically overruled within this one-hundred-eighty-day period retain binding force. Such force applies under Article 4(5)(f).
 
 **(7) Predecessor court fallback.** If the interim Constitutional Court is not constituted within forty-five days of adoption, the highest court of the predecessor jurisdiction shall exercise the functions of the Constitutional Court. The same applies during any period in which neither the interim nor the permanent Constitutional Court is seated. The predecessor court shall apply this Constitution as the supreme law. This continues until the Constitutional Court is constituted under the procedures established by this Section.
 
 ### Section 15. Interim Executive Authority
 
-Until the first National Council is constituted, the persons holding executive authority in the predecessor government shall exercise the powers of the National Council under this Constitution.
+Until the first National Council is constituted, the Persons holding executive authority in the predecessor government shall exercise the powers of the National Council under this Constitution.
 They must act in accordance with its provisions.
 They may exercise only those powers expressly granted herein.
 Such interim authority terminates upon the election and seating of the first National Council.
@@ -285,11 +284,11 @@ This election and seating shall occur no later than one hundred eighty days afte
 
 ### Section 16. Professional and Accreditation Transition
 
-**(a) Foreign accreditation equivalence.** For a period of ten years from the effective date of this Constitution, any accreditation issued by a body recognized under the laws of a jurisdiction shall be treated as equivalent. The jurisdiction must maintain a reciprocal system of accreditation. This equivalence applies to certification. It also applies to professional qualification. The equivalent accreditation is to the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010). This provision enables the certification of auditors. It enables the certification of actuaries. It enables the certification of assessors. It enables the certification of inspectors. It enables the certification of other professionals. It applies during the period in which the domestic accreditation infrastructure is being established.
+**(a) Foreign accreditation equivalence.** For a period of ten years from the effective date of this Constitution, any accreditation issued by a body recognized under the laws of a jurisdiction shall be treated as equivalent. The jurisdiction must maintain a reciprocal system of accreditation. This equivalence applies to certification. It also applies to professional qualification. The equivalent accreditation is to the National Accreditation Body under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010). This provision enables the certification of auditors. It enables the certification of actuaries. It enables the certification of assessors. It enables the certification of inspectors. It enables the certification of other professionals. It applies during the period in which the domestic accreditation infrastructure is being established.
 
 (b) Foreign professional practice. For a period of ten years from the effective date, any Person holding a professional qualification may practice that profession within the territory. The qualification must be recognized in a jurisdiction with a comparable professional standards regime. No domestic qualification is required. That Person remains subject to the same strict liability for harm as a domestic practitioner.
 
-(c) Foreign arbitrators. For a period of ten years from the effective date, any Person accredited as an arbitrator by a recognized international arbitration institution may serve as an arbitrator in proceedings under the Civil Procedure Act (Statute 2001). No domestic accreditation is required.
+(c) Foreign arbitrators. For a period of ten years from the effective date, any Person accredited as an arbitrator by a recognized international arbitration institution may serve as an arbitrator in proceedings under the Civil Procedure Act (Ordinary Statute 2001). No domestic accreditation is required.
 
 (d) Sunset. The transitional equivalence under this Section expires ten years after the effective date. By that time, the domestic accreditation infrastructure shall be fully operational.
 
@@ -305,7 +304,7 @@ This election and seating shall occur no later than one hundred eighty days afte
 
 ### Section 18. Land Value Assessment Transition
 
-Until a comprehensive cadastral survey of the territory is completed, the land value fee shall be assessed at a flat rate per hectare. The fee is established by Article 6, Section 15. The rate is set by land-use category. The survey shall be targeted for completion within seven years of the effective date. The flat rates shall be published by the National Council. They shall be uniform within each category. The categories shall include, at minimum, urban land. They shall include agricultural land. They shall include industrial land. They shall include land designated as wilderness or conservation. Upon completion of the cadastral survey, the full algorithmic valuation method shall apply. The method is set in Article 6, Section 15.
+Until a comprehensive cadastral survey of the territory is completed, the land value fee shall be assessed at a flat rate per hectare. The fee is established by Article 6(15). The rate is set by land-use category. The survey shall be targeted for completion within seven years of the effective date. The flat rates shall be published by the National Council. They shall be uniform within each category. The categories shall include, at minimum, urban land. They shall include agricultural land. They shall include industrial land. They shall include land designated as wilderness or conservation. Upon completion of the cadastral survey, the full algorithmic valuation method shall apply. The method is set in Article 6(15).
 
 ### Section 19. Regional Governance Deferral
 
@@ -317,31 +316,31 @@ The legislature shall prioritize the enactment of statutes in the following orde
 
 **(a) First ninety days.** During this period, the legislature shall enact the following statutes:
 
-Statutes 1 through 3 shall establish governance and elections, criminal procedure, and revenue.
+Organic Statutes 700, 701, and 702 shall establish governance and elections, criminal procedure, and revenue.
 Organic Statute 705 shall establish citizenship.
-Statute 3001 shall establish intellectual property.
-Statute 7004 shall establish property registration.
+Ordinary Statute 3001 shall establish intellectual property.
+Ordinary Statute 7004 shall establish Property registration.
 Organic Statute 711 shall establish business entities.
-Statute 2001 shall establish civil procedure and arbitration.
+Ordinary Statute 2001 shall establish civil procedure and arbitration.
 
 **(b) First year.** During this period, the legislature shall enact the following statutes:
 
-Statutes 4 and 5 shall establish healthcare and pension.
-Statute 5001 shall establish labor.
+Organic Statutes 703 and 704 shall establish healthcare and pension.
+Ordinary Statute 5001 shall establish labor.
 Organic Statute 707 shall establish authorization and market access.
-Statute 3003 shall establish consumer protection.
-Statute 3005 shall establish competition.
-Statute 7005 shall establish transport.
+Ordinary Statute 3003 shall establish consumer protection.
+Ordinary Statute 3005 shall establish competition.
+Ordinary Statute 7005 shall establish transport.
 Organic Statute 709 shall establish financial integrity.
-Statute 4001 shall establish banking resolution.
-Statutes 39 through 41 shall establish accreditation, customs, and the investor dispute chamber.
+Ordinary Statute 4001 shall establish banking resolution.
+Ordinary Statutes 3010, 4002, and 2003 shall establish accreditation, customs, and the investor dispute chamber.
 
 **(c) First three years.** During this period, the legislature shall enact trade-enabling statutes.
-These are Statutes 53 through 62.
+These are Ordinary Statutes 4003, 4004, 4005, 3011, 3012, 4006, 7010, 5007, 6012, and 3013.
 These statutes shall cover securities, insurance, negotiable instruments, maritime commercial law, aviation commerce, telecommunications, immigration, food safety, energy, and electronic commerce.
 
 **(d) As capacity develops.** During this period, the legislature shall enact environmental statutes.
-These are Statutes 42 through 52.
+These are Ordinary Statutes 6001 through 6011.
 These statutes shall cover wildlife through carbon cap-and-trade.
 The legislature shall also enact any remaining statutes not listed above.
 
@@ -356,7 +355,7 @@ Finally, it shall achieve environmental protection.
 
 ### Section 1. Rights Conflict Resolution
 
-When the exercise of one person's right directly prevents the exercise of another person's right, the following principles apply. Both rights must be recognized by this Constitution.
+When the exercise of one Person's right directly prevents the exercise of another Person's right, the following principles apply. Both rights must be recognized by this Constitution.
 
 **(a)** A right to be free from Aggression prevails over a right to engage in Peaceful Activity when the exercise of the Peaceful Activity causes Quantifiable Harm.
 
@@ -374,7 +373,7 @@ The party seeking to restrict the other's right bears the burden of proof.
 
 **(c) Rights construed broadly.** The rights set forth in this Constitution shall be construed broadly in favor of the right-holder. Exceptions and limitations on rights shall be construed narrowly. The enumeration of certain rights in this Constitution shall not be construed to deny or disparage other rights retained by the people.
 
-**(d) Self-executing constitutional prohibitions.** Every prohibition, duty, and limitation stated in this Constitution is self-executing and enforceable in court. Any person with standing may seek declaratory, injunctive, or other appropriate relief to prevent or remedy a constitutional violation, and the Constitutional Court may order any relief necessary to give effect to this Constitution.
+**(d) Self-executing constitutional prohibitions.** Every prohibition, duty, and limitation stated in this Constitution is self-executing and enforceable in court. Any Person with standing may seek declaratory, injunctive, or other appropriate relief to prevent or remedy a constitutional violation, and the Constitutional Court may order any relief necessary to give effect to this Constitution.
 
 ### Section 3. Capital Mobility and Liquidity
 
@@ -388,7 +387,7 @@ The party seeking to restrict the other's right bears the burden of proof.
 
 ### Section 4. International Sanctions Compliance
 
-The National Council shall implement binding sanctions adopted under the United Nations Security Council. Implementation shall occur within forty-eight hours of their adoption. The National Council shall maintain a public registry of designated persons and entities subject to such sanctions. A designated Person may challenge the designation before the Constitutional Court. The challenge may be on the ground that the Person is incorrectly identified. It may also be on the ground that the underlying Security Council resolution is not binding. Asset freezes and travel bans imposed under this Section shall apply only to persons and entities on the United Nations Consolidated List. They shall not be extended to other persons by domestic decision. No autonomous national sanctions shall be imposed on persons or entities not designated by the United Nations. An exception exists as provided by treaty.
+The National Council shall implement binding sanctions adopted under the United Nations Security Council. Implementation shall occur within forty-eight hours of their adoption. The National Council shall maintain a public registry of designated Persons and entities subject to such sanctions. A designated Person may challenge the designation before the Constitutional Court. The challenge may be on the ground that the Person is incorrectly identified. It may also be on the ground that the underlying Security Council resolution is not binding. Asset freezes and travel bans imposed under this Section shall apply only to Persons and entities on the United Nations Consolidated List. They shall not be extended to other Persons by domestic decision. No autonomous national sanctions shall be imposed on Persons or entities not designated by the United Nations. An exception exists as provided by treaty.
 
 ### Section 5. Plain Language Requirement
 
