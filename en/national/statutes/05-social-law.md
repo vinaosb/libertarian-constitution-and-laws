@@ -5,27 +5,27 @@
 <!--
   Code Level: Statute
   Volume: 5
-  Statutes: 5001-5006
+  Statutes: 5001-5011
   Language: en
   File: en/national/statutes/05-social-law.md
   Source: statutes-draft.md (split)
 -->
 
-## Statute 5001: Labor & Unemployment Act
+## Statute 5001: Labor and Unemployment Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to certain constitutional authorities. These are Article 5 (Collective Functions). They also include Article 6 (Economic Framework) of the Constitution. Employment is not a constitutional right. Unemployment support is not a constitutional right. This Act establishes a statutory framework. The framework governs certain matters. These are employment relationships. They also include worker classification. They also include workplace safety. The Act also governs other matters. These are private unemployment insurance. They also include employment discrimination. They also include child labor. They also include portable benefits.
+This Act is enacted pursuant to certain constitutional authorities. These are Article 5 (Collective Functions). They also include Constitution, Article 6. Employment is not a constitutional right. Unemployment support is not a constitutional right. This Act establishes a statutory framework. The framework governs certain matters. These are employment relationships. They also include worker classification. They also include workplace safety. The Act also governs other matters. These are private unemployment insurance. They also include employment discrimination. They also include child labor. They also include portable benefits.
 
 ### Section 2: Definitions
 
-(a) "Contractor" means a person who performs services for another person under a contract for services, where the contractor retains control over the manner and means of performing the work.
+(a) "Contractor" means a Person who performs services for another Person under a contract for services, where the contractor retains control over the manner and means of performing the work.
 
 (b) "Control-based test" means the standard for classifying a worker as a contractor or an employee. The classification is based on the degree of control the hiring entity exercises over the worker's conduct. It also considers the tools and equipment used, the schedule of work, and the method of payment.
 
-(c) "Employee" means a person who performs services for another person under a contract of service, where the hiring entity exercises substantial control over the manner and means of performing the work.
+(c) "Employee" means a Person who performs services for another Person under a contract of service, where the hiring entity exercises substantial control over the manner and means of performing the work.
 
-(d) "Light work" means work that is not likely to harm the health, safety, or development of a young person, and that does not interfere with the young person's schooling or capacity to benefit from instruction.
+(d) "Light work" means work that is not likely to harm the health, safety, or development of a young Person, and that does not interfere with the young Person's schooling or capacity to benefit from instruction.
 
 (e) "Private unemployment mutual" means a worker-owned insurance cooperative that provides unemployment benefits to its members from pooled contributions.
 
@@ -43,29 +43,29 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 ### Section 4: Right to Work
 
-(a) No person shall be compelled, as a condition of employment or continued employment, to join a labor union, to pay union dues, or to contribute to any labor organization.
+(a) No Person shall be compelled, as a condition of employment or continued employment, to join a labor union, to pay union dues, or to contribute to any labor organization.
 
-(b) Every person shall have the right to join, or to decline to join, any labor union or employee association of their choosing.
+(b) Every Person shall have the right to join, or to decline to join, any labor union or employee association of their choosing.
 
-(c) No employer shall discriminate against any person for joining, declining to join, or participating in the lawful activities of a labor organization.
+(c) No employer shall discriminate against any Person for joining, declining to join, or participating in the lawful activities of a labor organization.
 
 ### Section 5: Private Unemployment Insurance
 
 (a) Unemployment insurance shall be provided exclusively through private unemployment mutuals. No government unemployment insurance program shall be established.
 
-(b) Every employed person shall be enrolled by default in a private unemployment mutual of their choice. Contributions shall be deposited into the worker's individual unemployment account within the mutual.
+(b) Every employed Person may elect to enroll in a private unemployment mutual of their choice. Contributions shall be deposited into the worker's individual unemployment account within the mutual.
 
-(c) Individual unemployment accounts shall be the property of the account holder, shall be portable across employers, and shall carry forward with investment returns.
+(c) Individual unemployment accounts shall be the Property of the account holder, shall be portable across employers, and shall carry forward with investment returns.
 
-(d) Multiple competing private unemployment mutuals may operate without a license. No mutual shall be granted an exclusive mandate or territorial monopoly. A mutual may obtain voluntary certification of its governance and solvency from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010).
+(d) Multiple competing private unemployment mutuals may operate without a license. No mutual shall be granted an exclusive mandate or territorial monopoly. A mutual may obtain voluntary certification of its governance and solvency from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010).
 
-(e) Each mutual shall maintain a counter-cyclical reserve fund sufficient to cover projected claims for a period of six months at peak projected unemployment. This shall be determined by an actuarial model published by the mutual and verified by an independent actuary accredited under Statute 3010.
+(e) Each mutual shall maintain a counter-cyclical reserve fund sufficient to cover projected claims for a period of six months at peak projected unemployment. This shall be determined by an actuarial model published by the mutual and verified by an independent actuary accredited under Ordinary Statute 3010.
 
-(f) During a recession certified by the Fiscal Council, a mutual may access a time-limited interest-bearing credit line from a resolution fund maintained from mutual contributions. Any credit drawn shall be repaid within five years of the date the recession certification is lifted.
+(f) During a recession certified by the Fiscal Council, a mutual may access a time-limited interest-bearing credit line from a private resolution fund maintained solely from mutual contributions. The fund shall be segregated from general revenue, shall not be guaranteed by the government, and shall bear losses only according to its contractual terms. Any credit drawn shall be repaid within five years of the date the recession certification is lifted.
 
 (g) A mutual may alternatively purchase reinsurance from private international reinsurers to meet the reserve requirement of subsection (e).
 
-(h) A person may opt out of the private unemployment insurance system. Opting out waives access to any last-resort unemployment assistance under the collective function exception in Article 5.
+(h) A Person may opt out of the private unemployment insurance system. Opting out waives access to any last-resort unemployment assistance under the collective function exception in Article 5.
 
 ### Section 6: Worker Classification
 
@@ -75,19 +75,19 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 (c) No statute, regulation, or administrative rule shall create an automatic presumption that any worker is an employee. Classification shall be determined case by case based on the factual circumstances of the working relationship.
 
-(d) Misclassification for the purpose of avoiding statutory obligations shall constitute fraud actionable under Article 7 of the Constitution.
+(d) Misclassification for the purpose of avoiding statutory obligations shall constitute fraud actionable under Constitution, Article 7.
 
 ### Section 7: Workplace Safety
 
-(a) Workplace safety shall be enforced primarily through tort liability and market-priced insurance underwriting. Employers whose negligence causes workplace injury shall be liable for full compensation to the injured worker.
+(a) Workplace safety shall be enforced primarily through strict liability, market-priced insurance underwriting, and contractual risk allocation consistent with this Section.
 
-(b) Every employer shall maintain workplace liability insurance in an amount not less than the amount set by statute for the employer's industry classification. The amount shall reflect the risk profile of the industry as determined by actuarial assessment.
+(b) Every employer shall be strictly liable for all Quantifiable Harm suffered by an employee in the course of employment. The employer shall demonstrate financial capability to satisfy claims through insurance, self-insurance, or other financial arrangement.
 
 (c) Insurers shall be permitted to set premiums based on the employer's safety record, workplace practices, and claims history. Premiums shall serve as the primary market incentive for workplace safety.
 
 (d) No prescriptive government regulation of specific workplace safety practices, equipment specifications, or training curricula shall be enacted. Safety standards shall be set by the insurance market, industry associations, and voluntary certification bodies.
 
-(e) A worker injured in the course of employment shall have the right to bring a tort action against the employer for negligence. The worker shall bear the burden of proving that the employer failed to exercise reasonable care.
+(e) A worker injured in the course of employment shall have the right to recover full compensation under subsection (b) without proving negligence. Proof of negligence remains relevant only to the recovery of punitive or enhanced damages where another statute expressly authorizes such damages.
 
 ### Section 8: Employment Dispute Resolution
 
@@ -101,7 +101,7 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 ### Section 9: Anti-Discrimination
 
-(a) Employment discrimination claims shall be brought as fraud actions under Article 7 of the Constitution. No separate statutory cause of action for employment discrimination shall be created.
+(a) Employment discrimination claims shall be brought as fraud actions under Constitution, Article 7. No separate statutory cause of action for employment discrimination shall be created.
 
 (b) A complainant bringing an employment discrimination claim as a fraud action shall bear the burden of proving all of the following elements:
    1. The employer made a specific, verifiable representation of non-discriminatory hiring or employment practices, such as a published equal opportunity policy or a job posting stating open competition.
@@ -110,25 +110,25 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 (c) No disparate impact liability shall be recognized. Only disparate treatment with evidence of knowing misrepresentation shall give rise to liability.
 
-(d) Government employment discrimination shall be prohibited directly as the unequal application of law, in accordance with Article 2 of the Constitution. Government employers shall treat all persons equally before the law.
+(d) Government employment discrimination shall be prohibited directly as the unequal application of law, in accordance with Constitution, Article 2. Government employers shall treat all Persons equally before the law.
 
-(e) Genetic discrimination enforcement. A person who suffers adverse employment action based on the employer's access to, acquisition of, or use of the person's genetic data shall have a private right of action in the appropriate court. Genetic data includes DNA sequence, genetic test results, family medical history, or carrier status.
+(e) Genetic discrimination enforcement. A Person who suffers adverse employment action based on the employer's access to, acquisition of, or use of the Person's genetic data shall have a private right of action in the appropriate court. Genetic data includes deoxyribonucleic acid sequence, genetic test results, family medical history, or carrier status.
    1. Where the plaintiff demonstrates that the employer accessed, acquired, or possessed the plaintiff's genetic data prior to the adverse employment action, the burden of proof shall shift to the defendant. The defendant shall then demonstrate by a preponderance of evidence that the adverse action was not motivated in whole or in part by the genetic data.
    2. Damages for willful violation of this subsection shall be trebled. A willful violation exists where the employer acted with knowledge that the use of genetic data in employment decisions was prohibited, or acted with reckless disregard for whether such use was prohibited.
 
 ### Section 10: Child Labor
 
-(a) No person under the age of fourteen shall be employed in any capacity. This prohibition is consistent with the graduated employment capacity established in Article 3, Section 2 of the Constitution.
+(a) No Person under the age of fourteen shall be employed in any capacity. This prohibition is consistent with the graduated employment capacity established in Constitution, Article 3(2).
 
-(b) Persons aged fourteen or fifteen may be employed in light work only, as provided by Article 3, Section 2 of the Constitution. Light work means work that does not threaten the health, safety, or schooling of the individual and that does not interfere with compulsory education requirements.
+(b) Persons aged fourteen or fifteen may be employed in light work only, as provided by Constitution, Article 3(2). Light work means work that does not threaten the health, safety, or schooling of the individual and that does not interfere with the educational arrangements made by the parents or guardians of the individual.
 
-(c) Persons aged sixteen or older may engage in unrestricted employment on the same terms as adults, consistent with Article 3, Section 2(c) of the Constitution. However, persons aged sixteen or seventeen who are employed in occupations classified as hazardous by the National Council shall be subject to additional protections. The classification shall be based on workplace injury and fatality data compiled by accredited private safety certification bodies under the Accreditations, Conformity Assessment, and Metrology Act (Statute 3010). Those persons shall receive enhanced safety training and mandatory supervision by a qualified adult. They also shall be prohibited from operating heavy machinery or working in confined spaces, at heights exceeding three meters, or with toxic substances without additional certification.
+(c) Persons aged sixteen or older may engage in unrestricted employment on the same terms as Adults, consistent with Constitution, Article 3(2)(c). However, Persons aged sixteen or seventeen who are employed in occupations classified as hazardous by the National Council shall be subject to additional protections. The classification shall be based on workplace injury and fatality data compiled by accredited private safety certification bodies under the Accreditations, Conformity Assessment, and Metrology Act (Ordinary Statute 3010). Those Persons shall receive enhanced safety training and mandatory supervision by a qualified Adult. They also shall be prohibited from operating heavy machinery or working in confined spaces, at heights exceeding three meters, or with toxic substances without additional certification.
 
 (d) A labor inspectorate shall be established to enforce the provisions of this Section. Inspectors shall have the authority to issue compliance orders and to refer violations to the Administrative Court.
 
 ### Section 11: Portable Benefits
 
-(a) All statutory individual accounts, including medical savings accounts and retirement savings accounts, shall be the portable property of the individual account holder. Accounts held by a worker within a private unemployment mutual under Section 5 of this Act shall likewise be the portable property of the worker. They shall be transferable between mutuals without penalty.
+(a) All statutory individual accounts, including medical savings accounts and retirement savings accounts, shall be the portable Property of the individual account holder. Accounts held by a worker within a private unemployment mutual under Section 5 of this Act shall likewise be the portable Property of the worker. They shall be transferable between mutuals without penalty.
 
 (b) No benefit account shall be tied to a specific employer. Account holders shall transfer accounts between employers without penalty, delay, or loss of accrued value.
 
@@ -136,11 +136,11 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 ---
 
-## Statute 5002: Vocational Training & Certification Act
+## Statute 5002: Vocational Training and Certification Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article 5 (Collective Functions, Education) and Article 6 (Economic Framework, Private Certification) of the Constitution. This Act establishes a statutory framework for private vocational training. It also covers industry-designed competency standards, private certification, and apprenticeship contracts. The government shall not operate any vocational training program.
+This Act is enacted pursuant to the authority of Constitution, Article 5 and Constitution, Article 6. This Act establishes a statutory framework for private vocational training. It also covers industry-designed competency standards, private certification, and apprenticeship contracts. The government shall not operate any vocational training program.
 
 ### Section 2: Definitions
 
@@ -166,7 +166,7 @@ This Act is enacted pursuant to the authority of Article 5 (Collective Functions
 
 (b) The government shall not operate a certification body. All vocational certifications shall be issued by private entities.
 
-(c) A private certification body may seek recognition. The recognition is from the National Accreditation Body. The basis is the Conformity Assessment and Accreditation Act (Statute 3010). The body must demonstrate certain things to obtain recognition. These are governance and quality standards. Those standards include several things. These are an independent governing board. They also include a published code of ethics. They also include a conflict-of-interest policy. They also include a process for appeal of certification decisions. No license is required to operate as a certification body. However, certain consequences apply to a body that is not recognized. Such a body may not use the accreditation mark.
+(c) A private certification body may seek recognition. The recognition is from the National Accreditation Body. The basis is the Conformity Assessment and Accreditation Act (Ordinary Statute 3010). The body must demonstrate certain things to obtain recognition. These are governance and quality standards. Those standards include several things. These are an independent governing board. They also include a published code of ethics. They also include a conflict-of-interest policy. They also include a process for appeal of certification decisions. No license is required to operate as a certification body. However, certain consequences apply to a body that is not recognized. Such a body may not use the accreditation mark.
 
 (d) Multiple private certification bodies may mutually recognize certifications of equivalent competency standards, subject to published equivalency criteria.
 
@@ -190,11 +190,11 @@ This Act is enacted pursuant to the authority of Article 5 (Collective Functions
 
 ---
 
-## Statute 5003: Education Standards & Certification Act
+## Statute 5003: Education Standards and Certification Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article 5 (Collective Functions, Education) of the Constitution. Education is not a constitutional right. It is not a government function. This Act establishes minimum competency benchmarks. It also establishes a two-tier examination system. The system is administered by voluntary accredited private exam boards. The Act also establishes a tax-credit-funded education voucher system. It also includes provisions for foreign credential recognition. No government school shall be established. No government school shall be funded. No government school shall be operated.
+This Act is enacted pursuant to the authority of Constitution, Article 5. Education is not a constitutional right. It is not a government function. This Act establishes minimum competency benchmarks. It also establishes a two-tier examination system. The system is administered by voluntary accredited private exam boards. The Act also establishes a tax-credit-funded education voucher system. It also includes provisions for foreign credential recognition. No government school shall be established. No government school shall be funded. No government school shall be operated.
 
 ### Section 2: Definitions
 
@@ -202,7 +202,7 @@ This Act is enacted pursuant to the authority of Article 5 (Collective Functions
 
 (b) "Competency floor" means the minimum standard of knowledge and skill that a student is expected to achieve. It applies to several areas. These are literacy, numeracy, and science reasoning. They also include civic and legal knowledge and digital safety.
 
-(c) "Licensed exam board" means a private organization. The organization must be licensed by the regulatory authority. The purpose is to administer examinations. The examinations measure competency floors and benchmark proficiency.
+(c) "Accredited exam board" means a private organization recognized under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010) to administer examinations measuring competency floors and benchmark proficiency.
 
 (d) "Market credential" means any certificate, diploma, or qualification. It must be issued by a private institution, professional body, or international organization. It must be issued without government involvement in design, content, or endorsement.
 
@@ -214,7 +214,7 @@ This Act is enacted pursuant to the authority of Article 5 (Collective Functions
    1. Literacy: reading comprehension, written expression, and oral communication.
    2. Numeracy: arithmetic, algebraic reasoning, and data and statistical literacy.
    3. Science reasoning: scientific method, evidence evaluation, and basic scientific literacy.
-   4. Civic and legal knowledge. This area covers several topics. These are the structure of the Constitution. They also include individual rights. They also include the legal system. They also include citizen obligations. The obligations include militia service. They also include jury duty. They also include taxation.
+   4. Civic and legal knowledge. This area covers several topics. These are the structure of the Constitution. They also include individual rights. They also include the legal system. They also include Citizen obligations. The obligations include militia service. They also include jury duty. They also include taxation.
    5. Digital safety. This area covers certain topics. These are online safety. They also include basic digital literacy. They also include algorithmic awareness.
 
 (b) Competency floors shall be derived from international sources. These are international assessment frameworks. They also include proficiency benchmarks. The legislature shall review and update competency floors every five years.
@@ -223,11 +223,11 @@ This Act is enacted pursuant to the authority of Article 5 (Collective Functions
 
 ### Section 4: Two-Tier Examination System
 
-(a) Multiple licensed private exam boards shall administer the examination system. The government shall not administer any examination directly.
+(a) Multiple accredited private exam boards shall administer the examination system. The government shall not administer any examination directly.
 
-(b) All licensed exam boards shall test competency floors only. No examination question shall require knowledge of specific curriculum content, specific pedagogical method, or specific instructional materials.
+(b) All accredited exam boards shall test competency floors only. No examination question shall require knowledge of specific curriculum content, specific pedagogical method, or specific instructional materials.
 
-(c) Any person may challenge an examination question in the Administrative Court on the ground that it prescribes curriculum content rather than testing transferable reasoning skills.
+(c) Any Person may challenge an examination question in the Administrative Court on the ground that it prescribes curriculum content rather than testing transferable reasoning skills.
 
 (d) Tier One: Annual Examinations
    1. Annual examinations shall be administered at the end of each school year to all students enrolled in schools that accept voucher-funded students.
@@ -236,13 +236,15 @@ This Act is enacted pursuant to the authority of Article 5 (Collective Functions
    4. Examination results shall be published per school, including pass rates and raw data. No ranking of schools shall be published.
 
 (e) Tier Two: Benchmark Examinations
-   1. Benchmark examinations shall be administered at ages eight, twelve, and fifteen by licensed private exam boards.
+1. Benchmark examinations shall be administered at ages eight, twelve, and fifteen by accredited private exam boards.
    2. Benchmark examinations shall measure proficiency in literacy, numeracy, and science reasoning using frameworks modeled on international assessment standards. The cognitive domains, question styles, and proficiency benchmarks shall replicate those of established international assessments.
    3. A student who scores below the intermediate proficiency level on any benchmark examination shall be entitled to reinforcement learning. Reinforcement learning consists of targeted remediation and additional instructional time at no cost to the student's family. Continued failure at the next benchmark examination shall trigger a mandatory individualized learning plan.
-   4. If more than fifty percent of a school's students score below the minimum proficiency level on any benchmark examination for two consecutive administrations, the school shall lose its accreditation. Students shall be permitted to transfer with any voucher funding intact.
+   4. Publication of results. Benchmark examination results for each school shall be published annually in the public registry. The publication shall include the percentage of students achieving minimum proficiency, the median score, and the distribution of scores. Publication is for informational purposes only and shall not constitute a basis for any adverse regulatory action against the school.
+
+Accreditation independence. School accreditation shall be administered by accredited private certification bodies that meet published, objective criteria. A school may obtain accreditation from any accredited body. The state shall not operate a mandatory accreditation monopoly. The state shall not revoke, threaten, or condition accreditation on benchmark examination performance. A school that performs below the median benchmark is entitled to have that fact published alongside its chosen accreditation status, with equal prominence to the accreditation itself.
 
 (f) Homeschool Participation
-   1. Homeschool students may take annual and benchmark examinations at any licensed testing center on a voluntary basis.
+1. Homeschool students may take annual and benchmark examinations at any accredited testing center on a voluntary basis.
    2. Non-participation by a homeschool student shall have no penalty other than forfeiture of voucher eligibility.
 
 (g) Consumer Protection
@@ -297,23 +299,23 @@ This Act is enacted pursuant to the authority of Article 5 (Collective Functions
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article 2 and Article 6 of the Constitution. Article 2 protects individual liberty, property rights, and privacy. Article 6 establishes freedom of contract and the economic framework within which private relationships operate.
+This Act is enacted pursuant to the authority of Constitution, Article 2 and Constitution, Article 6. Article 2 protects individual liberty, Property rights, and privacy. Article 6 establishes freedom of contract and the economic framework within which private relationships operate.
 
 This Act governs the formation and dissolution of registered partnerships, parental rights and obligations, child custody and support, adoption, wills and intestacy, and protections against domestic violence. This Act does not define the concept of family. Government recognition under this Act extends only to registered contracts and parental obligations arising from biological or adoptive parenthood.
 
 ### Section 2: Definitions
 
-(a) "Child" means a person who has not attained the age of eighteen years.
+(a) "Child" means a Person who has not attained the age of eighteen years.
 
 (b) "Custody" means the legal authority to make decisions regarding the care, upbringing, and residence of a child.
 
-(c) "Emancipated minor" means a person aged sixteen or seventeen years who has been declared emancipated by a court of competent jurisdiction under Section 5 of this Act.
+(c) "Emancipated minor" means a Person aged sixteen or seventeen years who has been declared emancipated by a court of competent jurisdiction under Section 5 of this Act.
 
-(d) "Marital property" means all property acquired by either spouse during the existence of a registered partnership, excluding property acquired by gift, bequest, or inheritance, and excluding property acquired in exchange for or as proceeds of separate property.
+(d) "Marital Property" means all Property acquired by either spouse during the existence of a registered partnership, excluding Property acquired by gift, bequest, or inheritance, and excluding Property acquired in exchange for or as proceeds of separate Property.
 
-(e) "Registered partnership" means a voluntary contract between two adults recorded in the civil registry pursuant to Section 3 of this Act.
+(e) "Registered partnership" means a voluntary contract between two Adults recorded in the civil registry pursuant to Section 3 of this Act.
 
-(f) "Separate property" means all property owned by a person before entering into a registered partnership, and all property acquired by gift, bequest, or inheritance during the partnership.
+(f) "Separate Property" means all Property owned by a Person before entering into a registered partnership, and all Property acquired by gift, bequest, or inheritance during the partnership.
 
 (g) "Best interest of the child" means a determination based on the following factors:
    1. The safety and physical and emotional well-being of the child.
@@ -324,9 +326,9 @@ This Act governs the formation and dissolution of registered partnerships, paren
 
 ### Section 3: Marriage and Civil Registration
 
-(a) Any two adults may register a partnership by filing a declaration of partnership with the civil registry. The registry shall record the partnership upon receipt of the declaration and verification of the identities and ages of the parties. No government approval, waiting period, or blood test shall be required.
+(a) Any two Adults may register a partnership by filing a declaration of partnership with the civil registry. The registry shall record the partnership upon receipt of the declaration and verification of the identities and ages of the parties. No government approval, waiting period, or blood test shall be required.
 
-(b) A registered partnership shall confer upon the parties the rights and obligations specified in this Act, including mutual support, inheritance rights in the absence of a will, and the default property regime established in Section 6.
+(b) A registered partnership shall confer upon the parties the rights and obligations specified in this Act, including mutual support, inheritance rights in the absence of a will, and the default Property regime established in Section 6.
 
 (c) Religious ceremonies or other private rituals shall have no legal effect unless the parties also file a declaration of partnership with the civil registry.
 
@@ -338,7 +340,7 @@ This Act governs the formation and dissolution of registered partnerships, paren
 
 ### Section 4: Prenuptial Agreements
 
-(a) The parties to a registered partnership may enter into a prenuptial agreement before or at the time of registration. The agreement shall govern the ownership, division, and disposition of property upon dissolution or death.
+(a) The parties to a registered partnership may enter into a prenuptial agreement before or at the time of registration. The agreement shall govern the ownership, division, and disposition of Property upon dissolution or death.
 
 (b) A prenuptial agreement shall be enforceable if:
    1. Both parties entered into it voluntarily and with full disclosure of their respective assets and liabilities.
@@ -351,27 +353,27 @@ This Act governs the formation and dissolution of registered partnerships, paren
 
 (a) Full majority for all purposes under this Act shall be attained at age eighteen.
 
-(b) A person aged sixteen or seventeen may enter into a registered partnership with the written consent of each parent or legal guardian. If one parent refuses consent, the minor may petition the court. The court shall grant permission if it finds the partnership is in the minor's best interest and the minor understands the nature and consequences of the commitment.
+(b) A Person aged sixteen or seventeen may enter into a registered partnership with the written consent of each parent or legal guardian. If one parent refuses consent, the minor may petition the court. The court shall grant permission if it finds the partnership is in the minor's best interest and the minor understands the nature and consequences of the commitment.
 
-(c) A person aged sixteen or seventeen may petition the court for a declaration of emancipation. The court shall grant emancipation if the petitioner demonstrates all of the following:
+(c) A Person aged sixteen or seventeen may petition the court for a declaration of emancipation. The court shall grant emancipation if the petitioner demonstrates all of the following:
    1. The petitioner is self-supporting through lawful employment.
    2. The petitioner is capable of managing his or her own financial affairs.
    3. Emancipation is in the petitioner's best interest.
 
-(d) An emancipated minor shall have the full rights and obligations of an adult under this Act, including the right to enter into a registered partnership without parental consent, the right to enter into binding contracts, and full parental obligations for any children.
+(d) An emancipated minor shall have the full rights and obligations of an Adult under this Act, including the right to enter into a registered partnership without parental consent, the right to enter into binding contracts, and full parental obligations for any children.
 
 ### Section 6: Property Division upon Dissolution
 
 (a) In the absence of a valid prenuptial agreement, the following default rules shall apply upon dissolution of a registered partnership:
-   1. Each party shall retain his or her separate property as defined in Section 2(f).
-   2. Marital property, as defined in Section 2(d), shall be divided equally between the parties.
-   3. Property acquired after physical separation but before formal dissolution shall be treated as separate property.
+   1. Each party shall retain his or her separate Property as defined in Section 2(f).
+   2. Marital Property, as defined in Section 2(d), shall be divided equally between the parties.
+   3. Property acquired after physical separation but before formal dissolution shall be treated as separate Property.
 
-(b) The court shall not redistribute separate property to achieve an equal division unless a party can demonstrate that the other party intentionally dissipated marital property to avoid division.
+(b) The court shall not redistribute separate Property to achieve an equal division unless a party can demonstrate that the other party intentionally dissipated marital Property to avoid division.
 
-(c) The court may order the sale of any marital property that cannot be practically divided, and shall distribute the proceeds in accordance with the equal division rule.
+(c) The court may order the sale of any marital Property that cannot be practically divided, and shall distribute the proceeds in accordance with the equal division rule.
 
-(d) The court may apportion marital debts equally between the parties. A creditor of one party may pursue collection only against that party's share of the marital estate and that party's separate property.
+(d) The court may apportion marital debts equally between the parties. A creditor of one party may pursue collection only against that party's share of the marital estate and that party's separate Property.
 
 ### Section 7: Child Custody and Support
 
@@ -385,11 +387,11 @@ This Act governs the formation and dissolution of registered partnerships, paren
 
 (e) Support obligations shall be enforceable through income withholding orders. An employer who receives a valid income withholding order shall comply with the order and shall not discharge, discipline, or discriminate against the employee on the basis of the order.
 
-(f) A parent who fails to pay child support shall be subject to enforcement proceedings, including seizure of tax refunds, liens on property, and suspension of government-issued licenses. No parent shall be imprisoned solely for failure to pay child support. However, willful refusal to pay despite ability to do so may be treated as contempt of court.
+(f) A parent who fails to pay child support shall be subject to enforcement proceedings, including seizure of tax refunds, liens on Property, and suspension of government-issued licenses. No parent shall be imprisoned solely for failure to pay child support. However, willful refusal to pay despite ability to do so may be treated as contempt of court.
 
 ### Section 8: Adoption
 
-(a) Any adult may apply to adopt a child through a licensed private adoption agency. The agency shall conduct a home study, background checks, and an assessment of the applicant's fitness to parent.
+(a) Any Adult may apply to adopt a child through a licensed private adoption agency. The agency shall conduct a home study, background checks, and an assessment of the applicant's fitness to parent.
 
 (b) The agency shall make its recommendation to the court within ninety days of receiving a complete application. The court shall hold a hearing and grant the adoption if the court finds that the adoption is in the best interest of the child.
 
@@ -397,30 +399,30 @@ This Act governs the formation and dissolution of registered partnerships, paren
 
 (d) The biological parents of the child shall consent to the adoption unless the court has terminated their parental rights on grounds of abandonment, neglect, or unfitness.
 
-(e) Adoption records shall be sealed for a period of eighteen years after the adoption. Upon reaching the age of majority, the adopted person and the biological parents may access the records upon request.
+(e) Adoption records shall be sealed for a period of eighteen years after the adoption. Upon reaching the age of majority, the adopted Person and the biological parents may access the records upon request.
 
 ### Section 9: Wills and Intestacy
 
-(a) Any adult of sound mind may dispose of his or her property by will. A will shall be valid if it is in writing, signed by the testator, and witnessed by two adults who are present at the same time and who sign in the presence of the testator.
+(a) Any Adult of sound mind may dispose of his or her Property by will. A will shall be valid if it is in writing, signed by the testator, and witnessed by two Adults who are present at the same time and who sign in the presence of the testator.
 
 (b) A testator may amend or revoke a will at any time. A later will revokes an earlier will to the extent of any inconsistency. A will may also be revoked by a written declaration of revocation signed and witnessed in the same manner as a will, or by physically destroying the will with the intent to revoke.
 
 (c) No forced heirship shall apply. A testator may dispose of his or her entire estate as he or she sees fit, without obligation to leave any portion to a spouse, child, or other relative.
 
-(d) If a person dies without a valid will, the estate shall be distributed in the following order:
+(d) If a Person dies without a valid will, the estate shall be distributed in the following order:
    1. If survived by a spouse and descendants, the spouse shall receive one-half and the descendants shall share the remaining one-half equally.
    2. If survived by a spouse and no descendants, the spouse shall receive the entire estate.
    3. If survived by descendants and no spouse, the descendants shall share the estate equally.
    4. If survived by parents and no spouse or descendants, the parents shall share the estate equally.
    5. If none of the above, the estate shall pass to the state, which shall apply the proceeds to the general revenue.
 
-(e) A person may challenge a will on grounds of forgery, fraud, undue influence, or lack of testamentary capacity. The burden of proof shall rest on the challenger.
+(e) A Person may challenge a will on grounds of forgery, fraud, undue influence, or lack of testamentary capacity. The burden of proof shall rest on the challenger.
 
 ### Section 10: Domestic Violence
 
-(a) Certain acts shall be prosecuted under the criminal law. The acts are any act of physical violence. They also include threat of violence. They also include coercion. The acts must be against certain persons. These are a current or former partner. They also include a cohabitant. They also include a family member. The prosecution is as assault, battery, or the applicable offense. This applies regardless of the relationship between the parties.
+(a) Certain acts shall be prosecuted under the criminal law. The acts are any act of physical violence. They also include threat of violence. They also include coercion. The acts must be against certain Persons. These are a current or former partner. They also include a cohabitant. They also include a family member. The prosecution is as assault, battery, or the applicable offense. This applies regardless of the relationship between the parties.
 
-(b) Any person may petition the court for a protective order. The person must reasonably fear imminent physical harm. The harm must be from a current or former partner. Alternatively, it must be from a cohabitant. Alternatively, it must be from a family member. The petition shall be heard within seventy-two hours.
+(b) Any Person may petition the court for a protective order. The Person must reasonably fear imminent physical harm. The harm must be from a current or former partner. Alternatively, it must be from a cohabitant. Alternatively, it must be from a family member. The petition shall be heard within seventy-two hours.
 
 (c) A protective order may direct the respondent to do certain things. These are to refrain from contact with the petitioner. They also include vacating a shared residence. They also include staying away from specified locations. The locations include the petitioner's home. They also include the workplace. They also include the children's school.
 
@@ -432,21 +434,21 @@ This Act governs the formation and dissolution of registered partnerships, paren
 
 (a) After seven years of unexplained absence, or sooner upon evidence of mortal peril, any interested party may petition the Administrative Court for a declaration of death.
 
-(b) The court shall appoint a property guardian for the missing person's estate during the absence period. The guardian shall preserve and manage the estate prudently.
+(b) The court shall appoint a Property guardian for the missing Person's estate during the absence period. The guardian shall preserve and manage the estate prudently.
 
-(c) Upon declaration of death, the estate is distributed according to Section 5 (intestacy) or the person's will, as applicable.
+(c) Upon declaration of death, the estate is distributed according to Section 5 (intestacy) or the Person's will, as applicable.
 
-(d) If the person declared dead reappears, the person may petition the court to recover undistributed property. Property distributed to good-faith purchasers is not recoverable, but the person may claim against the estate for the fair market value of distributed assets.
+(d) If the Person declared dead reappears, the Person may petition the court to recover undistributed Property. Property distributed to good-faith purchasers is not recoverable, but the Person may claim against the estate for the fair market value of distributed assets.
 
 (e) Life insurance proceeds paid on a declaration of death that is later overturned shall be repaid by the recipient to the insurer within twelve months, on terms set by the court.
 
 ### Section 12: Medical Decisions for Minor Children
 
-(a) A parent or guardian who refuses medical treatment for a minor child shall be presumed to be neglecting the duty of care. The duty is set out in Article 5, Section 11(i) of the Constitution. This presumption applies under one condition. The condition is that a qualified medical professional certifies certain facts. The professional must certify that the child faces imminent risk of death without treatment. Alternatively, the professional must certify that the child faces imminent risk of permanent physical disability without treatment.
+(a) A parent or guardian who refuses medical treatment for a minor child shall be presumed to be neglecting the duty of care. The duty is set out in Constitution, Article 5(11)(i). This presumption applies under one condition. The condition is that a qualified medical professional certifies certain facts. The professional must certify that the child faces imminent risk of death without treatment. Alternatively, the professional must certify that the child faces imminent risk of permanent physical disability without treatment.
 
 (b) The Administrative Court may order treatment. The order requires a finding by clear and convincing evidence. The finding must establish three things. First, the treatment is medically necessary to prevent death or permanent disability. Second, no less intrusive alternative exists. Third, the child is incapable of making an informed decision.
 
-(c) This Section does not apply to certain treatment decisions. It does not apply to decisions for minors aged sixteen or older. These minors must have capacity to consent under Article 3 of the Constitution.
+(c) This Section does not apply to certain treatment decisions. It does not apply to decisions for minors aged sixteen or older. These minors must have capacity to consent under Constitution, Article 3.
 
 ---
 
@@ -454,9 +456,9 @@ This Act governs the formation and dissolution of registered partnerships, paren
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to Article 9, Section 3(g) of the Constitution. That provision states a specific point. The legislature may address epidemics through ordinary legislation. It may do so rather than through emergency powers. This Act establishes a statutory framework. The framework is for responding to infectious disease threats. It incorporates the safeguards set forth in Article 9, Section 6.
+This Act is enacted pursuant to Constitution, Article 9(3)(g). That provision states a specific point. The legislature may address epidemics through ordinary legislation. It may do so rather than through emergency powers. This Act establishes a statutory framework. The framework is for responding to infectious disease threats. It incorporates the safeguards set forth in Constitution, Article 9(6).
 
-This Act is the primary statutory mechanism for infectious disease response. It is intended to make emergency declarations under Article 9 unnecessary for epidemics. Nothing in this Act authorizes certain measures. It does not authorize measures inconsistent with the rights catalog in Article 2 of the Constitution.
+This Act is the primary statutory mechanism for infectious disease response. It is intended to make emergency declarations under Article 9 unnecessary for epidemics. Nothing in this Act authorizes certain measures. It does not authorize measures inconsistent with the rights catalog in Constitution, Article 2.
 
 ### Section 2: Definitions
 
@@ -464,15 +466,15 @@ This Act is the primary statutory mechanism for infectious disease response. It 
 
 (b) "Outbreak" means the occurrence of cases of an infectious disease. The occurrence must be in excess of what is normally expected. The excess must be in a defined geographic area.
 
-(c) "Epidemic" means an outbreak affecting a large number of persons. The outbreak must affect persons across a significant geographic area. The area must be within the Republic.
+(c) "Epidemic" means an outbreak affecting a large number of Persons. The outbreak must affect Persons across a significant geographic area. The area must be within the Republic.
 
-(d) "Public health authority" means the government agency. The agency must be designated by regulation. The purpose is to administer this Act.
+(d) "Public health authority" means the government agency. The agency shall be designated by regulation within ninety days of the commencement of this Section. If no agency is designated within ninety days, the function shall vest in the National Council until such designation is made.
 
 (e) "Voluntary measure" means a measure. The measure must rely on certain things. These are information. They also include persuasion. They also include individual choice. The measure must be without penalty for non-compliance.
 
-(f) "Compulsory measure" means a measure that restricts certain freedoms. These are the freedom of movement of persons. They also include the freedom of association of persons. They also include the freedom of commerce of persons or businesses. The measure is enforceable by civil or administrative sanction.
+(f) "Compulsory measure" means a measure that restricts certain freedoms. These are the freedom of movement of Persons. They also include the freedom of association of Persons. They also include the freedom of commerce of Persons or businesses. The measure is enforceable by civil or administrative sanction.
 
-(g) "Direct and imminent threat" means a threat. The threat must be posed by a specific, identifiable infected person. Alternatively, it must be posed by a contaminated environment. The threat must be to the health of identifiable third parties. The threat must be supported by certain things. These are specific, articulable facts. They also include contemporaneous medical or scientific evidence.
+(g) "Direct and imminent threat" means a threat. The threat must be posed by a specific, identifiable infected Person. Alternatively, it must be posed by a contaminated environment. The threat must be to the health of identifiable third parties. The threat must be supported by certain things. These are specific, articulable facts. They also include contemporaneous medical or scientific evidence.
 
 ### Section 3: Principles of Response
 
@@ -490,17 +492,17 @@ This Act is the primary statutory mechanism for infectious disease response. It 
 
 (a) The public health authority shall maintain a disease surveillance system for the early detection of infectious disease threats. The system shall collect data from healthcare providers, laboratories, and other sources.
 
-(b) Healthcare providers and laboratories shall report cases of designated infectious diseases to the public health authority within twenty-four hours of diagnosis or detection. The legislature shall establish the list of reportable diseases by regulation.
+(b) Healthcare providers and laboratories shall report cases of designated infectious diseases to the public health authority within twenty-four hours of diagnosis or detection. The legislature shall establish the list of reportable diseases by regulation. A disease shall be included on the list only if it satisfies both of the following criteria: (a) the disease is transmissible between humans; (b) the expected untreated fatality rate exceeds five percent or the disease has the potential to infect more than one tenth of one percent of the population within ninety days.
 
 (c) Disease surveillance data shall be collected and stored in anonymized or pseudonymized form wherever possible. No individual patient data shall be disclosed to the public. Access to individually identifiable data shall be limited to authorized public health personnel for the sole purpose of contact tracing and outbreak management.
 
-(d) No person shall be required to install tracking applications, wear tracking devices, or submit to digital surveillance as a condition of movement, employment, or access to public facilities.
+(d) No Person shall be required to install tracking applications, wear tracking devices, or submit to digital surveillance as a condition of movement, employment, or access to public facilities.
 
 ### Section 5: Voluntary Measures
 
-(a) The public health authority may implement the following voluntary measures without judicial authorization. These measures include public information campaigns. They include distribution of testing kits, prophylactics, and therapeutics. They include establishment of voluntary testing and vaccination sites. They include provision of temporary housing, food, and income support for persons who voluntarily isolate or quarantine. They include issuance of guidance on hygiene, social distancing, and personal protective measures.
+(a) The public health authority may implement the following voluntary measures without judicial authorization. These measures include public information campaigns. They include distribution of testing kits, prophylactics, and therapeutics. They include establishment of voluntary testing and vaccination sites. They include provision of temporary housing, food, and income support for Persons who voluntarily isolate or quarantine. They include issuance of guidance on hygiene, social distancing, and personal protective measures.
 
-(b) Voluntary isolation and quarantine. The public health authority shall offer certain persons an option. The persons are those who test positive for an infectious disease. The persons also include those who have been exposed to an infectious disease. The option is voluntary isolation. Alternatively, the option is voluntary quarantine. The isolation or quarantine is at government-provided facilities. Persons who voluntarily isolate or quarantine shall receive certain benefits. These are listed below. First, accommodation, meals, and medical care at no cost. Second, income replacement. The replacement is at the person's actual wage or salary. The amount is up to a maximum of twice the median national income. The duration is the isolation or quarantine period. Third, protection from certain adverse actions. These are employment termination. They also include eviction. They also include other adverse action. The protection applies during the isolation or quarantine period.
+(b) Voluntary isolation and quarantine. The public health authority shall offer certain Persons an option. The Persons are those who test positive for an infectious disease. The Persons also include those who have been exposed to an infectious disease. The option is voluntary isolation. Alternatively, the option is voluntary quarantine. The isolation or quarantine is at government-provided facilities. Persons who voluntarily isolate or quarantine shall receive certain benefits. These are listed below. First, accommodation, meals, and medical care at no cost. Second, income replacement. The replacement is at the Person's actual wage or salary. The amount is up to a maximum of twice the median national income. The duration is the isolation or quarantine period. Third, protection from certain adverse actions. These are employment termination. They also include eviction. They also include other adverse action. The protection applies during the isolation or quarantine period.
 
 (c) Voluntary business measures. The public health authority may offer businesses certain things. These are financial support. They also include tax deferrals. They also include regulatory relief. These are incentives. The purpose is to adopt certain measures. These are enhanced sanitation. They also include remote work. They also include other measures that reduce disease transmission.
 
@@ -516,9 +518,9 @@ This Act is the primary statutory mechanism for infectious disease response. It 
 
 **(e)** Authorized compulsory measures are limited to the following.
 
-**(f)** First, mandatory isolation of persons confirmed to be infected with a highly dangerous pathogen. This applies where the person refuses voluntary isolation. The person must pose a direct and imminent threat to identified persons.
+**(f)** First, mandatory isolation of Persons confirmed to be infected with a highly dangerous pathogen. This applies where the Person refuses voluntary isolation. The Person must pose a direct and imminent threat to identified Persons.
 
-**(g)** Second, mandatory quarantine of persons who have been directly exposed to a highly dangerous pathogen. This applies where the person refuses voluntary quarantine.
+**(g)** Second, mandatory quarantine of Persons who have been directly exposed to a highly dangerous pathogen. This applies where the Person refuses voluntary quarantine.
 
 **(h)** Compulsory measures are also limited to the following.
 
@@ -526,7 +528,7 @@ This Act is the primary statutory mechanism for infectious disease response. It 
 
 **(j)** Second, temporary restriction of mass gatherings exceeding a number specified by the public health authority. The restriction shall not exceed thirty days.
 
-(c) Prohibited measures. No compulsory measure under this Act may do certain things. These are listed below. First, impose a general lockdown. The same applies to a stay-at-home order. The order must apply to an entire city, region, or the Republic as a whole. Second, close all businesses. The same applies to closing all businesses of a category. The closing must be across a city, region, or the Republic. Third, compel any person to undergo vaccination. The same applies to compelling medical treatment. The same applies to compelling any medical procedure against their will. Fourth, restrict freedom of speech. The same applies to freedom of the press. The same applies to freedom of political assembly. Fifth, restrict freedom of movement within the Republic. The exception is movement specifically authorized in subsection (b). Sixth, authorize warrantless searches of person or property.
+(c) Prohibited measures. No compulsory measure under this Act may do certain things. These are listed below. First, impose a general lockdown. The same applies to a stay-at-home order. The order must apply to an entire city, region, or the Republic as a whole. Second, close all businesses. The same applies to closing all businesses of a category. The closing must be across a city, region, or the Republic. Third, compel any Person to undergo vaccination. The same applies to compelling medical treatment. The same applies to compelling any medical procedure against their will. Fourth, restrict freedom of speech. The same applies to freedom of the press. The same applies to freedom of political assembly. Fifth, restrict freedom of movement within the Republic. The exception is movement specifically authorized in subsection (b). Sixth, authorize warrantless searches of Person or Property.
 
 ### Section 7: Sunset and Legislative Approval
 
@@ -544,7 +546,7 @@ This Act is the primary statutory mechanism for infectious disease response. It 
 
 ### Section 8: Compensation
 
-(a) Full compensation. Any person who suffers business closure, property deprivation, loss of income, or other economic loss as a direct result of a compulsory measure adopted under this Act shall be entitled to full compensation from general revenue.
+(a) Full compensation. Any Person who suffers business closure, Property deprivation, loss of income, or other economic loss as a direct result of a compulsory measure adopted under this Act shall be entitled to full compensation from general revenue.
 
 (b) Compensation claims shall be filed with the public health authority within one hundred eighty days of the loss. The authority shall process claims within ninety days.
 
@@ -556,17 +558,17 @@ This Act is the primary statutory mechanism for infectious disease response. It 
 
 ### Section 9: Judicial Review and Rights Protection
 
-(a) Any person affected by a compulsory measure may petition the Administrative Court for review of the measure. The court shall apply strict scrutiny. The government must demonstrate that the measure is necessary to address a direct and imminent threat. The government must also demonstrate that no less restrictive alternative exists.
+(a) Any Person affected by a compulsory measure may petition the Administrative Court for review of the measure. The court shall apply strict scrutiny. The government must demonstrate that the measure is necessary to address a direct and imminent threat. The government must also demonstrate that no less restrictive alternative exists.
 
-(b) The rights catalog in Article 2 of the Constitution may not be suspended or limited by any measure adopted under this Act. Public health statutes may authorize only specific, time-limited restrictions on freedom of movement and freedom of assembly. These restrictions are permitted only to the extent necessary to address a quantifiable public health threat.
+(b) The rights catalog in Constitution, Article 2 may not be suspended or limited by any measure adopted under this Act. Public health statutes may authorize only specific, time-limited restrictions on freedom of movement and freedom of assembly. These restrictions are permitted only to the extent necessary to address a quantifiable public health threat.
 
-(c) No person may be detained under this Act for longer than forty-eight hours without a judicial hearing. At the hearing, the government shall justify the detention by specific, articulable facts demonstrating that the person poses a direct and imminent threat. The person shall have the right to counsel.
+(c) No Person may be detained under this Act for longer than forty-eight hours without a judicial hearing. At the hearing, the government shall justify the detention by specific, articulable facts demonstrating that the Person poses a direct and imminent threat. The Person shall have the right to counsel.
 
-(d) Any person may challenge the evidentiary basis for a compulsory measure in the Constitutional Court, which shall review whether the measure is supported by verified, contemporaneous data as required by Article 9, Section 1(f).
+(d) Any Person may challenge the evidentiary basis for a compulsory measure in the Constitutional Court, which shall review whether the measure is supported by verified, contemporaneous data as required by Constitution, Article 9(1)(f).
 
 ### Section 10: Accountability and Post-Epidemic Review
 
-(a) Within ninety days of the termination of the last compulsory measure adopted under this Act in response to an epidemic, the public health authority shall publish a comprehensive report. The report shall include every measure adopted, with dates and geographic scope. It shall include the epidemiological evidence supporting each measure. It shall include the number of persons affected by each measure. It shall include the total cost of compensation paid. It shall include an assessment of whether each measure was proportionate, necessary, and effective. It shall include recommendations for improving future responses.
+(a) Within ninety days of the termination of the last compulsory measure adopted under this Act in response to an epidemic, the public health authority shall publish a comprehensive report. The report shall include every measure adopted, with dates and geographic scope. It shall include the epidemiological evidence supporting each measure. It shall include the number of Persons affected by each measure. It shall include the total cost of compensation paid. It shall include an assessment of whether each measure was proportionate, necessary, and effective. It shall include recommendations for improving future responses.
 
 (b) The Audit Office shall conduct an independent audit of all expenditures made under this Act during an epidemic, including compensation payments, procurement of medical supplies, and administrative costs.
 
@@ -578,7 +580,7 @@ This Act is the primary statutory mechanism for infectious disease response. It 
 
 ### Section 1: Purpose
 
-This Act establishes the framework for recognizing professional qualifications obtained outside the territory. The framework enables the mobility of skilled persons. It also enables the supply of professional services across borders. This Act implements the transitional equivalence established by Section 16 of Article 12 of the Constitution.
+This Act establishes the framework for recognizing professional qualifications obtained outside the territory. The framework enables the mobility of skilled Persons. It also enables the supply of professional services across borders. This Act implements the transitional equivalence established by Constitution, Article 12(16).
 
 ### Section 2: Definitions
 
@@ -586,13 +588,13 @@ In this Act:
 
 **(a)** "Professional Qualification" means a credential, degree, diploma, certificate, license, or other authorization. It is required to practice a profession. Professions include several fields. These are medicine, law, engineering, and architecture. They also include accountancy, dentistry, and pharmacy. They also include veterinary medicine and nursing.
 
-**(b)** "Reciprocal Jurisdiction" has the meaning given in Section 6 of the Civil Procedure Act (Statute 2001).
+**(b)** "Reciprocal Jurisdiction" has the meaning given in Ordinary Statute 2001(6).
 
 **(c)** "Recognized Qualification" means a Professional Qualification that has been recognized under this Act.
 
 ### Section 3: Automatic Recognition
 
-(a) A Person holding a Professional Qualification may practice the profession within the territory. The qualification must be issued by a Reciprocal Jurisdiction. The Person does not need to obtain a domestic qualification. However, the Person must register the qualification. The registration is with the National Accreditation Body. The registration is under the Conformity Assessment and Accreditation Act (Statute 3010).
+(a) A Person holding a Professional Qualification may practice the profession within the territory. The qualification must be issued by a Reciprocal Jurisdiction. The Person does not need to obtain a domestic qualification. However, the Person must register the qualification. The registration is with the National Accreditation Body. The registration is under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010).
 
 (b) Registration shall be granted upon submission of certain items. First, evidence of the qualification. Second, evidence of good standing in the issuing jurisdiction. Third, evidence of professional liability insurance. Alternatively, evidence of financial security.
 
@@ -600,7 +602,7 @@ In this Act:
 
 ### Section 4: Equivalency Assessment
 
-(a) A Person may apply for equivalency assessment. The Person must hold a Professional Qualification. The qualification must be from a jurisdiction. The jurisdiction must not be a Reciprocal Jurisdiction. The assessment is by a body. The body must be accredited by the National Accreditation Body. The accreditation is under Statute 3010.
+(a) A Person may apply for equivalency assessment. The Person must hold a Professional Qualification. The qualification must be from a jurisdiction. The jurisdiction must not be a Reciprocal Jurisdiction. The assessment is by a body. The body must be accredited by the National Accreditation Body. The accreditation is under Ordinary Statute 3010.
 
 (b) The assessment shall evaluate a question. The question is whether certain things are substantially equivalent. These are the Person's education. They also include the Person's training. They also include the Person's experience. The equivalence is to the domestic standard for the profession.
 
@@ -610,19 +612,19 @@ In this Act:
 
 ### Section 5: Transitional Foreign Qualifications
 
-During the transitional period, any Person may practice within the territory. The transitional period is established by Section 16 of Article 12 of the Constitution. The Person must hold a Professional Qualification. The qualification must be recognized in a certain jurisdiction. The jurisdiction must have a comparable professional standards regime. The Person is subject to the same strict liability for harm as a domestic practitioner. This provision expires ten years after the effective date of the Constitution.
+During the transitional period, any Person may practice within the territory. The transitional period is established by Constitution, Article 12(16). The Person must hold a Professional Qualification. The qualification must be recognized in a certain jurisdiction. The jurisdiction must have a comparable professional standards regime. The Person is subject to the same strict liability for harm as a domestic practitioner. This provision expires ten years after the effective date of the Constitution.
 
 ### Section 6: Professional Liability
 
-A Person practicing under a Recognized Qualification shall be subject to strict liability. The liability is for Quantifiable Harm caused in the course of professional practice. The liability is the same as for a Person holding a domestic qualification. The Person shall maintain professional liability insurance.
+A Person practicing under a Recognized Qualification shall be subject to strict liability. The liability is for Quantifiable Harm caused in the course of professional practice. The liability is the same as for a Person holding a domestic qualification. The Person shall maintain demonstrated financial capability reasonably sufficient to satisfy foreseeable claims, which may be shown by insurance, audited self-insurance, a letter of credit, or another market-based assurance.
 
 ### Section 7: Relationship to Other Law
 
-(a) This Act implements the transitional equivalence of Section 16 of Article 12 of the Constitution.
+(a) This Act implements the transitional equivalence of Constitution, Article 12(16).
 
-(b) Accreditation functions are performed by the National Accreditation Body under Statute 3010.
+(b) Accreditation functions are performed by the National Accreditation Body under Ordinary Statute 3010.
 
-(c) Nothing in this Act requires the government to issue professional licenses. Professional licensing remains governed by the occupational licensing prohibition of Article 6, Section 10 of the Constitution.
+(c) Nothing in this Act requires the government to issue professional licenses. Professional licensing remains governed by the occupational licensing prohibition of Constitution, Article 6(10).
 
 ### Section 8: Review
 
@@ -634,9 +636,9 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 ### Section 1: Purpose and Authorization
 
-(a) This Act establishes the framework for food safety within the territory. The framework prevents demonstrable physical harm caused by unsafe food. The framework does not restrict peaceful activity beyond the minimum necessary to prevent such harm.
+(a) This Act establishes the framework for food safety within the territory. The framework prevents demonstrable physical harm caused by unsafe food. The framework does not restrict Peaceful Activity beyond the minimum necessary to prevent such harm.
 
-(b) This Act is authorized by Article 5, Section 3 of the Constitution. Article 5, Section 3 authorizes collective functions limited to preventing demonstrable physical harm. This Act is also authorized by Article 6, Section 8 of the Constitution. Article 6, Section 8 authorizes market regulation limited to non-aggression principle enforcement.
+(b) This Act is authorized by Constitution, Article 5. Article 5 authorizes collective functions limited to preventing demonstrable physical harm. This Act is also authorized by Constitution, Article 6. Article 6 authorizes regulation of economic activity limited to enforcement of the non-aggression principle.
 
 (c) This Act does not create a positive right to food. This Act does not require the government to provide food. This Act does not require any Person to provide food to another Person.
 
@@ -694,7 +696,7 @@ In this Act:
 2. the Quantifiable Harm did not result from the Unsafe Food.
 3. the Quantifiable Harm resulted from a deviation by the final seller, outside the control of the Food Business, that made the Food unsafe.
 
-(c) Liability under this Section is in addition to any criminal liability under the Criminal Code (Statute 2004) for fraud, endangerment, or other non-aggression principle violations.
+(c) Liability under this Section is in addition to any criminal liability under the Criminal Code (Ordinary Statute 2004) for fraud, endangerment, or other non-aggression principle violations.
 
 (d) Damages shall compensate the injured Person fully for Quantifiable Harm. Damages shall include medical expenses, lost income, and compensation for demonstrable pain and suffering calculated by the court.
 
@@ -708,13 +710,13 @@ In this Act:
 
 ### Section 8: Relationship to Other Law
 
-(a) This Act implements the harm-prevention framework of Article 5, Section 3 of the Constitution. No provision of this Act shall be construed to authorize regulation beyond the minimum necessary to prevent demonstrable physical harm.
+(a) This Act implements the harm-prevention framework of Constitution, Article 5. No provision of this Act shall be construed to authorize regulation beyond the minimum necessary to prevent demonstrable physical harm.
 
-(b) Accreditation functions referenced in this Act are performed by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010).
+(b) Accreditation functions referenced in this Act are performed by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010).
 
 (c) Regulation 500701 and Regulation 500702 are issued under this Act. The regulations shall be consistent with the principles of this Act.
 
-(d) This Act does not authorize the government to license Food Businesses. The occupational licensing prohibition of Article 6, Section 10 of the Constitution applies in full.
+(d) This Act does not authorize the government to license Food Businesses. The occupational licensing prohibition of Constitution, Article 6(10) applies in full.
 
 (e) This Act does not authorize the government to impose price controls, production quotas, marketing orders, or any restriction on the peaceful production, distribution, or sale of Food beyond what is necessary to prevent demonstrable physical harm.
 
@@ -722,7 +724,7 @@ In this Act:
 
 (a) A Food Business that places Unsafe Food on the market shall be liable to a civil penalty. The penalty shall not exceed the greater of two values. First, the total revenue that the Food Business derived from the Unsafe Food. Second, the total medical expenses incurred by all injured Persons. The penalty shall be paid into the general fund, and shall not be used for any purpose other than reducing the tax burden of Persons who paid the tax.
 
-(b) A Person who knowingly and intentionally places Unsafe Food on the market shall be guilty of an offense under the Criminal Code (Statute 2004). The offense is fraud where the Person made a specific false statement about the safety of the Food. The offense is reckless endangerment where the Person was aware of the risk and disregarded it.
+(b) A Person who knowingly and intentionally places Unsafe Food on the market shall be guilty of an offense under the Criminal Code (Ordinary Statute 2004). The offense is fraud where the Person made a specific false statement about the safety of the Food. The offense is reckless endangerment where the Person was aware of the risk and disregarded it.
 
 (c) Any Person may bring a civil action against a Food Business for Unsafe Food. The Person need not show special injury. The court may dismiss actions that fail to state a plausible claim of Quantifiable Harm.
 
@@ -736,7 +738,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 (a) This Act establishes the framework for residential tenancy relationships within the territory. The framework protects the freedom of contract between Landlords and Tenants. The framework imposes minimal obligations limited to the non-aggression principle and basic habitability.
 
-(b) This Act is authorized by Article 6, Section 2 of the Constitution. Article 6, Section 2 protects freedom of contract. This Act is also authorized by Article 5, Section 3 of the Constitution. Article 5, Section 3 authorizes collective functions limited to preventing demonstrable physical harm.
+(b) This Act is authorized by Constitution, Article 6(9). Constitution, Article 6(9) protects freedom of contract. This Act is also authorized by Constitution, Article 5. Constitution, Article 5 authorizes collective functions limited to preventing demonstrable physical harm.
 
 (c) This Act does not create a right to housing. This Act does not require the government to provide housing. This Act does not authorize rent control, mandatory lease terms, or any restriction on the peaceful agreement between Landlords and Tenants beyond what the non-aggression principle requires.
 
@@ -774,7 +776,7 @@ In this Act:
 
 (c) A breach of the habitability warranty occurs when the Premises fail to meet any requirement of subsection (b) and the Landlord fails to correct the failure within a reasonable time after receiving written notice from the Tenant. A reasonable time shall not exceed fourteen days for most conditions. A reasonable time shall not exceed twenty-four hours for conditions that pose an immediate risk to health or safety, such as lack of potable water, non-functional sanitation, or exposed electrical wiring.
 
-(d) If the Landlord fails to correct a habitability breach within a reasonable time, the Tenant may repair the condition and deduct the cost from Rent. The total deduction in any single month shall not exceed five hundred dollars. The Tenant shall provide the Landlord with written notice of the repair and a copy of the receipt before making the deduction.
+(d) If the Landlord fails to correct a habitability breach within a reasonable time, the Tenant may repair the condition and deduct the cost from Rent. The total deduction in any single month shall not exceed one percent of the median annual national income. The Tenant shall provide the Landlord with written notice of the repair and a copy of the receipt before making the deduction.
 
 (e) The Tenant may not withhold Rent entirely. The Tenant may reduce Rent proportionally to the portion of the Premises rendered uninhabitable. The Tenant shall continue to pay Rent for the habitable portion of the Premises.
 
@@ -804,7 +806,7 @@ In this Act:
 
 (a) The Tenant shall pay Rent in full and on time according to the terms of the Lease.
 
-(b) The Tenant shall use the Premises only for lawful purposes. The Tenant shall not use the Premises for any activity that causes Quantifiable Harm to other Persons, that violates the non-aggression principle under Article 1 of the Constitution, or that creates a nuisance to neighboring occupants.
+(b) The Tenant shall use the Premises only for lawful purposes. The Tenant shall not use the Premises for any activity that causes Quantifiable Harm to other Persons, that violates the non-aggression principle under Constitution, Article 1, or that creates a nuisance to neighboring occupants.
 
 (c) The Tenant shall not intentionally damage the Premises. The Tenant shall maintain the Premises in the condition received, normal wear excepted. The Tenant shall be liable for the cost of repairing damage caused by the Tenant, the Tenant's guests, or the Tenant's permitted animals beyond normal wear.
 
@@ -822,7 +824,7 @@ In this Act:
 
 ### Section 9: Dispute Resolution
 
-(a) Disputes arising under this Act shall be resolved by private arbitration under the Civil Procedure Act (Statute 2001) as the default procedure. The parties may agree in writing to use any other dispute resolution mechanism.
+(a) Disputes arising under this Act shall be resolved by private arbitration under the Civil Procedure Act (Ordinary Statute 2001) as the default procedure. The parties may agree in writing to use any other dispute resolution mechanism.
 
 (b) Eviction proceedings shall follow an expedited procedure. The court shall issue a final decision within thirty days of the filing of the eviction application. The expedited procedure shall not apply to any counterclaim by the Tenant that does not directly relate to the eviction.
 
@@ -838,17 +840,17 @@ In this Act:
 
 ### Section 11: Relationship to Other Law
 
-(a) This Act implements the freedom of contract framework of Article 6, Section 2 and the harm-prevention framework of Article 5, Section 3 of the Constitution.
+(a) This Act implements the freedom of contract framework of Constitution, Article 6(9) and the harm-prevention framework of Constitution, Article 5.
 
-(b) Civil disputes arising under this Act are governed by the Civil Procedure Act (Statute 2001). Criminal violations arising under this Act are governed by the Criminal Code (Statute 2004).
+(b) Civil disputes arising under this Act are governed by the Civil Procedure Act (Ordinary Statute 2001). Criminal violations arising under this Act are governed by the Criminal Code (Ordinary Statute 2004).
 
-(c) Fraud by either party in connection with a Lease is governed by the fraud provisions of the Criminal Code (Statute 2004).
+(c) Fraud by either party in connection with a Lease is governed by the fraud provisions of the Criminal Code (Ordinary Statute 2004).
 
-(d) No provision of this Act shall be construed to override the protections of the Data Protection Act (Statute 3004). Personal information collected in connection with a Lease, including financial information and identification documents, is subject to the protections of that Act.
+(d) No provision of this Act shall be construed to override the protections of the Data Protection Act (Ordinary Statute 3004). Personal information collected in connection with a Lease, including financial information and identification documents, is subject to the protections of that Act.
 
 ### Section 12: Review
 
-This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall consider the operation of the habitability standard, the effect of the eviction procedure on Tenants and Landlords, the use of the tax rebate for transitional housing, and whether any provision of this Act restricts peaceful activity beyond what the non-aggression principle requires. The National Council shall publish a review report. If the report demonstrates that any provision of this Act exceeds the minimum necessary to prevent demonstrable physical harm, that provision shall be repealed within one year of the report.
+This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall consider the operation of the habitability standard, the effect of the eviction procedure on Tenants and Landlords, the use of the tax rebate for transitional housing, and whether any provision of this Act restricts Peaceful Activity beyond what the non-aggression principle requires. The National Council shall publish a review report. If the report demonstrates that any provision of this Act exceeds the minimum necessary to prevent demonstrable physical harm, that provision shall be repealed within one year of the report.
 
 ## Statute 5009: Disability Access and Support Act
 
@@ -856,7 +858,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 (a) This Act establishes the framework for accessibility and support for Persons with Disabilities. The framework imposes limited obligations on government services and new private construction. The framework preserves the freedom of private Persons and businesses to the maximum extent consistent with the non-aggression principle.
 
-(b) This Act is authorized by Article 5, Section 3 of the Constitution. Article 5, Section 3 authorizes collective functions limited to preventing demonstrable physical harm. This Act is also authorized by Article 2, Section 1 of the Constitution. Article 2, Section 1 requires equal application of the law to all Persons.
+(b) This Act is authorized by Constitution, Article 5. Constitution, Article 5 authorizes collective functions limited to preventing demonstrable physical harm. This Act is also authorized by Constitution, Article 2(1). Constitution, Article 2(1) requires equal application of the law to all Persons.
 
 (c) This Act does not create a positive right to accessibility. This Act does not require any private Person to bear unreasonable cost for accommodation. This Act does not authorize quotas, affirmative action, or preferential treatment on the basis of disability.
 
@@ -878,7 +880,7 @@ In this Act:
 
 (a) All government buildings, services, programs, and digital platforms shall meet the published Accessibility Standards. This obligation applies to buildings constructed before and after the effective date of this Act.
 
-(b) The Scientific Authority designated under the Food Safety Act (Statute 5007), or a successor body designated by the National Council, shall publish the Accessibility Standards. The Accessibility Standards shall cover physical access to buildings, access to government services, and access to digital platforms. The Accessibility Standards shall be published within one year of the effective date of this Act and shall be reviewed at least every five years.
+(b) The Scientific Authority designated under the Food Safety Act (Ordinary Statute 5007), or a successor body designated by the National Council, shall publish the Accessibility Standards. The Accessibility Standards shall cover physical access to buildings, access to government services, and access to digital platforms. The Accessibility Standards shall be published within one year of the effective date of this Act and shall be reviewed at least every five years.
 
 (c) Government bodies shall achieve compliance with the Accessibility Standards within three years of the publication of the applicable standard. Where compliance requires major structural renovation, the period may be extended to five years upon application to the National Council and a showing of good cause.
 
@@ -890,7 +892,7 @@ In this Act:
 
 (b) Existing buildings that were constructed before the effective date of this Act are exempt from the requirements of subsection (a). An existing building becomes subject to the requirements of subsection (a) only when it undergoes a major renovation. A major renovation means any renovation, addition, or structural modification that exceeds thirty percent of the assessed value of the building.
 
-(c) Private Persons and businesses that are not subject to subsection (a) or subsection (b) have no obligation to modify their property for accessibility. No law shall require a private Person to bear the cost of modifying existing property for accessibility, except as provided in subsection (b).
+(c) Private Persons and businesses that are not subject to subsection (a) or subsection (b) have no obligation to modify their Property for accessibility. No law shall require a private Person to bear the cost of modifying existing Property for accessibility, except as provided in subsection (b).
 
 ### Section 5: Reasonable Accommodation in Employment
 
@@ -898,15 +900,15 @@ In this Act:
 
 (b) Undue hardship is defined as follows. For an employer with fewer than fifty employees, undue hardship means a cost exceeding five percent of the annual payroll of the employer. For an employer with fifty or more employees, undue hardship means a cost exceeding one percent of the annual payroll of the employer. The employer bears the burden of proving undue hardship.
 
-(c) A Person with Disability who is denied Reasonable Accommodation may bring an action under the Labor and Unemployment Act (Statute 5001). The court shall order the employer to provide the accommodation if it does not impose an undue hardship. If the accommodation does impose an undue hardship, the court may order the employer to provide a partial accommodation or an alternative accommodation at a lower cost.
+(c) A Person with Disability who is denied Reasonable Accommodation may bring an action under the Labor and Unemployment Act (Ordinary Statute 5001). The court shall order the employer to provide the accommodation if it does not impose an undue hardship. If the accommodation does impose an undue hardship, the court may order the employer to provide a partial accommodation or an alternative accommodation at a lower cost.
 
 ### Section 6: Assistive Technology
 
 (a) No government authority shall be the exclusive supplier of Assistive Technology. The market for Assistive Technology shall be open to all producers, importers, and sellers.
 
-(b) Assistive Technology shall be subject to private certification under the Conformity Assessment and Accreditation Act (Statute 3010). Certification is voluntary. No law shall require a Person with Disability to use only certified Assistive Technology.
+(b) Assistive Technology shall be subject to private certification under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010). Certification is voluntary. No law shall require a Person with Disability to use only certified Assistive Technology.
 
-(c) Import of Assistive Technology shall receive the same tariff treatment as medical devices under the Medical Products and Pharmaceuticals Act (Statute 4009). No tariff, duty, or import restriction shall apply to Assistive Technology that is available on equal terms in the market.
+(c) Import of Assistive Technology shall receive the same tariff treatment as medical devices under the Medical Products and Pharmaceuticals Act (Ordinary Statute 4009). No tariff, duty, or import restriction shall apply to Assistive Technology that is available on equal terms in the market.
 
 ### Section 7: Service Animals
 
@@ -914,7 +916,7 @@ In this Act:
 
 (b) A Person with Disability accompanied by a Service Animal shall have access to all public accommodations, including restaurants, hotels, theaters, public transportation, and government buildings. No operator of a public accommodation may deny access to a Service Animal.
 
-(c) The owner or operator of private residential property may exclude a Service Animal only on the basis of a specific, demonstrated safety concern. A general policy prohibiting animals is not a sufficient basis. The owner bears the burden of proving the specific safety concern.
+(c) The owner or operator of private residential Property may exclude a Service Animal only on the basis of a specific, demonstrated safety concern. A general policy prohibiting animals is not a sufficient basis. The owner bears the burden of proving the specific safety concern.
 
 (d) Certification of a Service Animal is voluntary. No law shall require a Person with Disability to obtain certification, registration, or documentation for a Service Animal as a condition of access to any public accommodation.
 
@@ -934,11 +936,11 @@ In this Act:
 
 ### Section 10: Relationship to Other Law
 
-(a) This Act implements the equal application of law under Article 2, Section 1 and the harm-prevention framework of Article 5, Section 3 of the Constitution.
+(a) This Act implements the equal application of law under Constitution, Article 2(1) and the harm-prevention framework of Constitution, Article 5.
 
-(b) Employment disputes arising under this Act are governed by the Labor and Unemployment Act (Statute 5001). Civil disputes are governed by the Civil Procedure Act (Statute 2001). Certification of products is governed by the Conformity Assessment and Accreditation Act (Statute 3010).
+(b) Employment disputes arising under this Act are governed by the Labor and Unemployment Act (Ordinary Statute 5001). Civil disputes are governed by the Civil Procedure Act (Ordinary Statute 2001). Certification of products is governed by the Conformity Assessment and Accreditation Act (Ordinary Statute 3010).
 
-(c) No provision of this Act shall be construed to override the privacy protections of the Data Protection Act (Statute 3004). Medical or disability-related information is sensitive personal information under that Act.
+(c) No provision of this Act shall be construed to override the privacy protections of the Data Protection Act (Ordinary Statute 3004). Medical or disability-related information is sensitive personal information under that Act.
 
 ### Section 11: Review
 
@@ -950,7 +952,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 (a) This Act establishes the administrative framework for the orderly integration of New Residents into the society of the territory. The framework facilitates voluntary integration. The framework does not impose integration requirements as a condition of residency or citizenship.
 
-(b) This Act is authorized by Article 8 of the Constitution. Article 8 governs citizenship and immigration. This Act provides administrative support for New Residents. This Act does not create any new rights or impose any new obligations beyond the voluntary programs described herein.
+(b) This Act is authorized by Constitution, Article 8. Article 8 governs citizenship and immigration. This Act provides administrative support for New Residents. This Act does not create any new rights or impose any new obligations beyond the voluntary programs described herein.
 
 ### Section 2: Definitions
 
@@ -966,9 +968,9 @@ In this Act:
 
 ### Section 3: Language Learning
 
-(a) The market for language instruction is free and open. No government authority shall operate language schools. No government authority shall restrict the provision of language instruction by private persons or organizations.
+(a) The market for language instruction is free and open. No government authority shall operate language schools. No government authority shall restrict the provision of language instruction by private Persons or organizations.
 
-(b) The government may issue a language learning voucher to a New Resident. The voucher shall equal the actual cost of language instruction, up to a maximum of one thousand dollars per year. The voucher shall be available for a maximum of two years from the date of the New Resident's admission. The total value of vouchers issued to a single New Resident shall not exceed two thousand dollars.
+(b) The government may issue a language learning voucher to a New Resident. The voucher shall equal the actual cost of language instruction, up to a maximum of two percent of the median annual national income per year. The voucher shall be available for a maximum of two years from the date of the New Resident's admission. The total value of vouchers issued to a single New Resident shall not exceed four percent of the median annual national income.
 
 (c) Vouchers shall be funded from general revenue. The National Council shall appropriate funds for vouchers as part of the annual budget. The National Council may limit the total annual expenditure on vouchers based on available revenue.
 
@@ -978,11 +980,11 @@ In this Act:
 
 ### Section 4: Credential Bridging
 
-(a) The framework for the recognition of professional qualifications obtained outside the territory is established by the Professional Qualifications Recognition Act (Statute 5006). This Act does not duplicate that framework.
+(a) The framework for the recognition of professional qualifications obtained outside the territory is established by the Professional Qualifications Recognition Act (Ordinary Statute 5006). This Act does not duplicate that framework.
 
 (b) The Labor Market Authority shall publish a list of professions for which there is a demonstrable shortage of qualified Persons within the territory. The list shall be updated annually. The list shall identify the professions and the criteria for targeted equivalency assessment.
 
-(c) A New Resident who holds a professional qualification obtained outside the territory may apply for equivalency assessment under Statute 5006. No preferential treatment based on the country of origin of the qualification shall be granted. Equivalency shall be determined solely on the basis of the substance and scope of the qualification.
+(c) A New Resident who holds a professional qualification obtained outside the territory may apply for equivalency assessment under Ordinary Statute 5006. No preferential treatment based on the country of origin of the qualification shall be granted. Equivalency shall be determined solely on the basis of the substance and scope of the qualification.
 
 ### Section 5: Civic Knowledge
 
@@ -994,7 +996,7 @@ In this Act:
 
 ### Section 6: Settlement Information
 
-(a) The government shall publish a newcomer information guide. The guide shall provide practical information for New Residents on the following topics: legal rights under the Constitution and applicable statutes, access to government services, market-based housing options, employment rights and obligations, education options for adults and children, healthcare access, transportation, and emergency services.
+(a) The government shall publish a newcomer information guide. The guide shall provide practical information for New Residents on the following topics: legal rights under the Constitution and applicable statutes, access to government services, market-based housing options, employment rights and obligations, education options for Adults and children, healthcare access, transportation, and emergency services.
 
 (b) The newcomer information guide shall be published in machine-readable format. The guide shall be available at no cost. The guide shall be published in the official language and in at least two additional languages that reflect the primary languages of recent arrivals to the territory.
 
@@ -1018,17 +1020,17 @@ In this Act:
 
 ### Section 9: Data Protection
 
-(a) All personal data collected by government bodies for the purposes of this Act, including voucher records, assessment results, and settlement information requests, shall be subject to the Data Protection Act (Statute 3004).
+(a) All personal data collected by government bodies for the purposes of this Act, including voucher records, assessment results, and settlement information requests, shall be subject to the Data Protection Act (Ordinary Statute 3004).
 
 (b) No government body shall share personal data collected under this Act with law enforcement agencies, except pursuant to a judicial warrant issued by a court of competent jurisdiction. A routine administrative request from a law enforcement agency is not a judicial warrant and is not a sufficient basis for disclosure.
 
 ### Section 10: Relationship to Other Law
 
-(a) This Act is ancillary to Article 8 of the Constitution and the Citizenship and Naturalization Act (Organic Statute 705). This Act does not modify the requirements for citizenship or naturalization established by Organic Statute 705.
+(a) This Act is ancillary to Constitution, Article 8 and the Citizenship and Naturalization Act (Organic Statute 705). This Act does not modify the requirements for citizenship or naturalization established by Organic Statute 705.
 
-(b) The recognition of professional qualifications is governed by the Professional Qualifications Recognition Act (Statute 5006). Employment rights and obligations are governed by the Labor and Unemployment Act (Statute 5001).
+(b) The recognition of professional qualifications is governed by the Professional Qualifications Recognition Act (Ordinary Statute 5006). Employment rights and obligations are governed by the Labor and Unemployment Act (Ordinary Statute 5001).
 
-(c) Data protection is governed by the Data Protection Act (Statute 3004). Immigration and visa matters are governed by the Immigration and Visa Act (Statute 7010).
+(c) Data protection is governed by the Data Protection Act (Ordinary Statute 3004). Immigration and visa matters are governed by the Immigration and Visa Act (Ordinary Statute 7010).
 
 ### Section 11: Review
 
@@ -1040,9 +1042,9 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 (a) This Act establishes the framework for the protection of Persons seeking asylum and refugee status within the territory. The framework implements the non-aggression principle by prohibiting the return of Persons to territories where they face persecution. The framework provides fair and efficient procedures for the determination of refugee status.
 
-(b) This Act is authorized by Article 8 of the Constitution. Article 8 governs borders and citizenship. This Act is also authorized by Article 2 of the Constitution. Article 2 protects individual rights, including the right to life and the right to seek protection from persecution.
+(b) This Act is authorized by Constitution, Article 8. Article 8 governs borders and citizenship. This Act is also authorized by Constitution, Article 2. Article 2 protects individual rights, including the right to life and the right to seek protection from persecution.
 
-(c) Non-refoulement, meaning the prohibition on returning a Person to a territory where they face persecution, is an obligation derived from the non-aggression principle. Returning a Person to persecution constitutes an act of aggression by the government. This obligation is absolute.
+(c) Non-refoulement, meaning the prohibition on returning a Person to a territory where they face persecution, is an obligation derived from the non-aggression principle. Returning a Person to persecution constitutes an act of Aggression by the government. This obligation is absolute.
 
 ### Section 2: Definitions
 
@@ -1076,7 +1078,7 @@ In this Act:
 
 (b) Well-Founded Fear of Persecution shall be assessed on the following grounds: political opinion, religion, ethnicity, nationality, and membership in a particular social group. Membership in a particular social group includes, but is not limited to, groups defined by gender, sexual orientation, disability, and family status.
 
-(c) The prohibition of Non-Refoulement applies regardless of the person's nationality, immigration status, criminal history, or any other factor. No national security emergency, public health emergency, diplomatic consideration, or any other circumstance justifies an exception to Non-Refoulement.
+(c) The prohibition of Non-Refoulement applies regardless of the Person's nationality, immigration status, criminal history, or any other factor. No National Security emergency, public health emergency, diplomatic consideration, or any other circumstance justifies an exception to Non-Refoulement.
 
 (d) If there is a serious risk that returning a Person to a territory would result in that Person being subjected to torture, cruel treatment, or punishment, that risk shall be treated as equivalent to a Well-Founded Fear of Persecution for the purposes of this Section.
 
@@ -1130,7 +1132,7 @@ In this Act:
 
 ### Section 10: Fraudulent Applications
 
-(a) A Person who knowingly makes a false material statement in an application for asylum commits a criminal offense under the fraud provisions of the Criminal Code (Statute 2004). A false material statement means a statement that the Person knows to be false and that is material to the determination of the application.
+(a) A Person who knowingly makes a false material statement in an application for asylum commits a criminal offense under the fraud provisions of the Criminal Code (Ordinary Statute 2004). A false material statement means a statement that the Person knows to be false and that is material to the determination of the application.
 
 (b) A Person convicted of making a fraudulent application shall forfeit any benefits obtained on the basis of the fraudulent application. Forfeiture includes work authorization, access to public services obtained on the basis of the application, and any financial assistance.
 
@@ -1148,13 +1150,13 @@ In this Act:
 
 ### Section 12: Relationship to Other Law
 
-(a) This Act implements the protection of individual rights under Article 2 and the framework for borders and citizenship under Article 8 of the Constitution.
+(a) This Act implements the protection of individual rights under Article 2 and the framework for borders and citizenship under Constitution, Article 8.
 
-(b) Citizenship and naturalization are governed by the Citizenship and Naturalization Act (Organic Statute 705). Immigration and visa matters are governed by the Immigration and Visa Act (Statute 7010).
+(b) Citizenship and naturalization are governed by the Citizenship and Naturalization Act (Organic Statute 705). Immigration and visa matters are governed by the Immigration and Visa Act (Ordinary Statute 7010).
 
-(c) Criminal offenses under this Act are governed by the Criminal Code (Statute 2004). Civil disputes are governed by the Civil Procedure Act (Statute 2001).
+(c) Criminal offenses under this Act are governed by the Criminal Code (Ordinary Statute 2004). Civil disputes are governed by the Civil Procedure Act (Ordinary Statute 2001).
 
-(d) Data collected in connection with asylum applications is subject to the Data Protection Act (Statute 3004). The prohibition on sharing data with law enforcement under Statute 3004 applies in full.
+(d) Data collected in connection with asylum applications is subject to the Data Protection Act (Ordinary Statute 3004). The prohibition on sharing data with law enforcement under Ordinary Statute 3004 applies in full.
 
 ### Section 13: Review
 

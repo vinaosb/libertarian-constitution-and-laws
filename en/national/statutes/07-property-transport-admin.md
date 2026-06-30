@@ -7,7 +7,7 @@
   Volume: 7
   Statutes: 1001, 7001-7014
   Language: en
-  File: en/national/statutes/07-property-transport-admin.md
+  File: en/national/statutes/07-Property-transport-admin.md
   Source: statutes-draft.md (split)
 -->
 
@@ -15,17 +15,17 @@
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article 5 (Collective Functions) and Annex 2 (Military and Defense Specifics) of the Constitution. This Act establishes the two-track universal service framework. The military track is the default. The civic track is for conscientious objectors and persons medically assessed as unfit for military service. This Act also establishes the shared assessment period, anti-nepotism rules, intake batching, cost structure, and labor market protections governing universal service.
+This Act is enacted pursuant to the authority of Article 5 (Collective Functions) and Annex 2. This Act establishes the two-track universal service framework. The military track is the default. The civic track is for conscientious objectors and Persons medically assessed as unfit for military service. This Act also establishes the shared assessment period, anti-nepotism rules, intake batching, cost structure, and labor market protections governing universal service.
 
 ### Section 2: Definitions
 
-(a) "Civic track" means the alternative service pathway. This is available exclusively to two groups of citizens. The first group is citizens with approved conscientious objector status. The second group is citizens medically assessed as physically limited.
+(a) "Civic track" means the alternative service pathway. This is available exclusively to two groups of Citizens. The first group is Citizens with approved conscientious objector status. The second group is Citizens medically assessed as physically limited.
 
 (b) "Close family member" means a parent, stepparent, legal guardian, spouse, domestic partner, sibling, or parent-in-law.
 
-(c) "Military track" means the default service pathway consisting of military training for all citizens who have not obtained conscientious objector status and who are medically assessed as fit for military service.
+(c) "Military track" means the default service pathway consisting of military training for all Citizens who have not obtained conscientious objector status and who are medically assessed as fit for military service.
 
-(d) "Shared assessment period" means the initial period. During this period, all citizens who have passed the medical fitness gate train together. They train together before tracks diverge.
+(d) "Shared assessment period" means the initial period. During this period, all Citizens who have passed the medical fitness gate train together. They train together before tracks diverge.
 
 ### Section 3: Military Track
 
@@ -37,9 +37,11 @@ This Act is enacted pursuant to the authority of Article 5 (Collective Functions
 
 (d) A cyber defense militia shall operate as a military sub-track. Citizens with qualifying information technology or cybersecurity certifications may serve in cyber defense roles. They have the same total service obligation as the military track. Cyber defense militia members shall participate in the shared assessment period before diverging to cyber-specific training.
 
+(e) The career force structure for all security forces, including ranks, qualification courses, chain of command, unit organization, and recruitment procedures, is established by Organic Statute 706 (Defense Act), Sections 11 through 20. Career force service is voluntary under Constitution, Article 5(2)(d). The military track serves as the training pipeline for career force recruitment. Qualification courses governing career force advancement are established in Organic Statute 706(14).
+
 ### Section 4: Civic Track
 
-(a) The civic track shall be available exclusively to the following categories of citizens:
+(a) The civic track shall be available exclusively to the following categories of Citizens:
    1. Citizens who have obtained approved conscientious objector status under Section 6 of this Act.
    2. Citizens medically assessed as physically limited and unable to meet military physical requirements.
 
@@ -48,18 +50,18 @@ This Act is enacted pursuant to the authority of Article 5 (Collective Functions
 (c) The civic track shall serve as a trial period for civil service recruitment. Citizens who demonstrate merit during their civic service may be offered civil service positions upon completion. This is subject to the intake caps in this Section. Military track graduates shall receive a service merit credit equivalent to fifteen percent of the civil service merit examination score.
 
 (d) Civic track service shall consist of two phases:
-   1. Phase One, rotation. Each citizen shall rotate through three or four task categories for two to three weeks each. This provides broad exposure to diverse work types. Assignment to rotation categories shall be weighted by aptitude scores from the shared assessment period.
-   2. Phase Two, placement. Citizens ranked in the top fifty percent by supervisor evaluations across Phase One rotation categories shall choose their specialization. Remaining citizens shall be assigned by algorithm using randomization weighted by geographic need and Phase One aptitude scores.
+   1. Phase One, rotation. Each Citizen shall rotate through three or four task categories for two to three weeks each. This provides broad exposure to diverse work types. Assignment to rotation categories shall be weighted by aptitude scores from the shared assessment period.
+   2. Phase Two, placement. Citizens ranked in the top fifty percent by supervisor evaluations across Phase One rotation categories shall choose their specialization. Remaining Citizens shall be assigned by algorithm using randomization weighted by geographic need and Phase One aptitude scores.
 
-(e) Only citizens scoring four or higher on a scale of one to five across all Phase One evaluations shall be eligible for civil service offers. A maximum of five percent of each civic track cohort may receive civil service offers per cycle. Each government office shall have an annual intake ceiling. The civil service commission shall set this ceiling.
+(e) Only Citizens scoring four or higher on a scale of one to five across all Phase One evaluations shall be eligible for civil service offers. A maximum of five percent of each civic track cohort may receive civil service offers per cycle. Each government office shall have an annual intake ceiling. The civil service commission shall set this ceiling.
 
 ### Section 5: Shared Assessment Period
 
-(a) All citizens who have passed the medical fitness gate shall participate in a shared assessment period lasting one to two weeks. During this period, military track and civic track citizens shall train together.
+(a) All Citizens who have passed the medical fitness gate shall participate in a shared assessment period lasting one to two weeks. During this period, military track and civic track Citizens shall train together.
 
 (b) The shared assessment period shall produce aptitude scores. These scores cover physical fitness, problem-solving, attention to detail, spatial reasoning, and administrative ability. Citizens with physical restriction flags shall be scored on non-physical aptitudes only.
 
-(c) After the shared assessment period, tracks shall diverge: military track citizens shall continue military training and civic track citizens shall enter Phase One rotation.
+(c) After the shared assessment period, tracks shall diverge: military track Citizens shall continue military training and civic track Citizens shall enter Phase One rotation.
 
 ### Section 6: Conscientious Objector Provisions
 
@@ -67,23 +69,23 @@ This Act is enacted pursuant to the authority of Article 5 (Collective Functions
 
 (b) An applicant for conscientious objector status shall submit a written declaration to the civil service commission explaining the nature of the objection. The applicant shall appear before a civilian review panel for a sincerity interview. The panel shall not interrogate the content of the applicant's beliefs. The panel shall assess only whether the objection is genuinely held.
 
-(c) Upon approval of conscientious objector status, the citizen shall be assigned to the civic track with all the same obligations and anti-nepotism rules as any other civic track citizen.
+(c) Upon approval of conscientious objector status, the Citizen shall be assigned to the civic track with all the same obligations and anti-nepotism rules as any other civic track Citizen.
 
-(d) Conscientious objector status does not exempt a citizen from service. It redirects the citizen from the military track to the civic track.
+(d) Conscientious objector status does not exempt a Citizen from service. It redirects the Citizen from the military track to the civic track.
 
 (e) False claims of conscientious objector status shall be prosecuted as fraud under standard criminal law.
 
 ### Section 7: Anti-Nepotism Rules
 
-(a) A civic track citizen may not be assigned to the same office, agency, or Local Authority where a close family member is employed in any capacity.
+(a) A civic track Citizen may not be assigned to the same office, agency, or Local Authority where a close family member is employed in any capacity.
 
-(b) If a close family member holds a senior position in any government entity, the citizen's assignment shall be independently verified by the civil service commission before the service block begins.
+(b) If a close family member holds a senior position in any government entity, the Citizen's assignment shall be independently verified by the civil service commission before the service block begins.
 
 (c) Citizens must disclose at registration any close family member who is a government employee, contractor, or elected official. False disclosure shall result in mandatory reassignment to the military track.
 
 (d) A civic track graduate may not be hired by any office or agency where a close family member works for a period of two years after completing the civic obligation.
 
-(e) Supervisors shall not see family or relationship information during Phase One rotation evaluations. Evaluations shall be identified by citizen service number only.
+(e) Supervisors shall not see family or relationship information during Phase One rotation evaluations. Evaluations shall be identified by Citizen service number only.
 
 ### Section 8: Intake Batching
 
@@ -94,15 +96,15 @@ This Act is enacted pursuant to the authority of Article 5 (Collective Functions
 
 (b) Citizens shall enter the cohort following their birth quarter. Registration and track preference declarations must be submitted. These must be submitted no later than sixty days before the assigned cohort start date.
 
-(c) Citizens may defer entry by written notice to the civil service commission up to age twenty-two. Deferred citizens shall join the next available cohort after their requested start date.
+(c) Citizens may defer entry by written notice to the civil service commission up to age twenty-two. Deferred Citizens shall join the next available cohort after their requested start date.
 
 ### Section 9: Cost Structure
 
 (a) All costs of civic service, including equipment, materials, and supervision, shall be borne by the defense budget. Receiving agencies shall pay nothing.
 
-(b) If a civic track citizen was employed before entry, the defense budget shall reimburse the employer at the same statutory rate applicable to military service.
+(b) If a civic track Citizen was employed before entry, the defense budget shall reimburse the employer at the same statutory rate applicable to military service.
 
-(c) No cost shall be imposed on the individual citizen for performing civic service.
+(c) No cost shall be imposed on the individual Citizen for performing civic service.
 
 ### Section 10: Labor Market Protection
 
@@ -110,7 +112,7 @@ This Act is enacted pursuant to the authority of Article 5 (Collective Functions
 
 (b) The Fiscal Council shall conduct an annual audit to verify that civic track workers are not replacing regular employees.
 
-(c) Any citizen may report labor displacement without retaliation. Whistleblower protection shall be afforded to any person who reports displacement in good faith.
+(c) Any Citizen may report labor displacement without retaliation. Whistleblower protection shall be afforded to any Person who reports displacement in good faith.
 
 ### Section 11: International Humanitarian Law Compliance
 
@@ -122,15 +124,15 @@ This Act is enacted pursuant to the authority of Article 5 (Collective Functions
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article 4 (Government Structure) of the Constitution. It is also enacted pursuant to Article 5 (Collective Functions) of the Constitution. This Act establishes a single electronic procurement system. It also establishes civil service rules and anti-corruption measures. Finally, it establishes regulatory quality procedures. It also establishes open standards requirements, digital state obligations, and freedom of information procedures.
+This Act is enacted pursuant to the authority of Constitution, Article 4. It is also enacted pursuant to Constitution, Article 5. This Act establishes a single electronic procurement system. It also establishes civil service rules and anti-corruption measures. Finally, it establishes regulatory quality procedures. It also establishes open standards requirements, digital state obligations, and freedom of information procedures.
 
 ### Section 2: Definitions
 
-(a) "Beneficial ownership registry" means the public record of all natural persons. The persons must directly or indirectly own or control ten percent or more of any corporation.
+(a) "Beneficial ownership registry" means the public record of all natural Persons. The Persons must directly or indirectly own or control ten percent or more of any corporation.
 
 (b) "Electronic procurement system" means the single national digital platform. All government procurement is conducted through the platform.
 
-(c) "Lobby meeting registry" means the public record of all meetings. The meetings must be between government officials and certain persons. The persons must be seeking to influence government policy. Alternatively, they must be seeking to influence procurement decisions.
+(c) "Lobby meeting registry" means the public record of all meetings. The meetings must be between government officials and certain Persons. The Persons must be seeking to influence government policy. Alternatively, they must be seeking to influence procurement decisions.
 
 (d) "Mandatory auction" means a competitive bidding process. The process is conducted electronically. The lowest qualifying bid wins the contract.
 
@@ -150,7 +152,7 @@ This Act is enacted pursuant to the authority of Article 4 (Government Structure
 
 (e) Any corporation convicted of corruption, fraud, or bid-rigging shall be automatically excluded from government procurement for a period of ten years following the date of conviction.
 
-(f) Non-discrimination. No distinction shall be made between domestic and foreign suppliers in government procurement. A foreign supplier shall be eligible to participate in procurement on the same terms as a domestic supplier. No domestic registration, domestic presence, or domestic partnership shall be required. A supplier from a Reciprocal Jurisdiction designated under Section 6 of the Civil Procedure Act (Statute 2001) shall be entitled to participate without any additional requirements. A supplier from a non-reciprocal jurisdiction may participate. However, such a supplier shall not be entitled to preferential treatment. Such a supplier also shall not be entitled to challenge procurement decisions before domestic tribunals, unless a bilateral agreement provides otherwise.
+(f) Non-discrimination. No distinction shall be made between domestic and foreign suppliers in government procurement. A foreign supplier shall be eligible to participate in procurement on the same terms as a domestic supplier. No domestic registration, domestic presence, or domestic partnership shall be required. A supplier from a Reciprocal Jurisdiction designated under Ordinary Statute 2001(6) shall be entitled to participate without any additional requirements. A supplier from a non-reciprocal jurisdiction may participate. However, such a supplier shall not be entitled to preferential treatment. Such a supplier also shall not be entitled to challenge procurement decisions before domestic tribunals, unless a bilateral agreement provides otherwise.
 
 ### Section 4: Civil Service
 
@@ -164,23 +166,27 @@ This Act is enacted pursuant to the authority of Article 4 (Government Structure
 
 (e) No civil servant shall be dismissed without cause. Cause shall include conviction for a criminal offense, failure to perform duties after written warning, or violation of published conflict-of-interest rules.
 
+(f) The detailed civil service framework is established by Organic Statute 715. That framework includes career progression, compensation structure, performance evaluation, probationary periods, and dismissal procedures. In the event of conflict between this Section and Organic Statute 715, Organic Statute 715 shall prevail as the higher authority.
+
 ### Section 5: Anti-Corruption
 
 (a) All elected officials, appointed officials, and senior civil servants shall file annual asset and interest declarations with the Audit Office. Declarations shall be published within five business days of filing.
 
 (b) The beneficial ownership registry shall be publicly accessible and searchable. Every corporation shall update its beneficial ownership disclosure annually.
 
-(c) All meetings between government officials and certain persons shall be recorded. The persons are those seeking to influence government policy. They also include those seeking to influence legislation. They also include those seeking to influence procurement decisions. The recording is in the lobby meeting registry. The registry shall include certain things. These are the names of participants. They also include the date of the meeting. They also include the duration of the meeting. They also include the subject matter discussed. They also include any documents exchanged.
+(c) All meetings between government officials and certain Persons shall be recorded. The Persons are those seeking to influence government policy. They also include those seeking to influence legislation. They also include those seeking to influence procurement decisions. The recording is in the lobby meeting registry. The registry shall include certain things. These are the names of participants. They also include the date of the meeting. They also include the duration of the meeting. They also include the subject matter discussed. They also include any documents exchanged.
 
-(d) Political party finances shall be disclosed within ten days of receipt. The same period applies to disclosure of expenditure. The requirement is in Article 4, Section 2(d) of the Constitution. The disclosure shall include certain things. First, all contributions exceeding a certain amount. The amount equals one percent of the median annual national income. Second, all expenditures. Third, the identity of all donors.
+(d) Political party finances shall be disclosed within ten days of receipt. The same period applies to disclosure of expenditure. The requirement is in Constitution, Article 4(2)(d). The disclosure shall include certain things. First, all contributions exceeding a certain amount. The amount equals one percent of the median annual national income. Second, all expenditures. Third, the identity of all donors.
 
 (e) An independent anti-corruption investigator shall receive and investigate complaints. The complaints must be of corruption involving government officials. The investigator is appointed by the legislature. The appointment requires a two-thirds majority. The term is seven years. The term is non-renewable. The investigator shall publish an annual report.
+
+(f) Specific corruption offenses, graduated penalties, corporate liability rules, whistleblower rewards, and specialized enforcement mechanisms are established by Organic Statute 716. The provisions of this Section remain in force and are supplemented by Organic Statute 716.
 
 ### Section 6: Regulatory Quality
 
 (a) Each portfolio of the National Council shall operate under a regulatory budget that limits the aggregate compliance cost burden imposed by new regulations. The regulatory budget shall be approved annually by the legislature.
 
-(b) Every proposed regulation shall include a burden disclosure statement estimating the cost of compliance for affected persons and entities.
+(b) Every proposed regulation shall include a burden disclosure statement estimating the cost of compliance for affected Persons and entities.
 
 (c) Every regulation shall include a sunset provision. The standard sunset period shall be five years. At the end of the sunset period, the regulation shall expire unless the legislature reenacts it after a review.
 
@@ -192,7 +198,7 @@ This Act is enacted pursuant to the authority of Article 4 (Government Structure
 
 (a) All government technology systems shall use open standards for data formats, communication protocols, and interfaces. No proprietary format or protocol shall be required for interaction with government systems.
 
-(b) All government software source code developed with public funds shall be published under an open-source license, except where publication would compromise national security as determined by a judicial warrant.
+(b) All government software source code developed with public funds shall be published under an open-source license, except where publication would compromise National Security as determined by a judicial warrant.
 
 (c) No government entity shall enter into a technology contract that creates vendor lock-in. All technology contracts shall include provisions for data portability and interoperability.
 
@@ -200,9 +206,9 @@ This Act is enacted pursuant to the authority of Article 4 (Government Structure
 
 ### Section 8: Freedom of Information
 
-(a) Any person may request access to government information. The government shall respond within twenty business days of receipt of a request.
+(a) Any Person may request access to government information. The government shall respond within twenty business days of receipt of a request.
 
-(b) Certain categories of information are exempt from disclosure. These are listed below. First, ongoing criminal investigations. Second, proprietary trade secrets. The secrets must be submitted by private parties in confidence. Third, classified national security information. The classification is as determined under Annex 3.
+(b) Certain categories of information are exempt from disclosure. These are listed below. First, ongoing criminal investigations. Second, proprietary trade secrets. The secrets must be submitted by private parties in confidence. Third, classified National Security information. The classification is as determined under Annex 3.
 
 (c) The government may extend the response period for complex requests. The extension is to forty business days. The extension requires one thing. The government must deliver written justification to the requester. The delivery must be before the initial deadline expires.
 
@@ -214,11 +220,11 @@ This Act is enacted pursuant to the authority of Article 4 (Government Structure
 
 ### Section 9: Whistleblower Protection
 
-(a) Any person who reports a violation of law by a government agency, government contractor, or private employer to the Administrative Court, the Ombudsman, or a law enforcement authority is protected from retaliation.
+(a) Any Person who reports a violation of law by a government agency, government contractor, or private employer to the Administrative Court, the Ombudsman, or a law enforcement authority is protected from retaliation.
 
 (b) Retaliation includes termination, demotion, suspension, harassment, reduction in compensation, or any other adverse employment action taken because of the report.
 
-(c) A person who suffers retaliation may bring a civil action in the Administrative Court within one year of the retaliatory act. The court may order reinstatement, back pay, compensatory damages, and attorney's fees.
+(c) A Person who suffers retaliation may bring a civil action in the Administrative Court within one year of the retaliatory act. The court may order reinstatement, back pay, compensatory damages, and attorney's fees.
 
 (d) The burden of proof is on the employer to demonstrate by clear and convincing evidence that the adverse action was not retaliatory.
 
@@ -226,9 +232,11 @@ This Act is enacted pursuant to the authority of Article 4 (Government Structure
 
 (f) Nothing in this Section protects knowingly false reports.
 
+(g) The identity of a Person who makes a report under subsection (a) shall not be disclosed by any government authority, government contractor, or employer. Any Person who knowingly or negligently discloses the identity of a reporter is liable to the same remedies as for retaliation under subsection (c). This subsection does not prohibit disclosure when the reporter consents in writing to the disclosure.
+
 ### Section 10: Foreign Agent Registration
 
-(a) Any person who acts at the direction or expense of a foreign government shall register. The same applies to a person who acts at the direction or expense of a foreign political party. The registration is with the Audit Office. The purpose must be to influence government policy in the Republic. Alternatively, the purpose must be to influence public opinion in the Republic. Registration shall occur within fourteen days. The period runs from commencing such activity.
+(a) Any Person who acts at the direction or expense of a foreign government shall register. The same applies to a Person who acts at the direction or expense of a foreign political party. The registration is with the Audit Office. The purpose must be to influence government policy in the Republic. Alternatively, the purpose must be to influence public opinion in the Republic. Registration shall occur within fourteen days. The period runs from commencing such activity.
 
 (b) Registration shall disclose certain matters. These are the foreign principal. They also include the nature of the relationship. They also include the compensation received. They also include the specific activities undertaken.
 
@@ -250,13 +258,13 @@ This Act is enacted pursuant to the authority of Article 4 (Government Structure
 
 ### Section 12: Ombudsman Recommendations and Follow-Up
 
-(a) The Ombudsman may issue recommendations to government agencies. Recommendations are not binding and do not constitute veto power, consistent with Article 4, Section 6(f) of the Constitution.
+(a) The Ombudsman may issue recommendations to government agencies. Recommendations are not binding and do not constitute veto power, consistent with Constitution, Article 4(6)(f).
 
 (b) An agency that receives a recommendation shall respond in writing within thirty days, stating either its plan for corrective action or its reasons for declining to act.
 
 (c) The Ombudsman shall publish all recommendations and agency responses. The Ombudsman may also publish a special report to the legislature when an agency declines to act on a recommendation. This applies when, in the Ombudsman's judgment, the refusal raises a systemic issue of administrative compliance with constitutional or statutory requirements.
 
-(d) Systemic issues identified by the Ombudsman shall be reported to the legislature. The legislature may hold hearings and direct corrective action. The Ombudsman may not petition the Administrative Court for enforcement of a recommendation, as enforcement is through publication and recommendation only, as provided in Article 4, Section 6(f).
+(d) Systemic issues identified by the Ombudsman shall be reported to the legislature. The legislature may hold hearings and direct corrective action. The Ombudsman may not petition the Administrative Court for enforcement of a recommendation, as enforcement is through publication and recommendation only, as provided in Constitution, Article 4(6)(f).
 
 ---
 
@@ -264,13 +272,13 @@ This Act is enacted pursuant to the authority of Article 4 (Government Structure
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article 12 (Transition) of the Constitution. This Act establishes several things. It establishes the privatization schedule, currency board timeline, and fire service framework. It also establishes government claims procedures and pre-privatization safeguards. It also establishes age of majority implementation. Finally, it establishes voluntary public goods financing, sortition advisory body rules, and stabilization registration procedures.
+This Act is enacted pursuant to the authority of Constitution, Article 12. This Act establishes several things. It establishes the privatization schedule, currency board timeline, and fire service framework. It also establishes government claims procedures and pre-privatization safeguards. It also establishes age of majority implementation. Finally, it establishes voluntary public goods financing, sortition advisory body rules, and stabilization registration procedures.
 
 ### Section 2: Definitions
 
 (a) "Complex industry" means an industry in certain sectors. These sectors are energy generation and distribution. They also include water supply and treatment. They also include telecommunications infrastructure.
 
-(b) "Golden share" means a special retained government interest in a privatized entity. It grants limited veto rights over specific national security actions. The rights apply for a defined period.
+(b) "Golden share" means a special retained government interest in a privatized entity. It grants limited veto rights over specific National Security actions. The rights apply for a defined period.
 
 (c) "Pre-privatization panel" means the independent body that designs the regulatory framework. The body also oversees valuations. This occurs before the privatization of any state asset.
 
@@ -288,11 +296,11 @@ This Act is enacted pursuant to the authority of Article 12 (Transition) of the 
 
 (d) Privatization shall proceed through public auction with competitive bidding. Three independent valuations using at least two different methodologies shall be obtained before any auction.
 
-(e) No state-owned enterprise or asset shall be sold to any person who has served as a government official or senior civil servant within the preceding five years, or to any immediate family member of such a person.
+(e) No state-owned enterprise or asset shall be sold to any Person who has served as a government official or senior civil servant within the preceding five years, or to any immediate family member of such a Person.
 
 (f) For large privatizations exceeding a threshold set by statute, a mandatory public share offering shall be made, with not less than twenty percent of the shares offered to the general public at the auction price.
 
-(g) A golden share may be retained by the government for assets determined to be of national security significance. The golden share shall grant veto rights only over actions that would materially impair national defense capability. The golden share shall expire ten years after privatization.
+(g) A golden share may be retained by the government for assets determined to be of National Security significance. The golden share shall grant veto rights only over actions that would materially impair national defense capability. The golden share shall expire ten years after privatization.
 
 ### Section 4: Currency Board Establishment
 
@@ -302,13 +310,13 @@ This Act is enacted pursuant to the authority of Article 12 (Transition) of the 
 
 (c) The currency board shall begin operations on the date established by the National Council, which shall not be later than one year after the effective date of the Constitution.
 
-(d) Nothing in this Act authorizes the Central Bank to create liquidity in violation of the reserve requirement. In a systemic emergency, the National Council may authorize temporary Treasury guarantees of bank deposits for a period not exceeding ninety days. The guarantees shall be funded by the general fund, not by currency issuance. Such guarantees require a three-fifths vote of the legislature.
+(d) Nothing in this Act authorizes the Currency Board to create liquidity in violation of the reserve requirement. In a systemic emergency, any failing bank shall be handled under the Banking Resolution and Deposit Insurance Act (Ordinary Statute 4001). No Treasury guarantee of bank deposits shall be issued. No expenditure from general revenue shall be made for that purpose.
 
 ### Section 4A: Currency Board Enforcement
 
-(a) Any person may petition the Constitutional Court for a writ mandating compliance with the reserve requirements of this Act.
+(a) Any Person may petition the Constitutional Court for a writ mandating compliance with the reserve requirements of this Act.
 
-(b) A Central Bank official who issues currency in violation of this Act commits a criminal offense punishable by imprisonment of up to five years.
+(b) A Currency Board official who issues currency in violation of this Act commits a criminal offense punishable by imprisonment of up to five years.
 
 (c) The Audit Office shall verify reserve compliance monthly and publish the results.
 
@@ -320,17 +328,17 @@ This Act is enacted pursuant to the authority of Article 12 (Transition) of the 
 
 (c) If competitive tender receives zero bids for an unserved area, the Local Authority may establish a fire cooperative as a resident-funded private entity. The Infrastructure Trust may provide a start-up loan to the cooperative. The loan shall be repayable from subscription fees over a term of ten years.
 
-(d) A fire company that responds to an incident at a property owned by a non-subscriber shall have an automatic lien against that property for two times the annual subscription rate. The lien shall be recorded in the property registry and shall be enforceable upon sale or refinancing of the property.
+(d) A fire company that responds to an incident at a Property owned by a non-subscriber shall have an automatic lien against that Property for two times the annual subscription rate. The lien shall be recorded in the Property registry and shall be enforceable upon sale or refinancing of the Property.
 
 (e) The maximum lien per incident shall not exceed two times the annual subscription rate.
 
-(f) Every fire company shall maintain spread liability insurance covering property damage, personal injury, and wrongful death arising from fire service operations.
+(f) Every fire company shall maintain spread liability insurance covering Property damage, personal injury, and wrongful death arising from fire service operations.
 
 ### Section 6: Government Claims Division
 
 (a) A specialized Government Claims Division shall be established within the Administrative Court to hear claims against the government for torts, breaches of contract, and violations of rights.
 
-(b) Any person may file a claim with the Government Claims Division within two years of the date the claim arose.
+(b) Any Person may file a claim with the Government Claims Division within two years of the date the claim arose.
 
 (c) The government shall respond to the claim within thirty days of filing. If the government denies the claim or fails to respond within thirty days, the claimant shall have an automatic right to a full court proceeding.
 
@@ -338,7 +346,7 @@ This Act is enacted pursuant to the authority of Article 12 (Transition) of the 
 
 (e) Treble damages shall be awarded for willful violations of rights by government officials acting in their official capacity.
 
-(f) The government shall maintain a claims fund equal to a statutory percentage of the annual budget. The fund shall not be reduced below the total amount of claims paid in the preceding fiscal year.
+(f) The government shall maintain a claims fund in the amount certified by the Fiscal Council as necessary to satisfy projected judgments, settlements, and payment timing risk for the next fiscal year. The fund shall not be keyed automatically to prior-year payouts.
 
 ### Section 6A: Foreign Service of Process and Judicial Assistance
 
@@ -401,7 +409,7 @@ This Act is enacted pursuant to the authority of Article 12 (Transition) of the 
 
 (c) Service on the sortition advisory body shall be voluntary. Members shall receive compensation equal to the median daily wage for each day of service.
 
-(d) The sortition advisory body shall have advisory authority only. It shall publish recommendations on matters referred to it by the legislature, the National Council, or by citizen petition meeting the signature threshold established in Annex 8.
+(d) The sortition advisory body shall have advisory authority only. It shall publish recommendations on matters referred to it by the legislature, the National Council, or by Citizen petition meeting the signature threshold established in Annex 8.
 
 (e) The legislature shall respond in writing to any recommendation of the sortition advisory body within ninety days.
 
@@ -421,7 +429,7 @@ This Act is enacted pursuant to the authority of Article 12 (Transition) of the 
 
 ### Section 13: Experimental Governance Zones
 
-(a) The legislature may designate specific geographic areas as experimental governance zones for the purpose of testing regulatory procedures and administrative processes on a time-limited basis, as authorized by Annex 7 of the Constitution.
+(a) The legislature may designate specific geographic areas as experimental governance zones for the purpose of testing regulatory procedures and administrative processes on a time-limited basis, as authorized by Annex 7.
 
 (b) An experimental governance zone shall be established by ordinary statute. The statute shall specify the geographic boundaries of the zone, the regulatory procedures to be varied, the duration of the experiment, the measurable success criteria, and the mechanism for evaluating results.
 
@@ -430,7 +438,7 @@ This Act is enacted pursuant to the authority of Article 12 (Transition) of the 
 (d) No experimental governance zone may vary any of the following: 
    1. Financial regulations, including banking, securities, and insurance regulation. 
    2. Tax rates or tax base definitions established under the Revenue and Funding Act (Organic Statute 702). 
-   3. Individual rights protections guaranteed by the Constitution, including freedom of speech, property rights, due process, and the equal application of law. 
+   3. Individual rights protections guaranteed by the Constitution, including freedom of speech, Property rights, due process, and the equal application of law. 
    4. Criminal law or criminal procedure as established by the Criminal Procedure Act (Organic Statute 701). 
    5. The jurisdiction of the Constitutional Court.
 
@@ -438,7 +446,7 @@ This Act is enacted pursuant to the authority of Article 12 (Transition) of the 
 
 ### Section 14: Effective Date
 
-(a) This Act shall take effect on the date established by Article 12 of the Constitution as the effective date of the Constitution.
+(a) This Act shall take effect on the date established by Constitution, Article 12 as the effective date of the Constitution.
 
 (b) Where this Act provides for a specific timeline measured from the effective date, the timeline shall commence on the date established in subsection (a).
 
@@ -474,7 +482,7 @@ This Act is enacted pursuant to the authority of Article 12 (Transition) of the 
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to several constitutional authorities. These are Article 5 (Collective Functions, Military). They also include Article 6 (Economic Framework, Anti-Cronyism). They also include Annex 2 (Military and Defense Specifics) of the Constitution. This Act establishes mechanisms for defense procurement innovation. These include prize competitions. They also include advance market commitments. They also include anti-corruption safeguards. No lending, subsidy, or state aid to any entity is authorized under this Act.
+This Act is enacted pursuant to several constitutional authorities. These are Article 5 (Collective Functions, Military). They also include Article 6 (Economic Framework, Anti-Cronyism). They also include Annex 2. This Act establishes mechanisms for defense procurement innovation. These include prize competitions. They also include advance market commitments. They also include anti-corruption safeguards. No lending, subsidy, or state aid to any entity is authorized under this Act.
 
 ### Section 2: Definitions
 
@@ -555,9 +563,9 @@ This Act is enacted pursuant to several constitutional authorities. These are Ar
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article 2, Article 5, and Article 6 of the Constitution. Article 2 protects property rights and requires compensation for any taking of property. Article 5 authorizes the government to maintain infrastructure and roads. Article 6 establishes the economic framework and provides for eminent domain under limited circumstances.
+This Act is enacted pursuant to the authority of Constitution, Article 2, Constitution, Article 5, and Constitution, Article 6. Article 2 protects Property rights and requires compensation for any taking of Property. Article 5 authorizes the government to maintain infrastructure and roads. Article 6 establishes the economic framework and provides for eminent domain under limited circumstances.
 
-This Act establishes a Torrens-style system of land title registration and provides for the registration of mortgages and liens. It replaces the common law doctrine of adverse possession with a compensated quiet-title procedure. It also sets rules for boundary disputes, establishes a regulatory takings compensation threshold, defines the vertical extent of property rights, and governs the recognition of foreign property interests.
+This Act establishes a Torrens-style system of land title registration and provides for the registration of mortgages and liens. It replaces the common law doctrine of adverse possession with a compensated quiet-title procedure. It also sets rules for boundary disputes, establishes a regulatory takings compensation threshold, defines the vertical extent of Property rights, and governs the recognition of foreign Property interests.
 
 ### Section 2: Definitions
 
@@ -569,7 +577,7 @@ This Act establishes a Torrens-style system of land title registration and provi
 
 (d) "Encumbrance" means any mortgage, lien, easement, covenant, or other charge or restriction registered against a parcel.
 
-(e) "Market value" means the price that a willing buyer would pay to a willing seller for the property in an arm's-length transaction, as determined by an independent valuation.
+(e) "Market value" means the price that a willing buyer would pay to a willing seller for the Property in an arm's-length transaction, as determined by an independent valuation.
 
 (f) "Parcel" means a discrete area of land shown on the cadastral map and identified by a unique registration number.
 
@@ -579,23 +587,23 @@ This Act establishes a Torrens-style system of land title registration and provi
 
 (a) The government shall maintain a single, centralized, digital registry of all land titles and encumbrances within the jurisdiction.
 
-(b) Registration of title shall be conclusive evidence of ownership. A person whose name is recorded on the certificate of title as the owner of a parcel is the legal owner of that parcel, and the title shall be indefeasible except in the following cases:
+(b) Registration of title shall be conclusive evidence of ownership. A Person whose name is recorded on the certificate of title as the owner of a parcel is the legal owner of that parcel, and the title shall be indefeasible except in the following cases:
    1. The registration was obtained by fraud.
-   2. The registration was made in error by the registry, and the registered owner knew or should have known of the error within a reasonable time after registration.
+   2. The registration was made in error by the registry, and the registered owner knew or should have known of the error. The owner shall be deemed to have knowledge of a recorded registration error ninety days after the registration is recorded in the public registry.
 
 (c) If a certificate of title is lost, destroyed, or damaged, the registry shall issue a replacement upon application by the registered owner. The replacement shall have the same effect as the original.
 
 (d) The registry shall be fully digital. All records shall be accessible online to the public at no cost. The registry shall maintain machine-readable application programming interfaces to enable automated searches and integrations.
 
-(e) The state shall guarantee the accuracy of title. Any person who suffers a loss as a result of an error in the registry shall be entitled to compensation from a title guarantee fund maintained by the government.
+(e) The Registry shall indemnify loss caused solely by an error in the registry. Any Person who suffers such a loss is entitled to compensation from a title guarantee fund maintained by the Registry. No claim under this subsection lies against general revenue or against any asset other than the title guarantee fund, except against a Person who committed fraud or another wrongful act.
 
-(f) The title guarantee fund shall be capitalized through registration fees. The fee for registering a transfer of title shall be set at an amount sufficient to maintain the fund at a level not less than the total market value of all registered parcels multiplied by one one-hundredth of one percent.
+(f) The title guarantee fund shall be capitalized through registration fees and risk-based surcharges. The Registry shall publish an annual actuarial review stating the amount required to cover projected registry-error claims at a prudent confidence level. Fees and surcharges shall be set at an amount sufficient to maintain the fund at or above that published amount.
 
-(g) If the title guarantee fund is insufficient to satisfy a claim, the legislature shall appropriate funds to cover the deficiency within one fiscal year.
+(g) If the title guarantee fund is insufficient to satisfy all allowed claims, claims shall be paid from the fund in order of final judgment date and any unpaid balance shall remain a charge against future fee and surcharge collections until satisfied. No general revenue appropriation shall be required.
 
 ### Section 4: Mortgage and Lien Registration
 
-(a) All mortgages, liens, and other encumbrances affecting real property shall be registered in the registry to be effective against third parties.
+(a) All mortgages, liens, and other encumbrances affecting real Property shall be registered in the registry to be effective against third parties.
 
 (b) Priority among competing encumbrances shall be determined by the date and time of registration. The first registered encumbrance shall have priority over all subsequently registered encumbrances.
 
@@ -607,9 +615,9 @@ This Act establishes a Torrens-style system of land title registration and provi
 
 ### Section 5: Compensated Quiet-Title Procedure
 
-(a) The common law doctrine of adverse possession shall not apply within this jurisdiction. No person shall acquire title to land solely by reason of long-term occupation without the consent of the registered owner.
+(a) The common law doctrine of adverse possession shall not apply within this jurisdiction. No Person shall acquire title to land solely by reason of long-term occupation without the consent of the registered owner.
 
-(b) A person may petition the court for a compensated quiet-title action. The person must satisfy four conditions. First, the person has occupied a parcel continuously. The occupation also must be open. The occupation also must be exclusive. The occupation must last for not fewer than fifteen years. Second, the person occupies under a claim of right. Alternatively, the person occupies under color of title. Third, the person has paid all applicable land value fees. The payment must be during the occupation period.
+(b) A Person may petition the court for a compensated quiet-title action. The Person must satisfy four conditions. First, the Person has occupied a parcel continuously. The occupation also must be open. The occupation also must be exclusive. The occupation must last for not fewer than fifteen years. Second, the Person occupies under a claim of right. Alternatively, the Person occupies under color of title. Third, the Person has paid all applicable land value fees. The payment must be during the occupation period.
 
 (c) The court shall appoint an independent valuer. The purpose is to determine the market value of the parcel. The determination is at the time of the petition. The valuer's determination shall be admissible as evidence. The determination shall be given presumptive weight. The exception is one condition. The determination must be rebutted by clear and convincing evidence.
 
@@ -619,7 +627,7 @@ This Act establishes a Torrens-style system of land title registration and provi
 
 (f) The petitioner may fail to pay the compensation within ninety days of the court order. In that case, the action shall be dismissed. The dismissal is without prejudice. The petitioner may re-file at any time. The re-filing must be during a subsequent continuous occupation period.
 
-(g) Prescriptive easements shall be recognized under a separate proceeding. A person may petition the court for recognition of a prescriptive easement. The person must satisfy certain conditions. First, the person has used a defined path. Alternatively, the person has used a right of way across another's parcel. Second, the use was continuous. The use also was open. Third, the use lasted for not fewer than fifteen years. The court may recognize the easement. Recognition requires payment of compensation. The compensation goes to the registered owner. The amount is determined by an independent valuer.
+(g) Prescriptive easements shall be recognized under a separate proceeding. A Person may petition the court for recognition of a prescriptive easement. The Person must satisfy certain conditions. First, the Person has used a defined path. Alternatively, the Person has used a right of way across another's parcel. Second, the use was continuous. The use also was open. Third, the use lasted for not fewer than fifteen years. The court may recognize the easement. Recognition requires payment of compensation. The compensation goes to the registered owner. The amount is determined by an independent valuer.
 
 ### Section 6: Boundary Disputes
 
@@ -637,9 +645,9 @@ This Act establishes a Torrens-style system of land title registration and provi
 
 (a) If government regulations cause an aggregate reduction in the market value of a parcel exceeding ten percent of the unencumbered fair market value of the parcel in any single year over a rolling five-year period, the owner of the parcel shall be entitled to compensation. Compensation shall be measured as the difference between the fair market value before the aggregate regulatory reduction and the fair market value after the aggregate regulatory reduction.
 
-(b) Compensation shall not be required if the regulation was enacted to prevent harm to another person in accordance with the non-aggression principle, including regulations addressing safety, pollution, or nuisance. The government shall bear the burden of proving that the regulation falls within this exception.
+(b) Compensation shall not be required if the regulation was enacted to prevent harm to another Person in accordance with the non-aggression principle, including regulations addressing safety, pollution, or nuisance. The government shall bear the burden of proving that the regulation falls within this exception.
 
-(c) The property owner shall bear the burden of proving the value reduction by a preponderance of the evidence.
+(c) The Property owner shall bear the burden of proving the value reduction by a preponderance of the evidence.
 
 (d) A claim for compensation under this section shall be filed in the Administrative Court within two years of the date on which the regulation took effect. Failure to file within two years shall bar the claim.
 
@@ -651,7 +659,7 @@ This Act establishes a Torrens-style system of land title registration and provi
 
 (b) Above one hundred fifty meters, the airspace shall not be owned by the surface owner. Airspace above one hundred fifty meters shall be subject to the right of overflight and shall be regulated by the authority governing civil aviation.
 
-(c) The surface owner may bring a claim for trespass or nuisance against any person whose low-altitude flight causes quantifiable harm. The surface owner may also seek damages from an airport operator for noise exceeding a decibel threshold to be established by the legislature, measured at the property boundary.
+(c) The surface owner may bring a claim for trespass or nuisance against any Person whose low-altitude flight causes Quantifiable Harm. The surface owner may also seek damages from an airport operator for noise exceeding a decibel threshold to be established by the legislature, measured at the Property boundary.
 
 (d) The surface owner shall have exclusive control of the subsurface from the surface to a depth of thirty meters, including the right to construct foundations, basements, utility lines, and tunnels within that depth.
 
@@ -659,11 +667,11 @@ This Act establishes a Torrens-style system of land title registration and provi
 
 (f) The surface owner shall be entitled to notification of any proposed extraction activity below the surface owner's parcel. The surface owner shall have standing to seek an injunction or damages for any surface damage caused by the extraction.
 
-(g) Overlying landowners may extract reasonable quantities of groundwater for on-site use without a permit. Commercial extraction of groundwater for off-site sale shall require an authorization. A landowner whose well fails or whose water supply is diminished as a result of commercial extraction by another may seek an injunction and damages in court.
+(g) Overlying landowners may extract groundwater for on-site use in quantities not exceeding one hundred cubic meters per day without a permit. Extraction exceeding one hundred cubic meters per day requires registration with the National Council. Commercial extraction of groundwater for off-site sale shall require an authorization under the Authorization and Market Access Act (Ordinary Statute 7005). A landowner whose well fails or whose water supply is diminished as a result of commercial extraction by another may seek an injunction and damages in court.
 
 ### Section 9: Foreign Property Rights
 
-(a) No distinction shall be made between citizens and non-citizens with respect to the ownership, registration, or transfer of real property. All persons shall have equal property rights.
+(a) No distinction shall be made between Citizens and non-Citizens with respect to the ownership, registration, or transfer of real Property. All Persons shall have equal Property rights.
 
 (b) Documents issued by a foreign government or foreign registry shall be recognized if they bear an apostille in accordance with the applicable international convention on the authentication of documents.
 
@@ -671,15 +679,15 @@ This Act establishes a Torrens-style system of land title registration and provi
 
 ### Section 10: Strata Title
 
-(a) Definition. "Strata Title" means individual ownership of a unit within a multi-unit building or development, together with an undivided share in the common property of the building or development.
+(a) Definition. "Strata Title" means individual ownership of a unit within a multi-unit building or development, together with an undivided share in the common Property of the building or development.
 
-(b) Creation. A Strata Title plan shall be registered with the property registry, showing the boundaries of each unit, the common property, and the share of each unit in the common property.
+(b) Creation. A Strata Title plan shall be registered with the Property registry, showing the boundaries of each unit, the common Property, and the share of each unit in the common Property.
 
-(c) Owners association. The owners of units in a strata plan shall form an owners association. The association shall manage the common property, maintain the building, and collect contributions from unit owners for common expenses.
+(c) Owners association. The owners of units in a strata plan shall form an owners association. The association shall manage the common Property, maintain the building, and collect contributions from unit owners for common expenses.
 
-(d) Governance. The owners association shall adopt bylaws governing the use of units and common property, the election of a management committee, the assessment of contributions, and the resolution of disputes between owners. Bylaws shall be binding on all unit owners and their successors.
+(d) Governance. The owners association shall adopt bylaws governing the use of units and common Property, the election of a management committee, the assessment of contributions, and the resolution of disputes between owners. Bylaws shall be binding on all unit owners and their successors.
 
-(e) Maintenance. Each unit owner shall maintain the interior of the unit. The owners association shall maintain the common property and the exterior of the building. The cost of common property maintenance shall be shared among unit owners in proportion to their shares.
+(e) Maintenance. Each unit owner shall maintain the interior of the unit. The owners association shall maintain the common Property and the exterior of the building. The cost of common Property maintenance shall be shared among unit owners in proportion to their shares.
 
 (f) Transfer. A Strata Title may be transferred, leased, or mortgaged independently of other units, subject to the bylaws of the owners association.
 
@@ -689,7 +697,7 @@ This Act establishes a Torrens-style system of land title registration and provi
 
 (b) Duration. The default term shall be the period stated in the lease. If no term is stated, the lease shall be terminable by either party on three months written notice.
 
-(c) Rent review. Where the lease provides for periodic rent review, the review shall be by agreement between the parties. If the parties cannot agree, either party may refer the review to an independent valuer accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010). The valuer's determination shall be binding.
+(c) Rent review. Where the lease provides for periodic rent review, the review shall be by agreement between the parties. If the parties cannot agree, either party may refer the review to an independent valuer accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010). The valuer's determination shall be binding.
 
 (d) Repair. The tenant shall maintain the Property in the condition in which it was received, reasonable wear and tear excepted. The landlord shall maintain the structure and exterior.
 
@@ -705,21 +713,21 @@ This Act establishes a Torrens-style system of land title registration and provi
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to several constitutional authorities. These are Article 5 (Collective Functions), Article 6 (Economic Framework), and Article 7 (Criminal Justice). They also include Annex 11 (Environmental Non-Aggression Principle Framework) of the Constitution. This Act establishes the regulatory framework for maritime transport and vessel registration. It also covers civil aviation and airport operation. It also covers road transport and road infrastructure. Finally, it covers rail transport, cross-border transport, and accident liability for all transport modes.
+This Act is enacted pursuant to several constitutional authorities. These are Article 5 (Collective Functions), Article 6 (Economic Framework), and Article 7 (Criminal Justice). They also include Annex 11. This Act establishes the regulatory framework for maritime transport and vessel registration. It also covers civil aviation and airport operation. It also covers road transport and road infrastructure. Finally, it covers rail transport, cross-border transport, and accident liability for all transport modes.
 
 ### Section 2: Definitions
 
-(a) "Common carrier" means any person or entity that offers transportation services to the general public for hire.
+(a) "Common carrier" means any Person or entity that offers transportation services to the general public for hire.
 
 (b) "Build-operate-transfer" means a contractual arrangement. Under the arrangement, a private entity does three things. First, the entity finances an infrastructure asset. Second, the entity constructs the asset. Third, the entity operates the asset. The arrangement lasts for a defined term. After that term, the asset transfers to an independent trust. The trust is as defined in the Authorization and Market Access Act (Organic Statute 707).
 
-(c) "Open registry" means a vessel registration system. The system permits the registration of vessels. The vessels must be owned by persons or entities. The registration is permitted regardless of certain things. These are the domicile of the owner. They also include the citizenship of the owner.
+(c) "Open registry" means a vessel registration system. The system permits the registration of vessels. The vessels must be owned by Persons or entities. The registration is permitted regardless of certain things. These are the domicile of the owner. They also include the citizenship of the owner.
 
 (d) "Safety certification" means a standards-based license. The license is issued upon verified compliance. The compliance must be with published objective standards. The standards are as defined in Tier 2 of the Authorization and Market Access Act.
 
-(e) "Region" means a geographic area. The area must be defined by statute. The definition must be solely for certain purposes. These are electoral diversity. They also include administrative diversity. The provision is Article 4, Section 3(d) of the Constitution. Regions do not constitute a governmental tier. No intermediate tier of government exists. This applies between the national government and Local Authorities. The provision is Annex 10, Section 2.
+(e) "Region" means a geographic area. The area must be defined by statute. The definition must be solely for certain purposes. These are electoral diversity. They also include administrative diversity. The provision is Constitution, Article 4(3)(d). Regions do not constitute a governmental tier. No intermediate tier of government exists. This applies between the national government and local Authorities. The provision is Annex 10(2).
 
-(f) "Local Authority" means a local self-governing administrative unit established under Annex 10, Section 2.
+(f) "Local Authority" means a local self-governing administrative unit established under Annex 10(2).
 
 ### Section 3: Maritime Transport
 
@@ -739,21 +747,21 @@ This Act is enacted pursuant to several constitutional authorities. These are Ar
 
 (b) The Republic shall adopt and comply with the safety standards published by the International Civil Aviation Organization. Compliance shall be implemented through safety certification under Tier 2 of the Authorization and Market Access Act.
 
-(c) Air safety certification shall be issued automatically. The certification is for certain persons. These are pilots. They also include aircraft maintenance engineers. They also include air traffic controllers. The issuance occurs upon verified compliance with published competency standards. No numerical cap on certifications shall be imposed. The civil aviation authority shall have no discretion to refuse certification. This applies where the applicant meets the published standards.
+(c) Air safety certification shall be issued automatically. The certification is for certain Persons. These are pilots. They also include aircraft maintenance engineers. They also include air traffic controllers. The issuance occurs upon verified compliance with published competency standards. No numerical cap on certifications shall be imposed. The civil aviation authority shall have no discretion to refuse certification. This applies where the applicant meets the published standards.
 
 (d) Airports shall be operated under certain arrangements. These are build-operate-transfer arrangements. Alternatively, they may be operated by private operators. The arrangements must be consistent with the Authorization and Market Access Act. No airport shall be operated as a government enterprise. Airport operators shall set certain charges. These are charges for landing, parking, and terminal use. The charges must be on a commercial basis. The charges are subject to the non-discrimination requirements of Article 6.
 
-(e) Air traffic control shall be operated under a Tier 3 competitive authorization. The operation is as a natural monopoly infrastructure service. This is consistent with Section 7 of the Authorization and Market Access Act. The authorization shall be awarded through competitive tender. The tender must be on published criteria. The criteria include certain things. These are safety standards. They also include service quality. They also include investment plans.
+(e) Air traffic control shall be operated by liability-bearing private operators certified by the National Council under the Authorization and Market Access Act (Ordinary Statute 7005). No exclusive franchise shall be granted. Operators shall maintain minimum insurance coverage of one hundred million dollars per incident. Operators shall coordinate through published interoperability standards to ensure seamless handoff between control zones. The National Council shall not operate air traffic control except as a transitional measure during privatization, which shall be completed within five years of the commencement of this Section.
 
 ### Section 5: Road Transport
 
 (a) Any vehicle operated on public roads shall be registered with the transport authority. Registration shall require proof of compliance with published safety standards for the vehicle class. Safety standards shall cover structural integrity, lighting, braking, emissions, and occupant protection.
 
-(b) Any person who operates a motor vehicle on public roads shall hold a driver license issued upon successful completion of a competency test. The competency test shall assess knowledge of traffic rules, practical driving skill, and hazard recognition. No numerical cap on licenses shall be imposed.
+(b) Any Person who operates a motor vehicle on public roads shall hold a driver license issued upon successful completion of a competency test. The competency test shall assess knowledge of traffic rules, practical driving skill, and hazard recognition. No numerical cap on licenses shall be imposed.
 
 (c) Inter-city roads and highways shall be operated under build-operate-transfer arrangements or fully privatized, consistent with Article 5. Mandatory privatization of inter-city roads shall be completed within the transition period established in Article 12.
 
-(d) Urban and Local roads may be maintained directly by the Local Authority or contracted to private operators, funded from the Local land value fee and general revenue. No Local government shall impose tolls on urban or Local roads.
+(d) Urban and local roads may be maintained directly by the Local Authority or contracted to private operators, funded from the local land value fee and general revenue. No local government shall impose tolls on urban or local roads.
 
 (e) Private toll roads may be constructed and operated on any road type, subject to competitive tender under Tier 3 of the Authorization and Market Access Act where applicable. No operator shall hold a toll monopoly without competitive tender.
 
@@ -783,7 +791,7 @@ This Act is enacted pursuant to several constitutional authorities. These are Ar
 
 ### Section 9: Penalties and Transition
 
-(a) Any person who operates a vessel, aircraft, or vehicle in violation of the safety standards established under this Act shall be subject to fines. The fines shall be proportional to the severity of the violation. The person may have the relevant safety certification suspended or revoked.
+(a) Any Person who operates a vessel, aircraft, or vehicle in violation of the safety standards established under this Act shall be subject to fines. The fines shall be proportional to the severity of the violation. The Person may have the relevant safety certification suspended or revoked.
 
 (b) Any operator of a common carrier whose negligence causes death or serious injury shall be subject to criminal prosecution in addition to civil liability.
 
@@ -803,7 +811,7 @@ In this Act:
 
 **(a)** "Foreign Tax" means a tax of a type substantially similar to a tax imposed under the laws of the Republic. The tax is paid to a jurisdiction outside the territory.
 
-**(b)** "Reciprocal Jurisdiction" has the meaning given in Section 6 of the Civil Procedure Act (Statute 2001).
+**(b)** "Reciprocal Jurisdiction" has the meaning given in Ordinary Statute 2001(6).
 
 **(c)** "Tax Information" means information relating to the identification of taxpayers. It also relates to the determination of tax liability. It also relates to the collection of tax.
 
@@ -845,7 +853,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 ### Section 1: Purpose
 
-This Act establishes the framework for several matters. These are maritime security. They also include fisheries enforcement. They also include coast guard operations. The operations are within the territorial sea. They also occur in the exclusive economic zone. This Act complements three statutes. These are the Defense Act (Organic Statute 706). They also include the Transport, Maritime and Aviation Act (Statute 7005). They also include the Wildlife, Endangered Species, and Invasive Species Act (Statute 6001).
+This Act establishes the framework for several matters. These are maritime security. They also include fisheries enforcement. They also include coast guard operations. The operations are within the territorial sea. They also occur in the exclusive economic zone. This Act complements three statutes. These are the Defense Act (Organic Statute 706). They also include the Transport, Maritime and Aviation Act (Ordinary Statute 7005). They also include the Wildlife, Endangered Species, and Invasive Species Act (Ordinary Statute 6001).
 
 ### Section 2: Definitions
 
@@ -855,19 +863,19 @@ In this Act:
 
 **(b)** "Exclusive Economic Zone" means the area beyond and adjacent to the territorial sea. It extends to two hundred nautical miles from the baseline. In this zone, the Republic has sovereign rights for the exploration, exploitation, conservation, and management of living and non-living resources.
 
-**(c)** "Fisheries Patrol" means the inspection and enforcement of catch-share quotas, permits, and non-detriment findings under Statute 6001. This applies within the Exclusive Economic Zone.
+**(c)** "Fisheries Patrol" means the inspection and enforcement of catch-share quotas, permits, and non-detriment findings under Ordinary Statute 6001. This applies within the Exclusive Economic Zone.
 
 ### Section 3: Coast Guard Authority
 
 (a) The Coast Guard shall operate under the defense authority established by the Defense Act (Organic Statute 706), with a civilian maritime safety function in peacetime and a defense support function in wartime.
 
-(b) The Coast Guard shall have authority to perform the following functions. First, patrol the territorial sea and Exclusive Economic Zone. Second, board and inspect vessels suspected of fisheries violations, pollution, smuggling, or unauthorized entry. Third, detain vessels and persons for violations of the laws of the Republic. Fourth, conduct search and rescue operations.
+(b) The Coast Guard shall have authority to perform the following functions. First, patrol the territorial sea and Exclusive Economic Zone. Second, board and inspect vessels suspected of fisheries violations, pollution, smuggling, or unauthorized entry. Third, detain vessels and Persons for violations of the laws of the Republic. Fourth, conduct search and rescue operations.
 
 (c) Boarding and inspection under subsection (b)(ii) shall be based on reasonable suspicion of a violation. A boarding officer shall present identification. The officer shall state the purpose of the boarding. Force shall be used only as a last resort. Force shall be proportionate to the threat.
 
 ### Section 4: Fisheries Enforcement
 
-(a) The Coast Guard shall enforce the catch-share quotas, permits, and non-detriment findings established under Statute 6001 and the Coastal and Marine Ecosystems Act (Statute 6007).
+(a) The Coast Guard shall enforce the catch-share quotas, permits, and non-detriment findings established under Ordinary Statute 6001 and the Coastal and Marine Ecosystems Act (Ordinary Statute 6007).
 
 (b) A vessel found in the Exclusive Economic Zone without a valid permit may be detained. A vessel in violation of its quota may also be detained. Its catch may be seized. The owner and master shall be liable for the value of the illegally caught fish. They shall also be liable for a penalty of three times that value.
 
@@ -875,9 +883,9 @@ In this Act:
 
 ### Section 5: Port State Control
 
-(a) The Coast Guard may inspect foreign vessels in the ports of the Republic for compliance with the safety standards of the Transport, Maritime and Aviation Act (Statute 7005) and the marine pollution standards of Annex 11.
+(a) The Coast Guard may inspect foreign vessels in the ports of the Republic for compliance with the safety standards of the Transport, Maritime and Aviation Act (Ordinary Statute 7005) and the marine pollution standards of Annex 11.
 
-(b) A vessel found to be substandard may be detained until the deficiencies are corrected. Detention shall be lifted upon verification by an accredited inspector under Statute 3010.
+(b) A vessel found to be substandard may be detained until the deficiencies are corrected. Detention shall be lifted upon verification by an accredited inspector under Ordinary Statute 3010.
 
 ### Section 6: Search and Rescue
 
@@ -885,9 +893,9 @@ The Coast Guard shall coordinate search and rescue operations within the territo
 
 ### Section 7: Relationship to Other Law
 
-(a) This Act complements Organic Statute 706 (defense), Statute 7005 (maritime safety), Statute 6001 (wildlife and fisheries). Statute 6007 (coastal and marine ecosystems).
+(a) This Act complements Organic Statute 706 (defense), Ordinary Statute 7005 (maritime safety), Ordinary Statute 6001 (wildlife and fisheries). Ordinary Statute 6007 (coastal and marine ecosystems).
 
-(b) Maritime commercial law is governed by the Maritime Commercial Law Act (Statute 3011).
+(b) Maritime commercial law is governed by the Maritime Commercial Law Act (Ordinary Statute 3011).
 
 ### Section 8: Review
 
@@ -895,11 +903,13 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 ---
 
+> Note: Numbers 7008 and 7009 are reserved for future organic statutes within the security and defense range.
+
 ## Statute 7010: Immigration and Visa Act
 
 ### Section 1: Purpose and Authorization
 
-This Act is enacted pursuant to Article 8 (Citizenship and Borders) of the Constitution. This Act establishes the registration framework governing the entry, stay, and departure of Persons. This Act provides visa categories, work authorization rules, and the grounds for denial and deportation. This Act recognizes that freedom of movement is the default. Restrictions on movement shall be limited to preventing demonstrable harm. This Act does not impose numerical quotas on immigration.
+This Act is enacted pursuant to Constitution, Article 8. This Act establishes the registration framework governing the entry, stay, and departure of Persons. This Act provides visa categories, work authorization rules, and the grounds for denial and deportation. This Act recognizes that freedom of movement is the default. Restrictions on movement shall be limited to preventing demonstrable harm. This Act does not impose numerical quotas on immigration.
 
 ### Section 2: Definitions
 
@@ -931,9 +941,9 @@ In this Act:
 
 (b) Registration shall capture the following information. First, full legal name. Second, date of birth. Third, nationality. Fourth, purpose of visit. Fifth, intended duration of stay. Sixth, address while in the territory.
 
-(c) A Person who fails to register within the required period commits an administrative offense. The civil penalty for failure to register shall be no more than five hundred dollars. The Person shall be given fourteen days to cure the failure before the penalty is assessed.
+(c) A Person who fails to register within the required period commits an administrative offense. The civil penalty for failure to register shall be no more than one percent of the median annual national income. The Person shall be given fourteen days to cure the failure before the penalty is assessed.
 
-(d) Registration records shall be maintained by the Border Authority. Records shall be subject to the data protection provisions of the Personal Data Protection Act (Statute 3004).
+(d) Registration records shall be maintained by the Border Authority. Records shall be subject to the data protection provisions of the Personal Data Protection Act (Ordinary Statute 3004).
 
 ### Section 5: Visa Categories
 
@@ -945,9 +955,9 @@ In this Act:
 
 (d) Temporary Worker Visa. A Person with an employer-sponsored employment contract may remain for the duration of the contract plus thirty days. The employer shall confirm the terms of employment. The employer shall notify the Tax Authority of the hiring.
 
-(e) Investor Visa. A Person who invests no less than one hundred thousand dollars in productive assets within the territory may remain for three years. Productive assets include business capital, real estate development, or registered venture investments. The Visa is renewable upon demonstration of continued investment.
+(e) Investor Visa. A Person who invests no less than two times the median annual national income in productive assets within the territory may remain for three years. Productive assets include business capital, real estate development, or registered venture investments. The Visa is renewable upon demonstration of continued investment.
 
-(f) Digital Nomad Visa. A Person who demonstrates foreign-source income exceeding three thousand dollars per month may remain for one year. The Person shall provide evidence of income. The Visa is renewable for additional one-year periods.
+(f) Digital Nomad Visa. A Person who demonstrates foreign-source income exceeding six percent of the median annual national income per month may remain for one year. The Person shall provide evidence of income. The Visa is renewable for additional one-year periods.
 
 (g) Family Reunification Visa. A spouse and minor children of a Person lawfully residing in the territory may apply for a Family Reunification Visa. The residency status shall match the status of the sponsoring family member.
 
@@ -963,7 +973,7 @@ In this Act:
 
 (a) There is no general work permit requirement. Employment is a private contract between a Person and an employer. The State does not control access to the labor market except as provided in this section.
 
-(b) An employer shall verify the registration status of every employee. The employer shall report the hiring to the Tax Authority within thirty days. Failure to report shall result in a civil penalty of one thousand dollars per unreported employee.
+(b) An employer shall verify the registration status of every employee. The employer shall report the hiring to the Tax Authority within thirty days. Failure to report shall result in a civil penalty of two percent of the median annual national income per unreported employee.
 
 (c) The Temporary Worker Visa category in Section 5(d) exists for employer-sponsored long-term assignments. This category does not restrict other Persons from entering into employment contracts under subsection (a).
 
@@ -971,11 +981,11 @@ In this Act:
 
 (a) Entry to the territory may be denied only on the following grounds.
 
-(b) First, the Person has a communicable disease that poses a demonstrable public health risk as determined under the Infectious Disease Prevention and Response Act (Statute 5005).
+(b) First, the Person has a communicable disease that poses a demonstrable public health risk as determined under the Infectious Disease Prevention and Response Act (Ordinary Statute 5005).
 
 (c) Second, the Person has been convicted of a serious violent crime within the preceding ten years. A serious violent crime means homicide, rape, kidnapping, armed robbery, or aggravated assault resulting in serious bodily injury.
 
-(d) Third, the Person is a member of an organization identified as an organized crime enterprise under Annex 1 (Organized Crime) of the Constitution.
+(d) Third, the Person is a member of an organization identified as an organized crime enterprise under Annex 1.
 
 (e) Fourth, the Person has presented fraudulent documents in connection with prior entry, registration, or a Visa application.
 
@@ -1001,15 +1011,15 @@ In this Act:
 
 (c) The Person may appeal the deportation order. Deportation shall be stayed pending appeal unless the court finds by clear and convincing evidence that the Person presents a demonstrable flight risk.
 
-(d) No Person shall be deported to a country where the Person faces persecution on account of race, religion, nationality, political opinion, or membership in a particular social group. This protection is governed by the Asylum and Refugee Protection Act (Statute 5011).
+(d) No Person shall be deported to a country where the Person faces persecution on account of race, religion, nationality, political opinion, or membership in a particular social group. This protection is governed by the Asylum and Refugee Protection Act (Ordinary Statute 5011).
 
 ### Section 11: Path to Permanent Residency
 
 (a) A Person who has maintained continuous lawful residence in the territory for five years may apply for Permanent Residency.
 
-(b) The applicant shall demonstrate the following. First, self-sufficiency. The applicant shall not have relied on public funds for more than six months in total during the five-year period. Second, basic proficiency in the official language or evidence of integration as defined in the Integration and Social Cohesion Act (Statute 5010). Third, no conviction for a serious crime during the period of residence.
+(b) The applicant shall demonstrate the following. First, self-sufficiency. The applicant shall not have relied on public funds for more than six months in total during the five-year period. Second, basic proficiency in the official language or evidence of integration as defined in the Integration and Social Cohesion Act (Ordinary Statute 5010). Third, no conviction for a serious crime during the period of residence.
 
-(c) The application fee shall be set by regulation. The fee shall not exceed one hundred dollars.
+(c) The application fee shall be set by regulation. The fee shall not exceed one-fifth of one percent of the median annual national income.
 
 (d) The Border Authority shall render a decision on the application within one hundred eighty days of filing. Failure to decide within this period shall result in deemed approval.
 
@@ -1021,7 +1031,7 @@ In this Act:
 
 ### Section 13: Data Protection
 
-(a) All immigration data collected under this Act shall be subject to the Personal Data Protection Act (Statute 3004).
+(a) All immigration data collected under this Act shall be subject to the Personal Data Protection Act (Ordinary Statute 3004).
 
 (b) No immigration data shall be shared with foreign governments except pursuant to a treaty obligation or a judicial warrant issued by a court of competent jurisdiction.
 
@@ -1029,7 +1039,7 @@ In this Act:
 
 ### Section 14: Relationship to Other Law
 
-This Act shall be read together with the Citizenship Act (Organic Statute 705), the Infectious Disease Prevention and Response Act (Statute 5005), the Asylum and Refugee Protection Act (Statute 5011), Annex 1 (Organized Crime) of the Constitution, and Article 8 (Citizenship and Borders) of the Constitution. In the event of a conflict with a treaty obligation, the treaty shall prevail.
+This Act shall be read together with the Citizenship Act (Organic Statute 705), the Infectious Disease Prevention and Response Act (Ordinary Statute 5005), the Asylum and Refugee Protection Act (Ordinary Statute 5011), Annex 1, and Constitution, Article 8. In the event of a conflict with a treaty obligation, the treaty shall prevail.
 
 ### Section 15: Review
 
@@ -1041,7 +1051,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 ### Section 1: Purpose and Authorization
 
-This Act is enacted pursuant to Article 6 (Economic Framework) of the Constitution. This Act implements the principles of Treaty 245 (Outer Space Treaty) in domestic law. This Act establishes a registration-based framework for Space Activities. This Act is not an exclusive licensing regime. Any Person who satisfies the registration requirements may conduct Space Activities. This Act sets liability rules, debris mitigation standards, and payload restrictions.
+This Act is enacted pursuant to Constitution, Article 6. This Act implements the principles of Treaty 245 (Outer Space Treaty) in domestic law. This Act establishes a registration-based framework for Space Activities. This Act is not an exclusive licensing regime. Any Person who satisfies the registration requirements may conduct Space Activities. This Act sets liability rules, debris mitigation standards, and payload restrictions.
 
 ### Section 2: Definitions
 
@@ -1067,7 +1077,7 @@ In this Act:
 
 (a) Any Person may conduct Space Activities after registering with the Space Authority. Registration is required. No exclusive license is required. The Space Authority may not refuse registration except for specific grounds stated in writing.
 
-(b) To register, the Person shall demonstrate the following. First, technical competence to conduct the proposed Space Activity. Competence may be demonstrated through prior experience, certifications, or third-party verification under the Conformity Assessment Act (Statute 3010). Second, insurance coverage of no less than fifty million dollars or a bond of equivalent value posted with a recognized financial institution. Third, a debris mitigation plan meeting the standards of Section 8.
+(b) To register, the Person shall demonstrate the following. First, technical competence to conduct the proposed Space Activity. Competence may be demonstrated through prior experience, certifications, or third-party verification under the Conformity Assessment Act (Ordinary Statute 3010). Second, strict liability for all Quantifiable Harm caused by the Space Activity, with demonstrated financial capability reasonably sufficient to satisfy foreseeable claims through insurance, self-insurance, segregated reserves, a surety bond, or another market-based assurance. Third, a debris mitigation plan meeting the standards of Section 8.
 
 (c) The Space Authority shall process a registration within sixty days of receiving a complete application. Failure to act within sixty days shall result in deemed registration.
 
@@ -1085,7 +1095,7 @@ In this Act:
 
 (a) A Launch Operator shall file a launch notice with the Space Authority no less than one hundred eighty days before the planned launch date.
 
-(b) The launch notice shall include the following information. First, vehicle specification including type, size, and propulsion system. Second, planned trajectory. Third, description of Payload. Fourth, proof of insurance or bond. Fifth, debris mitigation plan.
+(b) The launch notice shall include the following information. First, vehicle specification including type, size, and propulsion system. Second, planned trajectory. Third, description of Payload. Fourth, proof of demonstrated financial capability to satisfy claims. Fifth, debris mitigation plan.
 
 (c) The launch shall be deemed approved ninety days after filing unless the Space Authority publishes a specific objection. An objection must state the factual and technical basis for the concern. The objection shall be published.
 
@@ -1093,19 +1103,19 @@ In this Act:
 
 ### Section 6: Payload Review
 
-(a) A Payload may not contain any of the following. First, nuclear weapons. Second, weapons of mass destruction. Third, biological weapons. Fourth, chemical weapons. These restrictions implement Article IV of Treaty 245 (Outer Space Treaty).
+(a) A Payload may not contain any of the following. First, nuclear weapons. Second, weapons of mass destruction. Third, biological weapons. Fourth, chemical weapons. These restrictions implement Article 4 of Treaty 245 (Outer Space Treaty).
 
 (b) Permitted Payloads include civilian remote sensing instruments, communications equipment, navigation systems, and scientific instruments.
 
 (c) The Space Authority shall record all Payloads in the Payload Register. The Payload Register shall be published in machine-readable format and shall be accessible at no cost.
 
-### Section 7: Liability and Insurance
+### Section 7: Liability
 
 (a) The Launch Operator shall be strictly liable for Quantifiable Harm caused to third parties on the ground or in the air by a Space Object. Strict liability means the Operator is liable regardless of fault.
 
-(b) Liability shall be capped at five hundred million dollars per incident. The cap shall be adjusted for inflation every five years based on the consumer price index.
+(b) Liability shall be unlimited. The operator shall be liable for all Quantifiable Harm caused by the incident.
 
-(c) Insurance or bond coverage in the amount required under Section 3(b)(ii) shall be maintained at all times during the operation of the Space Object.
+(c) Demonstrated financial capability to satisfy claims as required under Section 3(b) shall be maintained at all times during the operation of the Space Object.
 
 (d) The government shall not indemnify Launch Operators for losses or liabilities. The government shall not provide subsidies or guarantees for Space Activities.
 
@@ -1113,7 +1123,7 @@ In this Act:
 
 (a) The Launch Operator shall publish a debris mitigation plan before launch. The plan shall address the following matters. First, passivation of the Space Object at end of mission life to prevent accidental explosion. Second, disposal of the Space Object from orbit within twenty-five years of end of mission for objects in low Earth orbit. Third, participation in conjunction assessment and data sharing with other operators. Fourth, tracking and reporting of the Space Object throughout its operational life.
 
-(b) Failure to comply with the debris mitigation plan shall result in a civil penalty of no more than ten million dollars per violation. Each day of continued non-compliance shall constitute a separate violation.
+(b) Failure to comply with the debris mitigation plan shall result in a civil penalty of no more than two hundred times the median annual national income per violation. Each day of continued non-compliance shall constitute a separate violation.
 
 (c) The Space Authority shall publish an annual assessment of orbital debris risks and the compliance status of registered Launch Operators.
 
@@ -1123,13 +1133,13 @@ In this Act:
 
 (b) The Launch Operator shall publish the planned landing zone at least thirty days before re-entry. The Space Authority shall establish a safety corridor around the landing zone.
 
-(c) Persons residing within the safety corridor shall be notified no less than twenty-four hours before re-entry. The Launch Operator shall compensate persons for demonstrable inconvenience, including evacuation costs and temporary displacement.
+(c) Persons residing within the safety corridor shall be notified no less than twenty-four hours before re-entry. The Launch Operator shall compensate Persons for demonstrable inconvenience, including evacuation costs and temporary displacement.
 
 ### Section 10: Resource Extraction
 
 (a) The extraction of resources from celestial bodies is permitted under this Act. This includes minerals, water, and other materials found on or beneath the surface of the Moon, asteroids, or other celestial bodies.
 
-(b) Ownership of extracted resources shall belong to the Person who extracted them. This is consistent with Article II of Treaty 245 (Outer Space Treaty), which prohibits national appropriation of celestial bodies while not prohibiting the appropriation of extracted resources.
+(b) Ownership of extracted resources shall belong to the Person who extracted them. This is consistent with Article 2 of Treaty 245 (Outer Space Treaty), which prohibits national appropriation of celestial bodies while not prohibiting the appropriation of extracted resources.
 
 (c) The government shall not claim ownership of any celestial body. The government shall not claim exclusive rights to any area of a celestial body.
 
@@ -1145,7 +1155,7 @@ In this Act:
 
 ### Section 12: Relationship to Other Law
 
-This Act shall be read together with the Telecommunications Regulation Act (Statute 4006) for satellite communications services, the Cybersecurity Act (Statute 4008) for the security of space-based information systems, Treaty 245 (Outer Space Treaty), and Article 6 (Economic Framework) of the Constitution.
+This Act shall be read together with the Telecommunications Regulation Act (Ordinary Statute 4006) for satellite communications services, the Cybersecurity Act (Ordinary Statute 4008) for the security of space-based information systems, Treaty 245 (Outer Space Treaty), and Constitution, Article 6.
 
 ### Section 13: Review
 
@@ -1157,19 +1167,19 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 ### Section 1: Purpose and Authorization
 
-This Act is enacted pursuant to Article 5 (Collective Functions) and Article 9 (Emergency Powers) of the Constitution. This Act establishes the framework for civil defense and disaster management. This Act is distinct from the Infectious Disease Prevention and Response Act (Statute 5005), which governs public health emergencies. This Act covers natural disasters including earthquakes, floods, wildfires, severe storms, and industrial accidents. This Act establishes coordination mechanisms, preparedness requirements, and response standards. This Act recognizes and enables private first responders alongside public agencies.
+This Act is enacted pursuant to Constitution, Article 5 and Constitution, Article 9. This Act establishes the framework for civil defense and disaster management. This Act is distinct from the Infectious Disease Prevention and Response Act (Ordinary Statute 5005), which governs public health emergencies. This Act covers natural disasters including earthquakes, floods, wildfires, severe storms, and industrial accidents. This Act establishes coordination mechanisms, preparedness requirements, and response standards. This Act recognizes and enables private first responders alongside public agencies.
 
 ### Section 2: Definitions
 
 In this Act:
 
-**(a)** "Disaster" means an event or series of events causing or threatening to cause widespread harm to Persons, property, or the environment. Disasters include natural events and industrial accidents. Disasters do not include public health emergencies governed by Statute 5005.
+**(a)** "Disaster" means an event or series of events causing or threatening to cause widespread harm to Persons, Property, or the environment. Disasters include natural events and industrial accidents. Disasters do not include public health emergencies governed by Ordinary Statute 5005.
 
-**(b)** "Civil Defense" means the organized system of measures for protecting the civilian population, property, and infrastructure during a Disaster.
+**(b)** "Civil Defense" means the organized system of measures for protecting the civilian population, Property, and infrastructure during a Disaster.
 
-**(c)** "Emergency" means a condition of serious danger to life, property, or infrastructure that requires immediate action beyond the capacity of routine operations.
+**(c)** "Emergency" means a condition of serious danger to life, Property, or infrastructure that requires immediate action beyond the capacity of routine operations.
 
-**(d)** "Hazard Mitigation" means sustained measures taken before a Disaster to reduce or eliminate long-term risk to life and property.
+**(d)** "Hazard Mitigation" means sustained measures taken before a Disaster to reduce or eliminate long-term risk to life and Property.
 
 **(e)** "First Responder" means a Person or organization trained and equipped to provide immediate assistance during a Disaster. First Responders include both public agencies and private providers.
 
@@ -1207,11 +1217,11 @@ In this Act:
 
 ### Section 6: Response Framework
 
-(a) During a Disaster, the Civil Defense Authority shall coordinate public and private response efforts. The priority order shall be as follows. First, life safety. Second, protection of property. Third, restoration of essential services.
+(a) During a Disaster, the Civil Defense Authority shall coordinate public and private response efforts. The priority order shall be as follows. First, life safety. Second, protection of Property. Third, restoration of essential services.
 
 (b) The Civil Defense Authority may request voluntary assistance from private First Responder organizations. Requests shall specify the nature and duration of assistance needed.
 
-(c) Mandatory assistance may be required only by court order or upon declaration of an Emergency under Article 9 of the Constitution. Mandatory assistance shall be compensated at fair market value plus a twenty-five percent premium.
+(c) Mandatory assistance may be required only by court order or upon declaration of an Emergency under Constitution, Article 9. Mandatory assistance shall be compensated at fair market value plus a twenty-five percent premium.
 
 (d) All First Responder organizations receiving public funds for Disaster response shall publish after-action reports within sixty days of the conclusion of the response. Reports shall describe actions taken, resources used, and lessons learned.
 
@@ -1219,19 +1229,19 @@ In this Act:
 
 (a) Voluntary evacuation shall be recommended where a Disaster threatens an area. The Civil Defense Authority shall issue voluntary evacuation advisories through the warning systems established under Section 5.
 
-(b) Mandatory evacuation may be ordered only upon a declaration of Emergency under Article 9 of the Constitution. Each mandatory evacuation order shall include an individualized finding of imminent threat to life for the affected area.
+(b) Mandatory evacuation may be ordered only upon a declaration of Emergency under Constitution, Article 9. Each mandatory evacuation order shall include an individualized finding of imminent threat to life for the affected area.
 
 (c) The government shall provide transportation and temporary shelter for evacuees who are unable to arrange their own evacuation. Transportation and shelter shall be provided at no cost to the evacuee.
 
-(d) A mandatory evacuation order shall expire no later than thirty days after issuance. Extension requires reauthorization by the authority that issued the original order.
+(d) A mandatory evacuation order shall expire no later than thirty days after issuance. Extension requires reauthorization by the authority that issued the original order. Persons displaced by a mandatory evacuation order shall be compensated by the issuing authority for the verified cost of temporary housing, lost income, and damage to Property caused by the evacuation. Compensation shall be paid within sixty days of the evacuation order being lifted. The issuing authority shall not be required to compensate for harm that would have occurred regardless of the evacuation.
 
 ### Section 8: Private First Responders
 
 (a) Private fire protection, medical response, search and rescue, and other emergency service companies are permitted and encouraged. No government monopoly on emergency services shall exist.
 
-(b) Private First Responder organizations shall obtain certification under the Conformity Assessment Act (Statute 3010). Certification shall verify training, equipment, and operational standards.
+(b) Private First Responder organizations shall obtain certification under the Conformity Assessment Act (Ordinary Statute 3010). Certification shall verify training, equipment, and operational standards.
 
-(c) Private First Responder organizations are encouraged to enter into Mutual Aid Agreements with each other and with public agencies. Mutual Aid Agreements shall specify the terms of resource sharing, liability allocation, and cost reimbursement.
+(c) Private First Responder organizations may enter into Mutual Aid Agreements with each other and with public agencies. Mutual Aid Agreements shall specify the terms of resource sharing, liability allocation, and cost reimbursement.
 
 (d) The emergency communications dispatch system, known as nine-one-one or its equivalent, shall route calls to the nearest qualified First Responder regardless of whether the responder is public or private.
 
@@ -1247,11 +1257,11 @@ In this Act:
 
 (a) Voluntary contributions to the national disaster relief fund are permitted and encouraged.
 
-(b) The government shall match voluntary contributions to the disaster relief fund at a rate of one dollar per dollar contributed. The total government matching contribution in any fiscal year shall not exceed zero point one percent of gross domestic product.
+(b) The government shall match voluntary contributions to the disaster relief fund at a rate of one matching unit for each unit contributed. The total government matching contribution in any fiscal year shall not exceed zero point one percent of gross domestic product.
 
 (c) Relief funds shall be distributed based on demonstrated need. Need shall be assessed through documented loss and the financial capacity of the affected Person. Relief shall prioritize immediate needs including food, water, shelter, and medical care.
 
-(d) Relief shall be limited to immediate assistance. The relief fund shall not finance long-term reconstruction. Reconstruction financing shall be the responsibility of property owners and private insurance.
+(d) Relief shall be limited to immediate assistance. The relief fund shall not finance long-term reconstruction. Reconstruction financing shall be the responsibility of Property owners and private insurance.
 
 (e) No Person shall receive relief payments for more than twelve months following a Disaster unless the National Council authorizes an extension by a two-thirds majority vote. Extensions shall not exceed an additional twelve months.
 
@@ -1263,7 +1273,7 @@ In this Act:
 
 ### Section 12: Compensation
 
-(a) A Person whose property is damaged or commandeered during a Disaster response shall be compensated at fair market value plus a twenty-five percent premium. This framework follows the constitutional protections against regulatory takings.
+(a) A Person whose Property is damaged or commandeered during a Disaster response shall be compensated at fair market value plus a twenty-five percent premium. This framework follows the constitutional protections against regulatory takings.
 
 (b) Claims for compensation shall be filed with the Civil Defense Authority within ninety days of the damage or commandeering. The Authority shall process the claim and issue a determination within ninety days of filing.
 
@@ -1271,7 +1281,7 @@ In this Act:
 
 ### Section 13: Relationship to Other Law
 
-This Act shall be read together with the Infectious Disease Prevention and Response Act (Statute 5005), Article 9 (Emergency Powers) of the Constitution, the Cybersecurity Act (Statute 4008) for critical information infrastructure, and the Defense Innovation Act (Statute 7003) for dual-use technologies in disaster response.
+This Act shall be read together with the Infectious Disease Prevention and Response Act (Ordinary Statute 5005), Constitution, Article 9, the Cybersecurity Act (Ordinary Statute 4008) for critical information infrastructure, and the Defense Innovation Act (Ordinary Statute 7003) for dual-use technologies in disaster response.
 
 ### Section 14: Review
 
@@ -1283,7 +1293,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 ### Section 1: Purpose and Authorization
 
-This Act is enacted pursuant to Article 6 (Economic Framework) of the Constitution. This Act provides for the collection and publication of Official Statistics as a public good. Reliable statistics enable informed decision-making by government, businesses, and Citizens. This Act establishes the Statistical Authority, the census framework, privacy protections, and open data requirements.
+This Act is enacted pursuant to Constitution, Article 6. This Act provides for the collection and publication of Official Statistics as a public good. Reliable statistics enable informed decision-making by government, businesses, and Citizens. This Act establishes the Statistical Authority, the census framework, privacy protections, and open data requirements.
 
 ### Section 2: Definitions
 
@@ -1313,7 +1323,7 @@ In this Act:
 
 (a) A Census shall be conducted every ten years, beginning in the year following the effective date of this Act. The Census shall enumerate all residents of the territory on a single reference date designated by the Statistical Authority.
 
-(b) Participation in the Census is mandatory for all adult residents. A Person who refuses to participate without lawful excuse shall be liable for a civil penalty of two hundred dollars.
+(b) Participation in the Census is mandatory for all Adult residents. A Person who refuses to participate without lawful excuse shall be liable for a civil penalty of one-half of one percent of the median annual national income.
 
 (c) Data collected in the Census shall be limited to the following. First, name. Second, age. Third, sex. Fourth, address. Fifth, household composition. Sixth, citizenship status. Seventh, primary language spoken. Eighth, employment status. All other data shall be disclosed on a voluntary basis only.
 
@@ -1333,7 +1343,7 @@ In this Act:
 
 (b) Publication of statistical results shall be limited to aggregate form. No table or release shall contain a cell with fewer than ten Persons. Cells below this threshold shall be suppressed or combined with adjacent cells.
 
-(c) A breach of confidentiality by any officer or employee of the Statistical Authority shall be a criminal offense under the Criminal Code (Statute 2004).
+(c) A breach of confidentiality by any officer or employee of the Statistical Authority shall be a criminal offense under the Criminal Code (Ordinary Statute 2004).
 
 (d) No individual data collected under this Act shall be shared with law enforcement agencies except pursuant to a judicial warrant issued by a court of competent jurisdiction.
 
@@ -1351,7 +1361,7 @@ In this Act:
 
 (b) Methodologies, sampling frames, and quality assessments shall be published alongside all Official Statistics.
 
-(c) Where possible, De-identified raw data shall be published to enable independent analysis. The Statistical Authority shall assess the re-identification risk before publishing raw data and shall apply safeguards as necessary.
+(c) Where possible, De-identified raw data shall be published to enable independent analysis. The Statistical Authority shall assess the re-identification risk before publishing raw data and shall apply safeguards against re-identification risk.
 
 ### Section 9: Quality Standards
 
@@ -1363,7 +1373,7 @@ In this Act:
 
 ### Section 10: Relationship to Other Law
 
-This Act shall be read together with the Personal Data Protection Act (Statute 3004), the Scientific Research Authority Act (Statute 5007) where scientific evidence is needed to support statistical methodology, and Article 2 (Rights and Freedoms) of the Constitution regarding privacy.
+This Act shall be read together with the Personal Data Protection Act (Ordinary Statute 3004), the Scientific Research Authority Act (Ordinary Statute 5007) where scientific evidence is needed to support statistical methodology, and Constitution, Article 2 regarding privacy.
 
 ### Section 11: Review
 
@@ -1375,7 +1385,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 ### Section 1: Purpose and Authorization
 
-This Act is enacted pursuant to Article 6 (Economic Framework) of the Constitution. This Act establishes the framework for managing revenue derived from the extraction of non-renewable natural resources. The purpose is to prevent the mismanagement and corruption that have affected resource-rich jurisdictions. This Act complements the Mining, Minerals, and Geological Survey Act (Statute 6004), which addresses environmental and safety regulation of extractive activities. This Act establishes the Natural Resource Fund, revenue collection standards, transparency requirements, and anti-corruption measures.
+This Act is enacted pursuant to Constitution, Article 6. This Act establishes the framework for managing revenue derived from the extraction of non-renewable natural resources. The purpose is to prevent the mismanagement and corruption that have affected resource-rich jurisdictions. This Act complements the Mining, Minerals, and Geological Survey Act (Ordinary Statute 6004), which addresses environmental and safety regulation of extractive activities. This Act establishes the Natural Resource Fund, revenue collection standards, transparency requirements, and anti-corruption measures.
 
 ### Section 2: Definitions
 
@@ -1399,7 +1409,7 @@ In this Act:
 
 (a) All Extractive Revenue from mineral, hydrocarbon, and other non-renewable resource extraction on public land, unclaimed land, or the continental shelf shall be deposited in the Natural Resource Fund. No Extractive Revenue shall be diverted to the general treasury or any other government account.
 
-(b) Extractive Revenue from resources extracted on privately owned land belongs to the private owner. The private owner shall pay applicable taxes under the Revenue and Funding Act (Organic Statute 702). The private owner shall comply with the environmental and safety regulations of the Mining, Minerals, and Geological Survey Act (Statute 6004).
+(b) Extractive Revenue from resources extracted on privately owned land belongs to the private owner. The private owner shall pay applicable taxes under the Revenue and Funding Act (Organic Statute 702). The private owner shall comply with the environmental and safety regulations of the Mining, Minerals, and Geological Survey Act (Ordinary Statute 6004).
 
 ### Section 4: Natural Resource Fund
 
@@ -1427,7 +1437,7 @@ In this Act:
 
 (b) The Natural Resource Fund shall publish quarterly reports including all holdings, transactions, and performance data. Reports shall be published in machine-readable format.
 
-(c) The Beneficial Owner of every Extractive Company operating in the territory shall be registered publicly under the anti-corruption framework of the Criminal Code (Statute 2004).
+(c) The Beneficial Owner of every Extractive Company operating in the territory shall be registered publicly under the anti-corruption framework of the Criminal Code (Ordinary Statute 2004).
 
 ### Section 7: Royalty Framework
 
@@ -1459,13 +1469,13 @@ In this Act:
 
 (a) Extractive Companies shall disclose all payments to government officials, political parties, and intermediaries. Disclosures shall be published in machine-readable format and updated quarterly.
 
-(b) A violation of the disclosure requirement in subsection (a) shall be a criminal offense under the Criminal Code (Statute 2004). Upon conviction, the Extractive Company shall be subject to a ban from holding government contracts for a period of ten years.
+(b) A violation of the disclosure requirement in subsection (a) shall be a criminal offense under the Criminal Code (Ordinary Statute 2004). Upon conviction, the Extractive Company shall be subject to a ban from holding government contracts for a period of ten years.
 
-(c) Any Person who offers, promises, or gives an undue advantage to a government official in connection with extractive operations shall be liable under the criminal provisions of Statute 2004.
+(c) Any Person who offers, promises, or gives an undue advantage to a government official in connection with extractive operations shall be liable under the criminal provisions of Ordinary Statute 2004.
 
 ### Section 11: Relationship to Other Law
 
-This Act shall be read together with the Mining, Minerals, and Geological Survey Act (Statute 6004), Article 6 (Economic Framework) of the Constitution, the Revenue and Funding Act (Organic Statute 702), and the National Prosperity Fund Act (Statute 710). In the event of a conflict between this Act and Statute 6004 regarding environmental regulation, Statute 6004 shall prevail.
+This Act shall be read together with the Mining, Minerals, and Geological Survey Act (Ordinary Statute 6004), Constitution, Article 6, the Revenue and Funding Act (Organic Statute 702), and the National Prosperity Fund Act (Organic Statute 710). In the event of a conflict between this Act and Ordinary Statute 6004 regarding environmental regulation, Ordinary Statute 6004 shall prevail.
 
 ### Section 12: Review
 
