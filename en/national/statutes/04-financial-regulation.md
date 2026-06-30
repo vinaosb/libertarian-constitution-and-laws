@@ -15,7 +15,7 @@
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to Article 6, Section 8 of the Constitution. Article 6, Section 8 directs the legislature to provide certain things by statute. First, a banking resolution fund. The fund is funded by bank levies. Second, a bail-in hierarchy. Under the hierarchy, shareholders bear losses before creditors. Creditors bear losses before depositors. Third, collateralized emergency liquidity. The liquidity is at a penalty rate. It is against quality collateral only. Fourth, small-depositor insurance. The insurance is funded by bank levies. No taxpayer bailout of any financial institution shall occur.
+This Act is enacted pursuant to Constitution, Article 6(8). Constitution, Article 6(8) directs the legislature to provide certain things by statute. First, a banking resolution fund. The fund is funded by bank levies. Second, a bail-in hierarchy. Under the hierarchy, shareholders bear losses before creditors. Creditors bear losses before depositors. Third, collateralized emergency liquidity. The liquidity is at a penalty rate. It is against quality collateral only. Fourth, small-depositor insurance. The insurance is funded by bank levies. No taxpayer bailout of any financial institution shall occur.
 
 This Act establishes certain things. These are the resolution framework for financial institutions. They also include the deposit insurance scheme for small depositors. They also include the emergency liquidity facilities of the Currency Board. The Act implements the constitutional prohibition. The prohibition is on taxpayer-funded bailouts.
 
@@ -27,7 +27,7 @@ This Act establishes certain things. These are the resolution framework for fina
 
 (c) "Bail-in" means the write-down of claims of shareholders, creditors, and uninsured depositors of a failed bank in accordance with the hierarchy set forth in Section 5.
 
-(d) "Small depositor" means a natural person holding deposits at a bank in an aggregate amount not exceeding the insurance limit set forth in Section 7.
+(d) "Small depositor" means a natural Person holding deposits at a bank in an aggregate amount not exceeding the insurance limit set forth in Section 7.
 
 (e) "Resolution Authority" means the independent body established under Section 3 to administer the resolution of failed banks.
 
@@ -49,7 +49,7 @@ This Act establishes certain things. These are the resolution framework for fina
 
 ### Section 4: Banking Resolution Fund
 
-(a) Establishment. The Banking Resolution Fund is established as a special-purpose fund within the meaning of Article 6, Section 21(h) of the Constitution. The Fund shall be maintained separately from general revenue and may be used exclusively for the purposes set forth in this Act.
+(a) Establishment. The Banking Resolution Fund is established as a special-purpose fund within the meaning of Constitution, Article 6(21)(h). The Fund shall be maintained separately from general revenue and may be used exclusively for the purposes set forth in this Act.
 
 (b) Funding. Every bank licensed in the Republic shall pay an annual levy to the Banking Resolution Fund. The levy rate shall be set by the Resolution Authority and shall be risk-based: banks whose assets, capital ratios, liquidity positions, or risk profiles present greater risk to the financial system shall pay higher levies. The levy shall not exceed one-half of one percent of a bank's total deposits in any single year.
 
@@ -83,11 +83,11 @@ This Act establishes certain things. These are the resolution framework for fina
 
 ### Section 7: Deposit Insurance for Small Depositors
 
-(a) Establishment. The Deposit Insurance Fund is established as a special-purpose fund within the meaning of Article 6, Section 21(h) of the Constitution. The Fund shall be maintained separately from general revenue and from the Banking Resolution Fund.
+(a) Establishment. The Deposit Insurance Fund is established as a special-purpose fund within the meaning of Constitution, Article 6(21)(h). The Fund shall be maintained separately from general revenue and from the Banking Resolution Fund.
 
-(b) Insurance limit. Each natural person's deposits at any single bank shall be insured up to an amount equal to one-half of the median annual national income as certified by the Fiscal Council.
+(b) Insurance limit. Each natural Person's deposits at any single bank shall be insured up to an amount equal to one-half of the median annual national income as certified by the Fiscal Council.
 
-(c) Coverage. Deposit insurance covers demand deposits, savings deposits, and time deposits held by natural persons in their own name. Deposit insurance does not cover: deposits of legal persons, including corporations and partnerships; interbank deposits; deposits denominated in instruments other than the Republic's currency or the basket currencies; or deposits of bank insiders, including directors, officers, and controlling shareholders.
+(c) Coverage. Deposit insurance covers demand deposits, savings deposits, and time deposits held by natural Persons in their own name. Deposit insurance does not cover: deposits of legal Persons, including corporations and partnerships; interbank deposits; deposits denominated in instruments other than the Republic's currency or the basket currencies; or deposits of bank insiders, including directors, officers, and controlling shareholders.
 
 (d) Funding. Every bank licensed in the Republic shall pay an annual levy to the Deposit Insurance Fund. The levy rate shall be set by the Resolution Authority and shall be risk-based. The levy shall not exceed one-quarter of one percent of a bank's total insured deposits in any single year.
 
@@ -95,7 +95,7 @@ This Act establishes certain things. These are the resolution framework for fina
 
 (f) Reimbursement. The Deposit Insurance Fund shall be reimbursed from the proceeds of the resolution of the failed bank. To the extent that resolution proceeds are insufficient, the Fund may draw on the Banking Resolution Fund. Under no circumstances may the Deposit Insurance Fund draw on general revenue.
 
-(g) Deposit insurance, if provided, shall be funded by premiums assessed on insured institutions, not by the Central Bank's reserves. The deposit insurance fund is separate from the currency board reserve and may not be replenished by currency issuance.
+(g) Deposit insurance, if provided, shall be funded by premiums assessed on insured institutions, not by the Currency Board's reserves. The deposit insurance fund is separate from the Currency Board reserve and may not be replenished by currency issuance.
 
 ### Section 8: Emergency Liquidity from the Currency Board
 
@@ -133,7 +133,7 @@ This Act establishes certain things. These are the resolution framework for fina
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to certain constitutional authorities. The first is Article 6, Section 1, of the Constitution. Article 6, Section 1 prohibits certain things. These are tariffs. They also include quotas. They also include restrictions on trade. The prohibition applies except for the narrow exceptions stated therein. The second authority is Article 6, Section 14, of the Constitution. That section authorizes revolving-fund institutions. This Act establishes a Customs Documentation Authority. The Authority has sole functions. These are documentation. They also include certification of origin. They also include advance rulings. They also include single-window submission. They also include risk-based verification. Nothing in this Act authorizes certain conduct. The Authority is not authorized to impose, assess, or collect any tariff. The same applies to any duty. The same applies to any customs charge. This applies to charges on imports or exports. Such charges remain prohibited. The exception is charges expressly provided in Article 6, Section 1, of the Constitution. The Act is intended to enable the Republic to satisfy certain obligations. These are trade-facilitation obligations. The obligations are assumed under the World Trade Organization Agreement on Trade Facilitation. They also include equivalent bilateral arrangements.
+This Act is enacted pursuant to certain constitutional authorities. The first is Constitution, Article 6(1). Constitution, Article 6(1) prohibits certain things. These are tariffs. They also include quotas. They also include restrictions on trade. The prohibition applies except for the narrow exceptions stated therein. The second authority is Constitution, Article 6(14). That section authorizes revolving-fund institutions. This Act establishes a Customs Documentation Authority. The Authority has sole functions. These are documentation. They also include certification of origin. They also include advance rulings. They also include single-window submission. They also include risk-based verification. Nothing in this Act authorizes certain conduct. The Authority is not authorized to impose, assess, or collect any tariff. The same applies to any duty. The same applies to any customs charge. This applies to charges on imports or exports. Such charges remain prohibited. The exception is charges expressly provided in Constitution, Article 6(1). The Act is intended to enable the Republic to satisfy certain obligations. These are trade-facilitation obligations. The obligations are assumed under the World Trade Organization Agreement on Trade Facilitation. They also include equivalent bilateral arrangements.
 
 ### Section 2: Definitions
 
@@ -149,9 +149,9 @@ This Act is enacted pursuant to certain constitutional authorities. The first is
 
 ### Section 3: Establishment and Status
 
-(a) A Customs Documentation Authority is established as an independent statutory corporation. The Authority shall hold its fees in a ring-fenced revolving fund in accordance with Article 6, Section 14, subsection (6), of the Constitution.
+(a) A Customs Documentation Authority is established as an independent statutory corporation. The Authority shall hold its fees in a ring-fenced revolving fund in accordance with Constitution, Article 6(14)(6).
 
-(b) The Authority shall be governed by a board of three directors appointed as follows: one by the National Council, one by the legislature upon confirmation by a two-thirds vote, and one by the Fiscal Council from among persons of recognized standing in trade facilitation. Directors shall serve staggered non-renewable terms of seven years. A director may be removed only upon a judicial finding of misconduct by the Constitutional Court.
+(b) The Authority shall be governed by a board of three directors appointed as follows: one by the National Council, one by the legislature upon confirmation by a two-thirds vote, and one by the Fiscal Council from among Persons of recognized standing in trade facilitation. Directors shall serve staggered non-renewable terms of seven years. A director may be removed only upon a judicial finding of misconduct by the Constitutional Court.
 
 (c) The budget of the Authority shall not be reduced below the prior year's verified reasonable cost of operations except by a vote of three-fourths of the legislature.
 
@@ -189,7 +189,7 @@ This Act is enacted pursuant to certain constitutional authorities. The first is
 
 (a) The Authority shall operate a single electronic portal. Traders use the portal to submit documentation. The documentation must be required for import, export, and transit. The portal shall be machine-readable. It shall be interoperable. It shall be accessible without proprietary software.
 
-(b) Other competent bodies shall receive and respond to submissions through the single window. The submissions must be relevant to their functions. One such body is the body responsible for quarantine under Article 6, Section 1, of the Constitution. The responses must be within the deadlines the bodies publish.
+(b) Other competent bodies shall receive and respond to submissions through the single window. The submissions must be relevant to their functions. One such body is the body responsible for quarantine under Constitution, Article 6(1). The responses must be within the deadlines the bodies publish.
 
 (c) Certain things shall be published in advance. These are the procedures of the single window. They also include deadlines. They also include data requirements. These things shall be applied uniformly.
 
@@ -203,7 +203,7 @@ This Act is enacted pursuant to certain constitutional authorities. The first is
 
 ### Section 9: Fees and Revolving Fund
 
-(a) The Authority shall charge processing fees for certificates of origin, advance rulings, and single-window submissions in accordance with Article 6, Section 14, of the Constitution.
+(a) The Authority shall charge processing fees for certificates of origin, advance rulings, and single-window submissions in accordance with Constitution, Article 6(14).
 
 (b) All fees shall be held in the ring-fenced revolving fund of the Authority. Surplus at the end of each fiscal year shall be transferred to the general fund. The Authority shall be audited annually by the Audit Office, and the audit shall be published.
 
@@ -215,18 +215,18 @@ The Authority shall publish certain materials without charge. These are its proc
 
 ### Section 11: Sanctions and Quarantine Interface
 
-Where a shipment is subject to binding sanctions of the United Nations Security Council under Chapter VII of the Charter of the United Nations, the Authority shall coordinate with the competent body. The Authority shall also coordinate where a shipment is subject to quarantine under Article 6, Section 1, of the Constitution. The Authority shall not issue documentation that would circumvent the sanction or quarantine.
+Where a shipment is subject to binding sanctions of the United Nations Security Council under Chapter VII of the Charter of the United Nations, the Authority shall coordinate with the competent body. The Authority shall also coordinate where a shipment is subject to quarantine under Constitution, Article 6(1). The Authority shall not issue documentation that would circumvent the sanction or quarantine.
 
 ### Section 12: Appeals
 
-A person aggrieved by a decision of the Authority may appeal to the Administrative Court within thirty days of the decision. The Administrative Court shall review the decision on the merits and may order issuance, modification, or any other appropriate relief.
+A Person aggrieved by a decision of the Authority may appeal to the Administrative Court within thirty days of the decision. The Administrative Court shall review the decision on the merits and may order issuance, modification, or any other appropriate relief.
 
 ### Section 13: Transitional Provisions
 The Authority shall establish the single window and publish its initial rules of origin, fee schedule, and procedures within one year of the effective date of this Act.
 
 ### Section 9: Intellectual Property Border Measures
 
-(a) Application by right holder. A Person who holds an intellectual property right registered under the Intellectual Property Act (Statute 3001) may apply to the customs authority to suspend the release of goods suspected of infringing that right. The application shall provide adequate evidence of the right and shall describe the suspected goods with sufficient specificity to allow customs to identify them.
+(a) Application by right holder. A Person who holds an intellectual property right registered under the Intellectual Property Act (Ordinary Statute 3001) may apply to the customs authority to suspend the release of goods suspected of infringing that right. The application shall provide adequate evidence of the right and shall describe the suspected goods with sufficient specificity to allow customs to identify them.
 
 (b) Detention. Upon receiving a valid application, the customs authority shall detain the suspected goods for a period not exceeding ten working days, extendable by a further ten working days upon showing of good cause. The customs authority shall notify the importer and the right holder of the detention without delay.
 
@@ -244,7 +244,7 @@ The Authority shall establish the single window and publish its initial rules of
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article 6 (Economic Framework) of the Constitution. Its purpose is to enable capital formation through the issuance, trading, and holding of securities, and the operation of investment funds. It does so by means of a disclosure-based regime that requires no government approval to issue, list, or trade securities. No Person shall be required to obtain a license, permit, or approval from any official or body to issue securities. No Person shall be required to obtain a license, permit, or approval to establish or operate a securities Exchange. No Person shall be required to obtain a license, permit, or approval to establish or operate an investment fund. The only exceptions are the filing and registration obligations set out in this Act. Those obligations exist for the publication of information only. They confer no discretion to approve or disapprove the merits of any security or transaction.
+This Act is enacted pursuant to the authority of Constitution, Article 6. Its purpose is to enable capital formation through the issuance, trading, and holding of securities, and the operation of investment funds. It does so by means of a disclosure-based regime that requires no government approval to issue, list, or trade securities. No Person shall be required to obtain a license, permit, or approval from any official or body to issue securities. No Person shall be required to obtain a license, permit, or approval to establish or operate a securities Exchange. No Person shall be required to obtain a license, permit, or approval to establish or operate an investment fund. The only exceptions are the filing and registration obligations set out in this Act. Those obligations exist for the publication of information only. They confer no discretion to approve or disapprove the merits of any security or transaction.
 
 ### Section 2: Definitions
 
@@ -279,7 +279,7 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 (c) The Disclosure document shall contain, at a minimum:
    1. A description of the Issuer's business, history, and principal assets.
-   2. Audited financial statements prepared in accordance with a recognized accounting standard, audited by an independent auditor accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010).
+   2. Audited financial statements prepared in accordance with a recognized accounting standard, audited by an independent auditor accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010).
    3. A statement of the material risks of the investment.
    4. The intended use of the proceeds.
    5. The identity and background of the directors, officers, and principal holders of the Issuer.
@@ -304,13 +304,13 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 (c) The following Persons shall be liable jointly and severally with the Issuer under this Section. This applies where the misstatement or omission is in a part of the Disclosure document for which they are responsible. The liable Persons are: every Person who signed the Disclosure document, every director or officer of the Issuer at the time of filing. Every underwriter who purchased the Securities from the Issuer with a view to distribution. A Person other than the Issuer may avoid liability. To do so, the Person must establish that, after reasonable investigation, it had reasonable ground to believe and did believe that the statements made were true and that there was no material omission.
 
-(d) An auditor shall be liable under this Section for any material misstatement or omission in the audited financial statements that it certified. This applies where the auditor failed to conduct the audit in accordance with the applicable auditing standard. The standard must be accredited under the Conformity Assessment and Accreditation Act (Statute 3010).
+(d) An auditor shall be liable under this Section for any material misstatement or omission in the audited financial statements that it certified. This applies where the auditor failed to conduct the audit in accordance with the applicable auditing standard. The standard must be accredited under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010).
 
-(e) A purchaser shall be entitled to rescission. The purchaser may recover the consideration paid for the Security together with interest at ten percent per annum from the date of payment. This is less any income received. If the Security has been sold, the purchaser may recover damages equal to the purchase price less the proceeds of sale. The court may, in addition, award damages for any further Quantifiable Harm proved.
+(e) A purchaser shall be entitled to rescission. The purchaser may recover the consideration paid for the Security together with interest at ten percent per year from the date of payment. This is less any income received. If the Security has been sold, the purchaser may recover damages equal to the purchase price less the proceeds of sale. The court may, in addition, award damages for any further Quantifiable Harm proved.
 
 (f) No contractual term may exclude or limit the liability of an Issuer under this Section.
 
-(g) The liability established by this Section is in addition to. Does not displace, any right of action for fraud under Article 1 of the Constitution, the Consumer Protection Act (Statute 3003), or the general law of contract and tort.
+(g) The liability established by this Section is in addition to. Does not displace, any right of action for fraud under Constitution, Article 1, the Consumer Protection Act (Ordinary Statute 3003), or the general law of contract and tort.
 
 ### Section 5: Exchanges and Self-Regulation
 
@@ -318,11 +318,11 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 (b) Listing standards adopted by an Exchange shall be contractual terms between the Exchange and any Issuer that chooses to list. The Exchange shall be free to set standards that are more or less demanding than those of any other Exchange.
 
-(c) An Exchange may obtain voluntary certification of its surveillance, clearing, and settlement arrangements. The certification shall be from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010). Certification is voluntary. It creates no monopoly or privilege.
+(c) An Exchange may obtain voluntary certification of its surveillance, clearing, and settlement arrangements. The certification shall be from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010). Certification is voluntary. It creates no monopoly or privilege.
 
 (d) The rules of an Exchange shall be enforceable as contracts among the Exchange, its listed Issuers, and its participants. An Exchange may impose fines, suspend trading, or delist a Security in accordance with its published rules.
 
-(e) No Exchange shall be granted, and no law shall confer, any exclusive right to list or trade any class of Securities. Any agreement or conduct that restrains competition among Exchanges shall be governed by the Competition Act (Statute 3005).
+(e) No Exchange shall be granted, and no law shall confer, any exclusive right to list or trade any class of Securities. Any agreement or conduct that restrains competition among Exchanges shall be governed by the Competition Act (Ordinary Statute 3005).
 
 (f) An Exchange shall afford its participants a fair procedure, including notice and an opportunity to be heard, before imposing any sanction under its rules.
 
@@ -330,9 +330,9 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 (a) An investment fund shall operate by registration under Section 3 and by filing with the Registrar a statement of (i) its investment objectives and policies, (ii) its fee structure, (iii) the identity of its manager and custodian. (iv) the procedures for the issue and redemption of its units. No license shall be required to establish or operate an investment fund.
 
-(b) An investment fund shall appoint an independent custodian, being a bank under the Banking Resolution and Deposit Insurance Act (Statute 4001) or a trust company under the Trust Act (Statute 3007). Shall hold the assets of the fund segregated from the assets of the manager and the custodian. The assets of the fund shall be trust Property for the benefit of the unitholders.
+(b) An investment fund shall appoint an independent custodian, being a bank under the Banking Resolution and Deposit Insurance Act (Ordinary Statute 4001) or a trust company under the Trust Act (Ordinary Statute 3007). Shall hold the assets of the fund segregated from the assets of the manager and the custodian. The assets of the fund shall be trust Property for the benefit of the unitholders.
 
-(c) An investment fund shall procure an annual audit by an independent auditor accredited under the Conformity Assessment and Accreditation Act (Statute 3010).
+(c) An investment fund shall procure an annual audit by an independent auditor accredited under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010).
 
 (d) Units or shares issued by an investment fund are Securities for the purposes of this Act. A public offering of such units shall comply with Section 3.
 
@@ -342,11 +342,11 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 ### Section 7: Market Conduct
 
-(a) An Insider who purchases or sells a Security while in possession of material non-public information, in breach of a duty of trust or confidence owed to the Issuer, to the source of the information. To the other party to the transaction, commits fraud against the persons injured by the transaction and is liable to them under Article 1 of the Constitution and the Consumer Protection Act (Statute 3003).
+(a) An Insider who purchases or sells a Security while in possession of material non-public information, in breach of a duty of trust or confidence owed to the Issuer, to the source of the information. To the other party to the transaction, commits fraud against the Persons injured by the transaction and is liable to them under Constitution, Article 1 and the Consumer Protection Act (Ordinary Statute 3003).
 
 (b) A Person who communicates material non-public information to another Person, in breach of a duty as described in subsection (a). A Person who receives such information knowing of the breach, shall be jointly and severally liable with the Insider who traded.
 
-(c) The following conduct shall constitute market manipulation and shall be actionable as fraud against any person injured by it:
+(c) The following conduct shall constitute market manipulation and shall be actionable as fraud against any Person injured by it:
    1. Entering orders, or engaging in transactions, that do not involve a change of beneficial ownership and whose purpose is to give a misleading appearance of active trading or of a price level.
    2. Entering orders without the intention to execute them, in order to disrupt the orderly functioning of the market or to mislead other participants as to supply or demand.
    3. Conduct, alone or with others, intended to corner or squeeze the supply of a Security so as to control its price.
@@ -366,25 +366,25 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 (c) Foreign Issuers and foreign investors shall enjoy national treatment and most-favored-nation treatment equal to that accorded to domestic Issuers and investors. No additional filing, fee, or condition shall be imposed on them by reason only of their foreign status.
 
-(d) Judgments, arbitral awards, and regulatory information relating to Securities obtained from a jurisdiction of equivalent standing shall be recognized and enforced in accordance with the Civil Procedure Act (Statute 2001).
+(d) Judgments, arbitral awards, and regulatory information relating to Securities obtained from a jurisdiction of equivalent standing shall be recognized and enforced in accordance with the Civil Procedure Act (Ordinary Statute 2001).
 
 ### Section 9: Relationship to Other Law
 
-(a) Securities fraud, market manipulation, and unfair contract terms remain actionable under Article 1 of the Constitution and the Consumer Protection Act (Statute 3003), and this Act supplements, and does not displace, those remedies.
+(a) Securities fraud, market manipulation, and unfair contract terms remain actionable under Constitution, Article 1 and the Consumer Protection Act (Ordinary Statute 3003), and this Act supplements, and does not displace, those remedies.
 
-(b) Anti-competitive conduct by an Exchange, an Issuer, a fund, or any participant shall be governed by the Competition Act (Statute 3005).
+(b) Anti-competitive conduct by an Exchange, an Issuer, a fund, or any participant shall be governed by the Competition Act (Ordinary Statute 3005).
 
 (c) The beneficial ownership disclosure of Issuers and the prevention of money laundering in Securities transactions shall be governed by the Financial Integrity Act (Organic Statute 709).
 
-(d) The insolvency of an Issuer, an Exchange, or an investment fund shall be governed by the Bankruptcy and Insolvency Act (Statute 3002).
+(d) The insolvency of an Issuer, an Exchange, or an investment fund shall be governed by the Bankruptcy and Insolvency Act (Ordinary Statute 3002).
 
-(e) Custody and trust arrangements under this Act shall be governed by the Trust Act (Statute 3007). Security interests in Securities by the Secured Transactions Act (Statute 3009).
+(e) Custody and trust arrangements under this Act shall be governed by the Trust Act (Ordinary Statute 3007). Security interests in Securities by the Secured Transactions Act (Ordinary Statute 3009).
 
 (f) The legal form and registration of an Issuer, an Exchange. A fund as a business Entity shall be governed by the Business Entities and Registration Act (Organic Statute 711).
 
-(g) Disputes arising under this Act may be resolved by arbitration in accordance with the Civil Procedure Act (Statute 2001). Disputes between a foreign investor and the Republic may be resolved under the Investor Dispute Chamber Act (Statute 2003).
+(g) Disputes arising under this Act may be resolved by arbitration in accordance with the Civil Procedure Act (Ordinary Statute 2001). Disputes between a foreign investor and the Republic may be resolved under the Investor Dispute Chamber Act (Ordinary Statute 2003).
 
-(h) Nothing in this Act overrides any right guaranteed by Article 2 of the Constitution.
+(h) Nothing in this Act overrides any right guaranteed by Constitution, Article 2.
 
 ### Section 10: Penalties
 
@@ -394,7 +394,7 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 (c) A Person who misappropriates assets held in custody under Section 4 commits an offense. The same applies to misappropriation under Section 6. The Person is liable on conviction to imprisonment for a term not exceeding ten years. The Person is also liable to civil liability for the full amount misappropriated.
 
-(d) Penalties under this Section are in addition to civil liability for Quantifiable Harm under Article 1 of the Constitution. The penalties do not displace that civil liability.
+(d) Penalties under this Section are in addition to civil liability for Quantifiable Harm under Constitution, Article 1. The penalties do not displace that civil liability.
 
 (e) Proceedings for an offense under this Section shall be commenced within five years. The period runs from the date on which the offense was discovered. It also runs from the date on which the offense reasonably should have been discovered.
 
@@ -414,7 +414,7 @@ The National Council shall publish a review report.
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article 6 (Economic Framework) of the Constitution. Its purpose is to enable the formation and operation of markets for insurance, including marine, cargo, liability, life, property, and reinsurance business. It does so through a regime of solvency disclosure certified by private actuaries. It also protects policyholder funds through segregation and trust requirements. No Person shall be required to obtain a license or product approval to act as an Insurer, to set premium rates, or to issue a policy form. No regulatory agency or commissioner of insurance shall be established by this Act.
+This Act is enacted pursuant to the authority of Constitution, Article 6. Its purpose is to enable the formation and operation of markets for insurance, including marine, cargo, liability, life, Property, and reinsurance business. It does so through a regime of solvency disclosure certified by private actuaries. It also protects policyholder funds through segregation and trust requirements. No Person shall be required to obtain a license or product approval to act as an Insurer, to set premium rates, or to issue a policy form. No regulatory agency or commissioner of insurance shall be established by this Act.
 
 ### Section 2: Definitions
 
@@ -432,7 +432,7 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 (g) "Solvency margin" means the excess of the assets of an Insurer over its Technical provisions and other identifiable liabilities.
 
-(h) "Actuary" means a Person accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010) to certify the solvency of Insurers.
+(h) "Actuary" means a Person accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010) to certify the solvency of Insurers.
 
 (i) "Intermediary" means a Person, other than an Insurer, who arranges, advises on. Places contracts of insurance between an Insurer and a Policyholder, and includes brokers and agents.
 
@@ -453,11 +453,11 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 ### Section 4: Policyholder Protection
 
-(a) An Insurer shall hold all Premiums received in trust for the benefit of Policyholders. The Insurer shall also hold all assets backing its Technical provisions in trust. These funds shall be segregated from the assets of the Insurer and of its shareholders. These funds shall be held in a trust account with an independent custodian. The custodian must be a bank under the Banking Resolution and Deposit Insurance Act (Statute 4001). Alternatively, the custodian must be a trust company under the Trust Act (Statute 3007).
+(a) An Insurer shall hold all Premiums received in trust for the benefit of Policyholders. The Insurer shall also hold all assets backing its Technical provisions in trust. These funds shall be segregated from the assets of the Insurer and of its shareholders. These funds shall be held in a trust account with an independent custodian. The custodian must be a bank under the Banking Resolution and Deposit Insurance Act (Ordinary Statute 4001). Alternatively, the custodian must be a trust company under the Trust Act (Ordinary Statute 3007).
 
-(b) The assets backing Technical provisions shall consist only of the following. First, cash. Second, deposits with a solvent bank. Third, negotiable instruments issued or governed under the Negotiable Instruments and Payment Systems Act (Statute 4005). Fourth, government bonds. Fifth, readily marketable securities.
+(b) The assets backing Technical provisions shall consist only of the following. First, cash. Second, deposits with a solvent bank. Third, negotiable instruments issued or governed under the Negotiable Instruments and Payment Systems Act (Ordinary Statute 4005). Fourth, government bonds. Fifth, readily marketable securities.
 
-(c) The trust funds and segregated assets described in this Section shall not form part of the estate of an insolvent Insurer. They shall be distributed to Policyholders in priority to all other creditors. This distribution shall be in accordance with the Trust Act (Statute 3007) and Section 8 of this Act.
+(c) The trust funds and segregated assets described in this Section shall not form part of the estate of an insolvent Insurer. They shall be distributed to Policyholders in priority to all other creditors. This distribution shall be in accordance with the Trust Act (Ordinary Statute 3007) and Section 8 of this Act.
 
 (d) An Insurer shall publish in the public insurance registry, within thirty days of the end of each calendar quarter, a statement of the balance and composition of the trust accounts held under this Section.
 
@@ -476,13 +476,13 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 (c) An equivalence determination under this Section shall be informational only. It shall not constitute an approval of any Insurer. It also shall not constitute an approval of any product.
 
-(d) Insolvency proceedings may occur in a cross-border Insurer's home jurisdiction. Such proceedings shall be recognized in the Republic. Recognition is in accordance with the Bankruptcy and Insolvency Act (Statute 3002). It is also in accordance with the Civil Procedure Act (Statute 2001).
+(d) Insolvency proceedings may occur in a cross-border Insurer's home jurisdiction. Such proceedings shall be recognized in the Republic. Recognition is in accordance with the Bankruptcy and Insolvency Act (Ordinary Statute 3002). It is also in accordance with the Civil Procedure Act (Ordinary Statute 2001).
 
 ### Section 6: Intermediaries
 
-(a) No license shall be required to act as an Intermediary. An Intermediary may obtain voluntary certification of competence from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010).
+(a) No license shall be required to act as an Intermediary. An Intermediary may obtain voluntary certification of competence from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010).
 
-(b) An Intermediary owes the Policyholder a duty to act with reasonable care and skill, to disclose all commissions received in connection with the contract. To place the contract on terms no less favorable than those reasonably available in the market. Breach of this duty shall be actionable as a breach of contract and as fraud under the Consumer Protection Act (Statute 3003).
+(b) An Intermediary owes the Policyholder a duty to act with reasonable care and skill, to disclose all commissions received in connection with the contract. To place the contract on terms no less favorable than those reasonably available in the market. Breach of this duty shall be actionable as a breach of contract and as fraud under the Consumer Protection Act (Ordinary Statute 3003).
 
 (c) A Premium received by an Intermediary shall be held in trust for the Insurer and shall be remitted to the trust account of the Insurer under Section 4 within fifteen days of receipt.
 
@@ -498,7 +498,7 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 ### Section 8: Insolvency
 
-(a) The insolvency of an Insurer shall be administered under the Bankruptcy and Insolvency Act (Statute 3002). This is subject to the priority and exclusion from the estate provided by Section 4 of this Act.
+(a) The insolvency of an Insurer shall be administered under the Bankruptcy and Insolvency Act (Ordinary Statute 3002). This is subject to the priority and exclusion from the estate provided by Section 4 of this Act.
 
 (b) The trust funds and segregated assets held under Section 4 shall be applied first to discharge the obligations of the Insurer to its Policyholders. Only the residue, if any, shall enter the estate of the Insurer for the benefit of general creditors.
 
@@ -506,23 +506,23 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 ### Section 9: Relationship to Other Law
 
-(a) Trust accounts and segregated assets under this Act shall be governed as trusts by the Trust Act (Statute 3007).
+(a) Trust accounts and segregated assets under this Act shall be governed as trusts by the Trust Act (Ordinary Statute 3007).
 
-(b) Banks and trust companies acting as custodians under this Act shall be governed by the Banking Resolution and Deposit Insurance Act (Statute 4001) and the Trust Act (Statute 3007), respectively.
+(b) Banks and trust companies acting as custodians under this Act shall be governed by the Banking Resolution and Deposit Insurance Act (Ordinary Statute 4001) and the Trust Act (Ordinary Statute 3007), respectively.
 
-(c) Unfair terms and fraudulent statements in the marketing of insurance shall be actionable under the Consumer Protection Act (Statute 3003).
+(c) Unfair terms and fraudulent statements in the marketing of insurance shall be actionable under the Consumer Protection Act (Ordinary Statute 3003).
 
-(d) Anti-competitive conduct in insurance markets shall be governed by the Competition Act (Statute 3005).
+(d) Anti-competitive conduct in insurance markets shall be governed by the Competition Act (Ordinary Statute 3005).
 
 (e) The prevention of money laundering in insurance and the beneficial ownership of Insurers shall be governed by the Financial Integrity Act (Organic Statute 709).
 
 (f) The legal form and registration of an Insurer as a business Entity shall be governed by the Business Entities and Registration Act (Organic Statute 711).
 
-(g) Disputes arising under this Act may be resolved by arbitration in accordance with the Civil Procedure Act (Statute 2001).
+(g) Disputes arising under this Act may be resolved by arbitration in accordance with the Civil Procedure Act (Ordinary Statute 2001).
 
-(h) Negotiable instruments held as assets under Section 4 shall be governed by the Negotiable Instruments and Payment Systems Act (Statute 4005).
+(h) Negotiable instruments held as assets under Section 4 shall be governed by the Negotiable Instruments and Payment Systems Act (Ordinary Statute 4005).
 
-(i) Nothing in this Act overrides any right guaranteed by Article 2 of the Constitution.
+(i) Nothing in this Act overrides any right guaranteed by Constitution, Article 2.
 
 ### Section 10: Penalties
 
@@ -532,7 +532,7 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 (c) A Person who misappropriates trust funds held under this Act commits an offense. The Person is liable on conviction to imprisonment for a term not exceeding ten years. The Person is also liable to civil liability for the full amount misappropriated.
 
-(d) Penalties under this Section are in addition to civil liability for Quantifiable Harm under Article 1 of the Constitution. The penalties do not displace that civil liability.
+(d) Penalties under this Section are in addition to civil liability for Quantifiable Harm under Constitution, Article 1. The penalties do not displace that civil liability.
 
 (e) Proceedings for an offense under this Section shall be commenced within five years. The period runs from the date on which the offense was discovered. It also runs from the date on which the offense reasonably should have been discovered.
 
@@ -556,7 +556,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article 6 (Economic Framework) of the Constitution. Its purpose is to establish the legal framework for negotiable instruments, electronic records and signatures, letters of credit, and payment systems. The framework is based on the following principles. First, instruments are freely transferable. Second, electronic records are equivalent in law to records on paper. Third, a letter of credit is independent of the contract under which it arises. Fourth, the operation of a payment system is a matter of contract among its participants. No Person shall be required to obtain a license to operate a payment system, to process payments, to transmit money, or to issue stored value. The only exceptions are the filing, segregation, and conduct obligations set out in this Act.
+This Act is enacted pursuant to the authority of Constitution, Article 6. Its purpose is to establish the legal framework for negotiable instruments, electronic records and signatures, letters of credit, and payment systems. The framework is based on the following principles. First, instruments are freely transferable. Second, electronic records are equivalent in law to records on paper. Third, a letter of credit is independent of the contract under which it arises. Fourth, the operation of a payment system is a matter of contract among its participants. No Person shall be required to obtain a license to operate a payment system, to process payments, to transmit money, or to issue stored value. The only exceptions are the filing, segregation, and conduct obligations set out in this Act.
 
 ### Section 2: Definitions
 
@@ -624,7 +624,7 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 (f) An Instrument may be issued in electronic form. It may also be transferred in electronic form. It may also be presented in electronic form. The Instrument shall be treated as negotiable under one condition. The condition concerns the system on which it is recorded. The system must permit the unique identification of the Person entitled to the Instrument. The system must also permit the secure transfer of that entitlement. The transfer must be from one Person to another.
 
-(g) A Person may obtain voluntary certification. The certification concerns the reliability of its Electronic signature services. The certification must come from a body. The body must be accredited by the National Accreditation Body. Accreditation is under the Conformity Assessment and Accreditation Act (Statute 3010). Use of a certified service is voluntary. The use creates no monopoly.
+(g) A Person may obtain voluntary certification. The certification concerns the reliability of its Electronic signature services. The certification must come from a body. The body must be accredited by the National Accreditation Body. Accreditation is under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010). Use of a certified service is voluntary. The use creates no monopoly.
 
 (h) An Electronic record satisfies any requirement that a record be retained. This applies under one condition. The condition is that the record is retained in a certain form. The form must permit its reproduction. The form must also permit reference. The retention must be for the period required by law.
 
@@ -656,11 +656,11 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 (e) Execution of a payment order in favor of a beneficiary is completed when the beneficiary's bank accepts the order for the account of the beneficiary, at which time the beneficiary's bank becomes indebted to the beneficiary for the amount of the order.
 
-(f) Funds received from a sender for the purpose of transmission shall be held in trust for the beneficiary, segregated from the assets of the Payment system operator and of any intermediary Participant, in accordance with the Trust Act (Statute 3007).
+(f) Funds received from a sender for the purpose of transmission shall be held in trust for the beneficiary, segregated from the assets of the Payment system operator and of any intermediary Participant, in accordance with the Trust Act (Ordinary Statute 3007).
 
-(g) The right of a sender to reverse or recall a payment order. The right of a beneficiary to charge back a transaction, shall be determined by the rules of the Payment system concerned and, in a consumer transaction, by the Consumer Protection Act (Statute 3003).
+(g) The right of a sender to reverse or recall a payment order. The right of a beneficiary to charge back a transaction, shall be determined by the rules of the Payment system concerned and, in a consumer transaction, by the Consumer Protection Act (Ordinary Statute 3003).
 
-(h) Settlement of obligations among Participants may be effected across correspondent accounts among participating banks, across the books of a clearing arrangement agreed by Participants. Across accounts at the Central Bank. No Person shall be compelled to settle through the Central Bank. The Central Bank shall hold no monopoly over the provision of settlement.
+(h) Settlement of obligations among Participants may be effected across correspondent accounts among participating banks, across the books of a clearing arrangement agreed by Participants. Across accounts at the Currency Board. No Person shall be compelled to settle through the Currency Board. The Currency Board shall hold no monopoly over the provision of settlement.
 
 (i) Each Payment system shall publish in the public payment systems registry maintained by the Registrar its name, its Participants. A reference to its published rules. The publication shall be informational and shall not constitute an approval of the system.
 
@@ -670,7 +670,7 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 (b) A netting arrangement under which the payment obligations owed among Participants are set off against one another shall be enforceable. Only the net balance shall be owing. In any insolvency of a Participant, only the net balance shall be owing.
 
-(c) Collateral pledged by a Participant to secure its obligations under a Payment system. This includes including to the Central Bank where it provides settlement, shall be protected from recovery in any insolvency of the Participant to the extent of the obligation secured.
+(c) Collateral pledged by a Participant to secure its obligations under a Payment system, including collateral pledged to the Currency Board where it provides settlement, shall be protected from recovery in any insolvency of the Participant to the extent of the obligation secured.
 
 (d) A transfer that has become final under this Section shall not be reversed or recovered except on proof, by clear and convincing evidence. The transfer was effected by fraud.
 
@@ -684,27 +684,27 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 (d) Equivalence under this Section shall be published by the National Council for information. Publication shall not constitute an approval of any instrument, signature, or institution.
 
-(e) Judgments and arbitral awards obtained in a jurisdiction of equivalent standing shall be recognized and enforced. Recognition applies to judgments and awards relating to instruments and Fund transfers. The recognition and enforcement shall occur in accordance with the Civil Procedure Act (Statute 2001).
+(e) Judgments and arbitral awards obtained in a jurisdiction of equivalent standing shall be recognized and enforced. Recognition applies to judgments and awards relating to instruments and Fund transfers. The recognition and enforcement shall occur in accordance with the Civil Procedure Act (Ordinary Statute 2001).
 
 ### Section 9: Relationship to Other Law
 
-(a) Funds held in trust under this Act shall be governed as trusts by the Trust Act (Statute 3007).
+(a) Funds held in trust under this Act shall be governed as trusts by the Trust Act (Ordinary Statute 3007).
 
-(b) Banks acting as drawees, issuers of Letters of credit, or settlement banks shall be governed by the Banking Resolution and Deposit Insurance Act (Statute 4001).
+(b) Banks acting as drawees, issuers of Letters of credit, or settlement banks shall be governed by the Banking Resolution and Deposit Insurance Act (Ordinary Statute 4001).
 
-(c) Consumer transactions effected by means of instruments or Payment systems shall remain subject to the Consumer Protection Act (Statute 3003).
+(c) Consumer transactions effected by means of instruments or Payment systems shall remain subject to the Consumer Protection Act (Ordinary Statute 3003).
 
-(d) Anti-competitive conduct in the provision of Payment systems shall be governed by the Competition Act (Statute 3005).
+(d) Anti-competitive conduct in the provision of Payment systems shall be governed by the Competition Act (Ordinary Statute 3005).
 
 (e) The prevention of money laundering through Payment systems and instruments shall be governed by the Financial Integrity Act (Organic Statute 709).
 
-(f) Security interests taken in Instruments shall be governed by the Secured Transactions Act (Statute 3009).
+(f) Security interests taken in Instruments shall be governed by the Secured Transactions Act (Ordinary Statute 3009).
 
 (g) The legal form and registration of an operator of a Payment system as a business Entity shall be governed by the Business Entities and Registration Act (Organic Statute 711).
 
-(h) Disputes arising under this Act may be resolved by arbitration in accordance with the Civil Procedure Act (Statute 2001).
+(h) Disputes arising under this Act may be resolved by arbitration in accordance with the Civil Procedure Act (Ordinary Statute 2001).
 
-(i) Nothing in this Act overrides any right guaranteed by Article 2 of the Constitution.
+(i) Nothing in this Act overrides any right guaranteed by Constitution, Article 2.
 
 ### Section 10: Penalties
 
@@ -714,7 +714,7 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 (c) A Person who fails to segregate funds as required by Section 6 shall be liable to a civil penalty. The penalty equals the median annual national income for each day of continued failure. The penalty is in addition to restoration of the funds.
 
-(d) Penalties under this Section are in addition to civil liability for Quantifiable Harm under Article 1 of the Constitution. The penalties do not displace that civil liability.
+(d) Penalties under this Section are in addition to civil liability for Quantifiable Harm under Constitution, Article 1. The penalties do not displace that civil liability.
 
 (e) Proceedings for an offense under this Section shall be commenced within five years. The period runs from the date on which the offense was discovered. It also runs from the date on which the offense reasonably should have been discovered.
 
@@ -732,8 +732,8 @@ This Act shall be reviewed by the National Council not later than five years aft
 - No Latin terms (`void`, not `void ab initio`. `appears on its face`, not `prima facie`. `in good faith`, not `bona fide`. `fraud as to the essential nature of the transaction`, not `fraud in the factum`).
 - No country references; mechanisms described in full prose. The country-neutral monetary unit `median annual national income` (already used in Organic Statute 700) replaces all currency thresholds.
 - `must not` used for direct prohibitions on state actors (Registrar, registration officials); `shall`/`No Person shall` elsewhere.
-- Defined terms capitalized on every use (Person, Property, Entity, Quantifiable Harm, Security, Issuer, Exchange, Investment fund, Insurer, Policyholder, Technical provisions, Solvency margin, Actuary, Intermediary, Instrument, Check, Holder, Holder in due course, Indorsement, Electronic record/signature, Letter of credit, Payment system, Participant, Fund transfer, Registrar, Central Bank, National Council, National Accreditation Body, Republic, Constitution).
-- Cross-references use the `the Y Act (Statute Z)` / `Section X of the Y Act (Statute Z)` / `Article 6 (Economic Framework) of the Constitution` format throughout. Statute 4004 forward-references Statute 4005 (both inserted together).
+- Defined terms capitalized on every use (Person, Property, Entity, Quantifiable Harm, Security, Issuer, Exchange, Investment fund, Insurer, Policyholder, Technical provisions, Solvency margin, Actuary, Intermediary, Instrument, Check, Holder, Holder in due course, Indorsement, Electronic record/signature, Letter of credit, Payment system, Participant, Fund transfer, Registrar, Currency Board, National Council, National Accreditation Body, Republic, Constitution).
+- Cross-references use the `the Y Act (Statute Z)` / `Section X of the Y Act (Statute Z)` / `Constitution, Article 6` format throughout. Ordinary Statute 4004 forward-references Ordinary Statute 4005 (both inserted together).
 - 11 sections per statute, each with lettered subsections, a Relationship to Other Law section. A five-year National Council Review section in the standard `(i)/(ii)/(iii)/(iv)` form.
 - No file was written.
 
@@ -743,13 +743,13 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 ### Section 1: Purpose and Scope
 
-This Act establishes the framework for several matters. These are telecommunications infrastructure. They also include interconnection. They also include number portability. They also include international frequency coordination. This Act complements the concession framework of the Authorization and Market Access Act (Organic Statute 707), Section 6(a). That Act establishes the spectrum auction and concession mechanism.
+This Act establishes the framework for several matters. These are telecommunications infrastructure. They also include interconnection. They also include number portability. They also include international frequency coordination. This Act complements the concession framework of the Authorization and Market Access Act (Organic Statute 707(6)(a)). That Act establishes the spectrum auction and concession mechanism.
 
 ### Section 2: Definitions
 
 In this Act:
 
-**(a)** "Spectrum Concession" means a time-limited authorization. The authorization is to transmit radio frequency energy within a defined band and geographic area. It is allocated by auction under Organic Statute 707, Section 6(a).
+**(a)** "Spectrum Concession" means a time-limited authorization. The authorization is to transmit radio frequency energy within a defined band and geographic area. It is allocated by auction under Organic Statute 707(6)(a).
 
 **(b)** "Carrier" means any Person that operates a telecommunications network.
 
@@ -759,7 +759,7 @@ In this Act:
 
 ### Section 3: Spectrum Concessions
 
-(a) Spectrum is a finite natural resource and shall not be treated as permanent property. Spectrum concessions shall be allocated by auction for a term of ten years. Fifteen years for bands designated as infrastructure-intensive by the National Council, in accordance with Organic Statute 707, Section 6(a).
+(a) Spectrum is a finite natural resource and shall not be treated as permanent Property. Spectrum concessions shall be allocated by auction for a term of ten years. Fifteen years for bands designated as infrastructure-intensive by the National Council, in accordance with Organic Statute 707(6)(a).
 
 (b) The concession holder shall pay an annual spectrum rent to the public fund. At the end of the term, the concession reverts for re-auction.
 
@@ -775,7 +775,7 @@ In this Act:
 
 (b) A Carrier shall not refuse to negotiate interconnection with another Carrier solely because the other is a competitor. No Carrier shall be compelled to enter into an agreement.
 
-(c) If Carriers cannot agree on interconnection terms within thirty days of a written request, either party may submit the dispute to binding arbitration under the Civil Procedure Act (Statute 2001).
+(c) If Carriers cannot agree on interconnection terms within thirty days of a written request, either party may submit the dispute to binding arbitration under the Civil Procedure Act (Ordinary Statute 2001).
 
 ### Section 5: Number Portability
 
@@ -783,7 +783,7 @@ A Consumer shall be entitled to retain the same telephone number when changing C
 
 ### Section 6: Consumer Protection
 
-Consumer protection in telecommunications is governed by the Consumer Protection Act (Statute 3003). A Carrier shall publish its rates, terms of service, and quality indicators in a standardized format.
+Consumer protection in telecommunications is governed by the Consumer Protection Act (Ordinary Statute 3003). A Carrier shall publish its rates, terms of service, and quality indicators in a standardized format.
 
 ### Section 7: International Coordination
 
@@ -791,7 +791,7 @@ The National Council shall coordinate with the International Telecommunication U
 
 ### Section 1: Purpose
 
-This Act establishes the framework for several matters. These are the recognition and enforcement of foreign court judgments. They also include the conduct of mediation. They also include conciliation as alternatives to arbitration. They also include the coordination of cross-border insolvency proceedings. This Act complements the Civil Procedure Act (Statute 2001). That Act governs arbitration. Arbitration is the primary dispute resolution mechanism.
+This Act establishes the framework for several matters. These are the recognition and enforcement of foreign court judgments. They also include the conduct of mediation. They also include conciliation as alternatives to arbitration. They also include the coordination of cross-border insolvency proceedings. This Act complements the Civil Procedure Act (Ordinary Statute 2001). That Act governs arbitration. Arbitration is the primary dispute resolution mechanism.
 
 ### Section 2: Definitions
 
@@ -801,9 +801,9 @@ In this Act:
 
 **(b)** "Reciprocal Jurisdiction" means a jurisdiction designated as reciprocal by the National Council under Section 6.
 
-**(c)** "Mediation" means a structured process. A neutral third person facilitates negotiation between parties. The goal is to reach a voluntary agreement.
+**(c)** "Mediation" means a structured process. A neutral third Person facilitates negotiation between parties. The goal is to reach a voluntary agreement.
 
-**(d)** "Conciliation" means a process similar to Mediation. The neutral third person may also propose terms of settlement.
+**(d)** "Conciliation" means a process similar to Mediation. The neutral third Person may also propose terms of settlement.
 
 **(e)** "Foreign Representative" means a Person authorized in a foreign insolvency proceeding. The Person administers the reorganization or liquidation of assets.
 
@@ -827,7 +827,7 @@ In this Act:
 
 (d) Settlement agreement. A settlement agreement reached in Mediation shall be a contract enforceable between the parties. A settlement agreement arising from a Mediation involving a Reciprocal Jurisdiction may be recorded with the court and enforced as a judgment.
 
-(e) Mediator qualifications. No license is required to act as a mediator. A mediator may obtain voluntary certification from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Statute 3010).
+(e) Mediator qualifications. No license is required to act as a mediator. A mediator may obtain voluntary certification from a body accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010).
 
 ### Section 5: Conciliation
 
@@ -839,11 +839,11 @@ Conciliation shall be governed by the same provisions as Mediation in Section 4,
 
 (b) Designation shall be automatic upon a determination. The determination is by the National Council. The Council must determine that the jurisdiction grants equivalent treatment. No bilateral treaty is required for designation.
 
-(c) A jurisdiction may not grant equivalent treatment. In that case, the jurisdiction shall not be designated as reciprocal. A jurisdiction may discriminate against persons of the Republic. Alternatively, it may discriminate against entities of the Republic. In that case, the jurisdiction also shall not be designated as reciprocal. Such jurisdiction must negotiate a bilateral agreement. The purpose is to obtain reciprocal treatment. No benefit under this Act shall be available to certain persons. The same applies to benefits under any other Act referencing Reciprocal Jurisdiction status. The persons or entities must be of a non-reciprocal jurisdiction.
+(c) A jurisdiction may not grant equivalent treatment. In that case, the jurisdiction shall not be designated as reciprocal. A jurisdiction may discriminate against Persons of the Republic. Alternatively, it may discriminate against entities of the Republic. In that case, the jurisdiction also shall not be designated as reciprocal. Such jurisdiction must negotiate a bilateral agreement. The purpose is to obtain reciprocal treatment. No benefit under this Act shall be available to certain Persons. The same applies to benefits under any other Act referencing Reciprocal Jurisdiction status. The Persons or entities must be of a non-reciprocal jurisdiction.
 
 ### Section 7: Cross-Border Insolvency Cooperation
 
-(a) This Section supplements Section 7 of the Bankruptcy and Insolvency Act (Statute 3002). Provides for the recognition of foreign insolvency proceedings.
+(a) This Section supplements Ordinary Statute 3002(7). Provides for the recognition of foreign insolvency proceedings.
 
 (b) A Foreign Representative shall have standing to appear before the domestic courts to seek recognition of a foreign main proceeding or a foreign non-main proceeding.
 
@@ -853,9 +853,9 @@ Conciliation shall be governed by the same provisions as Mediation in Section 4,
 
 ### Section 8: Relationship to Other Law
 
-(a) Arbitration remains the primary dispute resolution mechanism. The basis is the Civil Procedure Act (Statute 2001). This Act provides Mediation and Conciliation. These are additional voluntary alternatives.
+(a) Arbitration remains the primary dispute resolution mechanism. The basis is the Civil Procedure Act (Ordinary Statute 2001). This Act provides Mediation and Conciliation. These are additional voluntary alternatives.
 
-(b) Cross-border insolvency is governed by Statute 3002, Section 7. That provision is supplemented by Section 7 of this Act.
+(b) Cross-border insolvency is governed by Ordinary Statute 3002(7). That provision is supplemented by Section 7 of this Act.
 
 (c) The reciprocity designation under Section 6 of this Act shall serve as the master reciprocity framework. The framework applies to all other statutes. Those statutes must reference Reciprocal Jurisdiction status.
 
@@ -885,9 +885,9 @@ In this Act:
 
 ### Section 3: Credit Bureau Operation
 
-(a) No license is required to operate a Credit Bureau. A Credit Bureau may obtain voluntary certification from a body accredited by the National Accreditation Body under Statute 3010.
+(a) No license is required to operate a Credit Bureau. A Credit Bureau may obtain voluntary certification from a body accredited by the National Accreditation Body under Ordinary Statute 3010.
 
-(b) A Credit Bureau shall collect credit information only with the consent of the Consumer or from publicly available records. This includes including court judgments and bankruptcy filings.
+(b) A Credit Bureau shall collect credit information only with the consent of the Consumer or from publicly available records. This includes court judgments and bankruptcy filings.
 
 (c) A Credit Bureau shall maintain accurate records and shall correct any inaccuracy within fifteen days of notification by the affected Consumer.
 
@@ -905,7 +905,7 @@ In this Act:
 
 (a) A Debt Collector shall not: (i) contact a debtor at the debtor's workplace if the debtor has requested that workplace contact cease, (ii) contact a debtor before sunrise or after sunset without the debtor's consent, (iii) use threats, intimidation, obscene language, or false representations, (iv) contact a debtor known to be represented by counsel except through counsel. (v) contact third parties about the debt except to locate the debtor.
 
-(b) A Debt Collector who violates this Section is liable to the debtor for actual damages plus a civil penalty of up to one thousand dollars per violation, recoverable in the courts.
+(b) A Debt Collector who violates this Section is liable to the debtor for actual damages plus a civil penalty of up to two percent of the median annual national income per violation, recoverable in the courts.
 
 (c) A debtor may request verification of the debt in writing within thirty days of first contact. The Debt Collector shall cease collection until verification is provided.
 
@@ -915,9 +915,9 @@ A Credit Bureau or Debt Collector that knowingly or negligently reports false in
 
 ### Section 7: Relationship to Other Law
 
-(a) Personal data in credit reports is also governed by the Data Protection and Privacy Act (Statute 3004).
+(a) Personal data in credit reports is also governed by the Data Protection and Privacy Act (Ordinary Statute 3004).
 
-(b) Consumer protection aspects are governed by the Consumer Protection Act (Statute 3003).
+(b) Consumer protection aspects are governed by the Consumer Protection Act (Ordinary Statute 3003).
 
 ### Section 8: Review
 
@@ -927,56 +927,259 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 ## Statute 4008: Cybersecurity Act
 
-### Section 1: Purpose
+### Section 1: Purpose and Constitutional Authority
 
-This Act establishes the framework for cybersecurity standards. It also covers critical infrastructure protection and incident response. The framework is based on voluntary standards. It imposes strict liability for negligently caused harm. There shall be no government backdoor access to private systems.
+(a) This Act is enacted under Constitution, Article 1. The non-aggression principle requires the prevention of force and fraud, including attacks on information systems that cause Quantifiable Harm. This Act is also enacted under Constitution, Article 6. Article 6 authorizes regulation of economic activity limited to enforcement of the non-aggression principle.
+
+(b) This Act establishes the framework for cybersecurity, Critical Infrastructure protection, and incident response. The framework rests on three principles. First, cybersecurity standards shall be voluntary and industry-developed. Second, Operators shall bear strict liability for Quantifiable Harm caused by their failure to maintain reasonable cybersecurity measures. Third, no law shall require a backdoor or weakened encryption in any information system.
+
+(c) This Act does not create a government cybersecurity agency. The National Council's role under this Act is limited to designating Critical Infrastructure under Section 3, maintaining the confidential incident registry under Section 6, receiving breach notifications under Sections 6 and 7, and designating the international point of contact under Section 18. All operational incident response coordination shall be carried out by private Persons through contracts, voluntary councils, and accredited certification bodies.
 
 ### Section 2: Definitions
 
 In this Act:
-(a) "Critical Infrastructure" means systems and assets, whether physical or virtual. Disruption of these systems or assets would cause Quantifiable Harm. The harm may be to national security, economic stability, public health, or public safety. Critical Infrastructure includes energy grids, water supply systems, and telecommunications networks. It also includes financial market infrastructure and transport systems.
-(b) "Cybersecurity Incident" means an event that compromises the confidentiality, integrity, or availability of information or information systems.
+
+(a) "Critical Infrastructure" means systems and assets, whether physical or virtual, so vital that their disruption would cause Quantifiable Harm to National Security, economic stability, public health, or public safety. Critical Infrastructure includes electricity generation and transmission, water supply, wastewater treatment, natural gas and petroleum pipelines, telecommunications networks, financial market infrastructure, rail and air transport systems, and hospital information systems.
+
+(b) "Cybersecurity Incident" means an event that compromises the confidentiality, integrity, or availability of information or information systems. The event must be caused by unauthorized access, use, disclosure, alteration, destruction, or denial of service.
+
 (c) "Operator" means a Person that owns or operates Critical Infrastructure.
 
-### Section 3: Voluntary Standards
+(d) "Entity" means any natural Person or legal Person, including sole proprietors, partnerships, corporations, trusts, and nonprofit organizations.
 
-(a) Cybersecurity standards shall be voluntary. The standards shall be developed by industry. They shall be certified by certain bodies. These are bodies accredited by the National Accreditation Body. Accreditation is under the Conformity Assessment and Accreditation Act (Statute 3010).
+(e) "Major Incident" means a Cybersecurity Incident that affects more than ten thousand Persons, that disrupts a critical national function for more than twenty-four hours, or that causes Quantifiable Harm exceeding five million dollars.
 
-(b) No Person shall be required to adopt specific cybersecurity measures by law. The same applies to requirements by regulation. The market shall determine the appropriate level of cybersecurity for each Entity. This occurs through insurance underwriting. It also occurs through contractual requirements.
+(f) "Catastrophic Incident" means a Cybersecurity Incident that presents an ongoing threat to human life, National Security, or the integrity of the financial system.
 
-(c) An Entity that obtains cybersecurity certification may advertise this fact as a market signal.
+(g) "Vulnerability" means a weakness in an information system, system security procedure, internal control, or implementation that could be exploited by a threat source.
 
-### Section 4: Critical Infrastructure Incident Reporting
+(h) "Critical Vulnerability" means a Vulnerability that, if exploited, could allow an attacker to take remote control of an affected system, execute arbitrary code, or cause a Cybersecurity Incident affecting Critical Infrastructure.
 
-(a) An Operator that experiences a Cybersecurity Incident causing or likely to cause Quantifiable Harm to Persons other than the Operator shall notify the affected Persons without undue delay. Shall notify the National Council within seventy-two hours of becoming aware of the incident.
+(i) "Supply Chain Compromise" means a Cybersecurity Incident that originates in a component, service, or update supplied to an Operator by a third party, where the incident is introduced before the Operator receives the component, service, or update.
 
-(b) The notification shall describe the nature of the incident, the estimated scope of affected Persons. The measures taken to mitigate the harm. The notification shall be confidential and shall not be published by the National Council without the consent of the Operator. Necessary to protect the public from ongoing harm.
+(j) "Sector Coordinating Council" means a voluntary private-sector body convened under Section 5 to coordinate cybersecurity within a defined industry sector.
 
-(c) The National Council shall maintain a confidential registry of reported incidents for the purpose of identifying systemic threats and coordinating response. The registry shall not be accessible to the public.
+(k) "National Cybersecurity Incident Response Team" means the private-sector coordinating body described in Section 8.
 
-### Section 5: Strict Liability
+(l) "Security Researcher" means a natural Person who, in good faith and without authorization from the Operator, identifies, tests, or reports a Vulnerability in an information system for the purpose of improving security.
 
-(a) An Operator is strictly liable for Quantifiable Harm caused to another Person. The harm must be caused by a Cybersecurity Incident. The incident must result from the Operator's failure to maintain reasonable cybersecurity measures. The standard of reasonableness shall be determined by reference to the voluntary standards published under Section 3.
+(m) "National Accreditation Body" means the body designated under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010).
 
-(b) An Operator that has obtained and maintained current certification under Section 3 shall be entitled to a presumption of reasonable care in any tort action under this Section.
+### Section 3: Critical Infrastructure Designation
 
-### Section 6: No Government Backdoor
+(a) The National Council shall designate systems and assets as Critical Infrastructure by ordinance. A designation shall state with specificity the systems or assets covered. A designation shall state the factual basis for concluding that disruption would cause Quantifiable Harm to National Security, economic stability, public health, or public safety.
+
+(b) The National Council shall designate systems or assets in the following sectors when the threshold in subsection (a) is met: electricity generation and transmission; water supply and wastewater treatment; natural gas and petroleum pipelines; telecommunications; financial market infrastructure; rail, maritime, and air transport; and hospital and public health information systems.
+
+(c) The National Council shall review every designation under this Section at least once each calendar year. The National Council may withdraw a designation when the factual basis under subsection (a) no longer applies.
+
+(d) A Person whose system or asset is designated under this Section may challenge the designation in the Administrative Court. The Administrative Court shall set aside a designation that is not supported by evidence that disruption would cause Quantifiable Harm within the meaning of subsection (a).
+
+(e) The National Council shall publish a single consolidated list of all Critical Infrastructure designations. The list shall be updated within fifteen days of any addition, withdrawal, or modification.
+
+### Section 4: Voluntary Standards
+
+(a) Cybersecurity standards shall be voluntary. The standards shall be developed by industry. They shall be certified by bodies accredited by the National Accreditation Body. Accreditation shall be issued under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010).
+
+(b) No Person shall be required by law, regulation, or condition of doing business to adopt specific cybersecurity measures. The appropriate level of cybersecurity for each Entity shall be determined through insurance underwriting, contractual requirements, and customer choice.
+
+(c) An Entity that obtains cybersecurity certification under this Section may advertise that fact as a market signal. An Entity shall not advertise certification that has lapsed, been revoked, or was never granted. False advertising of certification shall be governed by the Consumer Protection Act (Ordinary Statute 3003).
+
+(d) Certification bodies accredited under this Section shall publish their certification criteria. They shall publish the identity of certified Entities within thirty days of granting certification.
+
+### Section 5: Sector Coordinating Councils
+
+(a) Operators in a defined industry sector may convene a Sector Coordinating Council. A Sector Coordinating Council shall be open to every Operator in the sector on nondiscriminatory terms.
+
+(b) A Sector Coordinating Council may develop sector-specific guidance, conduct tabletop exercises, share information regarding threats and incidents, and coordinate responses to widespread Cybersecurity Incidents affecting its sector.
+
+(c) A Sector Coordinating Council shall adopt written bylaws. The bylaws shall include membership criteria, decision-making procedures, and conflict-of-interest rules.
+
+(d) A Sector Coordinating Council shall not collectively fix prices, allocate markets, or engage in conduct prohibited by the Competition Act (Ordinary Statute 3005).
+
+(e) The National Council may not require an Operator to join a Sector Coordinating Council. The National Council shall not provide funding to a Sector Coordinating Council.
+
+### Section 6: Critical Infrastructure Incident Reporting
+
+(a) An Operator that experiences a Cybersecurity Incident causing, or likely to cause, Quantifiable Harm to Persons other than the Operator shall notify the affected Persons without undue delay. The Operator shall notify the National Council within seventy-two hours of becoming aware of the incident.
+
+(b) The notification shall describe the nature of the incident, the estimated scope of affected Persons, and the measures taken to mitigate the harm. The notification shall be confidential. The National Council shall not publish the notification without the consent of the Operator, except as required by Section 7.
+
+(c) The National Council shall maintain a confidential registry of reported incidents. The purpose of the registry is to identify systemic threats and to coordinate response. The registry shall not be accessible to the public.
+
+### Section 7: Breach Notification Escalation
+
+(a) For a Major Incident, the Operator shall notify the National Council within twenty-four hours of becoming aware of the incident. The Operator shall also notify the public within seventy-two hours by publishing a statement on its public website. The statement shall describe the nature of the incident, the categories of data affected, and the measures being taken.
+
+(b) For a Catastrophic Incident, the Operator shall notify the National Council immediately and without delay. The Operator shall notify the public within twelve hours of becoming aware of the incident.
+
+(c) Within thirty days of a Major Incident, the Operator shall submit to the National Council a written corrective action plan. The plan shall identify the root cause, the remediation steps completed, and the remediation steps remaining with target completion dates.
+
+(d) For a Catastrophic Incident, the Operator shall take immediate corrective action to contain the threat. The Operator shall submit a written corrective action plan within seven days of the incident.
+
+(e) The notification timelines in this Section are minimums. An Operator may give earlier notice at any time.
+
+(f) A good-faith notification under this Section shall not be treated as an admission of fault in any civil or criminal proceeding.
+
+### Section 8: Incident Response Coordination
+
+(a) The National Cybersecurity Incident Response Team shall serve as the private-sector coordinating body for response to Major Incidents and Catastrophic Incidents. The Team shall be convened through written agreement among the Sector Coordinating Councils.
+
+(b) The National Cybersecurity Incident Response Team shall maintain a roster of accredited private incident response firms. The Team may dispatch personnel from those firms to assist an affected Operator when the Operator consents in writing.
+
+(c) An Operator that shares information with the National Cybersecurity Incident Response Team, with a Sector Coordinating Council, or with another Operator regarding a Cybersecurity Incident shall be immune from civil liability for the shared information. Immunity under this subsection applies only to information shared in good faith for the purpose of preventing or mitigating harm. Immunity does not apply to the underlying Cybersecurity Incident itself, which remains governed by Section 12.
+
+(d) The National Cybersecurity Incident Response Team shall publish model information-sharing agreements. Operators may adopt these agreements to govern the sharing of threat indicators and defensive measures.
+
+(e) The National Council shall not commandeer private Persons or private property in responding to a Cybersecurity Incident. Any assistance by private Persons shall be voluntary and compensated at fair market rates when rendered at the request of the National Council.
+
+### Section 9: Vulnerability Disclosure
+
+(a) A Security Researcher who accesses an information system solely to identify, test, or report a Vulnerability shall be immune from civil and criminal liability, provided all of the following conditions are met:
+
+(1) the Security Researcher did not exfiltrate Personal Data as defined in the Data Protection and Privacy Act (Ordinary Statute 3004);
+
+(2) the Security Researcher did not disrupt the availability or integrity of the system beyond the minimum necessary to confirm the Vulnerability;
+
+(3) the Security Researcher reported the Vulnerability to the Operator within a reasonable time and did not publicly disclose the Vulnerability before the periods in subsection (d) had elapsed; and
+
+(4) the Security Researcher did not seek or accept any payment from any Person other than the Operator in exchange for information about the Vulnerability.
+
+(b) Each Operator shall publish a Vulnerability disclosure contact. The contact shall include at least one electronic mail address and one secure reporting channel.
+
+(c) An Operator that receives a Vulnerability report shall acknowledge receipt in writing within forty-eight hours.
+
+(d) The Operator and the Security Researcher shall observe a coordinated disclosure period of ninety days from the date of the Operator's written acknowledgement. During this period, the Security Researcher shall not publicly disclose the Vulnerability. The Operator shall use reasonable efforts to remediate the Vulnerability within the ninety-day period. The parties may extend the period by written agreement.
+
+(e) An Operator that receives a report of a Critical Vulnerability shall remediate the Critical Vulnerability within thirty days of the date of acknowledgement, unless remediation within that period is technically infeasible. Where remediation within thirty days is technically infeasible, the Operator shall implement an interim mitigation within fifteen days and shall document the technical basis for the extended timeline.
+
+(f) This Section does not require an Operator to remediate a Vulnerability that exists only in a system the Operator no longer supports, where the Operator has published an end-of-life notice for the system at least twelve months before the Vulnerability report.
+
+### Section 10: Supply Chain Security
+
+(a) Each Operator shall be responsible for assessing the cybersecurity risk presented by its vendors of hardware, software, and services used in the operation of Critical Infrastructure. The Operator shall document the assessment in writing.
+
+(b) An Operator shall maintain provenance documentation for each hardware component and software component used in Critical Infrastructure. The documentation shall identify the original manufacturer or publisher, the version, the source of acquisition, and the date of acquisition. The documentation shall be retained for the operational life of the component and for five years thereafter.
+
+(c) An Operator shall include minimum security terms in every contract with a third-party service provider that supports Critical Infrastructure. The minimum terms shall require the provider to promptly notify the Operator of any known Cybersecurity Incident affecting the provided service, to maintain a documented security program, and to cooperate in incident response under Section 8.
+
+(d) A Supply Chain Compromise shall be treated as a Cybersecurity Incident experienced by the Operator for purposes of Sections 6, 7, and 12. Notification timelines shall run from the moment the Operator knew or reasonably should have known of the Supply Chain Compromise.
+
+(e) An Operator shall not procure a single-source component for Critical Infrastructure where the loss of that component would disable the Critical Infrastructure for more than thirty days, unless the Operator maintains a documented contingency plan. The contingency plan shall identify the alternative source, the substitute component, or the degraded-mode operating procedure that would allow continued operation.
+
+### Section 11: Cryptography Standards
+
+(a) The prohibition on government-mandated backdoors and the limits on compelled decryption in Section 16 apply fully to cryptography standards and implementation. Nothing in this Section shall be read to weaken Section 16.
+
+(b) Industry may develop voluntary cryptography standards. Bodies accredited by the National Accreditation Body may certify compliance with those standards. An Entity that obtains certification may advertise that fact as a market signal.
+
+(c) The National Accreditation Body shall publish advisory guidelines on key management practices. The guidelines shall not be mandatory. An Operator's failure to follow the guidelines shall not, by itself, give rise to liability under Section 12.
+
+(d) The Sector Coordinating Councils shall publish advisory transition guidance for cryptography that may be vulnerable to attack by quantum computers. The guidance shall be advisory only. Nothing in this subsection shall require any Operator to replace existing cryptography.
+
+### Section 12: Strict Liability
+
+(a) An Operator is strictly liable for Quantifiable Harm caused to another Person by a Cybersecurity Incident. The Incident must result from the Operator's failure to maintain reasonable cybersecurity measures. The standard of reasonableness shall be determined by reference to the voluntary standards published under Section 4.
+
+(b) An Operator that has obtained and maintained current certification under Section 4 shall be entitled to a presumption of reasonable care in any civil action under this Section. The presumption may be rebutted by evidence that the Operator's actual practices deviated from the certified standard or that the certification was obtained by fraud.
+
+(c) A finding of strict liability under this Section does not depend on proof of negligence or fault. It is sufficient that the Operator's measures fell below the voluntary standard and that the shortfall caused the Quantifiable Harm.
+
+(d) The Operator's liability under this Section is several, not joint, when more than one Person contributes to the harm. Each Operator is liable only for the portion of the harm attributable to its own failure.
+
+(e) The Operator may seek contribution from any third party, including a vendor, supplier, or service provider, whose failure contributed to the Cybersecurity Incident.
+
+### Section 13: Enforcement and Remedies
+
+(a) A Person harmed by a violation of this Act may bring a civil action in the courts of general jurisdiction. The action may seek damages, declaratory relief, and injunctive relief.
+
+(b) An Operator that fails to report a reportable Cybersecurity Incident under Section 6 or Section 7 shall be liable to a civil penalty payable to the aggrieved Persons. The civil penalty shall not exceed one million dollars for each unreported incident.
+
+(c) A Person who advertises certification under Section 4 that the Person does not hold shall be liable under the Consumer Protection Act (Ordinary Statute 3003) and shall additionally be liable to any Person who relied on the false certification to the Person's detriment.
+
+(d) No criminal penalty shall attach to a violation of this Act. Cybercrime conduct that is also criminal shall be prosecuted under the Criminal Code (Ordinary Statute 2004) and the Criminal Procedure Act (Organic Statute 701).
+
+(e) Class actions and aggregate proceedings shall be governed by the Civil Procedure Act (Ordinary Statute 2001).
+
+### Section 14: Insurance and Audit Incentives
+
+(a) The National Council shall not regulate the terms or premiums of cybersecurity insurance. Underwriters shall be free to set premiums, coverage limits, exclusions, and conditions based on their assessment of risk.
+
+(b) Insurers offering cybersecurity insurance may require, as a condition of coverage, that an insured Entity obtain certification under Section 4. Such a requirement is a private contractual term, not a government mandate.
+
+(c) Independent auditors may assess an Operator's cybersecurity practices and issue reports. Auditors shall not be licensed by the government. Auditors shall be subject to civil liability under Section 12 where their negligent audit causes Quantifiable Harm to a Person who relied on the audit.
+
+(d) An Operator may use an audit report obtained in due diligence as evidence of reasonable care under Section 12. An audit report is not conclusive proof of reasonable care.
+
+### Section 15: Cybercrime Penalties Coordination
+
+(a) Conduct constituting a Cybersecurity Incident may also constitute an offense under the Criminal Code (Ordinary Statute 2004). Nothing in this Act limits or precludes criminal prosecution under that Code.
+
+(b) Where an offense under the Criminal Code targets Critical Infrastructure, the court shall treat the targeting as an aggravating factor for purposes of sentencing.
+
+(c) For purposes of cross-border Cybersecurity Incidents, jurisdiction shall lie in the national courts when any of the following conditions is met:
+
+(1) the Critical Infrastructure affected is located within the national territory;
+
+(2) the affected Persons include Persons present in the national territory at the time of the incident; or
+
+(3) the Cybersecurity Incident caused Quantifiable Harm within the national territory.
+
+(d) Each Operator shall preserve logs, system images, and other forensic evidence relevant to a Cybersecurity Incident for a minimum of ninety days from the date of the incident. The Operator shall preserve the evidence for a longer period when directed to do so by a court order issued upon a showing of probable cause.
+
+(e) Preservation and production of evidence under this Section shall comply with the procedural protections of the Criminal Procedure Act (Organic Statute 701) and the Data Protection and Privacy Act (Ordinary Statute 3004). Production of evidence shall be made only pursuant to a judicial warrant or a court order.
+
+### Section 16: No Government Backdoor
 
 (a) No law shall require a Person to design, build, or maintain a backdoor, key, or other access mechanism for government surveillance in any information system, software, or communications network.
 
-(b) No government authority shall compel a Person to weaken encryption, disclose encryption keys. Provide access to encrypted data except pursuant to a judicial warrant issued upon probable cause of a specific criminal offense.
+(b) No government authority shall compel a Person to weaken encryption, disclose encryption keys, or provide access to encrypted data, except pursuant to a judicial warrant issued upon probable cause of a specific criminal offense.
 
-### Section 7: Relationship to Other Law
+(c) A Person who refuses a government request that violates this Section shall have a complete defense against any civil, criminal, or administrative action arising from the refusal.
 
-(a) Data protection is governed by the Data Protection and Privacy Act (Statute 3004).
+### Section 17: Relationship to Other Law
 
-(b) E-commerce and platform liability are governed by the E-Commerce and Digital Trade Act (Statute 3013).
+(a) Data protection is governed by the Data Protection and Privacy Act (Ordinary Statute 3004). Where a Cybersecurity Incident involves Personal Data as defined in that Act, the Operator shall comply with both the breach notification requirements of this Act and the data breach notification requirements of Ordinary Statute 3004.
 
-(c) Cybercrime is governed by the Criminal Procedure Act (Organic Statute 701).
+(b) Cybercrime and criminal procedure are governed by the Criminal Code (Ordinary Statute 2004) and the Criminal Procedure Act (Organic Statute 701).
 
-### Section 8: Review
+(c) Consumer protection aspects of cybersecurity certification are governed by the Consumer Protection Act (Ordinary Statute 3003).
 
-This Act shall be reviewed by the National Council not later than five years after its effective date, with particular attention to the number and severity of reported incidents, the uptake of voluntary certification. The adequacy of the no-backdoor protection. The National Council shall publish a review report.
+(d) Conformity assessment and accreditation of certification bodies are governed by the Conformity Assessment and Accreditation Act (Ordinary Statute 3010).
+
+(e) Competition among Sector Coordinating Council members is governed by the Competition Act (Ordinary Statute 3005).
+
+(g) Where two provisions of this Act conflict, the more specific provision controls. Where this Act conflicts with Ordinary Statute 3004 or Organic Statute 701, the other statute controls.
+
+### Section 18: International Cooperation
+
+(a) The National Council shall designate a single point of contact for the purpose of receiving requests from foreign authorities regarding Cybersecurity Incidents with cross-border effects. The point of contact shall be a unit within the National Council and shall not be a new agency.
+
+(b) The point of contact shall transmit information to foreign authorities only when all of the following conditions are met:
+
+(1) the request is made in writing;
+
+(2) the underlying conduct would constitute a Cybersecurity Incident or a criminal offense under national law if committed within the national territory;
+
+(3) the transmitting Person has verified that the foreign authority will use the information only for the stated purpose;
+
+(4) the transmitting Person has determined that the disclosure is consistent with the Data Protection and Privacy Act (Ordinary Statute 3004); and
+
+(5) disclosure would not be contrary to National Security.
+
+(c) Mutual legal assistance and evidence transfer in criminal matters shall be governed by the applicable treaty and by the Criminal Procedure Act (Organic Statute 701), not by this Section.
+
+(d) An Operator shall not be required to transmit Personal Data of a national to a foreign authority except pursuant to a treaty obligation or a judicial order issued under Organic Statute 701.
+
+### Section 19: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall consider the number and severity of reported incidents, the uptake of voluntary certification, the operation of the Sector Coordinating Councils and the National Cybersecurity Incident Response Team, and the adequacy of the protections in Sections 11 and 16. The National Council shall publish a review report.
+
+### Section 20: Effective Date and Severability
+
+(a) This Act takes effect one hundred eighty days after the date of its publication in the official gazette.
+
+(b) If any provision of this Act is held invalid by a court of competent jurisdiction, the remaining provisions shall continue in full force.
 
 ---
 
@@ -984,7 +1187,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 ### Section 1: Purpose and Authorization
 
-This Act is enacted pursuant to certain constitutional authorities. First, Article 5, Section 3, of the Constitution. Article 5, Section 3 directs the legislature to provide for the prevention of Quantifiable Harm. Second, Article 6, Section 8, of the Constitution. Article 6, Section 8 directs the legislature to provide market regulation. The regulation shall be limited to enforcement of the non-aggression principle. Nothing in this Act shall be construed to create an exclusive government licensing scheme for the manufacture, import, distribution, or sale of Pharmaceutical Products or Medical Devices. Article 6, Section 10, of the Constitution prohibits exclusive occupational licensing. That prohibition applies fully to the pharmaceutical and medical device sectors. Private certification is permitted and encouraged under this Act.
+This Act is enacted pursuant to certain constitutional authorities. First, Constitution, Article 1. The non-aggression principle requires the prevention of force and fraud, including harm caused by unsafe pharmaceutical products and medical devices. Second, Constitution, Article 6. Article 6 authorizes regulation of economic activity limited to enforcement of the non-aggression principle. Nothing in this Act shall be construed to create an exclusive government licensing scheme for the manufacture, import, distribution, or sale of Pharmaceutical Products or Medical Devices. Constitution, Article 6(10) prohibits exclusive occupational licensing. That prohibition applies fully to the pharmaceutical and medical device sectors. Private certification is permitted and encouraged under this Act.
 
 ### Section 2: Definitions
 
@@ -994,13 +1197,13 @@ In this Act:
 
 (b) "Medical Device" means any instrument, apparatus, appliance, software, material, or other article, whether used alone or in combination. The device is intended by the manufacturer to be used for medical purposes. The medical purposes include diagnosis, prevention, monitoring, treatment, or alleviation of disease. They also include diagnosis, monitoring, treatment, or alleviation of injury. They also include compensation for injury, investigation, replacement, or modification of anatomy, or control of conception.
 
-(c) "Clinical Trial" means any systematic investigation in human subjects. The investigation is intended to discover or verify the effects of one or more Pharmaceutical Products or Medical Devices. The investigation may also be intended to discover or verify the safety, efficacy, or pharmacological properties of such products or devices.
+(c) "Clinical Trial" means any systematic investigation in human subjects. The investigation is intended to discover or verify the effects of one or more Pharmaceutical Products or Medical Devices. The investigation may also be intended to discover or verify the safety, efficacy, or pharmacological Properties of such products or devices.
 
 (d) "Adverse Event" means any untoward medical occurrence in a subject administered a Pharmaceutical Product or a user of a Medical Device. The occurrence does not necessarily have a causal relationship with the product or device.
 
 (e) "Marketing Authorization Holder" means a Person who holds a valid marketing authorization for a Pharmaceutical Product or Medical Device under this Act. The Person is responsible for the quality, safety, and efficacy of the product or device throughout its market life.
 
-(f) "Good Manufacturing Practice" means the standards and procedures ensuring that Pharmaceutical Products and Medical Devices are consistently produced and controlled according to quality standards appropriate to their intended use and as required by the marketing authorization.
+(f) "Good Manufacturing Practice" means the standards and procedures ensuring that Pharmaceutical Products and Medical Devices are consistently produced and controlled according to the World Health Organization Good Manufacturing Practices requirements and as required by the marketing authorization.
 
 (g) "Scientific Authority" means the body designated under Section 3 of this Act to evaluate the safety and efficacy of Pharmaceutical Products and Medical Devices.
 
@@ -1010,7 +1213,7 @@ In this Act:
 
 ### Section 3: Scientific Authority
 
-(a) The Scientific Authority for Pharmaceutical Products and Medical Devices shall be the same body designated under the Food Safety Act (Statute 5007) to evaluate food safety and nutrition claims. Where no such body exists, or where the National Council determines that a separate body is needed, the National Council shall designate a Scientific Authority by ordinance. The designation shall be published in the official gazette.
+(a) The Scientific Authority for Pharmaceutical Products and Medical Devices shall be the same body designated under the Food Safety Act (Ordinary Statute 5007) to evaluate food safety and nutrition claims. Where no such body exists, or where the National Council determines that a separate body is needed, the National Council shall designate a Scientific Authority by ordinance. The designation shall be published in the official gazette.
 
 (b) The Scientific Authority shall operate independently of the executive branch, the legislature, and any commercial interest. No member of the Scientific Authority shall hold a financial interest in any Person that manufactures, imports, or distributes Pharmaceutical Products or Medical Devices during the member's tenure and for three years after that.
 
@@ -1029,14 +1232,14 @@ In this Act:
 3. A summary of the safety and efficacy data supporting the product, including results of pre-clinical studies and, where available, clinical trials.
 4. The proposed labeling, including dosage, indications, contraindications, and warnings.
 5. A description of the manufacturing process and the identity of the manufacturing facility.
-6. Evidence of Good Manufacturing Practice certification from a body accredited under the Conformity Assessment and Accreditation Act (Statute 3010).
+6. Evidence of Good Manufacturing Practice certification from a body accredited under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010).
 
 (c) Registration of a Medical Device shall require the submission of the following information to the Scientific Authority:
 
 1. The name and description of the device, including its intended use and classification under Section 8.
 2. The name and address of the manufacturer and the Marketing Authorization Holder.
 3. A summary of the safety and performance data supporting the device, including clinical data where required by Section 8.
-4. Evidence of conformity assessment from a body accredited under the Conformity Assessment and Accreditation Act (Statute 3010).
+4. Evidence of conformity assessment from a body accredited under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010).
 5. The proposed labeling and instructions for use.
 
 (d) The exception to the no pre-market approval requirement applies to Novel Pharmaceuticals. A Novel Pharmaceutical shall not be registered until the Marketing Authorization Holder has submitted data from Phase III clinical trials. The data must demonstrate safety and efficacy in the intended population. The Scientific Authority shall evaluate the data and shall publish its opinion within ninety days of submission. Registration of the Novel Pharmaceutical is effective upon publication of the Scientific Authority's favorable opinion. The Scientific Authority shall not withhold registration except upon a published finding of demonstrable risk of serious harm that outweighs the anticipated benefit.
@@ -1049,7 +1252,7 @@ In this Act:
 
 (a) No Person shall conduct a Clinical Trial in the Republic without the informed consent of each trial subject. Informed consent shall be documented in writing. The consent shall explain the purpose, procedures, risks, benefits, and alternatives of the trial in language the subject understands.
 
-(b) No Person shall commence a Clinical Trial without approval from an Institutional Review Board. The Institutional Review Board shall be independent of the trial sponsor. The board shall evaluate the trial protocol for the protection of human subjects. No license is required to operate an Institutional Review Board. The board may obtain voluntary certification from a body accredited under the Conformity Assessment and Accreditation Act (Statute 3010).
+(b) No Person shall commence a Clinical Trial without approval from an Institutional Review Board. The Institutional Review Board shall be independent of the trial sponsor. The board shall evaluate the trial protocol for the protection of human subjects. No license is required to operate an Institutional Review Board. The board may obtain voluntary certification from a body accredited under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010).
 
 (c) The sponsor of a Clinical Trial shall register the trial in a public database maintained by the Scientific Authority before enrolling any subjects. The registration shall include the trial protocol, the identity of the sponsor, and the investigational product.
 
@@ -1061,11 +1264,11 @@ In this Act:
 
 ### Section 6: Good Manufacturing Practice
 
-(a) A manufacturer of Pharmaceutical Products or Medical Devices shall obtain certification of Good Manufacturing Practice from a body accredited under the Conformity Assessment and Accreditation Act (Statute 3010). The certification shall be specific to the type of product manufactured.
+(a) A manufacturer of Pharmaceutical Products or Medical Devices shall obtain certification of Good Manufacturing Practice from a body accredited under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010). The certification shall be specific to the type of product manufactured.
 
-(b) No exclusive certification shall exist. Any body accredited under the Conformity Assessment and Accreditation Act (Statute 3010) may certify Good Manufacturing Practice. The market shall determine which certification bodies manufacturers engage.
+(b) No exclusive certification shall exist. Any body accredited under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010) may certify Good Manufacturing Practice. The market shall determine which certification bodies manufacturers engage.
 
-(c) Good Manufacturing Practice certifications issued by a competent authority in a Reciprocal Jurisdiction shall be recognized in the Republic. Recognition applies where the certification standards are substantially equivalent to those of a body accredited under the Conformity Assessment and Accreditation Act (Statute 3010).
+(c) Good Manufacturing Practice certifications issued by a competent authority in a Reciprocal Jurisdiction shall be recognized in the Republic. Recognition applies where the certification standards are substantially equivalent to those of a body accredited under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010).
 
 (d) The Scientific Authority shall publish a list of substantially equivalent international certification standards. The list shall be updated at least once per year.
 
@@ -1098,7 +1301,7 @@ In this Act:
 3. Class C: moderate risk. These are devices that present moderate risk to the patient or user. Examples include invasive surgical devices, devices that administer medicines by absorption, and lung ventilators.
 4. Class D: high risk. These are devices that present high risk to the patient or user. Examples include implantable devices, devices that administer life-sustaining medicines, and devices employing ionizing radiation.
 
-(b) All Medical Devices shall undergo conformity assessment. The assessment shall be conducted by a body accredited under the Conformity Assessment and Accreditation Act (Statute 3010). The depth of assessment shall correspond to the risk class of the device.
+(b) All Medical Devices shall undergo conformity assessment. The assessment shall be conducted by a body accredited under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010). The depth of assessment shall correspond to the risk class of the device.
 
 (c) A Medical Device classified as Class C or Class D shall not be registered under Section 4 unless the Marketing Authorization Holder submits clinical data demonstrating the safety and performance of the device. The clinical data shall be generated in accordance with the principles of Section 5, to the extent applicable to Medical Devices.
 
@@ -1106,7 +1309,7 @@ In this Act:
 
 ### Section 9: Strict Liability
 
-(a) A manufacturer of a Pharmaceutical Product or Medical Device is strictly liable for Quantifiable Harm caused to a Person by a defect in the product or device. The framework established by Section 6 of the Food Safety Act (Statute 5007) shall apply to pharmaceutical and medical device liability under this Act. The defenses available to a manufacturer under this Section are limited to the following:
+(a) A manufacturer of a Pharmaceutical Product or Medical Device is strictly liable for Quantifiable Harm caused to a Person by a defect in the product or device. The framework established by Ordinary Statute 5007(6) shall apply to pharmaceutical and medical device liability under this Act. The defenses available to a manufacturer under this Section are limited to the following:
 
 1. The manufacturer did not put the product or device into circulation.
 2. The defect did not exist at the time the product or device was put into circulation.
@@ -1119,7 +1322,7 @@ In this Act:
 
 (d) No contractual term may exclude or limit the liability of a manufacturer under this Section.
 
-(e) Liability under this Section is in addition to any right of action under Article 1 of the Constitution, the Consumer Protection Act (Statute 3003), and the general law of contract and tort.
+(e) Liability under this Section is in addition to any right of action under Constitution, Article 1, the Consumer Protection Act (Ordinary Statute 3003), and the general law of contract and tort.
 
 ### Section 10: Parallel Importation
 
@@ -1143,25 +1346,25 @@ In this Act:
 2. The court has determined that voluntary licensing negotiations have failed after a period of not less than ninety days.
 3. Full compensation shall be paid to the rights holder. The compensation shall be determined by a valuation method agreed by the parties or, failing agreement, by the Administrative Court.
 
-(d) The intellectual property rights in Pharmaceutical Products and Medical Devices shall be governed by the Intellectual Property Act (Statute 3001).
+(d) The intellectual property rights in Pharmaceutical Products and Medical Devices shall be governed by the Intellectual Property Act (Ordinary Statute 3001).
 
 ### Section 12: Relationship to Other Law
 
-(a) Food safety and nutrition claims are governed by the Food Safety Act (Statute 5007). Where a product is both a food and a Pharmaceutical Product, the more specific regulation shall apply.
+(a) Food safety and nutrition claims are governed by the Food Safety Act (Ordinary Statute 5007). Where a product is both a food and a Pharmaceutical Product, the more specific regulation shall apply.
 
-(b) Conformity assessment and accreditation of certification bodies are governed by the Conformity Assessment and Accreditation Act (Statute 3010).
+(b) Conformity assessment and accreditation of certification bodies are governed by the Conformity Assessment and Accreditation Act (Ordinary Statute 3010).
 
-(c) Patents and other intellectual property rights in Pharmaceutical Products and Medical Devices are governed by the Intellectual Property Act (Statute 3001).
+(c) Patents and other intellectual property rights in Pharmaceutical Products and Medical Devices are governed by the Intellectual Property Act (Ordinary Statute 3001).
 
-(d) Fraud in the marketing or sale of Pharmaceutical Products or Medical Devices is governed by the Criminal Code (Statute 2004).
+(d) Fraud in the marketing or sale of Pharmaceutical Products or Medical Devices is governed by the Criminal Code (Ordinary Statute 2004).
 
-(e) Consumer protection in the purchase of Pharmaceutical Products and Medical Devices is governed by the Consumer Protection Act (Statute 3003).
+(e) Consumer protection in the purchase of Pharmaceutical Products and Medical Devices is governed by the Consumer Protection Act (Ordinary Statute 3003).
 
-(f) Strict liability for defective products is governed by this Act and by Section 6 of the Food Safety Act (Statute 5007), which applies by reference.
+(f) Strict liability for defective products is governed by this Act and by Ordinary Statute 5007(6), which applies by reference.
 
-(g) Disputes arising under this Act may be resolved by arbitration in accordance with the Civil Procedure Act (Statute 2001).
+(g) Disputes arising under this Act may be resolved by arbitration in accordance with the Civil Procedure Act (Ordinary Statute 2001).
 
-(h) Nothing in this Act overrides any right guaranteed by Article 2 of the Constitution.
+(h) Nothing in this Act overrides any right guaranteed by Constitution, Article 2.
 
 ### Section 13: Review
 
@@ -1181,7 +1384,7 @@ The National Council shall publish a review report.
 
 ### Section 1: Purpose and Authorization
 
-This Act is enacted pursuant to Article 6 (Economic Framework) of the Constitution. Its purpose is to establish the framework for postal and courier services. The framework is based on open competition and the prohibition of government monopoly. No Person shall be required to obtain a license to operate a Postal Service or a Courier Service. The government shall not hold an exclusive right to deliver mail or parcels.
+This Act is enacted pursuant to Constitution, Article 6. Its purpose is to establish the framework for postal and courier services. The framework is based on open competition and the prohibition of government monopoly. No Person shall be required to obtain a license to operate a Postal Service or a Courier Service. The government shall not hold an exclusive right to deliver mail or parcels.
 
 ### Section 2: Definitions
 
@@ -1191,13 +1394,11 @@ In this Act:
 
 (b) "Courier Service" means a service for the time-definite collection, transport, and delivery of Parcels or documents.
 
-(c) "Universal Service" means a minimum level of Postal Service made available to all users at an affordable price, regardless of geographic location.
+(c) "Mail" means any letter, postcard, printed matter, or small packet addressed to a specific Person and conveyed by Postal Service.
 
-(d) "Mail" means any letter, postcard, printed matter, or small packet addressed to a specific Person and conveyed by Postal Service.
+(d) "Parcel" means any package or item exceeding the size or weight limits for Mail, conveyed by Postal Service or Courier Service.
 
-(e) "Parcel" means any package or item exceeding the size or weight limits for Mail, conveyed by Postal Service or Courier Service.
-
-(f) "Express Delivery" means a Courier Service that guarantees delivery within a specified time period.
+(e) "Express Delivery" means a Courier Service that guarantees delivery within a specified time period.
 
 ### Section 3: No Government Monopoly
 
@@ -1207,15 +1408,9 @@ In this Act:
 
 (c) An existing government postal operator, if any, shall be divested or converted to a competitive enterprise within three years of the effective date of this Act. The conversion shall eliminate any exclusive privilege, statutory monopoly, or regulatory advantage enjoyed by the operator.
 
-### Section 4: Universal Service Framework
+### Section 4: Universal Service Prohibition
 
-(a) The National Council may designate a Universal Service obligation. The obligation shall ensure that Postal Service is available to all addressed premises within the territory. Universal Service shall be defined as delivery at least twice weekly to all addressed premises.
-
-(b) If the National Council designates a Universal Service obligation, the obligation shall be awarded by competitive tender. The tender shall be open to all qualified bidders, including government-converted and private operators. The award shall go to the lowest qualified bidder.
-
-(c) Universal Service shall be funded by user fees, not by taxes or general revenue. The National Council may permit a Universal Service provider to collect a contribution from other Postal Services and Courier Services that benefit from the infrastructure of the Universal Service provider. The contribution shall be proportionate to the benefit received and shall not exceed the verified reasonable cost of providing Universal Service.
-
-(d) Any designation of a Universal Service obligation under this Section shall be subject to a sunset provision. The designation shall expire five years after its effective date. The National Council may renew the designation only upon a fresh determination that the market cannot provide Universal Service without a designated obligation.
+No law, regulation, or designation shall compel a private provider of telecommunications, transport, utility, financial, or any other service to serve any customer except by voluntary contract. No provider shall be required to cross-subsidize, extend service to unprofitable areas, or maintain service below market rates. This Section applies to all services provided by private entities. It does not apply to constitutional collective functions (military, courts) where government operation is constitutionally required.
 
 ### Section 5: Interoperability
 
@@ -1227,9 +1422,9 @@ In this Act:
 
 ### Section 6: Postal Privacy
 
-(a) The contents of Mail shall be protected under Article 2, Section 15, of the Constitution. No Person shall open Mail without a judicial warrant issued upon probable cause and describing the particular Mail to be opened.
+(a) The contents of Mail shall be protected under Constitution, Article 2(15). No Person shall open Mail without a judicial warrant issued upon probable cause and describing the particular Mail to be opened.
 
-(b) Postal metadata, being the information on the exterior of Mail and the records of its transmission, shall be protected under the digital rights provisions of Article 2 of the Constitution. No government authority shall collect or access postal metadata without a judicial warrant.
+(b) Postal metadata, being the information on the exterior of Mail and the records of its transmission, shall be protected under the digital rights provisions of Constitution, Article 2. No government authority shall collect or access postal metadata without a judicial warrant.
 
 (c) A Courier Service shall protect the confidentiality of Parcels in transit. No Courier Service shall open a Parcel without the consent of the sender or the addressee, except pursuant to a judicial warrant.
 
@@ -1243,7 +1438,7 @@ In this Act:
 
 ### Section 8: Customs Procedures for International Mail
 
-(a) Parcels entering the territory with a declared value exceeding one hundred dollars shall be subject to electronic pre-arrival information. The sender or the carrier shall submit the information to the Customs Documentation Authority established under the Customs Documentation and Trade Facilitation Act (Statute 4002).
+(a) Parcels entering the territory with a declared value exceeding one-fifth of one percent of the median annual national income shall be subject to electronic pre-arrival information. The sender or the carrier shall submit the information to the Customs Documentation Authority established under the Customs Documentation and Trade Facilitation Act (Ordinary Statute 4002).
 
 (b) The Customs Documentation Authority shall apply risk-based inspection to international Mail and Parcels. The inspection shall not delay ordinary Mail. Inspection of Parcels shall be completed within forty-eight hours of arrival unless a specific customs issue is identified. A Parcel that is not inspected within forty-eight hours shall be released to the addressee.
 
@@ -1269,26 +1464,26 @@ In this Act:
 
 (c) A Postal Service or Courier Service shall maintain a complaint procedure. A consumer who files a complaint shall receive a response from the carrier within thirty days. The response shall address the substance of the complaint.
 
-(d) A complaint that is not resolved to the satisfaction of the consumer within thirty days may be referred to private arbitration under the Civil Procedure Act (Statute 2001). The cost of arbitration shall be borne by the carrier unless the consumer's claim is found to be without merit.
+(d) A complaint that is not resolved to the satisfaction of the consumer within thirty days may be referred to private arbitration under the Civil Procedure Act (Ordinary Statute 2001). The cost of arbitration shall be borne by the carrier unless the consumer's claim is found to be without merit.
 
 ### Section 11: Relationship to Other Law
 
-(a) Consumer protection in postal and courier services is governed by the Consumer Protection Act (Statute 3003).
+(a) Consumer protection in postal and courier services is governed by the Consumer Protection Act (Ordinary Statute 3003).
 
-(b) Customs procedures for international Mail and Parcels are governed by the Customs Documentation and Trade Facilitation Act (Statute 4002).
+(b) Customs procedures for international Mail and Parcels are governed by the Customs Documentation and Trade Facilitation Act (Ordinary Statute 4002).
 
-(c) Disputes arising under this Act may be resolved by arbitration in accordance with the Civil Procedure Act (Statute 2001).
+(c) Disputes arising under this Act may be resolved by arbitration in accordance with the Civil Procedure Act (Ordinary Statute 2001).
 
-(d) Employment in postal and courier services is governed by the Employment Relations Act (Statute 6001).
+(d) Employment in postal and courier services is governed by the Employment Relations Act (Ordinary Statute 6001).
 
-(e) Nothing in this Act overrides any right guaranteed by Article 2 of the Constitution.
+(e) Nothing in this Act overrides any right guaranteed by Constitution, Article 2.
 
 ### Section 12: Review
 
 This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall pay particular attention to the following matters:
 
 1. The adequacy of competition in postal and courier markets.
-2. The effectiveness of the Universal Service framework in ensuring access.
+2. The effectiveness of the universal service prohibition in Section 4 of this Act.
 3. The protection of postal privacy under this Act and under the Constitution.
 4. The timeliness of customs procedures for international Mail and Parcels.
 

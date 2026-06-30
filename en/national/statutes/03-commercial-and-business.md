@@ -5,7 +5,7 @@
 <!--
   Code Level: Statute
   Volume: 3
-  Statutes: 3001-3012
+  Statutes: 3001-3013
   Language: en
   File: en/national/statutes/03-commercial-and-business.md
   Source: statutes-draft.md (split)
@@ -15,7 +15,7 @@
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article 6 (Economic Framework) of the Constitution. This Act establishes the standards for patents, copyrights, trade secrets, and emergency compulsory licensing. It shall be applied consistently with minimum international standards. It shall also be applied consistently with the constitutional preference for broad exceptions and limited protection terms.
+This Act is enacted pursuant to the authority of Constitution, Article 6. This Act establishes the standards for patents, copyrights, trade secrets, and emergency compulsory licensing. It shall be applied consistently with minimum international standards. It shall also be applied consistently with the constitutional preference for broad exceptions and limited protection terms.
 
 ### Section 2: Definitions
 
@@ -77,7 +77,7 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 ### Section 6: Compulsory Licensing
 
-(a) A compulsory license may be granted only in the following circumstance: a declared public health emergency, as determined by the health authority under the Healthcare Act (Organic Statute 703), where the patented invention is necessary to address the emergency and the patent holder has refused to supply on reasonable terms. Anti-competitive practices involving a patent shall be addressed through the Competition Act (Statute 3005), not through compulsory licensing.
+(a) A compulsory license may be granted only in the following circumstance: a declared public health emergency, as determined by the health authority under the Healthcare Act (Organic Statute 703), where the patented invention is necessary to address the emergency and the patent holder has refused to supply on reasonable terms. Anti-competitive practices involving a patent shall be addressed through the Competition Act (Ordinary Statute 3005), not through compulsory licensing.
 
 (b) A compulsory license shall be granted by the Administrative Court upon application by an interested party.
 
@@ -89,14 +89,14 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 ### Section 7: Trade Secret Protection
 
-(a) A person shall be liable for misappropriation of a trade secret if the person:
+(a) A Person shall be liable for misappropriation of a trade secret if the Person:
    1. Acquired the trade secret by improper means.
    2. Disclosed or used the trade secret without consent of the trade secret holder, knowing that the trade secret was acquired by improper means.
    3. Breached a confidential relationship.
 
-(b) No person shall be restricted from independently discovering or creating information that is substantially similar to a trade secret held by another person.
+(b) No Person shall be restricted from independently discovering or creating information that is substantially similar to a trade secret held by another Person.
 
-(c) No person shall be restricted from reverse engineering a lawfully obtained product for the purpose of discovering a trade secret, except where the product is protected by a contractual restriction against reverse engineering that was agreed to before acquisition.
+(c) No Person shall be restricted from reverse engineering a lawfully obtained product for the purpose of discovering a trade secret, except where the product is protected by a contractual restriction against reverse engineering that was agreed to before acquisition.
 
 (d) A court shall award damages for trade secret misappropriation equal to the actual loss suffered by the trade secret holder, or the unjust enrichment gained by the misappropriator, whichever is greater. In cases of willful misappropriation, the court may award damages up to two times the actual loss or unjust enrichment.
 
@@ -136,13 +136,13 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 ### Section 10: Registration and Enforcement
 
-(a) Patents shall be registered with a national intellectual property office. Registration shall require disclosure of the invention in sufficient detail to enable a person skilled in the relevant field to reproduce the invention.
+(a) Patents shall be registered with a national intellectual property office. Registration shall require disclosure of the invention in sufficient detail to enable a Person skilled in the relevant field to reproduce the invention.
 
 (b) Copyright shall not require registration. Copyright subsists automatically upon creation and fixation.
 
 (c) The intellectual property office shall maintain a publicly searchable registry of all patents and trademark registrations.
 
-(d) Any person whose intellectual property rights are infringed may seek injunctive relief and damages in a court of competent jurisdiction.
+(d) Any Person whose intellectual property rights are infringed may seek injunctive relief and damages in a court of competent jurisdiction.
 
 (e) The statute of limitations for intellectual property infringement shall be five years from the date the infringement was discovered or reasonably should have been discovered.
 
@@ -152,31 +152,35 @@ This Act is enacted pursuant to the authority of Article 6 (Economic Framework) 
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article 6 and Article 7 of the Constitution. Article 6 establishes the economic framework protecting freedom of contract and property rights. Article 7 defines the criminal categories arising from violations of the non-aggression principle, including fraud.
+This Act is enacted pursuant to the authority of Constitution, Article 6 and Constitution, Article 7. Article 6 establishes the economic framework protecting freedom of contract and Property rights. Article 7 defines the criminal categories arising from violations of the non-aggression principle, including fraud.
 
 This Act governs several matters. These are individual bankruptcy and corporate insolvency. They also include creditor rights. They also include anti-fraud clawback provisions. They also include cross-border insolvency recognition. They also include simplified procedures for small debts. They also include the prohibition on imprisonment for debt.
 
 ### Section 2: Definitions
 
-(a) "Creditor" means any person to whom a debt is owed, whether secured or unsecured.
+(a) "Creditor" means any Person to whom a debt is owed, whether secured or unsecured.
 
-(b) "Debtor" means any person who owes a debt to another.
+(b) "Debtor" means any Person who owes a debt to another.
 
 (c) "Discharge" means a court order releasing a debtor from personal liability for specified debts.
 
-(d) "Insider" means a director, officer, partner, or relative of a debtor, or any person who exercised control over the debtor during the relevant period.
+(d) "Insider" means a director, officer, partner, or relative of a debtor, or any Person who exercised control over the debtor during the relevant period.
 
 (e) "Perfected security interest" means a lien, mortgage, pledge, or other encumbrance that has been duly registered or otherwise perfected in accordance with applicable law.
 
-(f) "Preference" means a transfer of property or payment made to a creditor that places that creditor in a better position than similarly situated creditors.
+(f) "Preference" means a transfer of Property or payment made to a creditor that places that creditor in a better position than similarly situated creditors.
 
 (g) "Reorganization" means a court-supervised process under which a debtor continues to operate while restructuring its debts and obligations.
 
+(h) "Impaired" means that the legal, equitable, or contractual rights of a claim or interest are altered by a reorganization plan. A claim or interest is not impaired when it is paid in full according to its original terms or reinstated on its original legal, equitable, and contractual terms.
+
+(i) "Going-concern value" means the value of the debtor's business as an operating enterprise, distinct from the aggregate liquidation value of the debtor's assets sold separately or in forced sale conditions.
+
 ### Section 3: Individual Bankruptcy
 
-(a) Any natural person who is unable to pay debts as they fall due may petition the court for bankruptcy. A creditor owed a debt exceeding the statutory threshold established by subsection (m) may also petition.
+(a) Any natural Person who is unable to pay debts as they fall due may petition the court for bankruptcy. A creditor owed a debt exceeding the statutory threshold established by subsection (m) may also petition.
 
-(b) Upon filing, the court shall issue an automatic stay of all collection actions against the debtor and the debtor's property for sixty days. The court may extend the stay upon a showing of good cause.
+(b) Upon filing, the court shall issue an automatic stay of all collection actions against the debtor and the debtor's Property for sixty days. The court may extend the stay upon a showing of good cause.
 
 (c) The court shall appoint a trustee to administer the bankruptcy estate. The trustee shall inventory the debtor's assets, notify all known creditors, and publish notice to unknown creditors in a publicly accessible registry.
 
@@ -184,15 +188,15 @@ This Act governs several matters. These are individual bankruptcy and corporate 
 
 (e) The debtor shall submit to mandatory financial counseling from an accredited provider within thirty days of filing. The counseling shall cover budgeting, debt management, and the causes of the insolvency. The court shall not grant a discharge unless the debtor has completed the counseling.
 
-(f) The debtor shall retain the following property exempt from the bankruptcy estate:
+(f) The debtor shall retain the following Property exempt from the bankruptcy estate:
    1. Tools, equipment, and materials necessary for the debtor's trade or profession, up to a value equal to six months of median individual income.
-   2. The debtor's primary residence, up to a value equal to the median residential property value in the jurisdiction, but only to the extent the residence is not encumbered by a perfected security interest or, if encumbered, only to the extent the equity exceeds the secured claim.
+   2. The debtor's primary residence, up to a value equal to the median residential Property value in the jurisdiction, but only to the extent the residence is not encumbered by a perfected security interest or, if encumbered, only to the extent the equity exceeds the secured claim.
    3. Necessary clothing, household furnishings, and personal effects up to a value equal to three months of median individual income.
    4. A motor vehicle necessary for employment or medical care, up to a value equal to two months of median individual income, subject to any perfected security interest.
 
-(g) No other exemptions shall be permitted. No exemption shall apply to property subject to a perfected security interest beyond the excess value described in subsection (f)(2) and (f)(4).
+(g) No other exemptions shall be permitted. No exemption shall apply to Property subject to a perfected security interest beyond the excess value described in subsection (f)(2) and (f)(4).
 
-(h) The trustee shall liquidate all non-exempt property and distribute the proceeds to creditors in accordance with the priority scheme established in Section 5.
+(h) The trustee shall liquidate all non-exempt Property and distribute the proceeds to creditors in accordance with the priority scheme established in Section 5.
 
 (i) The court may grant a discharge of the debtor's remaining unsecured debts after the debtor has completed a period of financial rehabilitation. The rehabilitation period shall be three years if the debtor's disposable income during the period is less than the median individual income. The rehabilitation period shall be five years if the disposable income equals or exceeds the median. During the rehabilitation period, the debtor shall pay all disposable income, as defined by court order, to the trustee for distribution to creditors.
 
@@ -202,39 +206,64 @@ This Act governs several matters. These are individual bankruptcy and corporate 
    3. Child support obligations.
    4. Student loan obligations, unless the debtor demonstrates undue hardship and the court finds by clear and convincing evidence that repayment would prevent the debtor from maintaining a subsistence standard of living.
 
-(k) No person shall be imprisoned solely for inability to pay a debt. Inability to pay is not a crime.
+(k) No Person shall be imprisoned solely for inability to pay a debt. Inability to pay is not a crime.
 
-(l) Any person who fraudulently conceals assets, makes false statements under oath in a bankruptcy proceeding, or transfers property with the intent to defraud creditors shall be subject to criminal prosecution under the Criminal Procedure Act.
+(l) Any Person who fraudulently conceals assets, makes false statements under oath in a bankruptcy proceeding, or transfers Property with the intent to defraud creditors shall be subject to criminal prosecution under the Criminal Procedure Act.
 
 (m) The statutory threshold for creditor-initiated bankruptcy petitions shall be set at an amount equal to twelve months of median individual income. The legislature shall adjust this threshold every five years.
 
 ### Section 4: Corporate Insolvency
 
-(a) A corporation that is unable to pay its debts as they fall due may file a petition for reorganization or liquidation. Creditors owed debts exceeding the statutory threshold may also file.
+(a) A corporation or Limited-Liability Company that is unable to pay its debts as they fall due may file a petition for reorganization or liquidation. Creditors owed debts exceeding the statutory threshold may also file.
 
-(b) The court shall determine whether the corporation is likely to achieve viability through reorganization. If the court finds that reorganization is not feasible, or that liquidation would yield greater recovery for creditors, the court shall order liquidation.
+(b) Upon filing a petition for reorganization, the court shall issue an automatic stay of all collection actions, foreclosure actions, repossessions, lien enforcement actions, and other acts to obtain or control the Property of the debtor. The stay remains in effect until confirmation of a reorganization plan, conversion to liquidation, or further order of the court. The court may grant relief from the stay for cause, including lack of adequate protection, absence of a reasonable prospect of successful reorganization, or a showing that the Property is not necessary to preserve the going-concern value of the business.
 
-(c) Reorganization shall proceed under court supervision. The debtor shall continue to operate the business as a debtor in possession, subject to court oversight and creditor committee approval for material transactions. The court may appoint a trustee to replace the debtor in possession upon a showing of fraud, gross mismanagement, or inability to represent creditors fairly.
+(c) The court shall determine whether the corporation is likely to achieve viability through reorganization. If the court finds that reorganization is not feasible, or that liquidation would yield greater recovery for creditors, the court shall order liquidation.
 
-(d) The debtor in possession shall prepare a reorganization plan within one hundred eighty days of filing. The plan shall classify claims and provide for treatment of each class. Each class of impaired creditors must accept the plan by a two-thirds vote of the claims in that class. If no class of impaired claims accepts, the court may still confirm the plan over dissent. This is allowed only if the plan does not discriminate unfairly among classes and provides at least as much recovery as liquidation would yield.
+(d) Reorganization shall proceed under court supervision. The debtor shall continue to operate the business as a debtor in possession, subject to court oversight and creditor committee approval for material transactions outside the ordinary course of business. The court shall establish a creditors committee of the five largest unsecured creditors, or fewer if fewer than five exist. The court may appoint a trustee to replace the debtor in possession upon a showing of fraud, gross mismanagement, bad-faith self-dealing, or inability to represent creditors fairly.
 
-(e) Upon confirmation of a reorganization plan, the discharge shall bind all creditors, whether or not they voted in favor.
+(e) A debtor may file a pre-negotiated reorganization plan with the petition. A pre-negotiated reorganization plan is a plan negotiated with one or more creditor classes before the petition is filed. Where such a plan is filed, the court may shorten procedural deadlines and hold an expedited confirmation hearing if the debtor provides adequate disclosure of assets, liabilities, projected operations, the proposed treatment of each creditor class, and the basis for any claim that the plan provides greater value than liquidation.
 
-(f) Liquidation shall be conducted by an independent trustee appointed by the court. The trustee shall sell all corporate assets through public auction or competitive sale and distribute the proceeds in accordance with the priority scheme established in Section 5.
+(f) The debtor in possession shall file a reorganization plan not later than one hundred eighty days after the petition date unless a pre-negotiated reorganization plan was filed with the petition or the court extends the period for good cause. The plan may provide for extension of maturities, reduction of principal, conversion of debt to equity, sale of business lines, transfer of assets to a new entity, or other restructuring of claims and obligations consistent with this Act.
 
-(g) Corporate officers and directors who caused the insolvency through fraud, gross negligence, or breach of fiduciary duty shall be personally liable for the deficit owed to creditors. The court may also prohibit such persons from serving as officers or directors of any corporation for a period not exceeding ten years.
+(g) The reorganization plan shall classify claims and provide the treatment of each class. A class of impaired claims accepts the plan when creditors holding not less than three-fourths in value of the allowed claims in that class that vote on the plan vote in favor. Confirmation with the consent of all impaired classes requires a finding that the plan was proposed in good faith, is feasible, and provides each creditor at least as much recovery as liquidation would yield.
+
+(h) The court may confirm a reorganization plan over the dissent of one or more impaired classes only when all of the following conditions are met:
+   1. The plan was proposed in good faith and is feasible.
+   2. At least one impaired class of non-insider claims has accepted the plan.
+   3. The plan does not discriminate unfairly among classes of equal legal priority.
+   4. Each creditor in a dissenting class receives or retains Property with a value not less than the value that creditor would receive in liquidation.
+   5. No junior class of claims or equity interests receives or retains Property under the plan on account of that junior status unless every senior dissenting class is paid in full or consents.
+   6. The court finds that the plan is more likely than liquidation to preserve going-concern value without disproportionately shifting risk onto a dissenting class.
+
+(i) The court may approve rescue financing on motion by the debtor in possession after notice and hearing. Rescue financing is financing obtained after the petition date to preserve operations, protect the value of the estate, or implement a reorganization plan. The court may grant the rescue lender priority over unsecured claims and administrative expenses when the debtor proves that financing on less protective terms is not reasonably available. Where the court authorizes lien priority under subsection (j), the rescue lender shall also have the lien priority expressly stated in the court order.
+
+(j) The court may authorize the debtor in possession to grant a lien on unencumbered Property or a junior lien on encumbered Property to secure rescue financing only if the debtor has first established the showing required by subsection (i). A lien senior to an existing lien may be authorized only if the existing lienholder receives adequate protection. Adequate protection may include replacement liens, periodic cash payments, or other value that preserves the economic position of the existing lienholder.
+
+(k) No rescue financing may be provided by the government, backed by general revenue, or guaranteed by any government body. Rescue financing under this Section shall be provided only by private lenders, existing creditors, owners, or other private sources willing to bear the commercial risk.
+
+(l) The court may authorize a sale of assets outside the ordinary course of business when the sale is necessary to preserve going-concern value or would maximize value for creditors. The court may order that the sale transfer the assets to the buyer free of liens and other claims, with those liens and claims attaching to the sale proceeds in the same order of priority, only if each objecting lienholder receives adequate protection under the standard stated in subsection (j). The court shall require a competitive sale process unless delay would materially destroy value. A secured creditor may bid the amount of its secured claim as part of the purchase price.
+
+(m) A sale under subsection (l) that would transfer substantially all operating assets of the debtor, or that would dispose of the business as a going concern, may be approved only through a confirmed reorganization plan or upon findings that satisfy subsection (h) as if the sale were a reorganization plan.
+
+(n) Upon confirmation of a reorganization plan, the discharge shall bind all creditors, whether or not they voted in favor.
+
+(o) Liquidation shall be conducted by an independent trustee appointed by the court. The trustee shall sell all corporate assets through public auction or competitive sale and distribute the proceeds in accordance with the priority scheme established in Section 5.
+
+(p) Corporate officers and directors who caused the insolvency through fraud, gross negligence, or breach of fiduciary duty shall be personally liable for the deficit owed to creditors. The court may also prohibit such Persons from serving as officers or directors of any corporation for a period not exceeding ten years.
 
 ### Section 5: Creditor Priority
 
 (a) In both individual bankruptcy and corporate liquidation, the proceeds of the estate shall be distributed in the following order of priority:
-   1. Administrative expenses of the bankruptcy or liquidation proceeding, including trustee fees and professional costs.
-   2. Secured creditors, to the extent of the value of their collateral. Any deficiency shall rank as an unsecured claim.
-   3. Employee wages and accrued benefits earned during the ninety days preceding the filing, up to a maximum per employee of six months of median individual income.
-   4. Tax claims of the government for the fiscal year in which the bankruptcy or insolvency proceeding commenced and the immediately preceding fiscal year.
-   5. Unsecured creditors, pro rata.
-   6. Equity holders, if any residual value remains after payment in full of all prior classes.
+   1. Rescue financing approved under Section 4(i), to the extent of any administrative or unsecured-claim priority granted in the court order approving that financing.
+   2. Administrative expenses of the bankruptcy or liquidation proceeding, including trustee fees and professional costs.
+   3. Secured creditors, to the extent of the value of their collateral, after satisfaction of any lien priority expressly granted to rescue financing under Section 4(j). Any deficiency shall rank as an unsecured claim.
+   4. Employee wages and accrued benefits earned during the ninety days preceding the filing, up to a maximum per employee of six months of median individual income.
+   5. Tax claims of the government for the fiscal year in which the bankruptcy or insolvency proceeding commenced and the immediately preceding fiscal year.
+   6. Unsecured creditors, in proportion to their respective claims.
+   7. Equity holders, if any residual value remains after payment in full of all prior classes.
 
-(b) If the estate is insufficient to pay any class in full, all members of that class shall receive a pro rata distribution.
+(b) If the estate is insufficient to pay any class in full, all members of that class shall receive a distribution in proportion to their respective claims.
 
 ### Section 6: Anti-Fraud Clawback
 
@@ -242,7 +271,7 @@ This Act governs several matters. These are individual bankruptcy and corporate 
 
 (b) Preferences given to insiders shall be voidable. The preferences must have been given within one year before the filing. The avoidance applies without regard to one fact. That fact is whether the creditor received more than it would have in liquidation.
 
-(c) Any transfer of property may be voidable. The same applies to any obligation incurred by the debtor. The transfer or obligation must have been within two years before the filing. The avoidance requires two conditions. First, the debtor received less than reasonably equivalent value. Second, the debtor was insolvent at the time of the transfer. Alternatively, the debtor became insolvent as a result of the transfer.
+(c) Any transfer of Property may be voidable. The same applies to any obligation incurred by the debtor. The transfer or obligation must have been within two years before the filing. The avoidance requires two conditions. First, the debtor received less than reasonably equivalent value. Second, the debtor was insolvent at the time of the transfer. Alternatively, the debtor became insolvent as a result of the transfer.
 
 (d) The trustee shall recover voidable transfers for the benefit of the estate. A creditor or transferee may have received a voidable preference. The same applies to a transferee who received a voidable transfer. The recipient must have acted in good faith. The recipient also must have lacked knowledge of the debtor's insolvency. In that case, the recipient shall have a claim in the estate. The claim is for the value returned.
 
@@ -255,7 +284,7 @@ This Act governs several matters. These are individual bankruptcy and corporate 
    2. The proceeding is collective. It involves supervision of the debtor's assets and affairs. The supervision must be by a court. Alternatively, it may be by another competent authority.
    3. The foreign jurisdiction provides protections for creditors. Those protections must not be manifestly contrary to the public policy of this jurisdiction.
 
-(b) Upon recognition of a foreign main proceeding, the court shall issue an automatic stay. The stay applies to all actions against the debtor's property located within this jurisdiction. There is one exception. The exception is where the property is not needed for the administration of the foreign estate.
+(b) Upon recognition of a foreign main proceeding, the court shall issue an automatic stay. The stay applies to all actions against the debtor's Property located within this jurisdiction. There is one exception. The exception is where the Property is not needed for the administration of the foreign estate.
 
 (c) Creditors in this jurisdiction shall have the same right to submit claims as they would have under the law of the foreign jurisdiction. They also have the same right to participate in the foreign proceeding.
 
@@ -277,18 +306,22 @@ This Act governs several matters. These are individual bankruptcy and corporate 
 
 (b) A Limited-Liability Company may be unable to pay its debts as they fall due. In that case, every Director of the Company shall take three actions.
    1. The Director shall act in the best interests of creditors as a whole.
-   2. The Director shall not incur obligations under certain conditions. The Director must know or ought to know the Company cannot discharge those obligations.
+   2. The Director shall not incur obligations under certain conditions. The Director must know or have reason to know that the Company cannot discharge those obligations.
    3. The Director shall call a meeting of creditors within thirty days. The period runs from becoming aware of the Company's insolvency.
 
    A Director may fail to comply with this subsection. In that case, the Director shall be personally liable. The liability is for debts incurred by the Company during the period of non-compliance. This subsection applies in addition to any liability under Organic Statute 711. It does not replace such liability. This includes any Veil Piercing order.
 
-(c) A court may impose personal liability on a Shareholder in insolvency proceedings. The same applies to a Director. This is in addition to the veil piercing grounds in Organic Statute 711. The court may act under three conditions. First, the entity was used to defraud creditors. Second, the entity's assets were transferred to related persons at undervalue before insolvency. Third, the entity commingled its assets with those of its Shareholders or Directors.
+(c) A court may impose personal liability on a Shareholder in insolvency proceedings. The same applies to a Director. This is in addition to the veil piercing grounds in Organic Statute 711. The court may act under three conditions. First, the entity was used to defraud creditors. Second, the entity's assets were transferred to related Persons at undervalue before insolvency. Third, the entity commingled its assets with those of its Shareholders or Directors.
 
 (d) Two or more entities in a common group may be placed into insolvency. This may occur simultaneously. It may also occur successively. In that case, the court may coordinate the proceedings for efficiency. Coordination may include joint creditor meetings. It may also include consolidated reporting. It may also include coordinated asset realization. Procedural coordination does not constitute substantive consolidation. Each entity's assets and liabilities remain separate. This applies unless the court orders consolidation. Consolidation requires a showing. The showing must be that the entities operated as a single economic unit. The showing must also be that separation would materially prejudice creditors.
 
-(e) Perfected Security Interests in entity assets are governed by the Secured Transactions Act (Statute 3009). The priority of secured creditors follows one thing in insolvency proceedings. That is the creditor priority waterfall in Section 5 of this Act. An unperfected Security Interest under Statute 3009 is void against the insolvency practitioner. It ranks as an unsecured claim.
+(e) Perfected Security Interests in entity assets are governed by the Secured Transactions Act (Ordinary Statute 3009). The priority of secured creditors follows one thing in insolvency proceedings. That is the creditor priority waterfall in Section 5 of this Act. An unperfected Security Interest under Ordinary Statute 3009 is void against the insolvency practitioner. It ranks as an unsecured claim.
 
-(f) For purposes of this Section, certain terms have certain meanings. "Company", "Limited-Liability Company", "Shareholder", "Director", and "Veil Piercing" have the meanings given in the Business Entities and Registration Act (Organic Statute 711). "Security Interest" and "Perfected Security Interest" have the meanings given in the Secured Transactions Act (Statute 3009).
+(f) A court may restrict a Person from organizing, directing, or controlling a new Limited-Liability Company for a period not exceeding five years when clear and convincing evidence shows a pattern of using successive entities to evade unpaid obligations through fraud, undervalue transfers, commingling, or repeated knowing operation without financial capability reasonably sufficient for foreseeable non-consensual tort claims.
+
+(g) Mere business failure, unsuccessful risk-taking, or bankruptcy by itself shall not justify a restriction under subsection (f). In determining whether a pattern exists, the court shall consider only conduct within the preceding five years. The court shall exclude failures caused primarily by general market contraction, natural disaster, war, or other causes not materially created by the Person's misconduct.
+
+(h) For purposes of this Section, certain terms have certain meanings. "Company", "Limited-Liability Company", "Shareholder", "Director", and "Veil Piercing" have the meanings given in the Business Entities and Registration Act (Organic Statute 711). "Security Interest" and "Perfected Security Interest" have the meanings given in the Secured Transactions Act (Ordinary Statute 3009).
 
 ---
 
@@ -296,23 +329,23 @@ This Act governs several matters. These are individual bankruptcy and corporate 
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article 6 and Article 7 of the Constitution. Article 6 protects freedom of contract and the right of individuals to engage in voluntary exchange. Article 7 establishes fraud as a criminal offense and defines the elements of criminal liability.
+This Act is enacted pursuant to the authority of Constitution, Article 6 and Constitution, Article 7. Article 6 protects freedom of contract and the right of individuals to engage in voluntary exchange. Article 7 establishes fraud as a criminal offense and defines the elements of criminal liability.
 
 This Act provides several things. It provides remedies for consumer fraud. It mandates disclosure of material facts. It establishes strict liability for defective products causing physical harm. It enforces warranties. It permits class actions for widespread fraud. It establishes a tiered dispute resolution system. It also affirms one point. The government shall not impose price controls.
 
 ### Section 2: Definitions
 
-(a) "Consumer" means any natural person who acquires goods or services. The acquisition must be primarily for personal, household, or family use. The acquisition must not be for resale. It also must not be for commercial purposes.
+(a) "Consumer" means any natural Person who acquires goods or services. The acquisition must be primarily for personal, household, or family use. The acquisition must not be for resale. It also must not be for commercial purposes.
 
-(b) "Defective product" means a product. The product must fail to meet certain safety standards. Those are standards that a reasonable person would expect. The failure must occur under certain conditions. The conditions are when the product is used as intended. Alternatively, the conditions are when the product is used in a reasonably foreseeable manner.
+(b) "Defective product" means a product. The product must fail to meet certain safety standards. Those are standards that a Reasonable Person would expect. The failure must occur under certain conditions. The conditions are when the product is used as intended. Alternatively, the conditions are when the product is used in a reasonably foreseeable manner.
 
 (c) "Express warranty" means a written or oral affirmation of fact or promise made by a seller to a buyer regarding the goods or services. It becomes part of the basis of the bargain.
 
 (d) "Material fact" means any fact that a reasonable consumer would consider relevant to the decision to purchase goods or services. This includes safety risks, known defects, and the total cost of the transaction.
 
-(e) "Merchant" means any person who regularly sells goods or services of the kind involved in the transaction.
+(e) "Merchant" means any Person who regularly sells goods or services of the kind involved in the transaction.
 
-(f) "Seller" means any person who transfers goods or provides services to a consumer in exchange for consideration.
+(f) "Seller" means any Person who transfers goods or provides services to a consumer in exchange for consideration.
 
 ### Section 3: Prohibited Practices
 
@@ -323,7 +356,7 @@ This Act provides several things. It provides remedies for consumer fraud. It ma
    4. Bait-and-switch. This means advertising goods or services at a specified price. The seller must have the intent not to supply them at that price. Alternatively, the seller must have the intent not to supply them at all. Instead, the seller offers substitute goods or services. The substitutes must be at a higher price. Alternatively, they must be on less favorable terms.
    5. Failure to deliver. This means accepting payment for goods or services. The seller then fails to deliver them within the time specified by the seller. Alternatively, the seller fails to deliver them within a reasonable time if no time was specified. The failure must occur without refunding the payment. It also must occur without obtaining the consumer's consent to a delay.
 
-(b) A person who violates any provision of subsection (a) shall be liable to the consumer for actual damages. The person shall also be liable for a penalty. The penalty equals two times the actual damages. This applies under one condition. The condition is that the violation was knowing or reckless.
+(b) A Person who violates any provision of subsection (a) shall be liable to the consumer for actual damages. The Person shall also be liable for a penalty. The penalty equals two times the actual damages. This applies under one condition. The condition is that the violation was knowing or reckless.
 
 (c) The provisions of this section shall not be construed to prohibit certain conduct by a seller. A seller may engage in comparative advertising. A seller may express an opinion. A seller may make a statement of future intent. Such a statement must be disclosed as such.
 
@@ -342,7 +375,7 @@ This Act provides several things. It provides remedies for consumer fraud. It ma
 
 ### Section 5: Product Safety and Strict Liability
 
-(a) Any person who manufactures, distributes, or sells a defective product that causes physical harm to a consumer shall be strictly liable for the harm, regardless of fault. The consumer shall not be required to prove negligence.
+(a) Any Person who manufactures, distributes, or sells a defective product that causes physical harm to a consumer shall be strictly liable for the harm, regardless of fault. The consumer shall not be required to prove negligence.
 
 (b) A product shall be presumed defective if the harm was caused by the product while the consumer was using it as intended or in a reasonably foreseeable manner. The product also must not have performed as a reasonable consumer would expect.
 
@@ -351,7 +384,7 @@ This Act provides several things. It provides remedies for consumer fraud. It ma
    2. The consumer misused the product in a manner that was not reasonably foreseeable and the misuse caused the harm.
    3. The state of scientific and technical knowledge at the time the product was supplied was not such that a producer of the product might be expected to have discovered the defect.
 
-(d) Damages under this section shall include compensation for medical expenses, lost income, pain and suffering, and any other quantifiable harm. Punitive damages shall not be available under this section.
+(d) Damages under this section shall include compensation for medical expenses, lost income, pain and suffering, and any other Quantifiable Harm. Punitive damages shall not be available under this section.
 
 (e) The government may order a mandatory recall of a product only upon a judicial finding that the product presents an imminent danger of physical harm to consumers. The government shall bear the burden of proof on the finding of imminent danger.
 
@@ -398,13 +431,13 @@ This Act provides several things. It provides remedies for consumer fraud. It ma
 
 (b) This prohibition shall not apply to prices charged by the government for government-provided services where the government is the sole provider by constitutional authorization.
 
-(c) Any law, regulation, order, or administrative action that sets, fixes, caps, or otherwise controls prices in violation of this Section shall be void from inception and unenforceable. Any person affected may seek a declaration of invalidity and injunctive relief in a court of competent jurisdiction. The court shall enjoin enforcement pending final judgment.
+(c) Any law, regulation, order, or administrative action that sets, fixes, caps, or otherwise controls prices in violation of this Section shall be void from inception and unenforceable. Any Person affected may seek a declaration of invalidity and injunctive relief in a court of competent jurisdiction. The court shall enjoin enforcement pending final judgment.
 
 (d) A government official who implements or enforces a price-control measure in violation of this Section shall be personally liable for any Quantifiable Harm caused to sellers or consumers as a result. The official shall also be subject to removal from office.
 
 ### Section 10: Citizen Enforcement of Environmental Standards
 
-(a) Any person may bring a civil action against any entity for environmental harm that causes or imminently threatens Quantifiable Harm.
+(a) Any Person may bring a civil action against any entity for environmental harm that causes or imminently threatens Quantifiable Harm.
 
 (b) The prevailing party is entitled to attorney's fees and costs.
 
@@ -418,7 +451,7 @@ This Act provides several things. It provides remedies for consumer fraud. It ma
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article 2 and Annex 3 of the Constitution. Article 2 protects individual liberty, privacy, digital rights, data portability, and encryption. Annex 3 establishes the framework for intelligence oversight, including the requirement for judicial warrants for government access to private data.
+This Act is enacted pursuant to the authority of Constitution, Article 2 and Annex 3. Article 2 protects individual liberty, privacy, digital rights, data portability, and encryption. Annex 3 establishes the framework for intelligence oversight, including the requirement for judicial warrants for government access to private data.
 
 This Act establishes individual rights over personal data held by government and government-licensed entities. It imposes data minimization obligations on government. It sets consent requirements for the private sector. It mandates breach notification. It restricts government access to private data. It permits unrestricted cross-border data flows. It establishes individual ownership of digital identity.
 
@@ -428,11 +461,11 @@ This Act establishes individual rights over personal data held by government and
 
 (b) "Consent" means an indication of the data subject's agreement. The agreement must be to the processing of personal data. The indication must be freely given. It must be specific. It must be informed. It must be unambiguous.
 
-(c) "Data controller" means the person or entity that determines certain things. These are the purposes of processing personal data. They also include the means of processing personal data.
+(c) "Data controller" means the Person or entity that determines certain things. These are the purposes of processing personal data. They also include the means of processing personal data.
 
-(d) "Data subject" means the natural person to whom personal data relates.
+(d) "Data subject" means the natural Person to whom personal data relates.
 
-(e) "Personal data" means any information relating to an identified or identifiable natural person. This includes several things. It includes name. It includes identification number. It includes location data. It includes online identifier. It includes any information concerning the physical, physiological, genetic, mental, economic, cultural, or social characteristics of that person.
+(e) "Personal data" means any information relating to an identified or identifiable natural Person. This includes several things. It includes name. It includes identification number. It includes location data. It includes online identifier. It includes any information concerning the physical, physiological, genetic, mental, economic, cultural, or social characteristics of that Person.
 
 (f) "Processing" means any operation performed on personal data. This includes many operations. These are collection, recording, organization, structuring, and storage. They also include adaptation, retrieval, consultation, and use. They also include disclosure, dissemination, combination, and restriction. They also include erasure or destruction.
 
@@ -476,7 +509,7 @@ This Act establishes individual rights over personal data held by government and
 
 (d) A private entity may process personal data without consent only in the following narrowly defined circumstances:
    1. Fraud prevention: processing is necessary to detect or prevent specific fraudulent transactions that would cause quantifiable financial harm to the data subject or to the entity.
-   2. Security: processing is necessary to protect the life or physical safety of a specific, identified person.
+   2. Security: processing is necessary to protect the life or physical safety of a specific, identified Person.
    3. Contractual necessity: processing is objectively necessary to deliver the specific service that the data subject has contracted to receive, and no alternative means of delivering the service exists.
 
 (e) A private entity that claims a non-consent exception under subsection (d) shall bear the burden of proving that the exception applies. No other exceptions to the consent requirement shall be recognized. No exception for legitimate interest, business purpose, or public interest shall be permitted.
@@ -489,17 +522,17 @@ This Act establishes individual rights over personal data held by government and
 
 (c) The data controller may be unable to identify all affected data subjects within seventy-two hours. In that case, the data controller shall notify those identified within seventy-two hours. The data controller shall notify the remainder without undue delay. This applies as they are identified.
 
-(d) The data controller shall also notify the data protection oversight office. The notification must be within seventy-two hours of becoming aware of a breach. The breach must affect more than five hundred data subjects.
+(d) The data controller shall also notify the Data Protection Office established in Section 11 of this Act. The notification must be within seventy-two hours of becoming aware of a breach. The breach must affect more than five hundred data subjects.
 
-(e) A data subject may suffer quantifiable harm as a result of a breach. In that case, the data subject shall have a private right of action. The action is against the data controller. The action is for damages. The data controller shall be liable under one condition. The data subject must prove that the data controller failed to implement reasonable security measures. The measures must be appropriate to the nature and sensitivity of the personal data.
+(e) A data subject may suffer Quantifiable Harm as a result of a breach. In that case, the data subject shall have a private right of action. The action is against the data controller. The action is for damages. The data controller shall be liable under one condition. The data subject must prove that the data controller failed to implement reasonable security measures. The measures must be appropriate to the nature and sensitivity of the personal data.
 
 ### Section 7: Government Access to Private Data
 
-(a) No government entity shall access personal data held by a private entity except pursuant to a judicial warrant issued by a court of competent jurisdiction in accordance with the requirements of Annex 3 of the Constitution.
+(a) No government entity shall access personal data held by a private entity except pursuant to a judicial warrant issued by a court of competent jurisdiction in accordance with the requirements of Annex 3.
 
-(b) The warrant shall describe with particularity the data to be accessed. It shall also describe the persons whose data is to be accessed. It shall also describe the purpose for which the data is sought. A general warrant shall be void. A warrant that does not specify the data or persons with particularity shall also be void.
+(b) The warrant shall describe with particularity the data to be accessed. It shall also describe the Persons whose data is to be accessed. It shall also describe the purpose for which the data is sought. A general warrant shall be void. A warrant that does not specify the data or Persons with particularity shall also be void.
 
-(c) No government entity shall engage in bulk collection of personal data without a judicial warrant. Bulk collection, meaning the collection of personal data of a class of persons without individualized suspicion, is prohibited.
+(c) No government entity shall engage in bulk collection of personal data without a judicial warrant. Bulk collection, meaning the collection of personal data of a class of Persons without individualized suspicion, is prohibited.
 
 (d) No government entity shall mandate, require, or compel any private entity to build, maintain, or provide any means of access to encrypted data or to weaken, bypass, or circumvent any encryption or security measure protecting personal data.
 
@@ -515,13 +548,13 @@ This Act establishes individual rights over personal data held by government and
 
 ### Section 9: Digital Identity
 
-(a) Every natural person shall own his or her digital identity. A digital identity consists of a set of items. These are digital credentials. They also include authentication data. They also include identity attributes. These items uniquely identify the person in electronic transactions.
+(a) Every natural Person shall own his or her digital identity. A digital identity consists of a set of items. These are digital credentials. They also include authentication data. They also include identity attributes. These items uniquely identify the Person in electronic transactions.
 
-(b) The government shall provide authentication infrastructure. The infrastructure enables individuals to verify their identity in electronic transactions. The infrastructure shall be available to all persons. This includes non-citizens. The infrastructure shall be accessible through secure, interoperable technical standards.
+(b) The government shall provide authentication infrastructure. The infrastructure enables individuals to verify their identity in electronic transactions. The infrastructure shall be available to all Persons. This includes non-Citizens. The infrastructure shall be accessible through secure, interoperable technical standards.
 
-(c) The government shall not control a person's digital identity. The government shall not monetize it. The government shall not restrict access to it. The government shall not condition the use of it on the provision of personal data. This applies except for data strictly necessary for authentication.
+(c) The government shall not control a Person's digital identity. The government shall not monetize it. The government shall not restrict access to it. The government shall not condition the use of it on the provision of personal data. This applies except for data strictly necessary for authentication.
 
-(d) A person shall be free to use alternative digital identity providers. The providers may be private. They may also be foreign. This applies for any purpose. The exception is interactions with government entities. Those interactions require government-issued authentication.
+(d) A Person shall be free to use alternative digital identity providers. The providers may be private. They may also be foreign. This applies for any purpose. The exception is interactions with government entities. Those interactions require government-issued authentication.
 
 (e) The government authentication infrastructure shall maintain the highest available standards. These are standards of encryption, security, and privacy. The design and implementation of the infrastructure shall be subject to independent security audit. The audit shall occur every two years. The results shall be published.
 
@@ -533,13 +566,44 @@ This Act establishes individual rights over personal data held by government and
 
 (c) The Administrative Court shall have original and exclusive jurisdiction. The jurisdiction is to issue injunctions. The injunctions are against any backdoor mandate. They also cover any threatened mandate. The jurisdiction is exercised upon petition. The petition must be by any affected private entity. The court shall issue an automatic temporary restraining order. The order must be issued within forty-eight hours of filing. The order is pending full hearing.
 
+### Section 11: Data Protection Office
+
+(a) A Data Protection Office is established within the Audit Office. The Office shall operate under the administrative housing of the Audit Office. The Office shall maintain operational independence. The Office shall be headed by a Director. The Director shall be appointed by the head of the Audit Office. The Director shall serve a single non-renewable term of five years. The Director may not receive direction from any political body, minister, or elected official.
+
+(b) The Data Protection Office shall have the following powers:
+   1. To investigate data breaches and data protection complaints. The investigation may be on its own initiative. The investigation may also be upon complaint by any Person.
+   2. To issue binding compliance orders. The orders shall require a data controller to correct violations of this Act. The correction must occur within a deadline specified in the order.
+   3. To maintain a public breach register. The register shall publish all notified breaches affecting more than five hundred data subjects. Each entry shall include the nature of the breach. It shall also include the scope. It shall also include the date. It shall also include the remedial action taken.
+   4. To publish guidance. The guidance shall cover best practices for data security. It shall also cover data subject rights.
+   5. To recommend administrative fines to the Administrative Court for adjudication under Section 12 of this Act.
+
+(c) The Director and staff of the Data Protection Office shall not hold any other government position during their tenure. They also shall not hold any position in a government-licensed entity during their tenure. This prohibition shall extend for two years after the end of their tenure.
+
+(d) The Data Protection Office shall be funded within the Audit Office appropriation. The budget of the Office shall not be reduced below the prior year's level. A reduction below the prior year's level requires a two-thirds vote of the legislature.
+
+### Section 12: Administrative Fine Schedule
+
+(a) The Administrative Court shall impose administrative fines for violations of this Act. The fines shall be imposed upon recommendation of the Data Protection Office. The fines may also be imposed upon petition by a data subject. The fines shall be assessed according to the schedule in this Section.
+
+(b) Processing personal data without valid consent shall be punished by a fine. Processing personal data beyond the scope of consent shall also be punished by a fine. The fine shall be up to one percent of the entity's annual revenue. The fine shall not be less than ten times the median annual individual income.
+
+(c) Failure to notify a breach within the seventy-two hour deadline in Section 6 of this Act shall be punished by a fine. The fine shall be up to two percent of the entity's annual revenue. The fine shall not be less than twenty times the median annual individual income.
+
+(d) Failure to comply with a data subject access request within the prescribed deadline shall be punished by a daily fine. The daily fine shall be one-tenth of one percent of the entity's annual revenue. The daily fine shall accrue from the day after the deadline until compliance. The total fine shall be capped at one hundred times the median annual individual income.
+
+(e) Government access to personal data held by a private entity without a judicial warrant shall be referred for criminal prosecution. The prosecution shall be under the Criminal Code (Ordinary Statute 2004). No administrative fine shall apply to this violation. The violation is criminal.
+
+(f) Repeat violations within a twenty-four month period shall be punished by a doubled fine. The fine shall be doubled for each subsequent violation within that period.
+
+(g) A natural Person may petition the Administrative Court for a reduction of a fine. The petition must be based on documented financial hardship. No reduction shall apply to a legal entity.
+
 ---
 
 ## Statute 3005: Competition Act
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article 6 (Economic Framework) of the Constitution. This Act prohibits specific forms of commercial aggression derived from the non-aggression principle. It establishes merger review for transactions creating excessive market concentration. The review uses a specific harm mechanism. The Act provides a private right of action for cartel harm. It also creates a government competition office. The office prosecutes violations in court.
+This Act is enacted pursuant to the authority of Constitution, Article 6. This Act prohibits specific forms of commercial Aggression derived from the non-aggression principle. It establishes merger review for transactions creating excessive market concentration. The review uses a specific harm mechanism. The Act provides a private right of action for cartel harm. It also creates a government competition office. The office prosecutes violations in court.
 
 This Act does not authorize price regulation. It does not authorize structural breakup based on market share attained through organic growth. It does not authorize administrative enforcement by any regulatory body. Where the anti-cronyism provisions of the Authorization and Market Access Act (Organic Statute 707) apply, those provisions shall take precedence over this Act.
 
@@ -555,9 +619,37 @@ This Act does not authorize price regulation. It does not authorize structural b
 
 (e) "State-granted monopoly privilege" means any exclusive right conferred by government action. The right must shield an undertaking from competition. It includes authorization under Tier 3 of the Authorization and Market Access Act.
 
-(f) "Undertaking" means any natural person or Entity engaged in economic activity, whether or not for profit.
+(f) "Undertaking" means any natural Person or Entity engaged in economic activity, whether or not for profit.
 
-### Section 3: Prohibited Conduct
+(g) "Concentration index" means the sum of the squared market shares of all undertakings in the relevant market. Each market share is expressed as a whole number before squaring. For example, a forty percent share contributes one thousand six hundred to the index.
+
+(h) "Exclusive dealing" means an agreement between a supplier and a reseller. The agreement requires the reseller to purchase all or most of a product category from that supplier only.
+
+(i) "Resale price maintenance" means a practice where a supplier requires a reseller to sell at, above, or below a specified price. The requirement may be express or implied.
+
+(j) "Territorial restriction" means an agreement that assigns a reseller an exclusive territory. The agreement prohibits or limits the reseller from selling into other territories.
+
+(k) "Parallel imports" means genuine goods lawfully placed on the market in one territory. Those goods are then resold in another territory without the original seller's authorization.
+
+(l) "Foreclosure" means the percentage of the relevant market denied to competing undertakings by a vertical restraint. The percentage is measured by the sales volume captured by the restrained reseller or supplier.
+
+(m) "Research and development joint venture" means a cooperative arrangement between two or more undertakings. The arrangement is limited to research, development, or testing of new products, processes, or technologies.
+
+### Section 3: Market Concentration Metrics
+
+(a) The concentration index shall be used to measure the level of concentration in a relevant market.
+
+(b) A relevant market with a concentration index below one thousand five hundred shall be considered unconcentrated.
+
+(c) A relevant market with a concentration index from one thousand five hundred to two thousand five hundred shall be considered moderately concentrated.
+
+(d) A relevant market with a concentration index above two thousand five hundred shall be considered highly concentrated.
+
+(e) An undertaking with a market share below ten percent in the relevant market shall be presumed to comply with this Act. The presumption may be rebutted by clear evidence of participation in a cartel agreement.
+
+(f) The concentration index shall be calculated using the most recent reliable market share data available. The Competition Office shall publish its methodology for market share calculation each year.
+
+### Section 4: Prohibited Conduct
 
 (a) No undertaking shall enter into, implement, or enforce a cartel agreement. Any cartel agreement shall be void from inception and unenforceable in any court.
 
@@ -572,26 +664,104 @@ This Act does not authorize price regulation. It does not authorize structural b
 
 (d) No dominant undertaking shall engage in coercive tying. A finding of coercive tying shall require proof that the seller conditioned the purchase of the tying product on the purchase of the tied product, that the tying and tied products are distinct, and that the buyer would not have purchased the tied product absent the conditioning.
 
-### Section 4: Merger Review
+### Section 5: Vertical Restraints
 
-(a) Transactions that result in the combined undertaking holding more than forty percent of the relevant market shall be subject to mandatory review by the Competition Office before completion.
+(a) Exclusive dealing shall be unlawful where the foreclosure of the relevant market exceeds thirty percent. Foreclosure shall be measured by the share of the relevant market that competing suppliers or resellers are prevented from reaching.
 
-(b) The Competition Office shall assess whether the transaction creates a specific mechanism of harm to competition, including but not limited to the following:
+(b) No supplier shall coerce a reseller to engage in resale price maintenance. A finding of coerced resale price maintenance shall require proof that the supplier threatened termination, withheld supply, or imposed penalties to enforce the resale price. Resale price maintenance accepted by a reseller without coercion shall not be unlawful.
+
+(c) No undertaking shall enforce a territorial restriction that blocks parallel imports. A territorial restriction shall be unlawful only to the extent that it prohibits the importation or resale of genuine goods lawfully placed on the market in another territory.
+
+(d) Vertical restraints with foreclosure below thirty percent shall be evaluated under a rule of reason. Under the rule of reason, the restraint shall be unlawful only if the anti-competitive harm outweighs the pro-competitive benefits. Pro-competitive benefits may include improved service quality, reduced free riding, or improved distribution efficiency.
+
+### Section 6: Merger Notification
+
+(a) A transaction shall be subject to mandatory notification to the Competition Office before completion if either of the following triggers is met:
+   1. The transaction would result in the combined undertaking holding more than forty percent of the relevant market.
+   2. The post-merger concentration index in the relevant market would exceed two thousand five hundred and would increase by more than two hundred points as a result of the transaction.
+
+(b) A notification under this Section shall include the following information:
+   1. The market shares of the parties in the relevant market.
+   2. The pre-merger and post-merger concentration index calculations.
+   3. Internal documents analyzing the competitive effects of the transaction.
+   4. A list of alternative suppliers and customers in the relevant market.
+
+(c) The Competition Office shall acknowledge receipt of a complete notification within five business days. The parties shall not complete the transaction before the Office issues a determination or before the waiting period expires.
+
+(d) The waiting period shall be ninety days from receipt of a complete notification. The Competition Office may extend the waiting period by an additional thirty days if it issues a formal request for additional information stating the specific need.
+
+(e) Transactions below the thresholds in subsection (a) shall not require notification. The Competition Office may investigate such transactions under Section 4 or Section 5 only upon a complaint by a competitor or customer demonstrating a specific harm mechanism.
+
+### Section 7: Merger Review
+
+(a) The Competition Office shall assess whether a notified transaction creates a specific mechanism of harm to competition, including the following:
    1. The ability to impose sustained above-cost pricing on customers.
    2. The elimination of a significant competitive force from the market.
    3. The creation of barriers to entry that would prevent new competitors from entering the market.
+   4. A post-merger concentration index above two thousand five hundred combined with a significant increase in concentration.
 
-(c) The Competition Office shall complete its review and issue a determination within ninety days of receiving complete information from the parties.
+(b) The Competition Office shall complete its review and issue a determination within ninety days of receiving complete information from the parties.
 
-(d) If the Competition Office determines that the transaction creates a specific mechanism of harm, it shall file a challenge in the Court of Appeal. The Court of Appeal shall determine whether the transaction shall be prohibited or whether conditions shall be imposed to address the identified harm.
+(c) If the Competition Office determines that the transaction creates a specific mechanism of harm, it shall file a challenge in the Court of Appeal. The Court of Appeal shall determine whether the transaction shall be prohibited or whether conditions shall be imposed to address the identified harm.
 
-(e) No transaction below the forty percent market share threshold shall be subject to mandatory review. The Competition Office may review such transactions only upon a complaint by a competitor or customer demonstrating a specific harm mechanism.
+(d) The Competition Office may grant expedited clearance to any transaction that does not raise concerns under subsection (a). Expedited clearance shall be issued in writing and may be granted at any time before the waiting period expires.
+
+(e) No transaction below the forty percent market share threshold shall be subject to mandatory review unless the concentration index trigger in Section 6(a)(2) is met.
 
 (f) The legislature shall not enact structural breakup of any undertaking based solely on market share attained through organic growth or through transactions reviewed and approved under this Section.
 
-### Section 5: Private Right of Action
+### Section 8: Exemptions and Defenses
 
-(a) Any person who suffers loss as a result of a cartel agreement shall have a right of action for treble damages against every participant in the cartel agreement.
+(a) Threshold exemption. An agreement shall not be subject to the prohibitions in Section 4 if all parties to the agreement have a combined market share below five percent in any affected relevant market. A vertical agreement shall not be subject to Section 5 if the supplier and the reseller each have a market share below ten percent in their respective relevant markets. This subsection is the controlling threshold rule and supersedes the general presumption in Section 3(e) within its market-share band.
+
+(b) Research and development joint venture exemption. A research and development joint venture shall be exempt from the prohibitions in Section 4 if all of the following conditions are met:
+   1. The combined market share of the parties does not exceed fifteen percent in any relevant market in which they compete.
+   2. The arrangement does not restrict the parties from conducting independent research and development outside the scope of the venture.
+   3. The results of the venture are made available to non-parties on non-exclusive and non-discriminatory terms.
+
+(c) Efficiency defense. An agreement or practice that would otherwise violate Section 4 or Section 5 may be justified if the undertaking proves all of the following:
+   1. The agreement or practice produces substantial and verifiable efficiencies.
+   2. The efficiencies are passed on to consumers in the form of lower prices, higher quality, or improved service.
+   3. The agreement or practice does not eliminate competition in a substantial portion of the relevant market.
+   4. The restrictions are indispensable to achieving the efficiencies.
+
+(d) Failing firm defense. A merger or acquisition that would otherwise be prohibited under Section 7 may be permitted if the acquiring undertaking proves all of the following:
+   1. The acquired undertaking would exit the market in the near future due to insolvency.
+   2. No less anti-competitive purchaser for the assets of the acquired undertaking is available.
+   3. In the absence of the acquisition, the assets of the acquired undertaking would exit the relevant market.
+   4. The acquisition does not increase concentration above the level that would result from the acquired undertaking's exit.
+
+### Section 9: Investigation Procedures
+
+(a) The Competition Office may issue a written request for documents and information to any undertaking. The request must state the subject matter of the investigation and the legal basis. The undertaking shall have thirty days to comply. The Competition Office may grant a reasonable extension for good cause shown.
+
+(b) The Competition Office may conduct unannounced on-site inspections only with a judicial warrant. The warrant shall be issued by the Court of Appeal upon a showing of probable cause. The warrant shall specify the premises to be searched and the categories of evidence sought. The Competition Office shall execute the warrant during business hours unless the warrant authorizes otherwise.
+
+(c) Information obtained during an investigation shall be kept confidential. Confidential information shall be used only for the purpose of the investigation. The Competition Office shall protect trade secrets and other competitively sensitive information from disclosure. Willful disclosure of confidential information by an official of the Competition Office shall be a criminal offense punishable under the laws governing public corruption.
+
+(d) The Competition Office may apply to the Court of Appeal for an interim injunction. The injunction may order an undertaking to cease conduct that the Office demonstrates is likely to violate Section 4 or Section 5. The injunction may be granted without prior notice to the undertaking only upon a showing of imminent and irreparable harm. The undertaking shall have the right to a full hearing within fourteen days of the injunction.
+
+### Section 10: Leniency Program
+
+(a) The Competition Office shall operate a leniency program for undertakings that have participated in a cartel agreement. The program shall grant reductions in fines in exchange for cooperation with the investigation and prosecution.
+
+(b) The first undertaking to report a cartel agreement and to provide evidence sufficient to identify the cartel shall receive full immunity from fines. Immunity shall be conditional on the undertaking continuing to cooperate fully until the conclusion of the proceedings.
+
+(c) The second undertaking to qualify for leniency shall receive a reduction of fifty percent of the fine that would otherwise be imposed.
+
+(d) The third undertaking to qualify for leniency shall receive a reduction of thirty percent of the fine that would otherwise be imposed.
+
+(e) To qualify for leniency, an undertaking must meet all of the following conditions:
+   1. The undertaking must cooperate fully and continuously with the Competition Office.
+   2. The undertaking must cease participation in the cartel agreement immediately upon applying for leniency, except as directed by the Competition Office to maintain the investigation.
+   3. The undertaking must not have destroyed, falsified, or concealed evidence of the cartel agreement.
+   4. The undertaking must not have coerced another undertaking to join the cartel.
+
+(f) Leniency under this Section shall not provide immunity from private actions for damages under Section 11. An undertaking that receives leniency shall remain jointly and severally liable for damages caused by the cartel.
+
+### Section 11: Private Right of Action
+
+(a) Any Person who suffers loss as a result of a cartel agreement shall have a right of action for treble damages against every participant in the cartel agreement.
 
 (b) A plaintiff in a private action under this Section shall bear the burden of proving the following elements:
    1. The existence of a cartel agreement.
@@ -603,7 +773,19 @@ This Act does not authorize price regulation. It does not authorize structural b
 
 (d) The statute of limitations for private actions under this Section shall be five years from the date the plaintiff discovered or reasonably should have discovered the cartel agreement.
 
-### Section 6: Competition Office
+### Section 12: Damages Calculation
+
+(a) Damages for cartel harm shall be calculated using the overcharge method. The overcharge is the difference between the price actually paid by the plaintiff and the price that would have prevailed in a competitive market.
+
+(b) The plaintiff shall prove the amount of the overcharge by a preponderance of the evidence. Expert economic testimony shall be admissible to establish the competitive benchmark price.
+
+(c) A defendant may raise a pass-through defense. The defense applies where the plaintiff resold the affected goods to its own customers and passed on all or part of the overcharge. The court shall reduce the plaintiff's damages by the amount of the overcharge passed through to downstream customers. The defendant shall bear the burden of proving the amount passed through.
+
+(d) Prejudgment interest shall accrue on the net overcharge from the date the plaintiff purchased the affected goods. The interest rate shall be the statutory rate for civil judgments.
+
+(e) Treble damages under Section 11 shall be calculated on the net loss. The net loss is the overcharge minus the amount passed through to downstream customers, plus any proven lost profits caused by the cartel.
+
+### Section 13: Competition Office
 
 (a) A Competition Office shall be established within the executive branch to investigate and prosecute violations of this Act.
 
@@ -613,17 +795,25 @@ This Act does not authorize price regulation. It does not authorize structural b
 
 (d) The Competition Office shall publish an annual report on its activities, including the number of investigations commenced, the outcomes of all proceedings, and aggregate statistical data on market concentration.
 
-### Section 7: Relationship to Other Statutes
+### Section 14: Relationship to Other Statutes
 
 (a) Where a violation of this Act also constitutes a violation of the Authorization and Market Access Act (Organic Statute 707), the anti-cronyism provisions of Organic Statute 707 shall take precedence.
 
 (b) Government aid that distorts competition shall be governed by the state aid prohibition in Article 6 and the anti-cronyism provisions of Organic Statute 707. The Competition Office may challenge state aid measures in court as a violation of those provisions.
 
-### Section 8: Penalties
+### Section 15: Civil Penalties
 
-(a) Any undertaking found by a court to have violated Section 3 of this Act shall be liable for damages to identified victims. The undertaking shall also pay a fine to the state. The fine shall equal the greater of two times the gain from the violation or five percent of the undertaking's annual revenue in the relevant market.
+(a) Any undertaking found by a court to have violated Section 4 of this Act shall be liable for damages to identified victims. The undertaking shall also pay a fine to the state. The fine shall equal the greater of two times the gain from the violation or five percent of the undertaking's annual revenue in the relevant market.
 
-(b) Any natural person who personally directed, participated in, or implemented a violation of Section 3 of this Act shall be subject to imprisonment for a term of one to five years and a fine proportional to the gain from the violation.
+(b) The fine shall be imposed by the court upon motion by the Competition Office. The Competition Office shall not impose any fine by administrative action.
+
+### Section 16: Criminal Penalties
+
+(a) Any natural Person who personally directed, participated in, or implemented a violation of Section 4 of this Act shall be subject to imprisonment for a term of one to five years and a fine proportional to the gain from the violation.
+
+(b) Imprisonment under this Section shall apply only to conduct prohibited under Section 4. No violation of any other Section of this Act shall give rise to imprisonment.
+
+(c) Criminal prosecutions under this Section shall be conducted in accordance with the Criminal Procedure Act (Organic Statute 701). The Competition Office may investigate and refer criminal violations to the court for prosecution under that Act.
 
 ---
 
@@ -633,17 +823,17 @@ This Act does not authorize price regulation. It does not authorize structural b
 
 This Act may be cited as the Commercial Partnership and Sole Proprietorship Act.
 
-This Act is enacted pursuant to the authority of Article 6 of the Constitution. Article 6, Section 9 guarantees freedom of contract, pursuant to which all default rules established by this Act may be varied by agreement of the parties. Article 6, Section 11 establishes the three-tier authorization system, pursuant to which the formation of sole proprietorships and Commercial Partnerships requires Tier 1 Registration only.
+This Act is enacted pursuant to the authority of Constitution, Article 6. Constitution, Article 6(9) guarantees freedom of contract, pursuant to which all default rules established by this Act may be varied by agreement of the parties. Constitution, Article 6(11) establishes the three-tier authorization system, pursuant to which the formation of sole proprietorships and Commercial Partnerships requires Tier 1 Registration only.
 
 This Act governs the formation, operation, and dissolution of sole proprietorships, general Commercial Partnerships, and Limited Commercial Partnerships. This Act does not govern corporations, which are governed by the Business Entities and Registration Act (Organic Statute 711).
 
 ### Section 2: Definitions
 
-(a) "Sole Proprietor" means a natural person conducting business under that person's own legal name or a registered Trade Name.
+(a) "Sole Proprietor" means a natural Person conducting business under that Person's own legal name or a registered Trade Name.
 
 (b) "Trade Name" means a name. A Sole Proprietor conducts business under the name. Alternatively, a Commercial Partnership conducts business under the name. The name must be different from the legal name of the owner. It also must be different from the legal name of the partners.
 
-(c) "Commercial Partnership" means two or more persons. The persons must be carrying on business together for profit. This applies whether or not the persons have a view to profit-sharing. The term is defined in Section 4.
+(c) "Commercial Partnership" means two or more Persons. The Persons must be carrying on business together for profit. This applies whether or not the Persons have a view to profit-sharing. The term is defined in Section 4.
 
 (d) "General Partner" means a partner in a Commercial Partnership. The partner must participate in the management of the partnership business. The partner bears shared liability for partnership obligations. Shared liability means each party is individually responsible for the full amount.
 
@@ -651,9 +841,9 @@ This Act governs the formation, operation, and dissolution of sole proprietorshi
 
 (f) "Limited Commercial Partnership" means a Commercial Partnership. The partnership must be composed of one or more General Partners. It also must include one or more Limited Partners. The term is defined in Section 5.
 
-(g) "Partnership Agreement" means the written or oral agreement. It also includes any combination of it. The agreement governs the relationship among partners. It also governs the operation of the partnership business. Freedom of contract under Article 6, Section 9 of the Constitution permits partners to agree to any terms. The terms must not be prohibited by law.
+(g) "Partnership Agreement" means the written or oral agreement. It also includes any combination of it. The agreement governs the relationship among partners. It also governs the operation of the partnership business. Freedom of contract under Constitution, Article 6(9) permits partners to agree to any terms. The terms must not be prohibited by law.
 
-(h) "Partnership Property" means property contributed to the partnership by partners and property acquired by the partnership in the course of business, held by the partners collectively for partnership purposes.
+(h) "Partnership Property" means Property contributed to the partnership by partners and Property acquired by the partnership in the course of business, held by the partners collectively for partnership purposes.
 
 (i) "Dissolution" means the event that causes the partnership to cease carrying on business, after which Winding Up is required.
 
@@ -661,11 +851,11 @@ This Act governs the formation, operation, and dissolution of sole proprietorshi
 
 ### Section 3: Sole Proprietorship
 
-(a) A Sole Proprietorship exists when a natural person conducts business under that person's own legal name or a registered Trade Name.
+(a) A Sole Proprietorship exists when a natural Person conducts business under that Person's own legal name or a registered Trade Name.
 
 (b) A Sole Proprietorship has no separate legal personality. The owner is personally liable for all obligations of the business.
 
-(c) A Sole Proprietor who operates under a Trade Name shall register that Trade Name pursuant to the registration procedures established under the Business Entities and Registration Act (Organic Statute 711). A Sole Proprietor who operates under that person's own legal name is not required to register a Trade Name but shall complete Tier 1 Registration under Article 6, Section 11 of the Constitution.
+(c) A Sole Proprietor who operates under a Trade Name shall register that Trade Name pursuant to the registration procedures established under the Business Entities and Registration Act (Organic Statute 711). A Sole Proprietor who operates under that Person's own legal name is not required to register a Trade Name but shall complete Tier 1 Registration under Constitution, Article 6(11).
 
 (d) No minimum capital is required for a Sole Proprietorship.
 
@@ -675,26 +865,26 @@ This Act governs the formation, operation, and dissolution of sole proprietorshi
 
 ### Section 4: Commercial Partnership (General)
 
-(a) A Commercial Partnership exists when two or more persons carry on business together for profit, whether or not with a view to profit-sharing. No formal written agreement is required for the formation of a Commercial Partnership. The relationship may be established by conduct, oral agreement, or written agreement.
+(a) A Commercial Partnership exists when two or more Persons carry on business together for profit, whether or not with a view to profit-sharing. No formal written agreement is required for the formation of a Commercial Partnership. The relationship may be established by conduct, oral agreement, or written agreement.
 
-(b) Each General Partner is an agent of the partnership for purposes of the partnership business. Any act of a General Partner for apparently carrying on the partnership business in the usual way binds the partnership, unless the partner has no authority to act and the person with whom the partner is dealing knows of the lack of authority or does not know or believe that person to be a partner.
+(b) Each General Partner is an agent of the partnership for purposes of the partnership business. Any act of a General Partner for apparently carrying on the partnership business in the usual way binds the partnership, unless the partner has no authority to act and the Person with whom the partner is dealing knows of the lack of authority or does not know or believe that Person to be a partner.
 
 (c) General Partners are jointly and severally liable for all obligations of the partnership incurred while they are partners.
 
-(d) General Partners owe one another fiduciary duties of loyalty, care, accounting, and disclosure. The comprehensive fiduciary framework governing these duties is established in the Agency and Fiduciary Duties Act (Statute 3008). To the extent that Statute 3008 provides specific standards for fiduciary duties among partners, those standards shall apply.
+(d) General Partners owe one another fiduciary duties of loyalty, care, accounting, and disclosure. The comprehensive fiduciary framework governing these duties is established in the Agency and Fiduciary Duties Act (Ordinary Statute 3008). To the extent that Ordinary Statute 3008 provides specific standards for fiduciary duties among partners, those standards shall apply.
 
 (e) Partnership Property is held by the partners collectively for partnership purposes. No partner may transfer, encumber, or assign Partnership Property for personal use without the consent of all other partners or as provided in the Partnership Agreement.
 
-(f) The following are default rules. Pursuant to Article 6, Section 9 of the Constitution, every default rule in this subsection may be varied by the Partnership Agreement:
+(f) The following are default rules. Pursuant to Constitution, Article 6(9), every default rule in this subsection may be varied by the Partnership Agreement:
    1. Profits and losses are shared equally among partners regardless of capital contribution.
    2. Each General Partner has equal rights in the management of the partnership business.
    3. Admission of a new partner requires the unanimous consent of all existing partners.
 
-(g) The Partnership Agreement may govern any aspect of the partnership relationship, including but not limited to: profit sharing and loss allocation, management authority and decision-making procedures, admission and withdrawal of partners, expulsion of partners, Dissolution triggers, capital contributions and additional capital calls, non-compete obligations during and after the partnership, and the rights and obligations of departing partners.
+(g) The Partnership Agreement may govern any aspect of the partnership relationship, including: profit sharing and loss allocation, management authority and decision-making procedures, admission and withdrawal of partners, expulsion of partners, Dissolution triggers, capital contributions and additional capital calls, non-compete obligations during and after the partnership, and the rights and obligations of departing partners.
 
-(h) A person may be admitted as a partner only with the consent of all existing partners, unless the Partnership Agreement provides otherwise.
+(h) A Person may be admitted as a partner only with the consent of all existing partners, unless the Partnership Agreement provides otherwise.
 
-(i) A partner may withdraw from a Commercial Partnership upon reasonable notice to the other partners, unless the Partnership Agreement provides otherwise. A withdrawing partner is entitled to receive the fair value of that partner's interest in the partnership, determined as of the date of withdrawal. A withdrawing partner remains liable for all partnership obligations incurred before the date of withdrawal. A withdrawing partner is not liable for obligations incurred after the date of withdrawal unless the withdrawing partner has failed to give reasonable notice to the other partners and to persons with whom the partnership deals.
+(i) A partner may withdraw from a Commercial Partnership upon reasonable notice to the other partners, unless the Partnership Agreement provides otherwise. A withdrawing partner is entitled to receive the fair value of that partner's interest in the partnership, determined as of the date of withdrawal. A withdrawing partner remains liable for all partnership obligations incurred before the date of withdrawal. A withdrawing partner is not liable for obligations incurred after the date of withdrawal unless the withdrawing partner has failed to give reasonable notice to the other partners and to Persons with whom the partnership deals.
 
 (j) A court of competent jurisdiction may order the expulsion of a partner upon a finding that the partner has committed a material breach of the Partnership Agreement or a material breach of fiduciary duty owed to the partnership or to the other partners.
 
@@ -734,19 +924,19 @@ This Act governs the formation, operation, and dissolution of sole proprietorshi
 
 ### Section 6: Relationship to Other Statutes
 
-(a) Authorization and Market Access Act (Organic Statute 707). Registration of sole proprietorships and Commercial Partnerships under this Act uses the digital registration system established under Organic Statute 707. No additional registration procedure is required beyond Tier 1 Registration as defined in Article 6, Section 11 of the Constitution.
+(a) Authorization and Market Access Act (Organic Statute 707). Registration of sole proprietorships and Commercial Partnerships under this Act uses the digital registration system established under Organic Statute 707. No additional registration procedure is required beyond Tier 1 Registration as defined in Constitution, Article 6(11).
 
-(b) Family Law Act (Statute 5004). The term "Commercial Partnership" as used in this Act is distinct from the term "Registered Partnership" as defined in Statute 5004. A Registered Partnership under Statute 5004 is a voluntary contract between two adults recorded in the civil registry governing family law matters. A Commercial Partnership under this Act is a business entity formed for the purpose of carrying on business for profit. The two concepts are entirely separate and neither confers the rights or obligations of the other.
+(b) Family Law Act (Ordinary Statute 5004). The term "Commercial Partnership" as used in this Act is distinct from the term "Registered Partnership" as defined in Ordinary Statute 5004. A Registered Partnership under Ordinary Statute 5004 is a voluntary contract between two Adults recorded in the civil registry governing family law matters. A Commercial Partnership under this Act is a business entity formed for the purpose of carrying on business for profit. The two concepts are entirely separate and neither confers the rights or obligations of the other.
 
 (c) Business Entities and Registration Act (Organic Statute 711). Individual registration of Sole Proprietorships, Trade Names, and Commercial Partnerships is conducted pursuant to Organic Statute 711. This Act governs the substantive legal relationships among partners and between partners and third parties, while Organic Statute 711 governs the procedural requirements for registration and record-keeping.
 
-(d) Agency and Fiduciary Duties Act (Statute 3008). The fiduciary duties owed by partners to one another and to the partnership are governed by the comprehensive framework established in Statute 3008. This Act identifies the categories of fiduciary duty applicable to partners, but the standards, remedies, and limitations governing those duties are as provided in Statute 3008.
+(d) Agency and Fiduciary Duties Act (Ordinary Statute 3008). The fiduciary duties owed by partners to one another and to the partnership are governed by the comprehensive framework established in Ordinary Statute 3008. This Act identifies the categories of fiduciary duty applicable to partners, but the standards, remedies, and limitations governing those duties are as provided in Ordinary Statute 3008.
 
 ### Section 7: Jurisdiction and Dispute Resolution
 
 (a) Disputes among partners shall be resolved in accordance with the dispute resolution mechanism specified in the Partnership Agreement. Such disputes include those regarding the partnership business. They also include disputes regarding the Partnership Agreement. They also include disputes regarding the rights and obligations of partners.
 
-(b) Where the Partnership Agreement does not specify a dispute resolution mechanism, disputes shall be resolved by private arbitration. The arbitration shall be conducted in accordance with Article 6, Section 9 of the Constitution.
+(b) Where the Partnership Agreement does not specify a dispute resolution mechanism, disputes shall be resolved by private arbitration. The arbitration shall be conducted in accordance with Constitution, Article 6(9).
 
 (c) Where arbitration is unavailable, a court of competent jurisdiction shall have jurisdiction over disputes arising under this Act. Arbitration is unavailable in two cases. First, one party refuses to participate. Second, the Partnership Agreement expressly excludes arbitration.
 
@@ -758,37 +948,37 @@ This Act governs the formation, operation, and dissolution of sole proprietorshi
 
 This Act may be cited as the Trust Act.
 
-This Act is enacted pursuant to Article 6, Section 9 of the Constitution, which guarantees freedom of contract. The freedom to create trust arrangements by voluntary contract is an exercise of freedom of contract and property rights. Common law trust principles received under Article 12, Section 7 of the Constitution remain in force to the extent consistent with this Act and the Constitution.
+This Act is enacted pursuant to Constitution, Article 6(9), which guarantees freedom of contract. The freedom to create trust arrangements by voluntary contract is an exercise of freedom of contract and Property rights. Common law trust principles received under Constitution, Article 12(7) remain in force to the extent consistent with this Act and the Constitution.
 
 ### Section 2: Definitions
 
-(a) "Settlor" means the person who creates a trust by transferring property to a trustee under a trust instrument.
+(a) "Settlor" means the Person who creates a trust by transferring Property to a trustee under a trust instrument.
 
-(b) "Trustee" means the person appointed to hold and administer trust property for the benefit of beneficiaries under a trust instrument.
+(b) "Trustee" means the Person appointed to hold and administer trust Property for the benefit of beneficiaries under a trust instrument.
 
-(c) "Beneficiary" means a person entitled to benefit from a trust under the terms of the trust instrument.
+(c) "Beneficiary" means a Person entitled to benefit from a trust under the terms of the trust instrument.
 
-(d) "Trust Property" means the assets transferred by the settlor to the trustee and any assets subsequently acquired, held, or derived in connection with the trust. Trust property constitutes a separate fund, not part of the personal estate of the trustee.
+(d) "Trust Property" means the assets transferred by the settlor to the trustee and any assets subsequently acquired, held, or derived in connection with the trust. Trust Property constitutes a separate fund, not part of the personal estate of the trustee.
 
 (e) "Express Trust" means a trust created by the deliberate act of a settlor through a written trust instrument, as distinguished from trusts arising by operation of law.
 
 (f) "Charitable Purpose" means a purpose that relieves poverty, advances education, advances religion, or benefits the community in a manner recognized as charitable at common law.
 
-(g) "Trust Instrument" means the written document executed by the settlor that establishes the trust, sets out its terms, identifies the trust property, names the trustee and beneficiaries, and specifies the governing law.
+(g) "Trust Instrument" means the written document executed by the settlor that establishes the trust, sets out its terms, identifies the trust Property, names the trustee and beneficiaries, and specifies the governing law.
 
-(h) "Fiduciary Duty" means the obligations of loyalty, prudence, accounting, disclosure, and impartiality that a trustee owes to beneficiaries under this Act. Comprehensive fiduciary duties applicable to all fiduciary relationships, including but not limited to trustees, shall be governed by the Fiduciary Duties Act (Statute 3008). To the extent that Statute 3008 imposes additional or more specific obligations on trustees, those obligations supplement the duties set forth in Section 4 of this Act.
+(h) "Fiduciary Duty" means the obligations of loyalty, prudence, accounting, disclosure, and impartiality that a trustee owes to beneficiaries under this Act. Comprehensive fiduciary duties applicable to all fiduciary relationships, including trustees, shall be governed by the Fiduciary Duties Act (Ordinary Statute 3008). To the extent that Ordinary Statute 3008 imposes additional or more specific obligations on trustees, those obligations supplement the duties set forth in Section 4 of this Act.
 
 ### Section 3: Trust Creation Requirements
 
 (a) An express trust may be created only by a written trust instrument signed by the settlor.
 
-(b) The settlor shall have legal capacity to transfer property and shall manifest a clear intention to create a trust.
+(b) The settlor shall have legal capacity to transfer Property and shall manifest a clear intention to create a trust.
 
 (c) The trust instrument shall identify definite beneficiaries by name or by sufficient description to enable ascertainment, or shall specify a valid Charitable Purpose.
 
-(d) Trust property shall be identified or identifiable in the trust instrument at the time of creation, or shall be described by a formula or process sufficient to determine what property is subject to the trust.
+(d) Trust Property shall be identified or identifiable in the trust instrument at the time of creation, or shall be described by a formula or process sufficient to determine what Property is subject to the trust.
 
-(e) The Trustee shall accept appointment in writing. A person named as trustee who has not accepted shall not be bound by trust obligations.
+(e) The Trustee shall accept appointment in writing. A Person named as trustee who has not accepted shall not be bound by trust obligations.
 
 (f) No trust shall be valid if its purpose is unlawful, contrary to public policy as defined by statute, or requires the commission of an act prohibited by law.
 
@@ -796,15 +986,15 @@ This Act is enacted pursuant to Article 6, Section 9 of the Constitution, which 
 
 (a) Loyalty. The trustee shall administer the trust solely in the interest of the beneficiaries. The trustee shall not engage in self-dealing unless the trust instrument expressly permits the transaction and the trustee discloses all material facts to the beneficiaries before the transaction.
 
-(b) Prudence. The trustee shall invest and manage trust property as a prudent person would manage property belonging to another. The trustee shall diversify trust investments unless the trust instrument provides otherwise or the trustee determines in good faith that diversification would be contrary to the purposes of the trust. The trustee shall preserve the capital value of the trust to the extent consistent with the trust purposes.
+(b) Prudence. The trustee shall invest and manage trust Property as a prudent Person would manage Property belonging to another. The trustee shall diversify trust investments unless the trust instrument provides otherwise or the trustee determines in good faith that diversification would be contrary to the purposes of the trust. The trustee shall preserve the capital value of the trust to the extent consistent with the trust purposes.
 
 (c) Accounting. The trustee shall maintain accurate records of all trust transactions, assets, and liabilities. The trustee shall provide beneficiaries with a written statement of trust accounts at least once per year and upon termination of the trust or resignation of the trustee.
 
-(d) Disclosure. The trustee shall disclose to beneficiaries all material facts relating to the trust property and its administration, including any conflict of interest, within thirty days of the trustee becoming aware of such facts.
+(d) Disclosure. The trustee shall disclose to beneficiaries all material facts relating to the trust Property and its administration, including any conflict of interest, within thirty days of the trustee becoming aware of such facts.
 
 (e) Impartiality. Where a trust has two or more beneficiaries, the trustee shall administer the trust impartially, having regard to the respective interests of all beneficiaries.
 
-(f) Delegation. The trustee may delegate investment management functions to qualified persons but shall not delegate discretionary decisions regarding distributions to beneficiaries. The trustee shall monitor the performance of any delegate and shall be liable for losses resulting from the failure to select a qualified delegate or to monitor the delegate adequately.
+(f) Delegation. The trustee may delegate investment management functions to qualified Persons but shall not delegate discretionary decisions regarding distributions to beneficiaries. The trustee shall monitor the performance of any delegate and shall be liable for losses resulting from the failure to select a qualified delegate or to monitor the delegate adequately.
 
 ### Section 5: Beneficiary Rights
 
@@ -812,17 +1002,17 @@ This Act is enacted pursuant to Article 6, Section 9 of the Constitution, which 
 
 (b) Petition for Removal of Trustee. A beneficiary may petition a court of competent jurisdiction for removal of a trustee on any of the following grounds: breach of fiduciary duty, incapacity to administer the trust, persistent failure to administer the trust effectively, or a conflict of interest that materially impairs the ability of the trustee to act in the interest of the beneficiaries.
 
-(c) Enforcement. A beneficiary may bring an action to enforce the terms of the trust, compel the trustee to perform duties under this Act, or recover trust property wrongfully distributed or misapplied.
+(c) Enforcement. A beneficiary may bring an action to enforce the terms of the trust, compel the trustee to perform duties under this Act, or recover trust Property wrongfully distributed or misapplied.
 
 (d) Consent to Modifications. A beneficiary may consent to or withhold consent from a proposed modification of the trust where such consent is required under Section 7.
 
 ### Section 6: Trust Property Protection
 
-(a) Trust property shall be held and administered separately from the personal assets of the trustee. The trustee shall maintain separate accounts and records for trust property.
+(a) Trust Property shall be held and administered separately from the personal assets of the trustee. The trustee shall maintain separate accounts and records for trust Property.
 
-(b) Trust property shall not be subject to the personal creditors of the trustee, except that creditors of the trust itself may claim against trust property to satisfy trust obligations properly incurred.
+(b) Trust Property shall not be subject to the personal creditors of the trustee, except that creditors of the trust itself may claim against trust Property to satisfy trust obligations properly incurred.
 
-(c) Tracing. If trust property is wrongfully transferred, misapplied, or commingled with other property, a beneficiary or successor trustee may trace the trust property into any product or substitute property into which it has been converted and may assert a charge or claim upon the traced property in preference to all other claims except those of purchasers for value who acquired without notice of the trust.
+(c) Tracing. If trust Property is wrongfully transferred, misapplied, or commingled with other Property, a beneficiary or successor trustee may trace the trust Property into any product or substitute Property into which it has been converted and may assert a charge or claim upon the traced Property in preference to all other claims except those of purchasers for value who acquired without notice of the trust.
 
 ### Section 7: Trust Modification and Termination
 
@@ -830,13 +1020,13 @@ This Act is enacted pursuant to Article 6, Section 9 of the Constitution, which 
 
 (b) Modification by Court. A court of competent jurisdiction may modify the trust if all beneficiaries consent and the modification does not frustrate a material purpose of the trust.
 
-(c) Termination. A trust shall terminate upon the occurrence of any of the following: the trust purpose has been achieved; the trust purpose has become impossible or unlawful; all beneficiaries who are entitled to the trust property and have legal capacity consent to termination; or a court of competent jurisdiction orders termination upon petition by a beneficiary or trustee.
+(c) Termination. A trust shall terminate upon the occurrence of any of the following: the trust purpose has been achieved; the trust purpose has become impossible or unlawful; all beneficiaries who are entitled to the trust Property and have legal capacity consent to termination; or a court of competent jurisdiction orders termination upon petition by a beneficiary or trustee.
 
 (d) Substitute Purpose for Charitable Trusts. If a Charitable Purpose becomes impossible, impracticable, or unlawful, a court of competent jurisdiction shall modify the trust purpose to achieve a purpose as near as possible to the original intent of the settlor.
 
 ### Section 8: Relationship to Organic Statute 707
 
-(a) The Infrastructure Trust established under the Authorization and Market Access Act (Organic Statute 707), Section 9, is a distinct statutory arrangement governed exclusively by Organic Statute 707. This Act does not apply to the Infrastructure Trust.
+(a) The Infrastructure Trust established under the Authorization and Market Access Act (Organic Statute 707(9)), is a distinct statutory arrangement governed exclusively by Organic Statute 707. This Act does not apply to the Infrastructure Trust.
 
 (b) Nothing in this Act shall be construed to modify the provisions of Organic Statute 707. The same applies to limiting those provisions. The same also applies to superseding those provisions. The provisions govern the Infrastructure Trust. They include several matters. These are governance. They also include fiduciary obligations. They also include asset stewardship functions.
 
@@ -849,8 +1039,8 @@ This Act is enacted pursuant to Article 6, Section 9 of the Constitution, which 
 (b) Recognition. A trust validly created under the law designated by the settlor or under the law of the jurisdiction with which the trust is most closely connected shall be recognized in the Republic.
 
 (c) Upon recognition of a foreign trust, the following shall apply in the Republic: 
-   1. The trust property constitutes a separate fund, not part of the personal estate of the trustee. 
-   2. The trustee has the power and obligation to administer the trust property in accordance with the terms of the trust and the governing law. 
+   1. The trust Property constitutes a separate fund, not part of the personal estate of the trustee. 
+   2. The trustee has the power and obligation to administer the trust Property in accordance with the terms of the trust and the governing law. 
    3. The trustee may sue and be sued in that capacity regarding trust matters.
 
 (d) Recognition of a foreign trust shall not prevent the application of Republic law to matters of public policy, including the prohibition on trusts created for unlawful purposes or for the purpose of defeating the legitimate claims of creditors.
@@ -861,7 +1051,7 @@ This Act is enacted pursuant to Article 6, Section 9 of the Constitution, which 
 
 (a) Disputes arising under a trust shall be governed by the terms of the trust instrument. The same applies to disputes arising in connection with a trust. This includes any dispute resolution provisions contained in that agreement.
 
-(b) In the absence of a dispute resolution provision in the trust instrument, disputes shall be resolved by private arbitration. The arbitration shall be in accordance with Article 6, Section 9 of the Constitution.
+(b) In the absence of a dispute resolution provision in the trust instrument, disputes shall be resolved by private arbitration. The arbitration shall be in accordance with Constitution, Article 6(9).
 
 (c) Arbitration may be unavailable. This occurs where the parties cannot agree on an arbitrator. It also occurs where the dispute involves a question of law requiring judicial determination. In those cases, a court of competent jurisdiction shall hear the matter.
 
@@ -871,13 +1061,13 @@ This Act is enacted pursuant to Article 6, Section 9 of the Constitution, which 
 
 ### Section 1: Short Title and Constitutional Authorization
 
-This Act may be cited as the "Agency and Fiduciary Duties Act." This Act is enacted pursuant to Article 6, Section 9 of the Constitution. That section guarantees freedom of contract. Fiduciary relationships arise from voluntary arrangements between parties. The duties recognized in this Act are relational obligations. These obligations flow from certain things. These are the consent of one party toward another. They also include reliance by one party toward another. They also include the voluntary acceptance of responsibility by one party toward another. This Act does not create positive obligations. This applies to persons who have not voluntarily entered into a fiduciary or agency relationship.
+This Act may be cited as the "Agency and Fiduciary Duties Act." This Act is enacted pursuant to Constitution, Article 6(9). That section guarantees freedom of contract. Fiduciary relationships arise from voluntary arrangements between parties. The duties recognized in this Act are relational obligations. These obligations flow from certain things. These are the consent of one party toward another. They also include reliance by one party toward another. They also include the voluntary acceptance of responsibility by one party toward another. This Act does not create positive obligations. This applies to Persons who have not voluntarily entered into a fiduciary or agency relationship.
 
 ### Section 2: Definitions
 
-(a) "Agent" means a person. The person must be authorized to act on behalf of another person. That other person is called the Principal.
+(a) "Agent" means a Person. The Person must be authorized to act on behalf of another Person. That other Person is called the Principal.
 
-(b) "Principal" means a person. An Agent is authorized to act on behalf of that person.
+(b) "Principal" means a Person. An Agent is authorized to act on behalf of that Person.
 
 (c) "Agency" means a relationship. In the relationship, an Agent is authorized to act for a Principal. Alternatively, the Agent is authorized to act on behalf of a Principal.
 
@@ -887,23 +1077,23 @@ This Act may be cited as the "Agency and Fiduciary Duties Act." This Act is enac
 
 (f) "Fiduciary Relationship" means a relationship in which one party, called the fiduciary, owes duties of loyalty and care to another party, called the beneficiary, by virtue of one or more of the following.
    1. Agency, as defined in subsection (c).
-   2. Trusteeship, as governed by the Trust Act (Statute 3007).
+   2. Trusteeship, as governed by the Trust Act (Ordinary Statute 3007).
    3. Corporate directorship or officership, as governed by the Business Entities and Registration Act (Organic Statute 711).
-   4. Partnership, as governed by the Commercial Partnership Act (Statute 3006).
+   4. Partnership, as governed by the Commercial Partnership Act (Ordinary Statute 3006).
    5. Guardianship, as established by court order or by statute.
    6. Any relationship in which one party has superior knowledge or access to information or assets and the other party reasonably relies on the first party to act in the interest of the relying party, provided that the fiduciary has voluntarily accepted the role or the reliance is reasonably foreseeable.
 
 (g) "Fiduciary Duty" means the obligations arising in a Fiduciary Relationship, including the duties of loyalty, care, accounting, disclosure, and good faith as set forth in Sections 9 and 10 of this Act.
 
-(h) "Beneficiary" means the person to whom fiduciary duties are owed in a Fiduciary Relationship.
+(h) "Beneficiary" means the Person to whom fiduciary duties are owed in a Fiduciary Relationship.
 
 ### Section 3: Creation of Agency
 
 (a) Express agency arises by written or oral agreement between the Principal and the Agent. No particular form is required unless a specific statute provides otherwise.
 
-(b) Implied agency arises by the conduct of the Principal that reasonably causes a third party to believe that a person is an Agent authorized to act for the Principal.
+(b) Implied agency arises by the conduct of the Principal that reasonably causes a third party to believe that a Person is an Agent authorized to act for the Principal.
 
-(c) Ratification occurs when a Principal, with full knowledge of all material facts, affirms or retains the benefit of an act performed by a person who lacked authorization at the time the act was performed. Upon ratification, the act is binding on the Principal as if originally authorized. Ratification may be express or implied from conduct.
+(c) Ratification occurs when a Principal, with full knowledge of all material facts, affirms or retains the benefit of an act performed by a Person who lacked authorization at the time the act was performed. Upon ratification, the act is binding on the Principal as if originally authorized. Ratification may be express or implied from conduct.
 
 ### Section 4: Scope of Authority
 
@@ -923,11 +1113,11 @@ An Agent owes the following duties to the Principal:
 
 (b) Duty of Obedience. The Agent shall follow all lawful instructions of the Principal within the scope of the agency.
 
-(c) Duty of Accounting. The Agent shall maintain accurate records of all property and money received, expended, or held on behalf of the Principal, and shall provide an accounting to the Principal upon request.
+(c) Duty of Accounting. The Agent shall maintain accurate records of all Property and money received, expended, or held on behalf of the Principal, and shall provide an accounting to the Principal upon request.
 
 (d) Duty of Disclosure. The Agent shall disclose to the Principal all material facts known to the Agent that affect the Principal's interest in the subject matter of the agency.
 
-(e) Duty of Reasonable Care. The Agent shall exercise the competence, diligence, and skill that a reasonable person would exercise in similar circumstances, considering the nature and scope of the agency.
+(e) Duty of Reasonable Care. The Agent shall exercise the competence, diligence, and skill that a Reasonable Person would exercise in similar circumstances, considering the nature and scope of the agency.
 
 ### Section 6: Principal Duties
 
@@ -963,7 +1153,7 @@ An agency relationship terminates upon the occurrence of any one of the followin
 
 (c) A third party may know that the Agent lacks authority. Alternatively, the third party in the circumstances should know. In that case, the third party is not entitled to protection under this Section.
 
-(d) A third party has no duty. The duty would be to inquire into the existence of an Agent's actual authority. The same applies to the scope of an Agent's actual authority. The exception is one condition. The circumstances would cause a reasonable person to doubt the Agent's authority.
+(d) A third party has no duty. The duty would be to inquire into the existence of an Agent's actual authority. The same applies to the scope of an Agent's actual authority. The exception is one condition. The circumstances would cause a Reasonable Person to doubt the Agent's authority.
 
 ### Section 9: Fiduciary Duties: General Framework
 
@@ -971,7 +1161,7 @@ This Section applies to all Fiduciary Relationships listed in Section 2(f), rega
 
 (a) Duty of Loyalty. A fiduciary shall not place personal interests above those of the beneficiary. A fiduciary shall not profit from the fiduciary relationship without full disclosure to, and informed consent of, the beneficiary. A fiduciary shall not compete with the beneficiary in the subject matter of the relationship without the informed consent of the beneficiary. A fiduciary shall not take an opportunity that belongs to the beneficiary or that the beneficiary has an interest or expectancy in, unless the beneficiary has been fully informed and has consented.
 
-(b) Duty of Care. A fiduciary shall exercise the competence, diligence, and skill that a reasonable person would exercise in similar circumstances, considering the fiduciary's actual knowledge, experience, and the nature of the relationship. A fiduciary who holds professional qualifications shall exercise the level of skill appropriate to those qualifications.
+(b) Duty of Care. A fiduciary shall exercise the competence, diligence, and skill that a Reasonable Person would exercise in similar circumstances, considering the fiduciary's actual knowledge, experience, and the nature of the relationship. A fiduciary who holds professional qualifications shall exercise the level of skill appropriate to those qualifications.
 
 (c) Duty of Accounting. A fiduciary shall maintain accurate and complete records of all assets, transactions, and decisions made in the course of the fiduciary relationship. A fiduciary shall provide periodic reports to the beneficiary at intervals appropriate to the nature of the relationship, and shall provide a full accounting upon request or upon termination of the relationship.
 
@@ -1005,21 +1195,21 @@ This Section applies to all Fiduciary Relationships listed in Section 2(f), rega
 
 (c) The burden of proving a breach of fiduciary duty rests on the beneficiary. The fiduciary bears the burden of proving that a transaction challenged under the duty of loyalty was conducted with full disclosure and informed consent.
 
-(d) Business judgment safe harbor. A fiduciary who is a director or officer of a business entity shall not be liable for a decision made in good faith, with the care of a reasonably prudent person in a similar position, and in the honest belief that the decision is in the best interests of the entity or its beneficiaries. The beneficiary shall bear the burden of proving that the fiduciary lacked good faith, acted without the requisite care, or did not honestly believe the decision was in the best interests. A business decision shall not be second-guessed by a court on the basis of hindsight, and evidence of the outcome of the decision shall not be admissible to prove that the fiduciary acted in bad faith, without due care, or without honest belief, except where the beneficiary proves that the outcome was a foreseeable consequence of the fiduciary's failure to inform himself or herself of material information that was reasonably available.
+(d) Business judgment safe harbor. A fiduciary who is a director or officer of a business entity shall not be liable for a decision made in good faith, with the care of a reasonably prudent Person in a similar position, and in the honest belief that the decision is in the best interests of the entity or its beneficiaries. The beneficiary shall bear the burden of proving that the fiduciary lacked good faith, acted without the requisite care, or did not honestly believe the decision was in the best interests. A business decision shall not be second-guessed by a court on the basis of hindsight, and evidence of the outcome of the decision shall not be admissible to prove that the fiduciary acted in bad faith, without due care, or without honest belief, except where the beneficiary proves that the outcome was a foreseeable consequence of the fiduciary's failure to inform himself or herself of material information that was reasonably available.
 
 ### Section 12: Relationship to Other Statutes
 
 (a) Directors and officers of limited-liability companies registered under the Business Entities and Registration Act (Organic Statute 711) owe fiduciary duties to the company and its members as set forth in this Act. Organic Statute 711 may specify additional duties or clarifications applicable to the corporate context, but the general framework of this Act applies.
 
-(b) Partners in a partnership governed by the Commercial Partnership Act (Statute 3006) owe fiduciary duties to each other and to the partnership as set forth in this Act. Statute 3006 may specify additional duties or clarifications applicable to the partnership context.
+(b) Partners in a partnership governed by the Commercial Partnership Act (Ordinary Statute 3006) owe fiduciary duties to each other and to the partnership as set forth in this Act. Ordinary Statute 3006 may specify additional duties or clarifications applicable to the partnership context.
 
-(c) Trustees under the Trust Act (Statute 3007) owe fiduciary duties to the beneficiaries of the trust under both this Act and the Trust Act. In the event of conflict between this Act and the Trust Act on a matter specific to trusts, the Trust Act controls.
+(c) Trustees under the Trust Act (Ordinary Statute 3007) owe fiduciary duties to the beneficiaries of the trust under both this Act and the Trust Act. In the event of conflict between this Act and the Trust Act on a matter specific to trusts, the Trust Act controls.
 
-(d) Insolvency practitioners, including bankruptcy trustees and liquidators appointed under the Bankruptcy and Insolvency Act (Statute 3002), owe fiduciary duties to the creditors and the estate under this Act. Corporate officers and directors who caused insolvency through breach of fiduciary duty are subject to personal liability as provided in Statute 3002.
+(d) Insolvency practitioners, including bankruptcy trustees and liquidators appointed under the Bankruptcy and Insolvency Act (Ordinary Statute 3002), owe fiduciary duties to the creditors and the estate under this Act. Corporate officers and directors who caused insolvency through breach of fiduciary duty are subject to personal liability as provided in Ordinary Statute 3002.
 
-(e) Board members of the National Prosperity Fund under the National Prosperity Fund Act (Organic Statute 710) owe fiduciary duties to the Fund under this Act. Breach of fiduciary duty by a Board member is a ground for removal under Organic Statute 710, Section 7(d).
+(e) Board members of the National Prosperity Fund under the National Prosperity Fund Act (Organic Statute 710) owe fiduciary duties to the Fund under this Act. Breach of fiduciary duty by a Board member is a ground for removal under Organic Statute 710(7)(d).
 
-(f) Board members of the Infrastructure Trust under the Authorization and Market Access Act (Organic Statute 707) owe fiduciary duties to the Trust and its beneficiaries under this Act, including the duty to maintain assets at published standards as specified in Organic Statute 707, Section 9(c).
+(f) Board members of the Infrastructure Trust under the Authorization and Market Access Act (Organic Statute 707) owe fiduciary duties to the Trust and its beneficiaries under this Act, including the duty to maintain assets at published standards as specified in Organic Statute 707(9)(c).
 
 (g) This Act provides the general fiduciary framework. Specific statutes may supplement but not contradict the non-waivable core established in Section 10(b).
 
@@ -1027,7 +1217,7 @@ This Section applies to all Fiduciary Relationships listed in Section 2(f), rega
 
 (a) Disputes arising from fiduciary relationships shall be resolved in accordance with the agreement between the parties. This applies if the agreement specifies a dispute resolution mechanism.
 
-(b) In the absence of a specified dispute resolution mechanism, disputes arising under this Act shall be resolved by private arbitration. This is in accordance with Article 6, Section 9 of the Constitution.
+(b) In the absence of a specified dispute resolution mechanism, disputes arising under this Act shall be resolved by private arbitration. This is in accordance with Constitution, Article 6(9).
 
 (c) A court of competent jurisdiction may exercise jurisdiction over fiduciary duty disputes in the following cases. First, where arbitration is unavailable. Second, where the parties have not agreed to arbitration. Third, where injunctive relief is sought that requires immediate court intervention to prevent irreparable harm.
 
@@ -1041,33 +1231,33 @@ This Section applies to all Fiduciary Relationships listed in Section 2(f), rega
 
 This Act may be cited as the Secured Transactions Act.
 
-This Act is enacted pursuant to Article 6, Section 9 of the Constitution, which guarantees freedom of contract. The creation of security interests in personal property is an exercise of contractual freedom. This Act provides the legal framework for creating, perfecting, and enforcing security interests in personal property, establishing priority rules among competing interests, and prescribing remedies upon default.
+This Act is enacted pursuant to Constitution, Article 6(9), which guarantees freedom of contract. The creation of security interests in personal Property is an exercise of contractual freedom. This Act provides the legal framework for creating, perfecting, and enforcing security interests in personal Property, establishing priority rules among competing interests, and prescribing remedies upon default.
 
 ### Section 2: Definitions
 
-(a) "Security Interest" means an interest in personal property or proceeds that secures payment or performance of an obligation.
+(a) "Security Interest" means an interest in personal Property or proceeds that secures payment or performance of an obligation.
 
-(b) "Collateral" means property subject to a Security Interest.
+(b) "Collateral" means Property subject to a Security Interest.
 
-(c) "Debtor" means a person who owes payment or other performance of an obligation secured by collateral, whether or not the person owns or has rights in the collateral. This definition is consistent with the definition of "Debtor" in the Bankruptcy and Insolvency Act (Statute 3002), Section 2(b).
+(c) "Debtor" means a Person who owes payment or other performance of an obligation secured by collateral, whether or not the Person owns or has rights in the collateral. This definition is consistent with the definition of "Debtor" in the Bankruptcy and Insolvency Act (Ordinary Statute 3002(2)(b)).
 
-(d) "Secured Party" means a person in whose favor a Security Interest is created or provided for, whether or not the person owes payment on the obligation.
+(d) "Secured Party" means a Person in whose favor a Security Interest is created or provided for, whether or not the Person owes payment on the obligation.
 
 (e) "Attachment" means the process by which a Security Interest becomes enforceable against the Debtor with respect to the collateral.
 
-(f) "Perfection" means the process by which a Security Interest becomes enforceable against third parties, including other creditors and purchasers. This definition supplements the definition of "Perfected security interest" in the Bankruptcy and Insolvency Act (Statute 3002), Section 2(e), by specifying the methods and requirements for perfection under this Act.
+(f) "Perfection" means the process by which a Security Interest becomes enforceable against third parties, including other creditors and purchasers. This definition supplements the definition of "Perfected security interest" in the Bankruptcy and Insolvency Act (Ordinary Statute 3002(2)(e)), by specifying the methods and requirements for perfection under this Act.
 
 (g) "Financing Statement" means a record filed or registered to give public notice of a Security Interest.
 
 (h) "Security Agreement" means an agreement that creates or provides for a Security Interest.
 
-(i) "Proceeds" means whatever is received upon sale, exchange, collection, or other disposition of collateral, including money, goods, instruments, rights to payment, or other property.
+(i) "Proceeds" means whatever is received upon sale, exchange, collection, or other disposition of collateral, including money, goods, instruments, rights to payment, or other Property.
 
 (j) "Chattel Paper" means a record or records that evidence both a monetary obligation and a Security Interest in or a lease of specific goods.
 
-(k) "Account" means a right to payment of a monetary obligation for property that has been sold or leased, or for services rendered, that has been earned by performance.
+(k) "Account" means a right to payment of a monetary obligation for Property that has been sold or leased, or for services rendered, that has been earned by performance.
 
-(l) "General Intangible" means any personal property other than goods, accounts, chattel paper, deposit accounts, investment property, or money.
+(l) "General Intangible" means any personal Property other than goods, accounts, chattel paper, deposit accounts, investment Property, or money.
 
 (m) "Inventory" means goods held for sale or lease, or goods furnished under contracts of service, or raw materials used or consumed in a business.
 
@@ -1075,7 +1265,7 @@ This Act is enacted pursuant to Article 6, Section 9 of the Constitution, which 
 
 (o) "Consumer Goods" means goods used or bought for use primarily for personal, family, or household purposes.
 
-(p) "Fixtures" means goods that have become so related to particular real property that an interest in them arises under property law governing real property.
+(p) "Fixtures" means goods that have become so related to particular real Property that an interest in them arises under Property law governing real Property.
 
 (q) "Purchase Money Security Interest" means a Security Interest that secures obligation for the price of the collateral or value given to enable the Debtor to acquire rights in the collateral, to the extent the value is in fact used for that purpose.
 
@@ -1083,17 +1273,17 @@ This Act is enacted pursuant to Article 6, Section 9 of the Constitution, which 
 
 ### Section 3: Scope
 
-(a) This Act applies to Security Interests in personal property only. Personal property includes goods, accounts, chattel paper, deposit accounts, investment property, money, general intangibles, and proceeds of any of the foregoing.
+(a) This Act applies to Security Interests in personal Property only. Personal Property includes goods, accounts, chattel paper, deposit accounts, investment Property, money, general intangibles, and proceeds of any of the foregoing.
 
-(b) Mortgages, liens, and other encumbrances on real property, including land and improvements permanently affixed to land, remain governed exclusively by the Property Registration Act (Statute 7004). This Act does not apply to real property interests.
+(b) Mortgages, liens, and other encumbrances on real Property, including land and improvements permanently affixed to land, remain governed exclusively by the Property Registration Act (Ordinary Statute 7004). This Act does not apply to real Property interests.
 
-(c) Fixtures: where personal property becomes affixed to real property, the parties may agree in writing whether the Security Interest in the fixture is governed by this Act or by the Property Registration Act (Statute 7004). In the absence of a written agreement, the Security Interest in the fixture is governed by the Property Registration Act (Statute 7004).
+(c) Fixtures: where personal Property becomes affixed to real Property, the parties may agree in writing whether the Security Interest in the fixture is governed by this Act or by the Property Registration Act (Ordinary Statute 7004). In the absence of a written agreement, the Security Interest in the fixture is governed by the Property Registration Act (Ordinary Statute 7004).
 
-A Security Interest perfected under this Act before the goods became fixtures remains effective for a period of one year after the goods became fixtures. After this period, the Security Interest must be registered under the Property Registration Act (Statute 7004) to remain effective against third parties.
+A Security Interest perfected under this Act before the goods became fixtures remains effective for a period of one year after the goods became fixtures. After this period, the Security Interest must be registered under the Property Registration Act (Ordinary Statute 7004) to remain effective against third parties.
 
-(d) This Act applies to both commercial and consumer transactions involving personal property.
+(d) This Act applies to both commercial and consumer transactions involving personal Property.
 
-(e) This Act does not apply to landlords' liens, mechanics' liens on real property, or wage claims, each of which is governed by the applicable statute.
+(e) This Act does not apply to landlords' liens, mechanics' liens on real Property, or wage claims, each of which is governed by the applicable statute.
 
 ### Section 4: Attachment
 
@@ -1126,9 +1316,9 @@ A continuation statement must identify the original Financing Statement and stat
 
 (c) Perfection by possession. A Security Interest in tangible collateral may be perfected by the Secured Party taking possession of the collateral. Possession perfection applies to goods, instruments, money, and negotiable documents. A Secured Party with possession is deemed perfected from the date possession is taken. A Security Interest perfected by possession remains perfected so long as the Secured Party retains possession without abandonment.
 
-(d) Perfection by control. A Security Interest in deposit accounts, investment property, and letter-of-credit rights may be perfected by the Secured Party obtaining control over the collateral. Control means the legal power of the Secured Party to direct the disposition or transfer of the collateral without further consent from the Debtor. The specific requirements for control of each type of collateral are as follows:
+(d) Perfection by control. A Security Interest in deposit accounts, investment Property, and letter-of-credit rights may be perfected by the Secured Party obtaining control over the collateral. Control means the legal power of the Secured Party to direct the disposition or transfer of the collateral without further consent from the Debtor. The specific requirements for control of each type of collateral are as follows:
    1. Deposit account: the Secured Party is the bank with which the deposit account is maintained, or the Debtor, the Secured Party, and the bank have agreed that the Secured Party has control.
-   2. Investment property: the Secured Party is the securities intermediary or commodity intermediary, or the Debtor and the intermediary have agreed that the Secured Party has control.
+   2. Investment Property: the Secured Party is the securities intermediary or commodity intermediary, or the Debtor and the intermediary have agreed that the Secured Party has control.
    3. Letter-of-credit right: the Secured Party is the issuer or the Secured Party has been acknowledged by the issuer as having control.
 
 (e) Automatic perfection for Purchase Money Security Interests. A Purchase Money Security Interest in goods is automatically perfected for twenty-one days after the Debtor receives possession of the goods, without the need for filing or possession. If the Purchase Money Security Interest is not otherwise perfected within twenty-one days, the automatic perfection lapses and the Security Interest becomes unperfected unless the Secured Party perfects by filing or possession within the twenty-one-day period.
@@ -1145,16 +1335,16 @@ A continuation statement must identify the original Financing Statement and stat
 
 To qualify for super-priority under this subsection, the Purchase Money Security Interest Secured Party must take a step. The Secured Party must send written notification to each Secured Party. The recipient must have previously filed a Financing Statement. The statement must cover the same type of collateral. The notification must be sent before the Debtor receives possession of the collateral. The notification must describe the goods. The notification must state certain facts. The Secured Party has or expects to acquire a Purchase Money Security Interest in the goods.
 
-(c) Proceeds priority. A Security Interest in proceeds remains perfected under one condition. The original Security Interest must have been perfected at the time the proceeds were received. The priority of a Security Interest in proceeds equals the priority of the Security Interest in the original collateral. Proceeds may be commingled with other property. In that case, the Security Interest continues in the commingled product. However, the priority of the Security Interest is reduced. The reduction is to a proportional share. The proportion is based on proceeds to the total commingled product.
+(c) Proceeds priority. A Security Interest in proceeds remains perfected under one condition. The original Security Interest must have been perfected at the time the proceeds were received. The priority of a Security Interest in proceeds equals the priority of the Security Interest in the original collateral. Proceeds may be commingled with other Property. In that case, the Security Interest continues in the commingled product. However, the priority of the Security Interest is reduced. The reduction is to a proportional share. The proportion is based on proceeds to the total commingled product.
 
-(d) Unperfected Security Interests. An unperfected Security Interest is subordinate to the rights of certain persons. These are listed below.
-   1. A person who becomes a lien creditor. The person must become a lien creditor before the Security Interest is perfected.
+(d) Unperfected Security Interests. An unperfected Security Interest is subordinate to the rights of certain Persons. These are listed below.
+   1. A Person who becomes a lien creditor. The Person must become a lien creditor before the Security Interest is perfected.
    2. A buyer of the collateral. The buyer must give value. The buyer must receive delivery of the collateral. The buyer must act without knowledge of the Security Interest. The buyer must act before the Security Interest is perfected. The buyer must not be at a sale pursuant to Section 7.
    3. A perfected Security Interest. This applies regardless of when the perfected Security Interest arose. It may have arisen before the unperfected Security Interest. It may have arisen after.
 
 (e) Conflicting perfected Security Interests. Two rules apply. First, conflicting Security Interests may both be perfected by filing. In that case, the first to file has priority. Second, both may be perfected by possession or control. In that case, the first to perfect has priority. Third, one may be perfected by filing and another by possession or control. In that case, the first to file or perfect has priority. The earlier event controls.
 
-(f) Priority in insolvency. Perfected Security Interests are respected in insolvency proceedings. The respect is in accordance with the creditor priority waterfall. The waterfall is established in the Bankruptcy and Insolvency Act (Statute 3002), Section 5. An unperfected Security Interest is void against a bankruptcy trustee. The trustee must be appointed under Statute 3002.
+(f) Priority in insolvency. Perfected Security Interests are respected in insolvency proceedings. The respect is in accordance with the creditor priority waterfall. The waterfall is established in the Bankruptcy and Insolvency Act (Ordinary Statute 3002(5)). An unperfected Security Interest is void against a bankruptcy trustee. The trustee must be appointed under Ordinary Statute 3002.
 
 ### Section 7: Default and Remedies
 
@@ -1162,7 +1352,7 @@ Upon default by the Debtor, the Secured Party may exercise the remedies provided
 
 (a) Repossession. The Secured Party may take possession of the collateral after default. The Secured Party may take possession by self-help if repossession can be accomplished without breach of the peace. If repossession cannot be accomplished without breach of the peace, the Secured Party must obtain a court order authorizing repossession. A Secured Party who breaches the peace during repossession is liable for any damages caused to the Debtor or to third parties.
 
-(b) Disposition. After repossession, the Secured Party may sell, lease, or otherwise dispose of the collateral in a commercially reasonable manner. Every aspect of the disposition, including the method, manner, time, place, and terms, must be commercially reasonable. The Secured Party shall send reasonable notification of the time and place of any public disposition, or the time after which any private disposition is to be made, to the following persons:
+(b) Disposition. After repossession, the Secured Party may sell, lease, or otherwise dispose of the collateral in a commercially reasonable manner. Every aspect of the disposition, including the method, manner, time, place, and terms, must be commercially reasonable. The Secured Party shall send reasonable notification of the time and place of any public disposition, or the time after which any private disposition is to be made, to the following Persons:
    1. The Debtor.
    2. Any other Secured Party or lienholder known to the disposing Secured Party, provided that the other Secured Party or lienholder has sent a written request for notification to the disposing Secured Party and has provided a mailing address.
 
@@ -1180,9 +1370,9 @@ The notification shall be sent at least ten days before the disposition. A dispo
 
 ### Section 8: Relationship to Other Statutes
 
-(a) Bankruptcy and Insolvency Act (Statute 3002). In insolvency proceedings, perfected Security Interests are respected in accordance with the creditor priority waterfall in Statute 3002, Section 5. The definition of "Perfected security interest" in Statute 3002, Section 2(e) shall be interpreted to include Security Interests perfected under any method specified in Section 5 of this Act. An unperfected Security Interest is void against a bankruptcy trustee appointed under Statute 3002.
+(a) Bankruptcy and Insolvency Act (Ordinary Statute 3002). In insolvency proceedings, perfected Security Interests are respected in accordance with the creditor priority waterfall in Ordinary Statute 3002(5). The definition of "Perfected security interest" in Ordinary Statute 3002(2)(e) shall be interpreted to include Security Interests perfected under any method specified in Section 5 of this Act. An unperfected Security Interest is void against a bankruptcy trustee appointed under Ordinary Statute 3002.
 
-(b) Property Registration Act (Statute 7004). Real property mortgages, liens, and other encumbrances on real property remain governed exclusively by Statute 7004. This Act does not apply to real property. The registration and priority rules in Statute 7004, Section 4, govern all encumbrances on real property. For the treatment of fixtures, see Section 3(c) of this Act.
+(b) Property Registration Act (Ordinary Statute 7004). Real Property mortgages, liens, and other encumbrances on real Property remain governed exclusively by Ordinary Statute 7004. This Act does not apply to real Property. The registration and priority rules in Ordinary Statute 7004(4), govern all encumbrances on real Property. For the treatment of fixtures, see Section 3(c) of this Act.
 
 (c) Authorization and Market Access Act (Organic Statute 707). Financing Statements filed under this Act shall be filed in the digital public registry framework established under Organic Statute 707. The technical standards for the registry, including machine-readable formats and public access requirements, are governed by Organic Statute 707.
 
@@ -1192,7 +1382,7 @@ The notification shall be sent at least ten days before the disposition. A dispo
 
 (a) Disputes arising under a Security Agreement shall be resolved. The resolution is in accordance with the dispute resolution mechanism. The mechanism must be specified in the Security Agreement. Such disputes include several types. These are disputes concerning the existence of a Security Interest. They also include disputes concerning the validity of a Security Interest. They also include disputes concerning attachment, perfection, priority, or enforcement of a Security Interest.
 
-(b) Default. The Security Agreement may not specify a dispute resolution mechanism. In that case, disputes shall be resolved by private arbitration. The arbitration is in accordance with Article 6, Section 9 of the Constitution.
+(b) Default. The Security Agreement may not specify a dispute resolution mechanism. In that case, disputes shall be resolved by private arbitration. The arbitration is in accordance with Constitution, Article 6(9).
 
 (c) Court jurisdiction. A court of competent jurisdiction shall have jurisdiction over certain matters. This applies regardless of any agreement to arbitrate. The matters are listed below.
    1. Applications for repossession orders under Section 7(a).
@@ -1208,7 +1398,7 @@ The notification shall be sent at least ten days before the disposition. A dispo
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to certain constitutional authorities. These are Article 6, Sections 11 and 12 of the Constitution. Those sections authorize a three-tier framework for economic activity. They also require mutual recognition of private certification. This Act is also enacted pursuant to Article 6, Section 14. That section authorizes revolving-fund institutions. This Act establishes a National Accreditation Body. The Body accredits private conformity assessment bodies. The Act enables the Republic to satisfy certain requirements. These are international trade requirements. They also include environmental requirements. They also include certification requirements. The satisfaction is through a competitive market of private certifiers. Nothing in this Act authorizes the government to certify products, services, or processes directly. The National Accreditation Body is a constitutional exclusive. The authorization is by Article 6, Section 14, subsection (6). It is also authorized by Sections 11 and 12 of the Constitution. The Body is the sole government body authorized to accredit conformity assessment bodies.
+This Act is enacted pursuant to certain constitutional authorities. These are Constitution, Article 6(11), Article 6(12). Those sections authorize a three-tier framework for economic activity. They also require mutual recognition of private certification. This Act is also enacted pursuant to Constitution, Article 6(14). That section authorizes revolving-fund institutions. This Act establishes a National Accreditation Body. The Body accredits private conformity assessment bodies. The Act enables the Republic to satisfy certain requirements. These are international trade requirements. They also include environmental requirements. They also include certification requirements. The satisfaction is through a competitive market of private certifiers. Nothing in this Act authorizes the government to certify products, services, or processes directly. The National Accreditation Body is a constitutional exclusive. The authorization is by Constitution, Article 6(14)(6). It is also authorized by Sections 11 and 12 of the Constitution. The Body is the sole government body authorized to accredit conformity assessment bodies.
 
 ### Section 2: Definitions
 
@@ -1218,7 +1408,7 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 (c) "National Accreditation Body" means the body established under Section 3 of this Act.
 
-(d) "International accreditation standard" means the standard published by the International Organization for Standardization and the International Electrotechnical Commission. The standard governs requirements for accreditation bodies accrediting conformity assessment bodies. It also governs requirements for specific categories of conformity assessment bodies. Those categories include testing and calibration laboratories. They also include product and service certification bodies. They also include inspection bodies and greenhouse-gas verification bodies.
+(d) "International accreditation standard" means a standard published by the International Organization for Standardization and the International Electrotechnical Commission governing accreditation bodies accrediting conformity assessment bodies or governing the competence and impartiality of a category of conformity assessment body. Categories include testing and calibration laboratories, inspection bodies, product and service certification bodies, personnel certification bodies, and verification bodies.
 
 (e) "Halal certification body" means a conformity assessment body accredited to certify products, processes, or services as compliant with recognized halal standards.
 
@@ -1228,15 +1418,15 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 ### Section 3: Establishment and Status of the National Accreditation Body
 
-(a) A National Accreditation Body is established as an independent statutory corporation. The Body shall operate on a cost-recovery basis and shall hold its fees in a ring-fenced revolving fund in accordance with Article 6, Section 14, subsection (6), of the Constitution.
+(a) A National Accreditation Body is established as an independent statutory corporation. The Body shall operate on a cost-recovery basis and shall hold its fees in a ring-fenced revolving fund in accordance with Constitution, Article 6(14)(6).
 
-(b) The sole function of the National Accreditation Body is to accredit conformity assessment bodies against the international accreditation standard. The Body shall not itself certify any product, process, service, person, or system. The Body shall not hold a monopoly on the provision of certification. Certification shall remain open to all accredited private conformity assessment bodies.
+(b) The sole function of the National Accreditation Body is to accredit conformity assessment bodies against the international accreditation standard. The Body shall not itself certify any product, process, service, Person, or system. The Body shall not hold a monopoly on the provision of certification. Certification shall remain open to all accredited private conformity assessment bodies.
 
-(c) The Body shall be self-financing through accreditation fees. No appropriation from the general fund shall be made to the Body except to cover a deficit certified by the Fiscal Council under Article 6, Section 14, subsection (6), of the Constitution.
+(c) The Body shall be self-financing through accreditation fees. No appropriation from the general fund shall be made to the Body except to cover a deficit certified by the Fiscal Council under Constitution, Article 6(14)(6).
 
 ### Section 4: Governance and Independence
 
-(a) The Body shall be governed by a board of five directors. Directors shall serve staggered non-renewable terms of seven years. No more than two directors may be appointed by the National Council. Two directors shall be appointed by the legislature upon confirmation by a two-thirds vote. One director shall be appointed by the Fiscal Council from among persons of recognized technical standing in conformity assessment.
+(a) The Body shall be governed by a board of five directors. Directors shall serve staggered non-renewable terms of seven years. No more than two directors may be appointed by the National Council. Two directors shall be appointed by the legislature upon confirmation by a two-thirds vote. One director shall be appointed by the Fiscal Council from among Persons of recognized technical standing in conformity assessment.
 
 (b) No director may hold any other government office or employment, or any position with a conformity assessment body, during the term of service or for three years after.
 
@@ -1246,21 +1436,27 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 ### Section 5: Functions
 
-(a) The Body shall accredit conformity assessment bodies that apply and demonstrate competence against the relevant international standard. Accreditation shall be granted within ninety days of a complete application that meets the published criteria. Any denial shall state the specific deficiency in writing.
+(a) The Body shall accredit conformity assessment bodies that apply and demonstrate competence against the relevant international accreditation standard for the scope requested. A body seeking accreditation for Tier 2 or Tier 3 verification work shall additionally demonstrate sector-specific technical competence, qualified personnel, documented methods for applying published objective standards, and financial soundness reasonably sufficient to cover liability for erroneous certification or verification. Accreditation shall be granted within ninety days of a complete application that meets the published criteria. Any denial shall state the specific deficiency in writing.
 
 (b) The Body shall maintain and publish a public registry of all accredited conformity assessment bodies, identifying the scope of each accreditation.
 
 (c) The Body shall publish its accreditation criteria, procedures, and fee schedule in advance.
 
-(d) The Body shall seek recognition under the relevant multilateral recognition arrangement and may recognize accreditation granted by foreign accreditation bodies that are signatories to such an arrangement.
+(d) The Body shall seek recognition under the relevant multilateral recognition arrangement and may recognize accreditation granted by foreign accreditation bodies that are signatories to such an arrangement within the scope of the foreign body's recognition.
 
 (e) The Body shall publish an annual report detailing the number of accreditations granted, denied, suspended, and revoked, and the sectors covered.
 
-(f) The Body shall have the power to suspend or revoke the accreditation of any conformity assessment body. This applies in the following circumstances. First, the body fabricates, falsifies, or knowingly misstates the contents of a certification, verification, or assessment. Second, the body issues a certificate, verification, or assessment without having conducted the examination required by the relevant standard. Third, the body is convicted of an offense constituting Aggression under Article 7 of the Constitution. Fourth, the body breaches a material condition of its accreditation. Fifth, the body ceases to meet the competence or financial-soundness requirements of its accreditation.
+(f) The Body shall have the power to suspend or revoke the accreditation of any conformity assessment body. This applies in the following circumstances. First, the body fabricates, falsifies, or knowingly misstates the contents of a certification, verification, or assessment. Second, the body issues a certificate, verification, or assessment without having conducted the examination required by the relevant standard. Third, the body is convicted of an offense constituting Aggression under Constitution, Article 7. Fourth, the body breaches a material condition of its accreditation. Fifth, the body ceases to meet the competence or financial-soundness requirements of its accreditation. Sixth, in a Tier 2 or Tier 3 scope, the body fails to maintain qualified technical personnel or sector-specific competence required for that scope. Seventh, the body fails without good cause to participate in required surveillance, proficiency testing, peer comparison, or equivalent competence checks reasonably available for that scope.
 
 (g) Before suspending or revoking accreditation, the Body shall give the accredited body written notice of the grounds. The notice shall include the evidence supporting them. The Body shall also give an opportunity to respond in writing and to be heard within thirty days. A decision to suspend or revoke shall state the reasons in writing. A suspension or revocation shall take effect no earlier than thirty days after notice. However, this does not apply if the Body finds that immediate suspension is necessary to prevent ongoing fraud or a serious and imminent risk to public health or safety. In that case, the Body may suspend accreditation with immediate effect pending the hearing. The hearing shall be held within fifteen days.
 
 (h) Any suspension or revocation under this Section shall be published in the public registry maintained under subsection (b) without delay, together with the grounds.
+
+(i) The Body shall conduct risk-based surveillance of accredited conformity assessment bodies to verify ongoing compliance with accreditation requirements. A body accredited for Tier 2 or Tier 3 verification work shall undergo surveillance at least once every twelve months during the first three years after accreditation and at least once every twenty-four months thereafter. Other accredited bodies shall undergo surveillance at least once every thirty-six months.
+
+(j) The Body may require participation in proficiency testing, peer comparison, witness assessment, or other competence checks reasonably appropriate to the accredited scope. The Body shall publish the surveillance methods applicable to each category of accreditation in advance.
+
+(k) The Body may issue a public statement that a certificate, verification, or assessment issued by a body accredited by a recognized foreign accreditation body is equivalent for purposes of domestic or export compliance within the recognized scope. The Body shall publish any limitations on such equivalence.
 
 ### Section 6: Sectors of Accreditation
 
@@ -1270,7 +1466,7 @@ The Body may accredit conformity assessment bodies in any sector for which an in
 
 (b) Halal certification. This sector enables exporters to document compliance with recognized halal standards. The documentation is for trade with markets requiring such certification.
 
-(c) Environmental and social impact assessment. This sector enables the preparation of assessments. The assessments are required under Annex 11, Section 10.
+(c) Environmental and social impact assessment. This sector enables the preparation of assessments. The assessments are required under Annex 11(10).
 
 (d) Testing and calibration of products and materials.
 
@@ -1284,9 +1480,9 @@ The Body may accredit conformity assessment bodies in any sector for which an in
 
 (b) The government shall not establish a halal certification authority. The government also shall not certify products as halal.
 
-(c) Halal certification shall be voluntary. No person shall be required to obtain halal certification. This applies as a condition of lawful activity. Certification shall serve only one purpose. That purpose is to document compliance for export to markets that require it.
+(c) Halal certification shall be voluntary. No Person shall be required to obtain halal certification. This applies as a condition of lawful activity. Certification shall serve only one purpose. That purpose is to document compliance for export to markets that require it.
 
-(d) The National Council may negotiate mutual recognition agreements. The agreements are with the authorities of importing states. The agreements provide for recognition of certain certificates. The certificates must be issued by bodies accredited by the National Accreditation Body. The recognition must be in the importing state. Such agreements shall be ratified in accordance with Annex 5 of the Constitution.
+(d) The National Council may negotiate mutual recognition agreements. The agreements are with the authorities of importing states. The agreements provide for recognition of certain certificates. The certificates must be issued by bodies accredited by the National Accreditation Body. The recognition must be in the importing state. Such agreements shall be ratified in accordance with Annex 5.
 
 ### Section 8: Carbon-Content Verification
 
@@ -1294,11 +1490,11 @@ The Body may accredit conformity assessment bodies in any sector for which an in
 
 (b) The Body may maintain a registry of verified emissions data. The Body may also recognize such a registry. The registry must be accessible to exporters. It must also be accessible to importing authorities. The purpose is to facilitate carbon border adjustment compliance. The registry shall contain only certain data. The data must be submitted voluntarily by exporters. The data must be verified by an accredited body.
 
-(c) No person shall be required to participate in emissions verification as a condition of lawful activity.
+(c) No Person shall be required to participate in emissions verification as a condition of lawful activity.
 
 ### Section 9: Fees and Revolving Fund
 
-(a) The Body shall charge accreditation fees, application fees, and surveillance fees in accordance with Article 6, Section 14, of the Constitution.
+(a) The Body shall charge accreditation fees, application fees, and surveillance fees in accordance with Constitution, Article 6(14).
 
 (b) All fees shall be held in the ring-fenced revolving fund of the Body. Surplus at the end of each fiscal year shall be transferred to the general fund. The Body shall be audited annually by the Audit Office, and the audit shall be published.
 
@@ -1320,9 +1516,9 @@ The Body may accredit conformity assessment bodies in any sector for which an in
 
 (a) Nothing in this Act authorizes the government to accredit conformity assessment bodies other than through the National Accreditation Body. It also does not authorize the government to create an exclusive government certifier for any sector. The only exception is where the Constitution expressly provides.
 
-(b) This Act is without prejudice to certain frameworks. The first is the tort framework. That framework is established in Annex 11 of the Constitution. The second is the authorization framework. That framework is established in Article 6, Section 11, of the Constitution.
+(b) This Act is without prejudice to certain frameworks. The first is the tort framework. That framework is established in Annex 11. The second is the authorization framework. That framework is established in Constitution, Article 6(11).
 
-(c) Mutual recognition of foreign certification shall be without prejudice to a certain right. The same applies to mutual recognition of accreditation under this Act. The right is the right of any person to challenge a certification. Alternatively, the right is to challenge an accreditation. The challenge is in the Administrative Court.
+(c) Mutual recognition of foreign certification shall be without prejudice to a certain right. The same applies to mutual recognition of accreditation under this Act. The right is the right of any Person to challenge a certification. Alternatively, the right is to challenge an accreditation. The challenge is in the Administrative Court.
 
 ### Section 13: Transitional Provisions
 
@@ -1336,7 +1532,7 @@ The Body may accredit conformity assessment bodies in any sector for which an in
 
 ### Section 1: Purpose and Scope
 
-This Act establishes the commercial legal framework for carriage of goods by sea, bills of lading, ship registration, maritime liens, salvage, and limitation of maritime liability. This Act complements the Transport, Maritime and Aviation Act (Statute 7005). Governs maritime safety, navigation, marine pollution, and admiralty jurisdiction. This Act governs commercial matters only.
+This Act establishes the commercial legal framework for carriage of goods by sea, bills of lading, ship registration, maritime liens, salvage, and limitation of maritime liability. This Act complements the Transport, Maritime and Aviation Act (Ordinary Statute 7005). Governs maritime safety, navigation, marine pollution, and admiralty jurisdiction. This Act governs commercial matters only.
 
 ### Section 2: Definitions
 
@@ -1372,7 +1568,7 @@ In this Act:
 
 ### Section 5: Ship Registration
 
-(a) Ship registration shall be operated by one or more private Persons authorized by the National Council. No monopoly shall be granted. A registry operator shall maintain a continuously accessible electronic database, apply uniform registration standards. Maintain insurance of at least five hundred thousand dollars.
+(a) Ship registration shall be operated by one or more private Persons authorized by the National Council. No monopoly shall be granted. A registry operator shall maintain a continuously accessible electronic database and apply uniform registration standards. The operator shall bear strict liability for all Quantifiable Harm caused by registry operations and shall maintain demonstrated financial capability reasonably sufficient to satisfy foreseeable claims.
 
 (b) A Ship may register if at least one owner is a Citizen or an Entity organized under the laws of the Republic. If an Entity organized under the laws of the Republic is designated as the representative for service of process.
 
@@ -1396,15 +1592,15 @@ In this Act:
 
 ### Section 8: Arbitration
 
-Any dispute arising under this Act shall be resolved by arbitration under the Civil Procedure Act (Statute 2001). The parties agree otherwise in writing.
+Any dispute arising under this Act shall be resolved by arbitration under the Civil Procedure Act (Ordinary Statute 2001). The parties agree otherwise in writing.
 
 ### Section 9: Relationship to Other Law
 
-(a) This Act complements the Transport, Maritime and Aviation Act (Statute 7005). Statute 7005 governs safety, pollution, and criminal matters. This Act governs commercial matters.
+(a) This Act complements the Transport, Maritime and Aviation Act (Ordinary Statute 7005). Ordinary Statute 7005 governs safety, pollution, and criminal matters. This Act governs commercial matters.
 
 (b) No cabotage restriction shall be imposed. Foreign flag vessels may trade freely between ports of the Republic.
 
-(c) Marine insurance is governed by the Insurance Regulation Act (Statute 4004).
+(c) Marine insurance is governed by the Insurance Regulation Act (Ordinary Statute 4004).
 
 ### Section 10: Review
 
@@ -1416,7 +1612,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 ### Section 1: Purpose and Scope
 
-This Act establishes the commercial legal framework for several matters. These are aircraft registration. They also include civil aviation carriage. They also include carrier liability. They also include aircraft finance. They also include private airports. They also include bilateral air services. This Act complements the Transport, Maritime and Aviation Act (Statute 7005). That Act governs certain things. These are aviation safety. They also include airworthiness. They also include airspace regulation. This Act governs commercial matters only.
+This Act establishes the commercial legal framework for several matters. These are aircraft registration. They also include civil aviation carriage. They also include carrier liability. They also include aircraft finance. They also include private airports. They also include bilateral air services. This Act complements the Transport, Maritime and Aviation Act (Ordinary Statute 7005). That Act governs certain things. These are aviation safety. They also include airworthiness. They also include airspace regulation. This Act governs commercial matters only.
 
 ### Section 2: Definitions
 
@@ -1448,7 +1644,7 @@ This Act establishes the commercial legal framework for several matters. These a
 
 (a) A private airport shall set its own operational standards, security procedures, fees, and access policies. The National Council shall not impose uniform operational standards.
 
-(b) A private airport may obtain voluntary certification from a body accredited under the Conformity Assessment and Accreditation Act (Statute 3010).
+(b) A private airport may obtain voluntary certification from a body accredited under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010).
 
 (c) A private airport shall be liable in tort for Quantifiable Harm caused to Persons or Property on the premises by the airport's negligence.
 
@@ -1460,10 +1656,134 @@ This Act establishes the commercial legal framework for several matters. These a
 
 ### Section 7: Relationship to Other Law
 
-(a) This Act complements the Transport, Maritime and Aviation Act (Statute 7005). Statute 7005 governs safety and airspace regulation. This Act governs commercial matters.
+(a) This Act complements the Transport, Maritime and Aviation Act (Ordinary Statute 7005). Ordinary Statute 7005 governs safety and airspace regulation. This Act governs commercial matters.
 
-(b) Aircraft leases and security interests are governed by the Secured Transactions Act (Statute 3009).
+(b) Aircraft leases and security interests are governed by the Secured Transactions Act (Ordinary Statute 3009).
 
 ### Section 8: Review
 
 This Act shall be reviewed by the National Council not later than five years after its effective date. The National Council shall publish a review report.
+
+---
+
+## Statute 3013: Electronic Commerce Act
+
+### Section 1: Constitutional Authorization and Scope
+
+This Act is enacted pursuant to Constitution, Article 6(9). It implements the standards for Digital signatures under Constitution, Article 2(7)(a). It fulfills the directive in Constitution, Article 12(20)(c). That directive lists electronic commerce among the trade-enabling statutes to be enacted. This Act enables Electronic commerce. It does so by establishing legal equivalence between electronic and paper records. It also establishes equivalence between digital and handwritten signatures.
+
+This Act does not create a regulatory body. It does not create an electronic commerce agency. The default rules in this Act may be varied by agreement. Freedom of contract governs. Parties may agree to different terms.
+
+### Section 2: Definitions
+
+(a) "Electronic record" means information. The information is created, generated, sent, communicated, or stored by electronic means.
+
+(b) "Digital signature" means an electronic sound, symbol, or process. It is attached to or logically associated with an Electronic record. It is executed or adopted by a Person. The Person must have the intent to sign the record. A Digital signature must satisfy the technical standards in Section 3(c) to have legal effect under this Act.
+
+(c) "Electronic commerce" means the conduct of commercial transactions through electronic means. It includes the sale, purchase, exchange, or delivery of goods, services, or information through electronic networks.
+
+(d) "Platform" means a digital interface. The interface connects multiple sellers with multiple buyers. The purpose is to facilitate commercial transactions.
+
+(e) "Intermediary" means a Person. The Person operates a Platform. The Person may also host Electronic records. The Person may also transmit, route, or provide connections for electronic communications.
+
+(f) "Automated transaction" means a contract. The contract is formed by the interaction of Electronic agents. It may also be formed by the interaction of an Electronic agent and a natural Person. The formation may occur with or without review by a natural Person.
+
+(g) "Electronic agent" means a computer program or electronic means. It is used independently. It initiates an action. It may also respond to Electronic records. The action or response is in whole or in part without review by a natural Person.
+
+### Section 3: Legal Recognition of Electronic Records and Signatures
+
+(a) An Electronic record has the same legal effect as a paper record.
+
+(b) A Digital signature has the same legal effect as a handwritten signature. This applies when the Digital signature meets the standards in this Section. This Section implements Constitution, Article 2(7)(a).
+
+(c) A Digital signature meets the standards when four conditions are met. First, it is uniquely linked to the signatory. Second, it is capable of identifying the signatory. Third, it is created using means under the signatory's sole control. Fourth, it is linked to the record. The linkage must be such that any subsequent change is detectable.
+
+(d) No Person or government authority may refuse to accept an Electronic record or Digital signature. This applies solely because the record or signature is in electronic form.
+
+(e) Nothing in this Section requires a Person to accept or use Electronic records without consent.
+
+### Section 4: Formation of Electronic Contracts
+
+(a) A contract may be formed by electronic means.
+
+(b) An offer and acceptance may be expressed by electronic means.
+
+(c) A contract shall not be denied legal effect. This applies solely because an Electronic record was used in its formation.
+
+(d) A Person manifests assent to an Electronic record by clicking or taking an affirmative action. The Person must have had a reasonable opportunity to review the record before assenting.
+
+(e) A contract formed by the interaction of an Electronic agent and a natural Person is enforceable. A contract formed by the interaction of Electronic agents is also enforceable.
+
+### Section 5: Intermediary Liability
+
+(a) An Intermediary shall not be liable for content generated by a third party. This applies unless the Intermediary authored the content. It also applies unless the Intermediary knowingly facilitated fraud.
+
+(b) An Intermediary that merely transmits, routes, or provides connections for electronic communications shall not be liable. This applies to the content of those communications.
+
+(c) An Intermediary that hosts Electronic records shall not be liable for content provided by a third party. This applies unless two conditions are met. First, the Intermediary had actual knowledge of the unlawful nature of the content. Second, the Intermediary failed to remove or disable access to it within forty-eight hours of acquiring such actual knowledge.
+
+(d) An Intermediary shall not be treated as the publisher or speaker of information provided by another Person.
+
+(e) Nothing in this Section limits the liability of an Intermediary for its own conduct. Nothing limits liability for content the Intermediary authored.
+
+(f) An Intermediary shall not be required to monitor the content it transmits or hosts.
+
+### Section 6: Consumer Protection in Electronic Commerce
+
+(a) A seller in an Electronic commerce transaction shall disclose five items before the transaction is completed. First, the seller's legal name and physical address. Second, the total price including all charges. Third, the terms of delivery. Fourth, the return and refund policy. Fifth, the available dispute resolution mechanisms.
+
+(b) A consumer in an Electronic commerce transaction shall have a right to cancel the transaction. The right applies within fourteen days of delivery. The consumer shall receive a full refund. This right does not apply in three cases. First, the goods are personalized. Second, the goods are perishable. Third, the goods are digital content that has been downloaded.
+
+(c) The cancellation right in subsection (b) does not apply to contracts for the provision of services. The exception applies where performance has begun with the consumer's prior express consent.
+
+(d) Disputes arising from Electronic commerce transactions involving consumers shall be resolved through the tiered system. That system is established in Ordinary Statute 3003(8) (the Consumer Protection Act).
+
+(e) The rights in this Section are non-waivable minimums. A seller may not require a consumer to waive these rights as a condition of sale. All other default rules in this Act may be varied by agreement.
+
+### Section 7: Electronic Records Retention
+
+(a) A Person may satisfy any legal requirement to retain a record by retaining an Electronic record. Two conditions apply. First, the Electronic record accurately reflects the information set forth in the record after it was first generated. Second, the Electronic record remains accessible for subsequent reference.
+
+(b) A Person may satisfy any legal requirement to provide, send, or deliver a record. The Person may do so by providing, sending, or delivering an Electronic record.
+
+(c) This Section does not apply where a statute explicitly requires a paper record.
+
+### Section 8: Cross-Border Electronic Commerce
+
+(a) Electronic records and Digital signatures that comply with the laws of a foreign jurisdiction shall have the same legal effect as domestic ones. This applies provided that the foreign jurisdiction provides equivalent standards of reliability.
+
+(b) The National Council shall publish a list of jurisdictions. The list shall identify jurisdictions recognized as providing equivalent standards. Absence from the list does not create a presumption of non-equivalence.
+
+(c) Nothing in this Section limits the right of a Person to challenge the reliability of a foreign Electronic record or Digital signature. The challenge may be made in court.
+
+### Section 9: Notarization and Verification
+
+(a) A Notary Public may perform notarial acts for Electronic records.
+
+(b) An electronic notarial act shall include a Digital signature. The signature must meet the standards in Section 3. The act shall also include a tamper-evident seal.
+
+(c) The National Council may by ordinance establish procedures for electronic notarization. No exclusive government provider of electronic notarization services shall be established.
+
+### Section 10: Relationship to Other Statutes
+
+(a) Consumer protection in electronic commerce is governed jointly by this Act and the Consumer Protection Act (Ordinary Statute 3003). The two may conflict. Where they conflict, the Consumer Protection Act controls matters of consumer remedy.
+
+(b) Data protection aspects of electronic commerce are governed by the Data Protection and Privacy Act (Ordinary Statute 3004).
+
+(c) Cybersecurity aspects of electronic commerce are governed by the Cybersecurity Act (Ordinary Statute 4008).
+
+(d) Intellectual property aspects of electronic commerce are governed by the Intellectual Property Act (Ordinary Statute 3001).
+
+(e) Disputes under this Act shall be resolved by private arbitration. The arbitration shall be in accordance with the Civil Procedure Act (Ordinary Statute 2001). This applies unless the parties agree otherwise.
+
+### Section 11: Civil Penalties
+
+(a) A Person who violates Section 6(a) shall be liable to the consumer. The liability is for the greater of the actual loss or one-tenth of the median monthly national income. Section 6(a) covers disclosure requirements.
+
+(b) A Person who violates Section 6(b) shall be liable to the consumer. The liability is for a full refund. It is also for the greater of actual loss or one-tenth of the median monthly national income. Section 6(b) covers the right to cancel.
+
+(c) No penalty under this Act shall be imposed by administrative action. All penalties shall be imposed by a court or arbitral tribunal. The imposition is upon complaint by the affected Person.
+
+### Section 12: Review
+
+The National Council shall review this Act every five years. The Council shall publish a report on its operation.

@@ -17,12 +17,12 @@
 
 (a) This Act shall be cited as the Civil Procedure Act.
 
-(b) This Act is enacted pursuant to Article 6, Section 9 of the Constitution, which provides: "Freedom of contract is guaranteed. Private arbitration is the default mechanism for resolving civil disputes."
+(b) This Act is enacted pursuant to Constitution, Article 6(9), which provides: "Freedom of contract is guaranteed. Private arbitration is the default mechanism for resolving civil disputes."
 
 (c) Private arbitration is the default and primary mechanism for resolving civil disputes in the Republic. This Act governs court procedure only in the following circumstances:
    1. The parties have not agreed to arbitration, whether by contract or subsequent written agreement.
    2. Arbitration has failed, been exhausted, or produced no resolution within the period agreed by the parties or prescribed by the arbitration rules of the selected arbitration body.
-   3. The matter concerns a question of public interest that requires court adjudication, including but not limited to challenges to the constitutionality of a statute or government action.
+   3. The matter concerns a question of public interest that requires court adjudication, including challenges to the constitutionality of a statute or government action.
    4. Interim relief is urgently needed before arbitration can be convened.
 
 (d) Courts shall not hear matters that are subject to a valid arbitration agreement, unless the arbitration clause is void on one or more of the following grounds:
@@ -30,21 +30,23 @@
    2. The arbitration clause is the product of corruption.
    3. Enforcement of the arbitration clause would contravene the public policy of the Republic.
 
-(e) Nothing in this Act creates a right to court adjudication as the primary or preferred dispute resolution mechanism. Courts are the mechanism of last resort for civil disputes. The constitutional default is private arbitration under Article 6, Section 9 of the Constitution.
+(e) Nothing in this Act creates a right to court adjudication as the primary or preferred dispute resolution mechanism. Courts are the mechanism of last resort for civil disputes. The constitutional default is private arbitration under Constitution, Article 6(9).
 
-(f) Article 12, Section 7 of the Constitution provides that common law principles remain in force where consistent with the Constitution. For matters of civil procedure not covered by this Act, courts shall apply common law principles consistent with the non-aggression principle and the rights catalog.
+(f) Constitution, Article 12(7) provides that common law principles remain in force where consistent with the Constitution. For matters of civil procedure not covered by this Act, courts shall apply common law principles consistent with the non-aggression principle and the rights catalog.
 
-(g) Specific statutory exceptions. Notwithstanding the arbitration-first default established by this section, a statute that expressly provides for direct judicial access in specified circumstances shall prevail over this Act to the extent of the inconsistency. In particular, nothing in this Act shall be construed to limit the right of a consumer to proceed directly to court under the Consumer Protection Act (Statute 3003), or the right of any person to seek urgent interim relief from a court.
+(g) Specific statutory exceptions. Notwithstanding the arbitration-first default established by this section, a statute that expressly provides for direct judicial access in specified circumstances shall prevail over this Act to the extent of the inconsistency. In particular, nothing in this Act shall be construed to limit the right of a consumer to proceed directly to court under the Consumer Protection Act (Ordinary Statute 3003), or the right of any Person to seek urgent interim relief from a court.
 
 (h) Transitional opt-out. During the first five years following the effective date of this Act, a party to a dispute may elect direct court adjudication without first proceeding to arbitration, notwithstanding any contractual arbitration agreement, upon giving written notice to the other party and the court not less than fourteen days before any scheduled hearing. This transitional opt-out is intended to accommodate the period during which private arbitration bodies are being established and gaining public trust. This subsection expires five years after the effective date of this Act, after which the arbitration-first default applies in full.
+
+(i) Non-waivable court access. Arbitration may serve as the default forum for civil disputes only. No agreement, contract, or arbitration clause may waive access to a court of law for any of the following: (a) criminal prosecution of any offense; (b) constitutional claims alleging violation of a right protected by the Constitution; (c) claims of Aggression as defined in Constitution, Article 1(2). Any arbitration clause purporting to waive such access is void from inception and unenforceable. A court may enjoin arbitration proceedings that attempt to resolve matters within this carve-out.
 
 ### Section 2: Definitions
 
 (a) "Court" means a court of first instance established under the Judiciary Organization Act (Organic Statute 708), including the District Courts, the Administrative Court, and the Small Claims Court, as their respective jurisdictions are defined by Organic Statute 708.
 
-(b) "Plaintiff" means a person who initiates civil proceedings before a Court.
+(b) "Plaintiff" means a Person who initiates civil proceedings before a Court.
 
-(c) "Defendant" means a person against whom civil proceedings are initiated before a Court.
+(c) "Defendant" means a Person against whom civil proceedings are initiated before a Court.
 
 (d) "Claim" means a demand for relief asserted by a Plaintiff against a Defendant in proceedings before a Court.
 
@@ -68,17 +70,17 @@
 
 (n) "Discovery" means the process by which parties obtain information and evidence from each other and from third parties in preparation for trial.
 
-(o) "Arbitration" means a private dispute resolution process in which parties submit their dispute to one or more neutral arbitrators who render a binding decision, consistent with Article 6, Section 9 of the Constitution and Article 6, Section 12, which requires that at least three competing private arbitration bodies exist in the Republic.
+(o) "Arbitration" means a private dispute resolution process in which parties submit their dispute to one or more neutral arbitrators who render a binding decision, consistent with Constitution, Article 6(9) and Constitution, Article 6(12), which requires that at least three competing private arbitration bodies exist in the Republic.
 
 ### Section 3: Jurisdiction
 
 (a) Courts of first instance shall have jurisdiction over civil matters in the following circumstances only:
    1. Arbitration is unavailable because no arbitration agreement exists between the parties and no arbitration body has accepted the dispute.
    2. Arbitration has been exhausted, meaning the arbitral proceedings have concluded without a resolution or the time limit for arbitration has expired.
-   3. A matter of public interest requires court adjudication, including constitutional challenges, claims against the government under Article 2, Section 14 of the Constitution, and disputes in which the Republic is a party.
+   3. A matter of public interest requires court adjudication, including constitutional challenges, claims against the government under Constitution, Article 2(14), and disputes in which the Republic is a party.
    4. Interim relief is urgently needed before arbitration can be convened, in which case the Court's jurisdiction is limited to the interim relief requested.
 
-(b) Personal jurisdiction. A Court has personal jurisdiction over the following persons:
+(b) Personal jurisdiction. A Court has personal jurisdiction over the following Persons:
    1. Persons present in the territory of the Republic.
    2. Persons who have minimum contacts with the Republic such that the exercise of jurisdiction does not offend traditional notions of fair play and substantial justice.
    3. Persons who have consented to the jurisdiction of the Court, whether by contract, by appearance, or by written submission.
@@ -89,17 +91,17 @@
 (d) Territorial jurisdiction. Venue lies in the following locations, at the election of the Plaintiff:
    1. The judicial district where the Defendant resides or has a principal place of business.
    2. The judicial district where a substantial part of the cause of action arose.
-   3. The judicial district where property that is the subject of the dispute is located.
+   3. The judicial district where Property that is the subject of the dispute is located.
 
-(e) Forum non conveniens. A Court may decline jurisdiction on the ground of forum non conveniens where another Court or another forum, including arbitration, is clearly more appropriate for the interests of justice and the convenience of the parties. The burden of demonstrating that another forum is clearly more appropriate rests with the party seeking dismissal.
+(e) Clearly inappropriate forum. A Court may decline jurisdiction on the ground of a clearly inappropriate forum where another Court or another forum, including arbitration, is clearly more appropriate for the interests of justice and the convenience of the parties. The burden of demonstrating that another forum is clearly more appropriate rests with the party seeking dismissal.
 
 ### Section 4: Statute of Limitations
 
 (a) Contractual claims. A Claim arising from a breach of contract must be commenced within six years from the date the cause of action accrues.
 
-(b) Tort claims. A Claim arising from a tort must be commenced within three years from the date the Plaintiff discovers, or reasonably should have discovered, the injury and the identity of the person responsible for the injury.
+(b) Tort claims. A Claim arising from a tort must be commenced within three years from the date the Plaintiff discovers, or reasonably should have discovered, the injury and the identity of the Person responsible for the injury.
 
-(c) Property claims. A Claim for the recovery of or damage to property must be commenced within twelve years from the date the cause of action accrues.
+(c) Property claims. A Claim for the recovery of or damage to Property must be commenced within twelve years from the date the cause of action accrues.
 
 (d) Fiduciary breach claims. A Claim arising from a breach of fiduciary duty must be commenced within three years from the date the beneficiary discovers, or reasonably should have discovered, the breach.
 
@@ -110,7 +112,7 @@
    2. During any period in which the Defendant has fraudulently concealed the existence of the cause of action from the Plaintiff.
    3. During any period in which the parties are engaged in arbitration or mediation of the dispute, provided that the arbitration or mediation was commenced before the expiration of the applicable limitation period.
 
-(g) Recovery of real property. No statute of limitations shall apply to Claims for the recovery of real property.
+(g) Recovery of real Property. No statute of limitations shall apply to Claims for the recovery of real Property.
 
 (h) Agreement to shorten. Parties may agree in writing to shorten a limitation period, provided that the agreed period is not less than one year and the agreement was entered into after the cause of action accrued.
 
@@ -132,7 +134,7 @@
 
 ### Section 6: Discovery
 
-(a) Scope of discovery. Parties may request documents, testimony, admissions, and inspection of property relevant to any Claim or defense in the proceedings.
+(a) Scope of discovery. Parties may request documents, testimony, admissions, and inspection of Property relevant to any Claim or defense in the proceedings.
 
 (b) Proportionality. Discovery must be proportionate to the value and complexity of the Claim. In determining proportionality, the Court shall consider the amount in controversy, the importance of the issues at stake, the parties' relative access to relevant information, the parties' resources, the importance of the discovery in resolving the issues, and whether the burden or expense of the proposed discovery outweighs its likely benefit.
 
@@ -140,7 +142,7 @@
 
 (d) Privileges. The following privileges shall be recognized and protected:
    1. Communications between a client and the client's attorney made for the purpose of obtaining or providing legal advice.
-   2. Information that would tend to incriminate the holder in a criminal proceeding, as protected by Article 7, Section 7 of the Constitution.
+   2. Information that would tend to incriminate the holder in a criminal proceeding, as protected by Constitution, Article 7(7).
    3. Communications made in the course of settlement negotiations, provided the communications are conducted with a genuine intent to settle the dispute.
    4. Trade secrets and confidential commercial information, provided the holder of the privilege demonstrates that disclosure would cause substantial competitive or commercial harm.
 
@@ -162,13 +164,13 @@
 
 (b) Admissibility. Evidence is admissible if it is relevant, meaning it has any tendency to make a fact of consequence more or less probable than it would be without the evidence, and its probative value is not substantially outweighed by the danger of unfair prejudice, confusion of the issues, misleading the trier of fact, undue delay, waste of time, or needless presentation of cumulative evidence.
 
-(c) Expert witnesses. A person qualified as an expert by knowledge, skill, experience, training, or education may testify in the form of an opinion on matters requiring specialized knowledge that is beyond the understanding of an ordinary person. The expert's opinion must be based on sufficient facts or data, must be the product of reliable principles and methods, and the expert must have applied the principles and methods reliably to the facts of the case.
+(c) Expert witnesses. A Person qualified as an expert by knowledge, skill, experience, training, or education may testify in the form of an opinion on matters requiring specialized knowledge that is beyond the understanding of an ordinary Person. The expert's opinion must be based on sufficient facts or data, must be the product of reliable principles and methods, and the expert must have applied the principles and methods reliably to the facts of the case.
 
 (d) Documentary evidence. Original documents are preferred. Copies are admissible where originals are unavailable and the absence of the original is adequately explained. Electronic records are admissible on the same terms as paper records, provided their authenticity is established.
 
-(e) No exclusionary rule for civil proceedings. Evidence obtained by unlawful means is not automatically excluded from civil proceedings. The Court may exclude such evidence where the circumstances of its acquisition render its admission fundamentally unfair to a party. This subsection does not affect the exclusionary rule applicable to criminal proceedings under Article 7, Section 7 of the Constitution.
+(e) No exclusionary rule for civil proceedings. Evidence obtained by unlawful means is not automatically excluded from civil proceedings. The Court may exclude such evidence where the circumstances of its acquisition render its admission fundamentally unfair to a party. This subsection does not affect the exclusionary rule applicable to criminal proceedings under Constitution, Article 7(7).
 
-(f) Hearsay. A statement made by a person other than the testifying witness, offered to prove the truth of the matter asserted, is hearsay and is not admissible unless it falls within a recognized exception to the hearsay rule or the parties stipulate to its admission. Recognized exceptions include, but are not limited to, present sense impressions, excited utterances, statements against interest, business records, public records, and statements made for purposes of medical diagnosis or treatment.
+(f) Hearsay. A statement made by a Person other than the testifying witness, offered to prove the truth of the matter asserted, is hearsay and is not admissible unless it falls within a recognized exception to the hearsay rule or the parties stipulate to its admission. Recognized exceptions include, but are not limited to, present sense impressions, excited utterances, statements against interest, business records, public records, and statements made for purposes of medical diagnosis or treatment.
 
 ### Section 8: Interim Relief
 
@@ -180,13 +182,13 @@
 
 (b) Asset preservation order. The Court may order a Defendant to preserve assets pending Judgment where the Plaintiff demonstrates a real risk that the Defendant will dissipate, conceal, or transfer assets to frustrate enforcement of a potential Judgment.
 
-(c) Attachment of property. The Court may order the attachment of specific property of the Defendant pending Judgment where the Plaintiff demonstrates a strong case on its face and a real risk that the Defendant will dissipate or conceal the property.
+(c) Attachment of Property. The Court may order the attachment of specific Property of the Defendant pending Judgment where the Plaintiff demonstrates a strong case on its face and a real risk that the Defendant will dissipate or conceal the Property.
 
 (d) Bond requirement. The Court shall require the party seeking interim relief to post a bond in an amount sufficient to compensate the opposing party for all damages caused by the interim relief if it is later determined that the interim relief was improperly granted. The amount of the bond shall be determined by the Court based on the potential harm to the opposing party.
 
 (e) Duration and dissolution. Interim relief remains in effect until the final determination of the Claim or until the Court orders its dissolution. A party may apply for dissolution of interim relief at any time upon a showing that the grounds for the relief no longer exist.
 
-(f) Relationship to arbitration. Where the parties have agreed to arbitration and one party seeks interim relief from the Court before arbitration has commenced, the Court may grant interim relief limited to the preservation of the status quo pending the constitution of the arbitral tribunal. The Court's interim relief order shall not prejudice the rights of any party in the arbitral proceedings.
+(f) Relationship to arbitration. Where the parties have agreed to arbitration and one party seeks interim relief from the Court before arbitration has commenced, the Court may grant interim relief limited to the preservation of the existing condition pending the constitution of the arbitral tribunal. The Court's interim relief order shall not prejudice the rights of any party in the arbitral proceedings.
 
 ### Section 9: Judgment and Enforcement
 
@@ -199,9 +201,9 @@
 (d) Declaratory judgment. The Court may declare the rights, status, or legal relations of the parties without ordering any consequential relief.
 
 (e) Enforcement of money judgments. A money judgment may be enforced by the following means:
-   1. Writ of execution directing the seizure and sale of property of the judgment debtor.
+   1. Writ of execution directing the seizure and sale of Property of the judgment debtor.
    2. Garnishment of wages, bank accounts, or other obligations owed to the judgment debtor.
-   3. Lien on real property of the judgment debtor, recorded in the public land registry.
+   3. Lien on real Property of the judgment debtor, recorded in the public land registry.
    4. Any other means authorized by regulation, provided the means is not inconsistent with this Act or the Constitution.
 
 (f) Foreign judgment enforcement. A judgment from a court of a foreign state shall be recognized and enforced in the Republic only if all of the following conditions are satisfied:
@@ -225,7 +227,7 @@
 
 (c) Security for costs. The Court may require a foreign Plaintiff who is not ordinarily resident in the Republic to post security for the Defendant's costs where the Court finds that there is a real risk that the Plaintiff will be unable to pay the Defendant's costs if the Plaintiff is unsuccessful.
 
-(d) Court fees. Court fees shall be fixed by regulation, not by this Act. Court fees shall not exceed the reasonable administrative cost of providing the service to which the fee relates. Court fees shall be published in a schedule available to the public at no cost.
+(d) Court fees. Court fees shall be fixed by regulation, not by this Act. Court fees shall not exceed the reasonable administrative cost of providing the service to which the fee relates. Court fees shall be published in the official gazette and on a publicly accessible digital registry maintained by the Constitutional Court, at no cost to the public. The schedule shall be updated within ten business days of any change.
 
 (e) Fee-shifting for frivolous claims. Where the Court finds that a Claim or defense was frivolous, vexatious, or brought for an improper purpose, the Court shall order the party responsible to pay the full costs of the opposing party, regardless of the outcome of the Claim.
 
@@ -235,11 +237,11 @@
 
 (b) Organic Statute 708 (Judiciary Organization Act). The structure, composition, appointment, and discipline of courts and judges are governed by Organic Statute 708. This Act governs the procedure followed within the court structure established by Organic Statute 708. In the event of a conflict between this Act and Organic Statute 708 on a matter of court organization, Organic Statute 708 prevails. In the event of a conflict on a matter of civil procedure, this Act prevails.
 
-(c) Article 6, Section 9 of the Constitution. This Act is subordinate to the constitutional requirement that private arbitration is the default mechanism for resolving civil disputes. No provision of this Act shall be construed to expand court jurisdiction beyond the limited circumstances described in Section 1 of this Act. No provision of this Act shall be construed to diminish the right of parties to resolve their disputes through private arbitration.
+(c) Constitution, Article 6(9). This Act is subordinate to the constitutional requirement that private arbitration is the default mechanism for resolving civil disputes. No provision of this Act shall be construed to expand court jurisdiction beyond the limited circumstances described in Section 1 of this Act. No provision of this Act shall be construed to diminish the right of parties to resolve their disputes through private arbitration.
 
-(d) Article 6, Section 12 of the Constitution. This Act shall not be construed to authorize any government body to accredit, regulate, or supervise private arbitration bodies beyond the mutual recognition framework established by Article 6, Section 12 of the Constitution.
+(d) Constitution, Article 6(12). This Act shall not be construed to authorize any government body to accredit, regulate, or supervise private arbitration bodies beyond the mutual recognition framework established by Constitution, Article 6(12).
 
-(e) Article 12, Section 7 of the Constitution. For matters of civil procedure not covered by this Act, courts shall apply common law principles consistent with the non-aggression principle and the rights catalog.
+(e) Constitution, Article 12(7). For matters of civil procedure not covered by this Act, courts shall apply common law principles consistent with the non-aggression principle and the rights catalog.
 
 ### Section 12: Arbitration Interface
 
@@ -263,7 +265,7 @@
 
 (g) Costs of enforcement proceedings. The costs of proceedings to enforce or set aside an arbitration award shall be borne by the unsuccessful party, unless the Court orders otherwise.
 
-(h) Transitional public arbitration fallback. Until three competing private arbitration bodies are certified as operating in the Republic, the District Courts shall provide arbitration services at cost upon the joint request of the parties, applying the procedural standards of this Section. The District Courts shall cease to provide such arbitration services upon publication by the Audit Office of a certification that three competing private arbitration bodies operate in the Republic. This subsection is a transitional measure to prevent a market-failure gap in access to dispute resolution and does not authorize the government to accredit, supervise, or control private arbitration bodies beyond the mutual recognition framework of Article 6, Section 12 of the Constitution.
+(h) Transitional public arbitration fallback. Until three competing private arbitration bodies are certified as operating in the Republic, the District Courts shall provide arbitration services at cost upon the joint request of the parties, applying the procedural standards of this Section. The District Courts shall cease to provide such arbitration services upon publication by the Audit Office of a certification that three competing private arbitration bodies operate in the Republic. This subsection is a transitional measure to prevent a market-failure gap in access to dispute resolution and does not authorize the government to accredit, supervise, or control private arbitration bodies beyond the mutual recognition framework of Constitution, Article 6(12).
 
 ---
 
@@ -279,19 +281,19 @@ This Act does not determine custody on the merits. It also does not alter certai
 
 ### Section 2: Definitions
 
-(a) "Child" means a person under sixteen years of age.
+(a) "Child" means a Person under sixteen years of age.
 
 (b) "Central Authority" means the authority designated under Section 3.
 
 (c) "Habitual residence" means the state in which the child was ordinarily and stably living immediately before the alleged wrongful removal or retention, determined from the totality of the circumstances.
 
-(d) "Rights of custody" means rights relating to the care of the person of the child and, in particular, the right to determine the child's place of residence, arising by law, judicial or administrative decision, or agreement having legal effect under the law of the child's habitual residence.
+(d) "Rights of custody" means rights relating to the care of the Person of the child and, in particular, the right to determine the child's place of residence, arising by law, judicial or administrative decision, or agreement having legal effect under the law of the child's habitual residence.
 
 (e) "Wrongful removal or retention" means removal of the child from, or retention of the child in, the Republic in breach of rights of custody under the law of the child's habitual residence, where those rights were being exercised or would have been exercised but for the removal or retention.
 
-(f) "Applicant" means the person, institution, or body claiming that the child should be returned.
+(f) "Applicant" means the Person, institution, or body claiming that the child should be returned.
 
-(g) "Respondent" means the person alleged to have wrongfully removed or retained the child.
+(g) "Respondent" means the Person alleged to have wrongfully removed or retained the child.
 
 ### Section 3: Central Authority
 
@@ -343,7 +345,7 @@ This Act does not determine custody on the merits. It also does not alter certai
 
 (c) No court shall determine the merits of custody, visitation, or parental fitness in proceedings under this Act except as strictly necessary to apply the exceptions in Section 6.
 
-(d) The child may be interviewed in camera or through another age-appropriate method when necessary to assess the child's objection under Section 6(b).
+(d) The child may be interviewed in private session or through another age-appropriate method when necessary to assess the child's objection under Section 6(b).
 
 ---
 
@@ -351,13 +353,13 @@ This Act does not determine custody on the merits. It also does not alter certai
 
 ### Section 1: Constitutional Authorization and Scope
 
-This Act is enacted pursuant to the authority of Article 6 of the Constitution, concerning economic framework and investment. It is also enacted pursuant to Article 7, Section 10, of the Constitution, concerning standing to challenge government action. It is further enacted pursuant to Article 6, Section 14, of the Constitution, concerning revolving-fund institutions. This Act establishes an Investor Dispute Chamber as a specialized division of the Administrative Court. The Chamber may include optional participation of foreign judges. It hears disputes between foreign investors and the Republic. The Chamber operates alongside, and does not displace, the right of the Republic to enter into investment treaties providing for arbitration under Organic Statute 709. It also does not displace the jurisdiction of the ordinary courts.
+This Act is enacted pursuant to the authority of Constitution, Article 6, concerning economic framework and investment. It is also enacted pursuant to Constitution, Article 7(10), concerning standing to challenge government action. It is further enacted pursuant to Constitution, Article 6(14), concerning revolving-fund institutions. This Act establishes an Investor Dispute Chamber as a specialized division of the Administrative Court. The Chamber may include optional participation of foreign judges. It hears disputes between foreign investors and the Republic. The Chamber operates alongside, and does not displace, the right of the Republic to enter into investment treaties providing for arbitration under Organic Statute 709. It also does not displace the jurisdiction of the ordinary courts.
 
 ### Section 2: Definitions
 
-(a) "Investor" means a natural person who is not a Citizen of the Republic. It also means a legal entity not established under the law of the Republic. The person or entity must have made or sought to make an investment. The investment must be in the territory of the Republic.
+(a) "Investor" means a natural Person who is not a Citizen of the Republic. It also means a legal entity not established under the law of the Republic. The Person or entity must have made or sought to make an investment. The investment must be in the territory of the Republic.
 
-(b) "Investment" means every asset owned or controlled by an investor. The ownership or control must be pursuant to the law of the Republic. The term includes several kinds of assets. These include movable and immovable property. They also include shares and other equity. They also include claims to money and contractual rights. They also include intellectual property. They also include concessions or authorizations. The concessions or authorizations must be conferred by law or under a contract.
+(b) "Investment" means every asset owned or controlled by an investor. The ownership or control must be pursuant to the law of the Republic. The term includes several kinds of assets. These include movable and immovable Property. They also include shares and other equity. They also include claims to money and contractual rights. They also include intellectual property. They also include concessions or authorizations. The concessions or authorizations must be conferred by law or under a contract.
 
 (c) "Chamber" means the Investor Dispute Chamber established under Section 3.
 
@@ -367,13 +369,13 @@ This Act is enacted pursuant to the authority of Article 6 of the Constitution, 
 
 (a) An Investor Dispute Chamber is established as a specialized division of the Administrative Court.
 
-(b) The Chamber shall hold its fees in a ring-fenced revolving fund in accordance with Article 6, Section 14, subsection (6), of the Constitution. The fund shall meet the verified reasonable cost of the Chamber's operations, including the fees and expenses of foreign judges.
+(b) The Chamber shall hold its fees in a ring-fenced revolving fund in accordance with Constitution, Article 6(14)(6). The fund shall meet the verified reasonable cost of the Chamber's operations, including the fees and expenses of foreign judges.
 
 (c) The Chamber shall be administered by a registrar appointed by the Constitutional Court.
 
 ### Section 4: Jurisdiction
 
-(a) The Chamber has jurisdiction over a dispute between an investor and the Republic arising from an alleged breach of a stabilization lock granted under Organic Statute 702, an investment agreement with the Republic, or an investment treaty ratified pursuant to Annex 5 of the Constitution.
+(a) The Chamber has jurisdiction over a dispute between an investor and the Republic arising from an alleged breach of a stabilization lock granted under Organic Statute 702, an investment agreement with the Republic, or an investment treaty ratified pursuant to Annex 5.
 
 (b) The jurisdiction of the Chamber is optional. An investor may elect to bring the dispute before the Chamber, before the ordinary courts, or, where an applicable investment treaty so provides, to arbitration under that treaty. The Republic shall not require an investor to waive access to the Chamber as a condition of an investment agreement.
 
@@ -389,7 +391,7 @@ This Act is enacted pursuant to the authority of Article 6 of the Constitution, 
 
 ### Section 6: Foreign Judge Roster
 
-(a) The Constitutional Court shall maintain and publish a roster. The roster lists persons eligible to serve as foreign judges. Eligibility requires three things. First, recognized standing in international investment or commercial law. Second, demonstrated independence. Third, absence of any conflict of interest. The conflict must be with the Republic. Alternatively, it must be with the investor.
+(a) The Constitutional Court shall maintain and publish a roster. The roster lists Persons eligible to serve as foreign judges. Eligibility requires three things. First, recognized standing in international investment or commercial law. Second, demonstrated independence. Third, absence of any conflict of interest. The conflict must be with the Republic. Alternatively, it must be with the investor.
 
 (b) A foreign judge shall serve a single non-renewable term of five years on the roster and may not serve on a panel in any dispute involving a party with which the judge has or has had a material financial or professional relationship.
 
@@ -399,7 +401,7 @@ This Act is enacted pursuant to the authority of Article 6 of the Constitution, 
 
 (a) The Chamber shall conduct proceedings in accordance with published rules of procedure. The rules must ensure certain rights. These are the right to notice. They also include the right to a hearing. They also include representation by counsel. They also include the presentation of evidence. They also include the cross-examination of witnesses.
 
-(b) Proceedings shall be public. However, the Chamber may close proceedings under certain conditions. The Chamber may also seal parts of the record. Closure or sealing is permitted to protect confidential commercial information. It is also permitted to protect matters of national security. Closure or sealing requires a written reasoned order.
+(b) Proceedings shall be public. However, the Chamber may close proceedings under certain conditions. The Chamber may also seal parts of the record. Closure or sealing is permitted to protect confidential commercial information. It is also permitted to protect matters of National Security. Closure or sealing requires a written reasoned order.
 
 (c) The Chamber shall issue a reasoned, written decision within twelve months of the constitution of the panel, unless the parties agree to a longer period.
 
@@ -411,15 +413,15 @@ The Chamber shall apply this Constitution, the investment agreement or treaty at
 
 (a) A decision of the Chamber is final and binding on the parties, subject only to appeal on a question of constitutionality to the Constitutional Court under Section 12.
 
-(b) An award of compensation or specific performance against the Republic shall be enforceable as a judgment of the Administrative Court. The Republic has no sovereign immunity from suit or execution, in accordance with Article 2, Section 14, of the Constitution.
+(b) An award of compensation or specific performance against the Republic shall be enforceable as a judgment of the Administrative Court. The Republic has no sovereign immunity from suit or execution, in accordance with Constitution, Article 2(14).
 
 (c) An award may not require the Republic to enact, amend, or repeal legislation. Where a dispute turns on the validity of a statute, the Chamber shall refer the question of constitutionality to the Constitutional Court.
 
 ### Section 10: Fees and Revolving Fund
 
-(a) The Chamber shall charge filing and hearing fees in accordance with Article 6, Section 14, of the Constitution.
+(a) The Chamber shall charge filing and hearing fees in accordance with Constitution, Article 6(14).
 
-(b) Fees shall be waived for an investor who demonstrates indigence to the standard set by statute, in accordance with Article 6, Section 14, subsection (7), of the Constitution.
+(b) Fees shall be waived for an investor who demonstrates indigence to the standard set by statute, in accordance with Constitution, Article 6(14)(7).
 
 (c) Surplus at the end of each fiscal year shall be transferred to the general fund. The Chamber shall be audited annually by the Audit Office, and the audit shall be published.
 
@@ -439,7 +441,7 @@ A party may appeal a decision of the Chamber to the Constitutional Court on the 
 
 (b) Nothing in this Act limits the jurisdiction of the ordinary courts over disputes that do not fall within Section 4.
 
-(c) Nothing in this Act overrides any right guaranteed by Article 2 of the Constitution.
+(c) Nothing in this Act overrides any right guaranteed by Constitution, Article 2.
 
 ### Section 14: Transitional Provisions
 
@@ -451,27 +453,35 @@ The Constitutional Court shall constitute the initial foreign-judge roster withi
 
 ### Section 1: Purpose and Authorization
 
-(a) This Act defines criminal offenses and sentencing in the Republic. It is enacted pursuant to Article 7 of the Constitution, which establishes the framework for criminal justice derived from the non-aggression principle.
+(a) This Act defines criminal offenses and sentencing in the Republic. It is enacted pursuant to Constitution, Article 7, which establishes the framework for criminal justice derived from the non-aggression principle.
 
-(b) Criminal offenses under this Act are limited to acts that constitute aggression against property, against person, or against liberty, as those categories are derived from the non-aggression principle. No act that does not produce Quantifiable Harm to a specific victim through force or fraud shall constitute a criminal offense under this Act.
+(b) Criminal offenses under this Act are limited to acts that constitute Aggression against Property, against Person, or against liberty, as those categories are derived from the non-aggression principle. No act that does not produce Quantifiable Harm to a specific victim through force or fraud shall constitute a criminal offense under this Act.
 
 (c) This Act is substantive law. It defines offenses, elements of offenses, and sentencing ranges. Criminal procedure, including arrest, investigation, prosecution, trial, and appeal, is governed by Organic Statute 701. Nothing in this Act shall be construed to alter or supplement the procedural requirements of Organic Statute 701.
 
-(d) For the purposes of this Act, a person aged twelve years or older but younger than sixteen years who commits an offense against person involving physical harm shall bear heavy criminal responsibility, subject to juvenile sentencing provisions. A rebuttable presumption of diminished capacity applies. The prosecution shall prove the person had the capacity to form the specific intent required by the offense definition. No person under the age of sixteen years shall receive an adult sentence.
+(d) For the purposes of this Act, a Person aged twelve years or older but younger than sixteen years who commits an offense against Person involving physical harm shall bear heavy criminal responsibility, subject to juvenile sentencing provisions. A rebuttable presumption of diminished capacity applies. The prosecution shall prove the Person had the capacity to form the specific intent required by the offense definition. No Person under the age of sixteen years shall receive an Adult sentence.
 
 (e) No act that causes no Quantifiable Harm shall constitute a criminal offense. An act that violates a regulation but causes no Quantifiable Harm is an administrative infraction, subject to administrative penalties, and is not a criminal matter.
 
+(f) Juvenile record disposition. Records of a Person who committed an offense before the age of eighteen shall be subject to the following rules.
+
+1. Non-violent offenses. Records of a Person convicted of an offense against Property that did not involve physical injury to another Person, the use or threatened use of a Weapon, or the confinement of another Person shall be automatically expunged. The expungement shall occur five years after the Person reaches the age of eighteen, or five years after completion of the sentence, whichever is later. No application is required. No fee may be charged. Upon expungement, the record shall be destroyed. The conviction shall be treated as though it never occurred for all purposes.
+
+2. Violent offenses. Records of a Person convicted of an offense involving physical harm to another Person shall be automatically sealed. The sealing shall occur five years after the Person reaches the age of eighteen, or five years after completion of the sentence, whichever is later. Sealed records shall not be accessible to the public. Sealed records shall not be disclosed to employers, landlords, or private parties. Sealed records may be accessed by courts solely for the purpose of sentencing in a subsequent criminal proceeding involving the same Person.
+
+3. Clean period. If the Person commits a subsequent offense before the expungement or sealing takes effect, the five-year period restarts from the date of the subsequent conviction.
+
 ### Section 2: Definitions
 
-(a) "Quantifiable Harm" has the meaning given in Article 1, Section 1 of the Constitution. For the purposes of this Act, Quantifiable Harm means harm that is measurable in money, physical injury, or loss of liberty, and that can be specifically attributed to the act of the accused.
+(a) "Quantifiable Harm" has the meaning given in Constitution, Article 1(1). For the purposes of this Act, Quantifiable Harm means harm that is measurable in money, physical injury, or loss of liberty, and that can be specifically attributed to the act of the accused.
 
 (b) "Weapon" means any object designed, made, or adapted for the purpose of inflicting serious physical injury, or any object carried or used with the intent to inflict physical injury.
 
 (c) "Armed" means carrying or having immediate access to a Weapon during the commission of an offense.
 
-(d) "Organized Criminal Organization" has the meaning given in Article 7 of the Constitution and further specified in Annex 1. It means a group of three or more persons. The group must be organized in a structure with defined roles or hierarchy. The group must exist for an extended period. Its purpose must be to commit two or more offenses derived from the non-aggression principle. The group must have access to weapons as part of the organization.
+(d) "Organized Criminal Organization" has the meaning given in Constitution, Article 7 and further specified in Annex 1. It means a group of three or more Persons. The group must be organized in a structure with defined roles or hierarchy. The group must exist for an extended period. Its purpose must be to commit two or more offenses derived from the non-aggression principle. The group must have access to weapons as part of the organization.
 
-(e) "Property" has the meaning given in Article 1, Section 1 of the Constitution, and includes real property, personal property, intangible property, and financial assets.
+(e) "Property" has the meaning given in Constitution, Article 1(1), and includes real Property, personal Property, intangible Property, and financial assets.
 
 (f) "Force" means the application or threat of physical power against a Person or Property sufficient to overcome resistance.
 
@@ -481,50 +491,50 @@ The Constitutional Court shall constitute the initial foreign-judge roster withi
 
 ### Section 3: Offenses Against Property
 
-(a) Theft. A person commits theft who, without consent and with the intent to permanently deprive, takes or exercises control over Property belonging to another Person. Theft is punishable by restitution equal to the value of the Property taken plus costs, and by community labor of up to five hundred hours.
+(a) Theft. A Person commits theft who, without consent and with the intent to permanently deprive, takes or exercises control over Property belonging to another Person. Theft is punishable by restitution equal to the value of the Property taken plus costs, and by community labor of up to five hundred hours.
 
-(b) Receiving stolen Property. A person commits receiving stolen Property who, knowing the Property has been obtained by theft, receives, retains, or disposes of the Property. Receiving stolen Property is punishable by restitution equal to the value of the Property received plus costs, and by community labor of up to three hundred hours.
+(b) Receiving stolen Property. A Person commits receiving stolen Property who, knowing the Property has been obtained by theft, receives, retains, or disposes of the Property. Receiving stolen Property is punishable by restitution equal to the value of the Property received plus costs, and by community labor of up to three hundred hours.
 
-(c) Fraud. A person commits fraud who, with intent to deceive, makes a false representation of a material fact, knowing it is false or recklessly disregarding its truth, with the purpose of inducing another Person to act, and the other Person acts in reliance on the false representation and suffers Quantifiable Harm. Fraud is punishable by restitution equal to the amount of the Quantifiable Harm plus costs, and by community labor of up to five hundred hours.
+(c) Fraud. A Person commits fraud who, with intent to deceive, makes a false representation of a material fact, knowing it is false or recklessly disregarding its truth, with the purpose of inducing another Person to act, and the other Person acts in reliance on the false representation and suffers Quantifiable Harm. Fraud is punishable by restitution equal to the amount of the Quantifiable Harm plus costs, and by community labor of up to five hundred hours.
 
-(d) Vandalism. A person commits vandalism who intentionally or recklessly destroys, damages, or defaces Property belonging to another Person without consent. Vandalism is punishable by restitution equal to the cost of repair or replacement of the Property plus costs, and by community labor of up to two hundred hours.
+(d) Vandalism. A Person commits vandalism who intentionally or recklessly destroys, damages, or defaces Property belonging to another Person without consent. Vandalism is punishable by restitution equal to the cost of repair or replacement of the Property plus costs, and by community labor of up to two hundred hours.
 
-(e) Trespass. A person commits trespass who knowingly enters or remains on real Property belonging to another Person after having been given notice that entry is not permitted. Trespass is punishable by a fine of up to five hundred dollars, plus restitution for any Quantifiable Harm caused by the trespass, plus community labor of up to one hundred hours.
+(e) Trespass. A Person commits trespass who knowingly enters or remains on real Property belonging to another Person after having been given notice that entry is not permitted. Trespass is punishable by a fine of up to one percent of the median annual national income, plus restitution for any Quantifiable Harm caused by the trespass, plus community labor of up to one hundred hours.
 
-(f) Burglary. A person commits burglary who unlawfully enters a structure or dwelling with the intent to commit theft, fraud, or vandalism inside. Burglary is punishable by restitution plus community labor of up to one thousand hours.
+(f) Burglary. A Person commits burglary who unlawfully enters a structure or dwelling with the intent to commit theft, fraud, or vandalism inside. Burglary is punishable by restitution plus community labor of up to one thousand hours.
 
-(g) Arson. A person commits arson who intentionally sets fire to Property belonging to another Person without consent. Arson is punishable by restitution equal to the value of the Property destroyed or damaged plus costs, and by community labor of up to one thousand hours. If the arson creates a substantial risk of physical injury to any Person, the base sentence is doubled.
+(g) Arson. A Person commits arson who intentionally sets fire to Property belonging to another Person without consent. Arson is punishable by restitution equal to the value of the Property destroyed or damaged plus costs, and by community labor of up to one thousand hours. If the arson creates a substantial risk of physical injury to any Person, the base sentence is doubled.
 
 ### Section 4: Offenses Against Person
 
-(a) Assault. A person commits assault who intentionally places another Person in reasonable apprehension of imminent physical injury by means of a threat or overt act. Assault is punishable by restitution for any Quantifiable Harm plus community labor of up to two hundred hours.
+(a) Assault. A Person commits assault who intentionally places another Person in reasonable apprehension of imminent physical injury by means of a threat or overt act. Assault is punishable by restitution for any Quantifiable Harm plus community labor of up to two hundred hours.
 
-(b) Battery. A person commits battery who intentionally applies physical force to another Person without consent and without lawful justification, causing physical injury. Battery is punishable by restitution for medical costs and other Quantifiable Harm plus community labor of up to five hundred hours. Serious physical injury increases the base sentence. Serious physical injury means injury creating a substantial risk of death, or causing permanent disfigurement, or causing loss of function of a bodily organ. Where the battery causes serious physical injury, the base sentence is increased to community labor of up to one thousand hours.
+(b) Battery. A Person commits battery who intentionally applies physical force to another Person without consent and without lawful justification, causing physical injury. Battery is punishable by restitution for medical costs and other Quantifiable Harm plus community labor of up to five hundred hours. Serious physical injury increases the base sentence. Serious physical injury means injury creating a substantial risk of death, or causing permanent disfigurement, or causing loss of function of a bodily organ. Where the battery causes serious physical injury, the base sentence is increased to community labor of up to one thousand hours.
 
-(c) Murder. A person commits murder who intentionally causes the death of another Person. Murder is punishable by restitution to the estate of the victim plus imprisonment of up to twenty-five years.
+(c) Murder. A Person commits murder who intentionally causes the death of another Person. Murder is punishable by restitution to the estate of the victim plus imprisonment of up to twenty-five years.
 
-(d) Manslaughter. A person commits manslaughter who unintentionally causes the death of another Person under one of the following circumstances:
-   1. The person acted with reckless disregard for an unreasonable and substantial risk of death.
-   2. The person caused death in the course of committing a separate offense against Property or liberty and the death was a foreseeable result of the offense.
+(d) Manslaughter. A Person commits manslaughter who unintentionally causes the death of another Person under one of the following circumstances:
+   1. The Person acted with reckless disregard for an unreasonable and substantial risk of death.
+   2. The Person caused death in the course of committing a separate offense against Property or liberty and the death was a foreseeable result of the offense.
    Manslaughter is punishable by restitution to the estate of the victim plus imprisonment of up to fifteen years.
 
-(e) Negligent homicide. A person commits negligent homicide who causes the death of another Person through criminal negligence, meaning a gross deviation from the standard of care that a reasonable Person would exercise under the circumstances. Negligent homicide is punishable by restitution to the estate of the victim plus imprisonment of up to five years.
+(e) Negligent homicide. A Person commits negligent homicide who causes the death of another Person through criminal negligence, meaning a gross deviation from the standard of care that a reasonable Person would exercise under the circumstances. Negligent homicide is punishable by restitution to the estate of the victim plus imprisonment of up to five years.
 
-(f) Kidnapping. A person commits kidnapping who, without consent and without lawful justification, confines, restrains, or removes another Person to a substantially different location with the intent to hold the Person for ransom, as a shield, or to facilitate the commission of another offense. Kidnapping is punishable by restitution plus imprisonment of up to twenty years.
+(f) Kidnapping. A Person commits kidnapping who, without consent and without lawful justification, confines, restrains, or removes another Person to a substantially different location with the intent to hold the Person for ransom, as a shield, or to facilitate the commission of another offense. Kidnapping is punishable by restitution plus imprisonment of up to twenty years.
 
-(g) False imprisonment. A person commits false imprisonment who, without consent and without lawful justification, intentionally confines or restrains another Person for any period of time. False imprisonment is punishable by restitution for Quantifiable Harm plus community labor of up to five hundred hours. If the confinement exceeds seventy-two hours, the base sentence is increased to imprisonment of up to ten years.
+(g) False imprisonment. A Person commits false imprisonment who, without consent and without lawful justification, intentionally confines or restrains another Person for any period of time. False imprisonment is punishable by restitution for Quantifiable Harm plus community labor of up to five hundred hours. If the confinement exceeds seventy-two hours, the base sentence is increased to imprisonment of up to ten years.
 
-(h) Threatening with a Weapon. A person commits threatening with a Weapon who, with a Weapon, intentionally places another Person in reasonable apprehension of imminent death or serious physical injury. Threatening with a Weapon is punishable by community labor of up to five hundred hours plus loss of the right to possess a Weapon for a period of ten years. The sentence shall be increased if committed in connection with another offense.
+(h) Threatening with a Weapon. A Person commits threatening with a Weapon who, with a Weapon, intentionally places another Person in reasonable apprehension of imminent death or serious physical injury. Threatening with a Weapon is punishable by community labor of up to five hundred hours plus loss of the right to possess a Weapon for a period of ten years. The sentence shall be increased if committed in connection with another offense.
 
 ### Section 5: Offenses Against Liberty
 
-(a) Coercion. A person commits coercion who, with the purpose of compelling another Person to act or to refrain from acting, threatens to commit an offense against the Person or Property of that Person or a third Person, or threatens to expose a secret tending to subject the Person to hatred, contempt, or ridicule, and the threat is accompanied by a demand for money, Property, or an act. Coercion is punishable by restitution plus community labor of up to five hundred hours.
+(a) Coercion. A Person commits coercion who, with the purpose of compelling another Person to act or to refrain from acting, threatens to commit an offense against the Person or Property of that Person or a third Person, or threatens to expose a secret tending to subject the Person to hatred, contempt, or ridicule, and the threat is accompanied by a demand for money, Property, or an act. Coercion is punishable by restitution plus community labor of up to five hundred hours.
 
-(b) Extortion. A person commits extortion who, with the purpose of obtaining Property from another Person, threatens physical injury to that Person or a third Person, or threatens to accuse that Person or a third Person of a criminal offense, or threatens to expose a secret tending to subject the Person to hatred, contempt, or ridicule, and the threatened Person delivers the Property as a result of the threat. Extortion is punishable by restitution of twice the amount obtained plus community labor of up to one thousand hours.
+(b) Extortion. A Person commits extortion who, with the purpose of obtaining Property from another Person, threatens physical injury to that Person or a third Person, or threatens to accuse that Person or a third Person of a criminal offense, or threatens to expose a secret tending to subject the Person to hatred, contempt, or ridicule, and the threatened Person delivers the Property as a result of the threat. Extortion is punishable by restitution of twice the amount obtained plus community labor of up to one thousand hours.
 
-(c) Slavery. A person commits slavery who, without lawful authority, exercises or claims any right of ownership over another Person, or compels another Person to provide labor or services through force, fraud, or the threat of physical injury. Slavery is punishable by restitution plus imprisonment of up to twenty years.
+(c) Slavery. A Person commits slavery who, without lawful authority, exercises or claims any right of ownership over another Person, or compels another Person to provide labor or services through force, fraud, or the threat of physical injury. Slavery is punishable by restitution plus imprisonment of up to twenty years.
 
-(d) Human trafficking. A person commits human trafficking who recruits, transports, harbors, receives, or obtains another Person through force, fraud, or coercion for the purpose of exploitation, including forced labor, sexual exploitation, or the removal of organs. Human trafficking is punishable by restitution plus imprisonment of up to twenty-five years.
+(d) Human trafficking. A Person commits human trafficking who recruits, transports, harbors, receives, or obtains another Person through force, fraud, or coercion for the purpose of exploitation, including forced labor, sexual exploitation, or the removal of organs. Human trafficking is punishable by restitution plus imprisonment of up to twenty-five years.
 
 ### Section 6: Armed Aggravation Multiplier
 
@@ -534,13 +544,13 @@ The Constitutional Court shall constitute the initial foreign-judge roster withi
 
 (c) The armed aggravation multiplier is separate from and independent of the Organized Crime Multiplier in Section 7. Both multipliers shall be applied where the circumstances warrant.
 
-(d) A person who uses a Weapon to cause physical injury in the course of committing any offense commits a separate offense of battery in addition to the underlying offense. The sentences shall run consecutively.
+(d) A Person who uses a Weapon to cause physical injury in the course of committing any offense commits a separate offense of battery in addition to the underlying offense. The sentences shall run consecutively.
 
 ### Section 7: Organized Crime Multiplier
 
-(a) An offense committed for the benefit of an Organized Criminal Organization shall carry an increased sentence. The Organized Criminal Organization is defined in Article 7 of the Constitution and Annex 1. The increased sentence equals one and one half times the base sentence of the same offense committed outside the context of organized criminal activity.
+(a) An offense committed for the benefit of an Organized Criminal Organization shall carry an increased sentence. The Organized Criminal Organization is defined in Constitution, Article 7 and Annex 1. The increased sentence equals one and one half times the base sentence of the same offense committed outside the context of organized criminal activity.
 
-(b) Membership alone in an Organized Criminal Organization is not a criminal offense. The Organized Crime Multiplier applies only upon proof of two facts. First, the person committed a specific offense. Second, the offense was committed in connection with the activities of an Organized Criminal Organization.
+(b) Membership alone in an Organized Criminal Organization is not a criminal offense. The Organized Crime Multiplier applies only upon proof of two facts. First, the Person committed a specific offense. Second, the offense was committed in connection with the activities of an Organized Criminal Organization.
 
 (c) The Organized Crime Multiplier and the Armed Aggravation Multiplier are cumulative. Where an offense is both Armed and connected to an Organized Criminal Organization, both multipliers apply. The base sentence is multiplied by one and one half for organized crime. It is then multiplied by two for armed aggravation. The total multiplier is three times the base sentence.
 
@@ -554,13 +564,13 @@ The Constitutional Court shall constitute the initial foreign-judge roster withi
 
 (c) Payment of restitution shall be ordered on a schedule proportionate to the offender's income and assets. The court shall set a monthly payment amount not to exceed twenty-five percent of the offender's disposable income. The schedule shall continue until the full amount of restitution is paid or until the maximum payment period specified in subsection (e) expires, whichever occurs first.
 
-(d) Wage garnishment. Where the offender fails to make payments in accordance with the schedule, the court may order garnishment of the offender's wages from any employer, not to exceed twenty-five percent of disposable earnings per pay period, consistent with the exemptions established by Statute 2006.
+(d) Wage garnishment. Where the offender fails to make payments in accordance with the schedule, the court may order garnishment of the offender's wages from any employer, not to exceed twenty-five percent of disposable earnings per pay period, consistent with the exemptions established by Ordinary Statute 2006.
 
 (e) Maximum payment period. The court shall set a maximum payment period as follows:
    1. For offenses against Property, the maximum payment period is five years.
    2. For offenses against Person not resulting in death, the maximum payment period is ten years.
    3. For offenses resulting in death, the maximum payment period is twenty years.
-   4. Upon expiration of the maximum payment period, any unpaid balance remains a civil debt enforceable under Statute 2006.
+   4. Upon expiration of the maximum payment period, any unpaid balance remains a civil debt enforceable under Ordinary Statute 2006.
 
 (f) Restitution is owed to the victim or, if the victim is deceased, to the estate of the victim. The state shall not collect or retain any portion of restitution paid to the victim.
 
@@ -581,19 +591,19 @@ The Constitutional Court shall constitute the initial foreign-judge roster withi
    8. False imprisonment exceeding seventy-two hours: ten years imprisonment.
    9. All other offenses: as specified in the applicable offense definition, not exceeding the maximum set forth in this Section.
 
-(d) Consecutive sentences. Where a person is convicted of two or more offenses arising from the same course of conduct, the court may order the sentences to run concurrently or consecutively. The total period of imprisonment shall not exceed the sum of the maximum sentences for each offense, except that no total sentence shall exceed fifty years.
+(d) Consecutive sentences. Where a Person is convicted of two or more offenses arising from the same course of conduct, the court may order the sentences to run concurrently or consecutively. The total period of imprisonment shall not exceed the sum of the maximum sentences for each offense, except that no total sentence shall exceed fifty years.
 
-(e) Sentencing hearing. Before imposing sentence, the court shall conduct a sentencing hearing at which the prosecution and the convicted person may present evidence and argument regarding the appropriate sentence. The victim shall have the right to submit a written statement describing the impact of the offense. The court shall state the reasons for the sentence on the record.
+(e) Sentencing hearing. Before imposing sentence, the court shall conduct a sentencing hearing at which the prosecution and the convicted Person may present evidence and argument regarding the appropriate sentence. The victim shall have the right to submit a written statement describing the impact of the offense. The court shall state the reasons for the sentence on the record.
 
-(f) No mandatory minimum sentences, except as follows: a person convicted of murder shall serve no fewer than fifteen years of imprisonment before becoming eligible for release. A person convicted of armed robbery shall serve no fewer than five years of imprisonment before becoming eligible for release.
+(f) No mandatory minimum sentences, except as follows: a Person convicted of murder shall serve no fewer than fifteen years of imprisonment before becoming eligible for release. A Person convicted of armed robbery shall serve no fewer than five years of imprisonment before becoming eligible for release.
 
 ### Section 10: Permanent Loss of Right to Bear Arms
 
-(a) A person convicted of an offense against Person under Section 4 of this Act shall permanently lose the right to possess, carry, or acquire any Weapon. This loss of right takes effect upon entry of the conviction and shall be recorded in the public registry of firearm disqualifications maintained by the authority designated by Organic Statute 701.
+(a) A Person convicted of an offense against Person under Section 4 of this Act shall permanently lose the right to possess, carry, or acquire any Weapon. This loss of right takes effect upon entry of the conviction and shall be recorded in the public registry of firearm disqualifications maintained by the authority designated by Organic Statute 701.
 
 (b) The permanent loss of right to bear Arms under this Section is in addition to any other sentence imposed for the offense.
 
-(c) A person who, after conviction, possesses, carries, or acquires a Weapon in violation of this Section commits a separate offense punishable by imprisonment of up to five years.
+(c) A Person who, after conviction, possesses, carries, or acquires a Weapon in violation of this Section commits a separate offense punishable by imprisonment of up to five years.
 
 ### Section 11: Standing to Prosecute
 
@@ -609,13 +619,15 @@ The Constitutional Court shall constitute the initial foreign-judge roster withi
 
 (a) Organic Statute 701 (Criminal Procedure Act). Criminal procedure, including investigation, arrest, charging, bail, trial, appeal, and post-conviction review, is governed by Organic Statute 701. This Act does not alter or supplement the procedural rules of Organic Statute 701.
 
-(b) Article 7 of the Constitution. This Act derives its authority from and is subject to the limitations of Article 7 of the Constitution. No offense defined in this Act shall criminalize conduct that is protected by the Constitution, including political speech, peaceful assembly, or the lawful possession of a Weapon.
+(b) Constitution, Article 7. This Act derives its authority from and is subject to the limitations of Constitution, Article 7. No offense defined in this Act shall criminalize conduct that is protected by the Constitution, including political speech, peaceful assembly, or the lawful possession of a Weapon.
 
-(c) Article 2 of the Constitution. The rights of the accused under Article 2 of the Constitution, including the right to remain silent, the right to counsel, the right to a jury trial, the right to confront witnesses, and the right against self-incrimination, apply in full to all prosecutions under this Act.
+(c) Constitution, Article 2. The rights of the accused under Constitution, Article 2, including the right to remain silent, the right to counsel, the right to a jury trial, the right to confront witnesses, and the right against self-incrimination, apply in full to all prosecutions under this Act.
 
 (d) Annex 1 (Organized Crime Framework). The definition of Organized Criminal Organization and the framework for addressing organized criminal activity are specified in Annex 1. This Act applies the sentencing multiplier established in Section 7 of this Act in connection with offenses linked to an Organized Criminal Organization as defined in Annex 1.
 
-(e) Statute 2005 (Evidence Act). The admissibility of evidence in criminal proceedings is governed by Statute 2005. Nothing in this Act alters the standards of admissibility or the exclusionary rule established by Statute 2005.
+(e) Ordinary Statute 2005 (Evidence Act). The admissibility of evidence in criminal proceedings is governed by Ordinary Statute 2005. Nothing in this Act alters the standards of admissibility or the exclusionary rule established by Ordinary Statute 2005.
+
+(f) Organic Statute 716 (Public Integrity and Anti-Corruption Act). Specific corruption offenses committed by public officials, including bribery, embezzlement, extortion under color of office, self-dealing, influence peddling, and bid-rigging on public procurement, are defined in Organic Statute 716. Those offenses carry enhanced penalties above the base offenses in this Act. The public official sentencing aggravator in Constitution, Article 7(1)(e) applies in addition to any multiplier under this Act. Where a corruption offense overlaps with fraud under Section 3(c) or extortion under Section 5(b) of this Act, the penalties of Organic Statute 716 shall apply as the more specific and more severe provision.
 
 ### Section 13: Review
 
@@ -627,17 +639,17 @@ The National Council shall review this Act five years after its effective date a
 
 ### Section 1: Purpose and Authorization
 
-(a) This Act governs the admissibility, presentation, and evaluation of evidence in all judicial proceedings in the Republic. It is enacted pursuant to Article 7 of the Constitution. That Article establishes the framework for criminal justice. It is also enacted pursuant to Article 6 of the Constitution. That Article establishes the framework for civil dispute resolution.
+(a) This Act governs the admissibility, presentation, and evaluation of evidence in all judicial proceedings in the Republic. It is enacted pursuant to Constitution, Article 7. That Article establishes the framework for criminal justice. It is also enacted pursuant to Constitution, Article 6. That Article establishes the framework for civil dispute resolution.
 
-(b) This Act applies to criminal proceedings governed by Organic Statute 701, civil proceedings governed by Statute 2001, and any other judicial proceeding before a court established under Organic Statute 708.
+(b) This Act applies to criminal proceedings governed by Organic Statute 701, civil proceedings governed by Ordinary Statute 2001, and any other judicial proceeding before a court established under Organic Statute 708.
 
-(c) The purpose of this Act is to ensure that judicial decisions are based on reliable, relevant, and lawfully obtained evidence, and to protect the rights of persons involved in judicial proceedings.
+(c) The purpose of this Act is to ensure that judicial decisions are based on reliable, relevant, and lawfully obtained evidence, and to protect the rights of Persons involved in judicial proceedings.
 
 ### Section 2: Definitions
 
 (a) "Admissible" means evidence that is relevant, lawfully obtained, and not excluded by a rule of this Act or the Constitution.
 
-(b) "Privileged" means a communication or document that a person has the right to refuse to disclose. The person may also prevent another from disclosing it in a judicial proceeding. The right arises by virtue of a recognized privilege under Section 4 of this Act.
+(b) "Privileged" means a communication or document that a Person has the right to refuse to disclose. The Person may also prevent another from disclosing it in a judicial proceeding. The right arises by virtue of a recognized privilege under Section 4 of this Act.
 
 (c) "Hearsay" means a statement, other than one made by the testifying witness while testifying at the current hearing, offered to prove the truth of the matter asserted in the statement.
 
@@ -669,7 +681,7 @@ The National Council shall review this Act five years after its effective date a
 
 (e) Journalistic source protection. A journalist shall not be compelled to disclose the identity of a confidential source, unless the court finds by clear and convincing evidence that the disclosure is necessary to prevent imminent death or serious physical injury and that the information cannot be obtained from any other source.
 
-(f) Privilege against self-incrimination. No Person shall be compelled to testify against themselves in any proceeding. This privilege is derived from Article 2 of the Constitution and may not be waived by statute, regulation, or court order.
+(f) Privilege against self-incrimination. No Person shall be compelled to testify against themselves in any proceeding. This privilege is derived from Constitution, Article 2 and may not be waived by statute, regulation, or court order.
 
 (g) Waiver of privilege. A privilege under this Section is waived only by the holder of the privilege through a voluntary, knowing, and intentional disclosure of the privileged communication to a third party, or through the failure to assert the privilege in a timely manner after a court order directing disclosure. A waiver as to one communication does not constitute a waiver as to other communications.
 
@@ -724,7 +736,7 @@ The National Council shall review this Act five years after its effective date a
 
 ### Section 8: Chain of Custody
 
-(a) Physical evidence shall be accompanied by a Chain of Custody record documenting each person who handled the evidence, the date and time of each transfer, the location where the evidence was stored, and the condition of the evidence at each point of transfer.
+(a) Physical evidence shall be accompanied by a Chain of Custody record documenting each Person who handled the evidence, the date and time of each transfer, the location where the evidence was stored, and the condition of the evidence at each point of transfer.
 
 (b) The prosecution bears the burden of establishing the Chain of Custody by a preponderance of the evidence where the authenticity of physical evidence is in dispute.
 
@@ -736,7 +748,7 @@ The National Council shall review this Act five years after its effective date a
 
 (a) Digital Evidence shall be authenticated by evidence showing that the digital record is what its proponent claims it to be and that the record has not been altered since creation. Authentication may be established by hash verification, metadata analysis, testimony of a Person with knowledge of the information system, or any other method recognized as reliable.
 
-(b) Hash verification. The proponent of Digital Evidence shall, where practicable, produce a hash value of the evidence at the time of collection. The hash value shall be computed using a cryptographic hash function recognized as reliable by the designated Scientific Authority. A match between the hash value at the time of collection and the hash value at the time of presentation creates a presumption that the evidence has not been altered.
+(b) Hash verification. The proponent of Digital Evidence shall produce a hash value of the evidence at the time of collection. The hash value shall be computed using a cryptographic hash function recognized as reliable by the designated Scientific Authority. A match between the hash value at the time of collection and the hash value at the time of presentation creates a presumption that the evidence has not been altered.
 
 (c) Metadata preservation. Metadata associated with Digital Evidence, including creation date, modification date, author information, and access records, shall be preserved at the time of collection and shall be made available to the opposing party.
 
@@ -746,7 +758,7 @@ The National Council shall review this Act five years after its effective date a
 
 ### Section 10: Exclusionary Rule
 
-(a) Evidence obtained in violation of Article 2 of the Constitution or Organic Statute 701 is inadmissible in any proceeding. This exclusionary rule applies to all judicial proceedings, including criminal proceedings, civil proceedings, and administrative proceedings.
+(a) Evidence obtained in violation of Constitution, Article 2 or Organic Statute 701 is inadmissible in any proceeding. This exclusionary rule applies to all judicial proceedings, including criminal proceedings, civil proceedings, and administrative proceedings.
 
 (b) Fruit of the poisonous tree. Evidence derived from an initial unlawful search, seizure, arrest, or interrogation is also inadmissible. The prosecution may avoid exclusion by establishing one of three exceptions by clear and convincing evidence. First, the evidence was obtained through an independent source. Second, the evidence was discovered through means wholly unrelated to the unlawful conduct. Third, the evidence would have been discovered inevitably through lawful means.
 
@@ -774,11 +786,11 @@ The National Council shall review this Act five years after its effective date a
 
 (a) Organic Statute 701 (Criminal Procedure Act). The procedural rules governing the presentation of evidence in criminal proceedings are governed by Organic Statute 701. This Act governs the admissibility and evaluation of evidence in all proceedings.
 
-(b) Statute 2001 (Civil Procedure Act). The burden of proof and evidentiary standards for civil proceedings are governed by Statute 2001. This Act supplements Statute 2001 by providing detailed rules on the admissibility of evidence.
+(b) Ordinary Statute 2001 (Civil Procedure Act). The burden of proof and evidentiary standards for civil proceedings are governed by Ordinary Statute 2001. This Act supplements Ordinary Statute 2001 by providing detailed rules on the admissibility of evidence.
 
-(c) Statute 2004 (Criminal Code). The substantive offenses and sentencing provisions of the Criminal Code are governed by Statute 2004. This Act governs the evidence rules applicable to prosecutions under Statute 2004.
+(c) Ordinary Statute 2004 (Criminal Code). The substantive offenses and sentencing provisions of the Criminal Code are governed by Ordinary Statute 2004. This Act governs the evidence rules applicable to prosecutions under Ordinary Statute 2004.
 
-(d) Article 2 of the Constitution. The exclusionary rule in Section 10 of this Act derives from Article 2 of the Constitution. No provision of this Act shall be construed to narrow the protections of Article 2 of the Constitution.
+(d) Constitution, Article 2. The exclusionary rule in Section 10 of this Act derives from Constitution, Article 2. No provision of this Act shall be construed to narrow the protections of Constitution, Article 2.
 
 ### Section 13: Review
 
@@ -790,9 +802,9 @@ The National Council shall review this Act five years after its effective date a
 
 ### Section 1: Purpose and Authorization
 
-(a) This Act governs the enforcement of judgments issued by courts of the Republic. It is enacted pursuant to Article 7 of the Constitution, which establishes the framework for the administration of justice, and Article 2 of the Constitution, which guarantees the right to due process of law.
+(a) This Act governs the enforcement of judgments issued by courts of the Republic. It is enacted pursuant to Constitution, Article 7, which establishes the framework for the administration of justice, and Constitution, Article 2, which guarantees the right to due process of law.
 
-(b) This Act establishes procedures for the enforcement of money judgments, possession judgments, and other court orders. It balances the right of a judgment creditor to obtain satisfaction of a valid judgment with the right of a judgment debtor to retain property necessary for subsistence.
+(b) This Act establishes procedures for the enforcement of money judgments, possession judgments, and other court orders. It balances the right of a judgment creditor to obtain satisfaction of a valid judgment with the right of a judgment debtor to retain Property necessary for subsistence.
 
 (c) Enforcement actions under this Act shall be carried out by the sheriff of the judicial district where the judgment was entered, or by such other officer as may be designated by Organic Statute 708.
 
@@ -859,9 +871,9 @@ The National Council shall review this Act five years after its effective date a
 (d) The sheriff shall sell the seized Property at public auction. Notice of the sale shall be published at least fourteen days before the sale. The Property shall be sold to the highest bidder, provided the bid is not less than the estimated value as determined by the sheriff.
 
 (e) Exemptions for personal Property. The following personal Property is exempt from seizure and sale:
-   1. Tools, instruments, books, and equipment necessary for the trade, profession, or occupation of the Judgment Debtor, up to a total value of ten thousand dollars.
-   2. Household goods, furniture, clothing, and appliances necessary for the basic subsistence of the Judgment Debtor and the Judgment Debtor's dependents, up to a total value of five thousand dollars.
-   3. One motor vehicle, up to a value of ten thousand dollars, if the vehicle is necessary for the Judgment Debtor's employment or for the transportation of a dependent.
+   1. Tools, instruments, books, and equipment necessary for the trade, profession, or occupation of the Judgment Debtor, up to a total value of twenty percent of the median annual national income.
+   2. Household goods, furniture, clothing, and appliances necessary for the basic subsistence of the Judgment Debtor and the Judgment Debtor's dependents, up to a total value of ten percent of the median annual national income.
+   3. One motor vehicle, up to a value of twenty percent of the median annual national income, if the vehicle is necessary for the Judgment Debtor's employment or for the transportation of a dependent.
 
 ### Section 7: Garnishment
 
@@ -881,7 +893,7 @@ The National Council shall review this Act five years after its effective date a
 
 ### Section 8: Eviction
 
-(a) Where a judgment grants possession of real Property to the Judgment Creditor, the Judgment Creditor may apply to the court for a writ of possession directing the sheriff to remove all persons occupying the Property.
+(a) Where a judgment grants possession of real Property to the Judgment Creditor, the Judgment Creditor may apply to the court for a writ of possession directing the sheriff to remove all Persons occupying the Property.
 
 (b) The sheriff shall serve the occupants with a notice to vacate within thirty days of the date of service. The notice shall state that failure to vacate will result in physical removal by the sheriff.
 
@@ -894,7 +906,7 @@ The National Council shall review this Act five years after its effective date a
 (a) A Judgment Debtor who willfully fails to comply with a court order issued under this Act, including an order for asset disclosure, payment, or surrender of Property, commits contempt of court.
 
 (b) Upon a finding of contempt, the court may impose one or more of the following sanctions:
-   1. A fine of up to one thousand dollars per day of continued noncompliance.
+   1. A fine of up to two percent of the median annual national income per day of continued noncompliance.
    2. Imprisonment of up to six months for repeated or persistent contempt after a prior finding of contempt and a warning that further noncompliance may result in imprisonment.
 
 (c) Imprisonment for contempt is coercive and not punitive. The Judgment Debtor shall be released upon compliance with the court order. The court shall set a purge amount, being the amount the Judgment Debtor must pay or the act the Judgment Debtor must perform to secure release.
@@ -903,7 +915,7 @@ The National Council shall review this Act five years after its effective date a
 
 ### Section 10: Exemptions and Protections
 
-(a) Homestead exemption. The Judgment Debtor's primary residence is exempt from execution to the extent of fifty thousand dollars in equity above any liens and encumbrances on the Property. Equity means the fair market value of the Property minus the amount owed on mortgages and other recorded liens.
+(a) Homestead exemption. The Judgment Debtor's primary residence is exempt from execution to the extent of the median annual national income in equity above any liens and encumbrances on the Property. Equity means the fair market value of the Property minus the amount owed on mortgages and other recorded liens.
 
 (b) Retirement accounts. All funds held in retirement accounts, including pension funds, individual retirement accounts, and occupational savings plans established under the law of the Republic, are fully exempt from execution, garnishment, and seizure under this Act.
 
@@ -911,19 +923,19 @@ The National Council shall review this Act five years after its effective date a
 
 (d) Wages. The Judgment Debtor shall retain a minimum of seventy-five percent of disposable earnings. The maximum amount subject to garnishment is twenty-five percent of disposable earnings, as provided in Section 7 of this Act.
 
-(e) Public benefits. All public benefits paid to the Judgment Debtor, including but not limited to food assistance, housing assistance, and medical assistance, are fully exempt from execution, garnishment, and seizure.
+(e) Public benefits. All public benefits paid to the Judgment Debtor, including food assistance, housing assistance, and medical assistance, are fully exempt from execution, garnishment, and seizure.
 
 (f) Burden of claiming an exemption. The Judgment Debtor shall assert an exemption by filing a written claim with the sheriff within twenty days of the notice of execution or garnishment. The sheriff shall suspend the enforcement action upon receipt of the claim. If the Judgment Creditor disputes the exemption, the court shall determine the validity of the exemption within thirty days of the dispute.
 
 ### Section 11: Relationship to Other Law
 
-(a) Statute 2001 (Civil Procedure Act). The entry of a judgment and the procedures leading to judgment are governed by Statute 2001. This Act governs the enforcement of a judgment after entry.
+(a) Ordinary Statute 2001 (Civil Procedure Act). The entry of a judgment and the procedures leading to judgment are governed by Ordinary Statute 2001. This Act governs the enforcement of a judgment after entry.
 
-(b) Statute 2004 (Criminal Code). Restitution orders issued as part of a criminal sentence are enforceable under this Act. The priority of restitution orders relative to civil judgments shall be determined by the date of entry.
+(b) Ordinary Statute 2004 (Criminal Code). Restitution orders issued as part of a criminal sentence are enforceable under this Act. The priority of restitution orders relative to civil judgments shall be determined by the date of entry.
 
 (c) Organic Statute 708 (Judiciary Organization Act). The appointment, authority, and fees of the sheriff and other enforcement officers are governed by Organic Statute 708.
 
-(d) Article 2 of the Constitution. The due process protections of Article 2 apply to all enforcement actions under this Act, including notice, hearing, and the right to contest the enforcement action.
+(d) Constitution, Article 2. The due process protections of Article 2 apply to all enforcement actions under this Act, including notice, hearing, and the right to contest the enforcement action.
 
 ### Section 12: Review
 
@@ -935,7 +947,7 @@ The National Council shall review this Act five years after its effective date a
 
 ### Section 1: Purpose and Authorization
 
-(a) This Act governs the appointment, powers, discipline, and practice of Notaries Public in the Republic. It is enacted pursuant to Article 7 of the Constitution. That Article establishes the framework for the administration of justice. The Act is also enacted under the authority of the legislature to regulate professions affecting public confidence in legal instruments.
+(a) This Act governs the appointment, powers, discipline, and practice of Notaries Public in the Republic. It is enacted pursuant to Constitution, Article 7. That Article establishes the framework for the administration of justice. The Act is also enacted under the authority of the legislature to regulate professions affecting public confidence in legal instruments.
 
 (b) This Act provides for the authentication of public documents for domestic and international use, including the apostille procedure. It also provides for the certification of official translations.
 
@@ -957,7 +969,7 @@ The National Council shall review this Act five years after its effective date a
 
 (b) A Notary Public shall serve a term of five years. The term is renewable upon application to the Administrative Court, subject to a finding that the Notary Public has complied with the requirements of this Act during the preceding term.
 
-(c) Before entering upon the duties of the office, a Notary Public shall execute a bond in the amount of twenty-five thousand dollars, issued by a surety company licensed to do business in the Republic. The bond shall be conditioned on the faithful performance of the duties of the office and shall be for the benefit of any Person injured by the misconduct or negligence of the Notary Public.
+(c) Before entering upon the duties of the office, a Notary Public shall execute a bond in the amount of fifty percent of the median annual national income, issued by a surety company licensed to do business in the Republic. The bond shall be conditioned on the faithful performance of the duties of the office and shall be for the benefit of any Person injured by the misconduct or negligence of the Notary Public.
 
 (d) There is no exclusivity. Any Person who meets the qualifications may apply for appointment as a Notary Public. A Notary Public may engage in any other lawful occupation or business while serving as a Notary Public.
 
@@ -1029,15 +1041,15 @@ The National Council shall review this Act five years after its effective date a
 
 ### Section 9: Fees
 
-(a) The Administrative Court shall set the fees for notarial acts, electronic notarization, apostilles, and translations. The fees shall be published and shall not exceed the cost of providing the service plus a reasonable margin.
+(a) The Administrative Court shall set the fees for apostilles and court-certified translations. The fees shall be published and shall not exceed the cost of providing the service plus a reasonable margin.
 
-(b) The fee schedule shall be reviewed by the Administrative Court at least once every three years and adjusted as necessary to reflect changes in the cost of providing the services.
+(b) The fee schedule for apostilles and court-certified translations shall be reviewed by the Administrative Court at least once every three years. The schedule shall be adjusted to reflect changes in the cost of providing the services.
 
-(c) A Notary Public shall not charge a fee that exceeds the fee set by the Administrative Court. A Notary Public who charges an excessive fee shall refund the excess to the Person and may be subject to discipline under Section 10.
+(c) A Notary Public shall publish the fee schedule for all notarial services. The Notary shall not charge more than the published fee. A Notary Public who charges more than the published fee shall refund the excess to the Person and may be subject to discipline under Section 10.
 
 ### Section 10: Discipline
 
-(a) The Administrative Court shall have jurisdiction to discipline a Notary Public for misconduct, including but not limited to the following:
+(a) The Administrative Court shall have jurisdiction to discipline a Notary Public for misconduct, including the following:
    1. Performing a notarial act without the personal appearance of the Person.
    2. Failing to verify the identity of the Person.
    3. Notarizing a document known to be false, fraudulent, or forged.
@@ -1050,7 +1062,7 @@ The National Council shall review this Act five years after its effective date a
 
 (c) The Administrative Court may impose one or more of the following sanctions:
    1. A reprimand, entered in the public record.
-   2. A fine of up to five thousand dollars.
+   2. A fine of up to ten percent of the median annual national income.
    3. Suspension of the Notary Public's authority for a period not exceeding two years.
    4. Revocation of the Notary Public's authority.
 
@@ -1060,11 +1072,11 @@ The National Council shall review this Act five years after its effective date a
 
 (a) Organic Statute 708 (Judiciary Organization Act). The Administrative Court is established and governed by Organic Statute 708. This Act assigns specific functions to the Administrative Court, including the appointment and discipline of Notaries Public and the issuance of apostilles.
 
-(b) Treaty 334 (Legalization of Documents). The apostille procedure in Section 7 of this Act implements the obligations of the Republic under Treaty 334, as ratified pursuant to Annex 5 of the Constitution.
+(b) Treaty 334 (Legalization of Documents). The apostille procedure in Section 7 of this Act implements the obligations of the Republic under Treaty 334, as ratified pursuant to Annex 5.
 
-(c) Statute 2005 (Evidence Act). The evidentiary effect of notarized documents, sworn translations, and authenticated public documents is governed by Statute 2005.
+(c) Ordinary Statute 2005 (Evidence Act). The evidentiary effect of notarized documents, sworn translations, and authenticated public documents is governed by Ordinary Statute 2005.
 
-(d) Article 2 of the Constitution. The due process protections of Article 2 apply to all disciplinary proceedings under this Act.
+(d) Constitution, Article 2. The due process protections of Article 2 apply to all disciplinary proceedings under this Act.
 
 ### Section 12: Review
 
