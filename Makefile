@@ -15,16 +15,11 @@ CSL         ?= assets/csl/legal.csl
 BUILD_DIR   ?= build/en
 OUTPUT      ?= $(BUILD_DIR)/complete-legal-framework.pdf
 
-# Source files in legal document order
+# Source files in legal document order.
+# The consolidated 00-full-constitution.md contains every article; the modular
+# 01- through 07- files are excluded from SOURCES so each article renders once.
 SOURCES = \
 	en/national/constitution/00-full-constitution.md \
-	en/national/constitution/01-foundations-and-rights.md \
-	en/national/constitution/02-government-structure.md \
-	en/national/constitution/03-collective-functions.md \
-	en/national/constitution/04-economic-framework.md \
-	en/national/constitution/05-criminal-justice.md \
-	en/national/constitution/06-citizenship-emergency-secession.md \
-	en/national/constitution/07-amendment-transition-supremacy.md \
 	en/national/annexes/01-security-and-defense.md \
 	en/national/annexes/02-governance-and-elections.md \
 	en/national/annexes/03-territory-and-environment.md \
@@ -54,6 +49,7 @@ en: $(BUILD_DIR) $(SOURCES)
 		--metadata-file=$(CONFIG) \
 		--bibliography=$(BIBLIOGRAPHY) \
 		--csl=$(CSL) \
+		--toc --toc-depth=3 \
 		-o $(OUTPUT)
 
 en-chapters: $(BUILD_DIR)
@@ -67,6 +63,7 @@ en-chapters: $(BUILD_DIR)
 			--metadata-file=$(CONFIG) \
 			--bibliography=$(BIBLIOGRAPHY) \
 			--csl=$(CSL) \
+			--toc --toc-depth=3 \
 			-o "$$out"; \
 	done
 
