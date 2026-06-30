@@ -10,8 +10,8 @@ Statutes of the national legal code. 84 statutes total: 17 organic (3-digit numb
 | `02-criminal-civil-procedural.md` | Criminal and civil procedure | 2001-2199 (rights/criminal overlap), 705-708 |
 | `03-commercial-and-business.md` | Commerce, contracts, business formation | 4001-4399 |
 | `04-financial-regulation.md` | Banking, securities, insurance, tax | 4401-4999, 709-711 |
-| `05-social-law.md` | Family, education, healthcare, labor | 6001-6399 |
-| `06-environmental-and-natural-resources.md` | Environment, water, land use | 5001-5399, 712-714 |
+| `05-social-law.md` | Family, education, healthcare, labor | 5001-5399 |
+| `06-environmental-and-natural-resources.md` | Environment, water, land use | 6001-6399, 712-714 |
 | `07-property-transport-admin.md` | Property, transport, general administration | 3001-3999, 5401-5999, 715-716, 6401-6999 |
 | `README.md` | Index of all statutes by number | All ranges |
 
