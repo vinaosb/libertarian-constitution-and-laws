@@ -1,5 +1,8 @@
 .sisyphus/
 build/
+output/
+
+# LaTeX/Pandoc build artifacts
 *.aux
 *.log
 *.out
@@ -9,6 +12,8 @@ build/
 *.fdb_latexmk
 *.fls
 *.synctex.gz
+
+# Editor and OS cruft
 Thumbs.db
 .DS_Store
 *.swp
@@ -16,3 +21,14 @@ Thumbs.db
 *~
 .idea/
 .vscode/settings.json
+
+# Secrets and sensitive material (defense in depth)
+.env
+.env.*
+*.pem
+*.key
+
+# Scratch and backup files
+*.tmp
+*.bak
+
