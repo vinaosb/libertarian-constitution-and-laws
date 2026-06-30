@@ -11,7 +11,7 @@
 
 This document contains the rules that implement the statutes of the Republic. The National Council may issue a regulation only when a statute delegates that power. A regulation is subordinate to the statute it implements. It may not expand the statute. It may not contradict the statute. It may not override the statute.
 
-Annex 10, Section 2 sets the legal hierarchy. The Constitution and Annexes are supreme. Below them are treaties, organic statutes, ordinary statutes, regional legislation, regulations, and Local ordinances.
+Annex 10(2) sets the legal hierarchy. The Constitution and Annexes are supreme. Below them are treaties, organic statutes, ordinary statutes, regional legislation, regulations, and local ordinances.
 
 The regulations in this document are organized by the statute each regulation implements.
 
@@ -51,7 +51,7 @@ The regulations in this document are organized by the statute each regulation im
 
 (l) First, it shall verify that all distributions have been reported as distributed profits under Section 8 of the Revenue and Funding Act.
 
-(m) Second, it shall verify that dividends received by natural persons and other entities have been excluded from their income tax base in accordance with Section 6.
+(m) Second, it shall verify that dividends received by natural Persons and other entities have been excluded from their income tax base in accordance with Section 6.
 
 (n) Anti-accumulation audit. In an audit of a closely held entity, the Tax Authority shall assess whether retained earnings exceed the threshold in Section 9 of the Revenue and Funding Act.
 
@@ -81,7 +81,7 @@ The regulations in this document are organized by the statute each regulation im
 
 (d) Any claimed input credit that cannot be matched to a certified digital receipt shall be disallowed.
 
-(e) Income tax collection. The Tax Authority shall collect the flat income tax from natural persons and legal entities based on the income tax return filed under Section 15 of the Revenue and Funding Act.
+(e) Income tax collection. The Tax Authority shall collect the flat income tax from natural Persons and legal entities based on the income tax return filed under Section 15 of the Revenue and Funding Act.
 
 (f) The Tax Authority shall compute the liability by using the formula in Section 7(b) of the Revenue and Funding Act.
 
@@ -136,7 +136,7 @@ The regulations in this document are organized by the statute each regulation im
 
 (e) Assessments shall be updated annually.
 
-(f) A landowner may challenge an assessment by filing a valuation from an independent appraiser accredited by the National Accreditation Body under Statute 3010.
+(f) A landowner may challenge an assessment by filing a valuation from an independent appraiser accredited by the National Accreditation Body under Ordinary Statute 3010.
 
 ---
 
@@ -221,6 +221,8 @@ The regulations in this document are organized by the statute each regulation im
 
 (p) Results shall be published in a public registry within seven days after testing.
 
+(q) Source adoption. These minimum standards adopt the World Health Organization Guidelines for Drinking-water Quality, Fourth Edition, as the baseline. The Scientific Authority may adopt stricter standards where local conditions require, including the presence of naturally occurring contaminants in source water.
+
 ### Regulation 600203: Wastewater Effluent Standards
 
 (a) Wastewater discharged from a treatment facility to any surface water shall meet the following minimum standards.
@@ -259,7 +261,7 @@ The regulations in this document are organized by the statute each regulation im
 
 ## Regulations under the Environmental Non-Aggression Principle Framework (Annex 11)
 
-These regulations are issued under Section 11 of the Carbon Cap-and-Trade Act (Statute 6011). That Section authorizes the National Council to establish specific numeric limits for noise, odor, light, and ambient air quality. Those limits shall comply with Annex 11, Sections 2 and 4 of the Constitution.
+These regulations are issued under Ordinary Statute 6011(11). That Section authorizes the National Council to establish specific numeric limits for noise, odor, light, and ambient air quality. Those limits shall comply with Annex 11(2), Annex 11(4).
 
 ### Regulation 110001: Noise, Odor, and Light Thresholds
 
@@ -269,18 +271,18 @@ These regulations are issued under Section 11 of the Carbon Cap-and-Trade Act (S
 2. residential areas shall not exceed forty-five decibels during nighttime hours, from twenty-two hours to six hours.
 3. industrial areas shall not exceed seventy decibels at any time.
 
-(b) Noise measurement shall be taken at the property boundary.
+(b) Noise measurement shall be taken at the Property boundary.
 
 (c) Odor thresholds.
 
-(d) Particulate concentration shall not exceed the published threshold at the property boundary.
+(d) Particulate concentration shall not exceed the published threshold at the Property boundary.
 
 (e) The Scientific Authority shall set a threshold for each identified substance.
 
 (f) Light thresholds:
 
-1. illumination at the property boundary shall not exceed twenty lux in residential areas.
-2. illumination at the property boundary shall not exceed fifty lux in commercial areas.
+1. illumination at the Property boundary shall not exceed twenty lux in residential areas.
+2. illumination at the Property boundary shall not exceed fifty lux in commercial areas.
 
 (g) Light measurement shall be in the vertical plane facing the source.
 
@@ -321,11 +323,13 @@ These regulations are issued under Section 11 of the Carbon Cap-and-Trade Act (S
 
 (m) It shall publish monitoring results monthly in a public registry.
 
-(n) A Person whose emissions contribute to an exceedance of any standard shall be strictly liable under Annex 11, Section 5, for Quantifiable Harm to persons in the affected area.
+(n) A Person whose emissions contribute to an exceedance of any standard shall be strictly liable under Annex 11(5), for Quantifiable Harm to Persons in the affected area.
+
+(o) Source adoption. These standards adopt the World Health Organization Air Quality Guidelines as the baseline. The Scientific Authority may adopt stricter standards where local conditions require.
 
 ### Regulation 110002: Environmental and Social Impact Assessment Scope
 
-(a) An assessment under Annex 11, Section 10, is required for an activity that exceeds any threshold in this Section.
+(a) An assessment under Annex 11(10), is required for an activity that exceeds any threshold in this Section.
 
 1. capital investment exceeding one hundred thousand times the median daily national income.
 2. land disturbance exceeding five hectares.
@@ -360,9 +364,11 @@ These regulations are issued under Section 11 of the Carbon Cap-and-Trade Act (S
 
 (e) At minimum, the list shall include cereals containing gluten, crustaceans, eggs, fish, peanuts, soybeans, milk, and tree nuts.
 
+(f) Source adoption. The allergen list adopts the Codex Alimentarius Commission General Standard for the Labeling of Prepackaged Foods as the minimum list. The Scientific Authority may add allergens of local relevance where supported by evidence of prevalence.
+
 ### Regulation 500702: Food Safety Certification Standards
 
-(a) Hazard Analysis and Critical Control Points certification shall be issued by certifiers accredited by the National Accreditation Body under Statute 3010.
+(a) Hazard Analysis and Critical Control Points certification shall be issued by certifiers accredited by the National Accreditation Body under Ordinary Statute 3010.
 
 (b) The certification shall verify the following matters:
 
@@ -415,7 +421,7 @@ These regulations are issued under Section 11 of the Carbon Cap-and-Trade Act (S
 | 3. | the transaction value of similar goods |
 | 4. | the deductive method, based on the unit price at which the imported goods or identical or similar goods are sold in the territory |
 | 5. | the computed method, based on the cost of production plus profit and general expenses |
-| 6. | the fall-back method, using reasonable means consistent with the principles of the preceding methods |
+| 6. | the fall-back method, using reasonable means consistent with the principles of Article 7 of the World Trade Organization Agreement on Implementation of Article 7 of the General Agreement on Tariffs and Trade 1994 (Customs Valuation Agreement) |
 
 (b) The importer shall declare the customs value by using method 1 wherever possible.
 
