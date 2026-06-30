@@ -4,9 +4,9 @@
 
 ## Section 1. Healthcare Savings Account Administration
 
-The administering council shall operate the healthcare savings account system under delegation from the national government. The council shall publish an annual directory listing accredited healthcare providers, their fee schedules, and their performance indicators.
+The administering council shall operate the healthcare savings account system under delegation from the national government. The council shall publish an annual directory listing healthcare providers qualified to practice within the jurisdiction, their fee schedules, and their performance indicators.
 
-Account holders may use their healthcare savings accounts at any accredited provider within the jurisdiction. Accounts shall be portable across all boundaries.
+Account holders may use their healthcare savings accounts at any provider qualified to practice within the jurisdiction. Accounts shall be portable across all boundaries.
 
 ## Section 2. Safety Net
 
@@ -26,8 +26,8 @@ Each private emergency medical operator shall achieve an average emergency respo
 
 ## Section 5. Telehealth
 
-Practitioners located outside the jurisdiction may provide telehealth services to patients within the jurisdiction under a {{telehealth_permit}} issued by the administering council. The permit shall require compliance with the same clinical standards that apply to in-person care.
+Practitioners located outside the jurisdiction may provide telehealth services to patients within the jurisdiction if they hold {{telehealth_permit}}. They shall comply with the same clinical standards and liability rules that apply to in-person care.
 
 ## Section 6. License Recognition
 
-A healthcare provider licensed by a recognized authority of another jurisdiction shall be permitted to practice within the jurisdiction without additional examination, subject to {{license_recognition_threshold}}. The administering council shall publish the list of recognized licensing authorities.
+A healthcare provider holding a Recognized Qualification under Ordinary Statute 5006 shall be permitted to practice within the jurisdiction without additional examination, subject to {{license_recognition_threshold}}. The administering council shall rely on the reciprocal-jurisdiction designations and recognition framework established under Ordinary Statute 5006.

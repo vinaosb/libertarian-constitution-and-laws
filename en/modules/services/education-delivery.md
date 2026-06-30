@@ -18,7 +18,7 @@ The minimum enrollment age for voucher-eligible education shall be {{minimum_enr
 
 ## Section 3. Delivery Hours
 
-Each accredited school shall provide no fewer than {{education_delivery_hours}} of instruction per academic year. Hours shall be measured as scheduled instructional contact time.
+Each accredited school shall provide no fewer than {{education_delivery_hours}} hours of instruction per academic year. Hours shall be measured as scheduled instructional contact time.
 
 ## Section 4. Transitional Privatization
 

@@ -1,6 +1,6 @@
 # Water Supply Module
 
-> Parameterized module for water supply service delivery. Sources: Regional Act 01004 and Local Ordinance 01007.
+> Parameterized module for water supply service delivery. Sources: Regional Act 01004 and local Ordinance 01007.
 
 ## Section 1. Private Franchise
 
@@ -8,11 +8,11 @@ Water supply within the service area shall be provided by a private operator und
 
 The franchise shall be non-exclusive where more than one operator can physically compete through separate distribution networks. Where only one distribution network is feasible, the franchise shall include price regulation by a mechanism specified in the franchise agreement, including price indexing, rate-of-return caps, or benchmarking against comparable utilities.
 
-The authority shall not operate a water supply system directly except during a transitional period not exceeding ten years from the effective date.
+The authority shall not operate a water supply system directly except during a transitional period not exceeding ten years from the effective date and only while a private franchise is being procured.
 
 ## Section 2. Water Quality
 
-The franchise operator shall deliver water meeting the drinking water quality standards published by the Scientific Authority under the Water Rights, Watershed, and Wetlands Act (Statute 6002). The applicable standard is {{water_quality_standard}}.
+The franchise operator shall deliver water meeting the drinking water quality standards published by the Scientific Authority under the Water Rights, Watershed, and Wetlands Act (Ordinary Statute 6002). The applicable standard is {{water_quality_standard}}.
 
 The operator shall test water quality at the treatment plant and at representative points in the distribution network. Testing shall occur not less than {{testing_frequency}}. The operator shall publish the results in a public registry.
 
@@ -24,13 +24,13 @@ The franchise operator shall maintain service continuity of no fewer than {{serv
 
 ## Section 4. Watershed Coordination
 
-The administering council shall coordinate the application of the Water Rights, Watershed, and Wetlands Act (Statute 6002) across lower-level boundaries within a single watershed. Coordination includes the identification of aquifer recharge areas, the setting of environmental flows, and the coordination of inter-basin transfer permits.
+The administering council shall coordinate the application of the Water Rights, Watershed, and Wetlands Act (Ordinary Statute 6002) across lower-level boundaries within a single watershed. Coordination includes the identification of aquifer recharge areas, the setting of environmental flows, and the coordination of inter-basin transfer permits.
 
-The Scientific Authority under Statute 6001, Section 5, shall provide the science for water management decisions. The administering council shall not override a finding of no detriment by the Scientific Authority. It shall not override an environmental flow decision of the Scientific Authority.
+The Scientific Authority under Ordinary Statute 6001(5), shall provide the science for water management decisions. The administering council shall not override a finding of no detriment by the Scientific Authority. It shall not override an environmental flow decision of the Scientific Authority.
 
 ## Section 5. Water Quality Monitoring
 
-The administering council shall maintain a water quality monitoring network and shall publish quarterly water quality reports for each managed water body within the jurisdiction. Monitoring data shall be admissible as evidence in any tort action under Statute 6002 or Article 1 of the Constitution.
+The administering council shall maintain a water quality monitoring network and shall publish quarterly water quality reports for each managed water body within the jurisdiction. Monitoring data shall be admissible as evidence in any tort action under Ordinary Statute 6002 or Constitution, Article 1.
 
 ## Section 6. Rates and Connection
 

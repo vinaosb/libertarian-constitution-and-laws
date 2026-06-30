@@ -22,4 +22,4 @@ No subordinate government shall enact a law that favors in-jurisdiction business
 
 ## Section 5. Sound Money
 
-No subordinate government shall issue its own currency. No subordinate government shall compel any person to accept any form of payment other than that recognized by the national Currency Board. The Currency Board is established under Constitution, Article 5, Section 9.
+No subordinate government shall issue its own currency. No subordinate government shall compel any person to accept any form of payment other than that recognized by the national Currency Board. The Currency Board is established under Constitution, Article 5(9).

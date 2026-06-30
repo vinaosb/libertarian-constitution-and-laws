@@ -1,6 +1,6 @@
 # Procedural Floor Module
 
-> Parameterized module for procedural protections that subordinate levels must preserve. Source: Constitution, Article 2, Sections 15 and 16.
+> Parameterized module for procedural protections that subordinate levels must preserve. Source: Constitution, Article 2(15), Article 2(16).
 
 This module declares the procedural protections that serve as a floor below which no subordinate government may legislate. These protections apply to all proceedings before subordinate courts and subordinate administrative bodies.
 

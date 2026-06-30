@@ -1,10 +1,10 @@
 # Fire Response Module
 
-> Parameterized module for fire and emergency response service delivery. Sources: Regional Act 01005 and Local Ordinance 01004.
+> Parameterized module for fire and emergency response service delivery. Sources: Regional Act 01005 and local Ordinance 01004.
 
 ## Section 1. Private Fire Companies
 
-Fire protection shall be provided on a market basis through private fire companies and insurance, as established by Constitution, Article 5, Section 7. The authority shall not operate a fire department except during the transitional period.
+Fire protection shall be provided on a market basis through private fire companies and insurance, as established by Constitution, Article 5(7). The authority shall not operate a fire department except during the transitional period.
 
 The authority shall maintain a registry of private fire companies serving the service area and their service boundaries.
 
@@ -26,17 +26,17 @@ All fire suppression equipment and apparatus shall meet {{equipment_standards}}.
 
 ## Section 5. Wildfire Coordination
 
-The administering council shall coordinate the regional response to wildfires that cross lower-level boundaries. This response includes the deployment of forest fire companies under Statute 6003, Section 8.
+The administering council shall coordinate the regional response to wildfires that cross lower-level boundaries. This response includes the deployment of forest fire companies under Ordinary Statute 6003(8).
 
 The administering council shall maintain a regional wildfire risk map, updated annually, identifying areas at elevated risk of wildfire crossing lower-level boundaries.
 
 ## Section 6. Transitional Fire Service
 
-During the transitional period under Constitution, Article 5, Section 7, the authority may run a transitional fire service. This authority ends when private coverage reaches eighty percent of the population.
+During the transitional period under Constitution, Article 5(7), the authority may run a transitional fire service. This authority ends on the earlier of two dates. The first is the date on which eighty percent of Properties within the authority are within the published response time of at least one Private Fire Company. The second is the mandatory privatization deadline applicable under Constitution, Article 12(8), except to the extent that Constitution, Article 12(17) suspends that deadline.
 
-The transitional fire service shall be funded from the local land value fee authorized by Annex 10, Section 5. The service shall be reduced annually as private coverage expands. Operational services shall be contracted to private providers where feasible.
+The transitional fire service shall be funded from the local land value fee authorized by Annex 10(5). The service shall be reduced annually as private coverage expands. Operational services shall be contracted to private providers when at least one private provider is registered under Section 1.
 
-The authority shall publish an annual report on the percentage of the population covered by private fire companies and shall report that percentage to the Audit Office.
+The authority shall publish an annual report on the percentage of Properties within the authority that are within the published response time of at least one Private Fire Company and shall report that percentage to the Audit Office.
 
 ## Section 7. Emergency Dispatch
 
