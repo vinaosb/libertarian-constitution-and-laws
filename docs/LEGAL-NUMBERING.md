@@ -9,10 +9,10 @@ Each legal instrument has a number whose length indicates its position in the hi
 | Level | Digits | Range | Examples |
 |-------|--------|-------|----------|
 | Constitution | 1 or 2 | 1 to 13 | Article 5, Article 13 |
-| Constitution Annexes | 1 or 2 | 1 to 12 | Annex B, Annex J |
+| Constitution Annexes | 1 or 2 | 1 to 12 | Annex 2, Annex 10 |
 | Treaties | 3 | 100 to 699 | Treaty 101, Treaty 215 |
 | Organic Statutes | 3 | 700 to 999 | Organic Statute 700, Organic Statute 714 |
-| Ordinary Statutes | 4 | 1001 to 7999 | Statute 1001, Statute 6821 |
+| Ordinary Statutes | 4 | 1001 to 7999 | Ordinary Statute 1001, Ordinary Statute 6821 |
 | Regional Laws | 5 | LLSSS format | Regional Law 01503 (region 15, statute 03) |
 | Local Ordinances | 5 | LLSSS format | Local Ordinance 04501 (locality 045, ordinance 01) |
 | National Regulations | 6 | parent statute + sequential | Regulation 1001.01, Regulation 1001.15 |
@@ -27,10 +27,10 @@ Each legal instrument has a number whose length indicates its position in the hi
 
 References to provisions within instruments use parentheses for the section or subsection number.
 
-- Constitutional article and section: `Article 5(3)` (Article 5, Section 3)
-- Statute and section: `Statute 2001(15)` (Section 15 of Statute 2001)
-- Organic statute and section: `Organic Statute 700(3)` (Section 3 of Organic Statute 700)
-- Cross-document references follow the pattern in `AGENTS.md`: `Constitution, Article V, Section 3`, `Annex B, Section 2`, `Section 15 of the Criminal Procedure Act (Statute 2)`.
+- Constitutional article and section: `Article 5(3)`
+- Ordinary statute and section: `Ordinary Statute 2001(15)`
+- Organic statute and section: `Organic Statute 700(3)`
+- Cross-document references follow the pattern in `AGENTS.md`: `Constitution, Article 5(3)`, `Annex 2(2)`, `Ordinary Statute 2004(15)`.
 
 ## Conflict Resolution
 
