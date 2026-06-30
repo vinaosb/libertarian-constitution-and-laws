@@ -7,27 +7,46 @@ on:
     branches: [main]
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   build-pdf:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
 
-      - name: Install pandoc and TeX Live
+      - name: Install pandoc, TeX Live (fallback engine), and PowerShell Core
         run: |
           sudo apt-get update
-          sudo apt-get install -y pandoc texlive-xetex texlive-fonts-recommended texlive-latex-recommended
+          sudo apt-get install -y pandoc texlive-xetex texlive-fonts-recommended texlive-fonts-extra texlive-latex-recommended powershell
 
-      - name: Install PowerShell Core
+      - name: Install typst (primary PDF engine)
         run: |
-          sudo apt-get update
-          sudo apt-get install -y powershell
+          # Install typst via the official release tarball so we get a known-good
+          # version instead of relying on a potentially stale apt package.
+          typst_version="v0.13.1"
+          curl -fsSL "https://github.com/typst/typst/releases/download/${typst_version}/typst-x86_64-unknown-linux-musl.tar.xz" \
+            -o /tmp/typst.tar.xz
+          tar -xf /tmp/typst.tar.xz -C /tmp
+          sudo install -m 0755 /tmp/typst-x86_64-unknown-linux-musl/typst /usr/local/bin/typst
 
-      - name: Build PDF
-        run: pwsh tools/build.ps1 -Lang en -Target en
+      - name: Verify pandoc version (require 3.0 or later)
+        run: |
+          set -euo pipefail
+          pandoc_version="$(pandoc --version | head -n1 | grep -oE 'pandoc [0-9]+\.[0-9]+' | head -n1 | awk '{print $2}')"
+          major="$(echo "${pandoc_version}" | cut -d. -f1)"
+          if [ -z "${major}" ] || [ "${major}" -lt 3 ]; then
+            echo "ERROR: pandoc 3.0+ required, found ${pandoc_version:-unknown}"
+            exit 1
+          fi
+          echo "pandoc ${pandoc_version} OK"
 
-      - name: Upload PDF artifact
-        uses: actions/upload-artifact@v4
+      - name: Build all PDFs (primary build-pdfs.ps1 path)
+        run: pwsh -File tools/build-pdfs.ps1 -Target all
+
+      - name: Upload PDF artifacts
+        uses: actions/upload-artifact@65c4c4a1ddee5b72f698fdd19549f0f0fb45cf08 # v4.6.0
         with:
-          name: legal-framework-pdf
-          path: build/en/complete-legal-framework.pdf
+          name: legal-framework-pdfs
+          path: output/en/files/

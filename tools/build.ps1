@@ -24,16 +24,11 @@ param(
 $RepoRoot = Resolve-Path "$PSScriptRoot\.."
 $BuildDir = Join-Path (Join-Path $RepoRoot "build") $Lang
 
-# Source files in legal document order
+# Source files in legal document order.
+# The consolidated 00-full-constitution.md contains every article; the modular
+# 01- through 07- files are excluded so each article renders once in the output.
 $Sources = @(
     "en/national/constitution/00-full-constitution.md",
-    "en/national/constitution/01-foundations-and-rights.md",
-    "en/national/constitution/02-government-structure.md",
-    "en/national/constitution/03-collective-functions.md",
-    "en/national/constitution/04-economic-framework.md",
-    "en/national/constitution/05-criminal-justice.md",
-    "en/national/constitution/06-citizenship-emergency-secession.md",
-    "en/national/constitution/07-amendment-transition-supremacy.md",
     "en/national/annexes/01-security-and-defense.md",
     "en/national/annexes/02-governance-and-elections.md",
     "en/national/annexes/03-territory-and-environment.md",
@@ -90,6 +85,8 @@ function Invoke-DirectPandoc {
         "--metadata-file=$Config"
         "--bibliography=$Bibliography"
         "--csl=$Csl"
+        "--toc"
+        "--toc-depth=3"
         "-o", $OutputFile
     )
 
@@ -113,7 +110,10 @@ function Invoke-DirectPandocChapters {
 function Invoke-Clean {
     Write-Verbose "Cleaning $BuildDir ..."
     if (Test-Path $BuildDir) {
-        Get-ChildItem -Path $BuildDir -Include @("*.pdf", "*.tex", "*.aux", "*.log", "*.out", "*.toc", "*.bbl", "*.blg", "*.fls", "*.fdb_latexmk", "*.synctex.gz") -Recurse |
+        # Use -Path "$BuildDir\*" (with wildcard) so that -Include is actually
+        # applied. Without the trailing \*, PowerShell silently ignores -Include
+        # when -Path points at a directory.
+        Get-ChildItem -Path "$BuildDir\*" -Include @("*.pdf", "*.tex", "*.aux", "*.log", "*.out", "*.toc", "*.bbl", "*.blg", "*.fls", "*.fdb_latexmk", "*.synctex.gz") -Recurse |
             Remove-Item -Force
         Write-Verbose "Clean completed."
     } else {
