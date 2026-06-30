@@ -47,5 +47,5 @@ Annexes 1, 2, 3, 5, and 10 are protected. They may be amended only through the c
 
 ## Gotchas
 
-- Defined terms (Aggression, Person, Individual, Citizen, Property, Quantifiable Harm, Peaceful Activity, Adult, National Security, District, Vertical Property Extent) are defined in Article 1(1) and must be capitalized on every use after first definition, in this file and everywhere else in the framework.
+- Defined terms (Aggression, Person, Individual, Citizen, Property, Quantifiable Harm, Peaceful Activity, Adult, National Security, District, Vertical Property Extent, Reasonable Person) are defined in Article 1(1) and must be capitalized on every use after first definition, in this file and everywhere else in the framework.
 - `[TO BE DETERMINED BY ADOPTING COUNTRY]` is the only sanctioned placeholder. Preserve it verbatim. Do not invent values for preamble, borders, language, capital, or ratification procedure.
