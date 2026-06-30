@@ -12,22 +12,22 @@ regional:
 local:
   name: "Local"
   council_name: "Local Council"
-  meeting_frequency: 12
-  special_session_petition_count: 50
+  meeting_frequency: twelve
+  special_session_petition_count: fifty
   special_session_petition_threshold: null
   executive_title: "Local Executive"
-  budget_deadline_months: 3
+  budget_deadline_months: three
   fiscal_year_start_month: "January 1"
   revenue_sources: "local taxes, service charges, national transfers"
-  audit_days: 60
-  compensation_cap: 50
-  removal_threshold: 60
-  amendment_threshold: 60
-  amendment_interval_days: 30
-  amendment_review_days: 14
-  meeting_notice_days: 7
-  records_access_days: 14
-  vote_record_days: 7
+  audit_days: sixty
+  compensation_cap: fifty
+  removal_threshold: sixty
+  amendment_threshold: sixty
+  amendment_interval_days: thirty
+  amendment_review_days: fourteen
+  meeting_notice_days: seven
+  records_access_days: fourteen
+  vote_record_days: seven
   locality_name: "Locality"
   shared_services_national: "national shared services"
 
@@ -39,20 +39,20 @@ include_floor: true
 
 services:
   # Education
-  curriculum_minimum_standards: "national core curriculum"
-  certification_body: "national education authority"
-  minimum_enrollment_age: 6
-  education_delivery_hours: 900
-  parental_notification_days: 30
+  curriculum_minimum_standards: "the minimum competency benchmarks under Statute 5003"
+  certification_body: "a private certification body recognized under Statute 5003 and accredited under Statute 3010"
+  minimum_enrollment_age: six
+  education_delivery_hours: nine hundred
+  parental_notification_days: thirty
   # Healthcare
   preventive_care_coverage: "basic preventive services"
-  emergency_response_time_minutes: 30
-  telehealth_permit: "permitted under national licensing framework"
-  license_recognition_threshold: "reciprocal recognition agreements"
+  emergency_response_time_minutes: thirty
+  telehealth_permit: "a Recognized Qualification under the Professional Qualifications Recognition Act (Statute 5006)"
+  license_recognition_threshold: "the reciprocal-jurisdiction designations under Statute 5006"
   # Water
   water_quality_standard: "national drinking water standards"
   testing_frequency: "monthly"
-  service_continuity_hours: 72
+  service_continuity_hours: seventy-two
   emergency_water_plan: "regional emergency water contingency plan"
   # Waste
   collection_frequency: "weekly"
@@ -60,9 +60,9 @@ services:
   disposal_site_standards: "national disposal facility standards"
   illegal_dumping_penalty: "monetary penalty proportionate to environmental harm"
   # Fire
-  response_time_minutes: 15
-  mutual_aid_radius_km: 50
-  training_hours_per_year: 120
+  response_time_minutes: fifteen
+  mutual_aid_radius_km: fifty
+  training_hours_per_year: one hundred twenty
   equipment_standards: "national fire equipment standards"
   # Transport
   road_maintenance_standards: "national road quality standards"
