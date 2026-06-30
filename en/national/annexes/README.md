@@ -8,11 +8,16 @@ Detailed implementation frameworks cross-referenced to specific constitution art
 
 ## Contents
 
-- `01-security-and-defense.md`: National security, defense framework, intelligence oversight
-- `02-governance-and-elections.md`: Electoral system, governance procedures, administrative framework
-- `03-territory-and-environment.md`: Territorial boundaries, environmental standards, resource management
+| File | Annexes | Subject |
+|---|---|---|
+| `01-security-and-defense.md` | 1-4 | National security framework, defense structure, intelligence oversight, border security |
+| `02-governance-and-elections.md` | 5-8 | Electoral system, governance procedures, administrative framework, regional governance |
+| `03-territory-and-environment.md` | 9-12 | Territorial standards, environmental framework, resource management, miscellaneous provisions |
+
+**Protected annexes:** Annexes 1, 2, 3, 5, and 10 may be amended only through the constitutional amendment process. See Annex 10(2) for the full demotion ladder.
 
 ## Cross-references
 
 - Back to: [English Index](../../README.md)
 - [Legal Numbering](../../docs/LEGAL-NUMBERING.md)
+- [Constitution](../constitution/00-full-constitution.md) (annexes are cross-referenced by articles)

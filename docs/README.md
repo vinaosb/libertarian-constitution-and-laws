@@ -4,8 +4,10 @@
 
 ## Contents
 
-- `LEGAL-NUMBERING.md`: Legal code numbering system (digit count = hierarchy level)
-- `FRAMEWORK-ARCHITECTURE.md`: Modular framework architecture and cross-document relationships
+- `CONVENTIONS.md`: Six core design principles and volume-to-category mapping for statutes
+- `LEGAL-NUMBERING.md`: Legal code numbering system (digit count = hierarchy level), conflict resolution, governance matrix
+- `FRAMEWORK-ARCHITECTURE.md`: Modular framework architecture, template syntax, and cross-document composition rules
 - `GLOSSARY.md`: Defined terms and their canonical definitions
-- `RATIFICATION-GUIDE.md`: Guide for adopting countries on ratification procedures
-- `MIGRATION-ROADMAP.md`: Transition roadmap from existing legal systems
+- `TRANSLATION-GUIDE.md`: Instructions for adapting the framework to other languages
+- `RATIFICATION-GUIDE.md`: Guide for adopting countries on ratification procedures and referendum thresholds
+- `MIGRATION-ROADMAP.md`: Phased transition roadmap from existing legal systems to this framework
