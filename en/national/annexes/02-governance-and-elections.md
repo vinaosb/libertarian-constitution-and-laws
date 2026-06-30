@@ -36,7 +36,7 @@
 
    (a) National defense and military command continuity, including the authority to direct armed forces in response to actual or imminent armed attack.
 
-   (b) Police and public safety operations necessary to maintain public order and protect persons and property.
+   (b) Police and public safety operations necessary to maintain public order and protect Persons and Property.
 
    (c) Courts and justice system operations necessary to maintain the administration of justice.
 
@@ -58,19 +58,19 @@
 
 3. No member of the Board shall hold any other government office, elected position, or employment during the term of service.
 
-4. All members of the Board shall hold the security clearance required for access to classified national security information.
+4. All members of the Board shall hold the security clearance required for access to classified National Security information.
 
 5. Members of the Board shall be geographically distributed across separate locations. This ensures continuity in the event that a single location is rendered inoperable. No more than two members shall be stationed in the same geographic region.
 
 6. The Board shall maintain backup copies of essential government records, payment systems, and election administration infrastructure. These shall be stored in geographically distributed secure facilities. The Board shall test backup systems at least once per year.
 
-7. The Board may assume the essential functions listed in Section 2, subsection 3 of this Annex. This applies upon the failure or incapacity of both the executive and the legislature. The Board shall exercise those functions only until a functioning legislature can be restored through special elections.
+7. The Board may assume the essential functions listed in Section 2, subsection 3 of this Annex only when a catastrophic event has both reduced the legislature below quorum and rendered a majority of the National Council unable to communicate and act for a continuous period of seventy-two hours. The Constitutional Court shall issue a published continuity finding stating that both conditions are met. If the Constitutional Court cannot act, the Audit Office shall issue the finding. The finding expires after thirty days unless renewed on the same factual basis. The Board shall exercise those functions only until a functioning legislature can be restored through special elections.
 
 8. The Board shall issue quarterly reports to the public on the status of continuity preparations, backup systems, and any actions taken under this Section.
 
 ### Section 4: Temporary Officeholders.
 
-1. Any person who assumes a government office under the emergency continuity provisions of this Annex shall be subject to confirmation by the legislature. Confirmation must occur within ninety days of assuming the office. If the legislature does not confirm the person within ninety days, the appointment shall expire. The vacancy shall then be filled. The applicable succession procedure shall govern the filling of the vacancy.
+1. Any Person who assumes a government office under the emergency continuity provisions of this Annex shall be subject to confirmation by the legislature. Confirmation must occur within ninety days of assuming the office. If the legislature does not confirm the Person within ninety days, the appointment shall expire. The vacancy shall then be filled. The applicable succession procedure shall govern the filling of the vacancy.
 
 2. A temporary officeholder shall exercise all powers and duties of the office during the period before confirmation. This is subject to the same limitations and accountability standards that apply to a confirmed officeholder. Actions taken by a temporary officeholder during the confirmation period shall have the same legal effect. This is the same as actions taken by a confirmed officeholder.
 
@@ -86,7 +86,7 @@
 
 3. Tier Two treaties are those that affect constitutional rights, national sovereignty, defense commitments, or fiscal obligations above a threshold established by statute. A Tier Two treaty shall require the approval of two-thirds vote of the National Assembly. The legislature shall determine the applicable tier based on the actual provisions of the treaty. It shall not use the treaty's title. It shall not use the treaty's stated purpose.
 
-4. Tier Three treaties are those that transfer sovereign authority to an international body. This includes the power to legislate, adjudicate, or enforce laws within the jurisdiction of this Constitution. A Tier Three treaty shall require ratification by a mandatory referendum of the citizens. The referendum shall be conducted in accordance with the referendum procedures established in Article 4. The referendum shall present the full text or a comprehensive summary of the treaty to the voters.
+4. Tier Three treaties are those that transfer sovereign authority to an international body. This includes the power to legislate, adjudicate, or enforce laws within the jurisdiction of this Constitution. A Tier Three treaty shall require ratification by a mandatory referendum of the Citizens. The referendum shall be conducted in accordance with the referendum procedures established in Article 4. The referendum shall present the full text or a comprehensive summary of the treaty to the voters.
 
 5. A treaty that contains provisions falling under more than one tier shall be ratified at the highest applicable tier. A treaty that transfers sovereign authority and also affects constitutional rights shall be treated as a Tier Three treaty.
 
@@ -94,7 +94,7 @@
 
 1. Withdrawal from a treaty shall require the same threshold that applied to its original ratification. Withdrawal from a Tier One treaty shall require a simple majority of the legislature. Withdrawal from a Tier Two treaty shall require a two-thirds vote of the National Assembly. Withdrawal from a Tier Three treaty, or from any treaty ratified by referendum, shall require a referendum.
 
-2. The executive shall not unilaterally withdraw from any treaty. No person or body shall terminate or denounce a treaty without legislative action at the applicable threshold.
+2. The executive shall not unilaterally withdraw from any treaty. No Person or body shall terminate or denounce a treaty without legislative action at the applicable threshold.
 
 3. Before a legislative vote on withdrawal, public notice of the intent to withdraw shall be published for a minimum of ninety days. The notice shall identify the treaty. It shall state the reasons for the proposed withdrawal. It shall describe the anticipated consequences of withdrawal.
 
@@ -108,9 +108,9 @@
 
 3. If the Constitutional Court determines that a treaty proposed for ratification at a lower tier belongs in a higher tier, the higher tier's ratification threshold shall apply. The legislature may not ratify the treaty at a lower threshold. This applies once the Constitutional Court has issued an adverse classification opinion.
 
-4. If the legislature proceeds to ratify a treaty at a lower tier despite an adverse classification opinion from the Constitutional Court, any person may challenge the ratification. The challenge shall be filed in the Constitutional Court within ninety days of the treaty's entry into force. The Court shall review the ratification de novo. The Court may invalidate the ratification. This applies if the treaty should have been ratified at a higher tier.
+4. If the legislature proceeds to ratify a treaty at a lower tier despite an adverse classification opinion from the Constitutional Court, any Person may challenge the ratification. The challenge shall be filed in the Constitutional Court within ninety days of the treaty's entry into force. The Court shall review the ratification anew. The Court may invalidate the ratification. This applies if the treaty should have been ratified at a higher tier.
 
-5. The pre-ratification classification opinion shall be published and made available to the public. Any classified national security information contained in the treaty shall be summarized. The summary shall be to the extent possible without disclosing the classified content. The legislature shall not vote on ratification until at least seven days after publication of the classification opinion. This allows for public review and debate.
+5. The pre-ratification classification opinion shall be published and made available to the public. Any classified National Security information contained in the treaty shall be summarized. The summary shall be to the extent possible without disclosing the classified content. The legislature shall not vote on ratification until at least seven days after publication of the classification opinion. This allows for public review and debate.
 
 ### Section 4: Treaty Supremacy and Non-Importation.
 
@@ -118,7 +118,7 @@
 
 2. Before ratification of any Tier Two or Tier Three treaty, the Constitutional Court shall issue a binding pre-ratification review. The review shall determine whether the treaty is compatible with the rights and provisions of this Constitution. The review shall be completed within forty-five days of the request. If the Court finds incompatibility, ratification shall be prohibited. The treaty must be amended to achieve compatibility. Alternatively, the Constitution must be amended pursuant to Article 11.
 
-3. All treaties shall be non-self-executing. A treaty shall create no domestic legal effect until the legislature enacts implementing legislation. The legislation must comply with all constitutional constraints. No person shall invoke the provisions of an unimplemented treaty as a basis for any legal right or obligation in domestic law.
+3. All treaties shall be non-self-executing. A treaty shall create no domestic legal effect until the legislature enacts implementing legislation. The legislation must comply with all constitutional constraints. No Person shall invoke the provisions of an unimplemented treaty as a basis for any legal right or obligation in domestic law.
 
 4. Every treaty ratification shall include a general reservation. The reservation shall state that nothing in the treaty shall be interpreted to require any action that is inconsistent with the rights and provisions of this Constitution. This reservation shall be communicated to the other parties to the treaty upon ratification.
 
@@ -140,13 +140,23 @@
 
    (d) Campaign finance rules. This includes contribution limits. It also includes disclosure requirements. It also includes prohibition on public funding of political parties.
 
-2. No provision of this Section shall be suspended, waived, or set aside during any emergency. This includes an emergency declared under Article 9 of the Constitution.
+   (e) The Single Transferable Vote method of election.
+
+   (f) The five standing committees of the legislature established under Constitution, Article 4(11), and the allocation method prescribed in Organic Statute 700(13).
+
+   (g) The diversity requirements and caps on party representation prescribed in Organic Statute 700(13).
+
+   (h) The election of members of the National Council by standing committees as prescribed in Constitution, Article 4(3)(b) and Organic Statute 700(16).
+
+   (i) The party default preference option on ballots, including the determination of party candidate ordering by first preference votes and the expansion of party default ballots, as prescribed in Organic Statute 700(4)(b) and 700(7)(m) through (o).
+
+2. No provision of this Section shall be suspended, waived, or set aside during any emergency. This includes an emergency declared under Constitution, Article 9.
 
 ### Section 2: Twelve-Month Legislative Freeze.
 
 1. No law that affects electoral procedures shall be enacted or take effect within twelve months before a scheduled election. This applies to laws affecting district boundaries, voting methods, campaign finance rules, or the administration of elections.
 
-2. For purposes of this Section, a "scheduled election" means an election whose date has been fixed by law. It may also be fixed by the Electoral Commission. The fixing shall be in accordance with the procedures established in Article 4 of the Constitution.
+2. For purposes of this Section, a "scheduled election" means an election whose date has been fixed by law. It may also be fixed by the Electoral Commission. The fixing shall be in accordance with the procedures established in Constitution, Article 4.
 
 3. Exception. where a natural disaster affects the physical logistics of conducting an election, the legislature may enact emergency electoral procedures. This requires a vote of three-fourths of its members. The natural disaster must affect the logistics of conducting the election. This includes damage to polling places, disruption of transportation, or displacement of voters. Such emergency procedures shall apply only to the election affected by the natural disaster. They shall expire upon the certification of the election results.
 
@@ -172,19 +182,27 @@
 
    (c) Investigation of electoral fraud upon complaint or upon the Commission's own initiative.
 
-   (d) Administration of referenda and initiatives in accordance with Article 4 of the Constitution.
+   (d) Administration of referenda and initiatives in accordance with Constitution, Article 4.
 
    (e) Publication of all election data, including voter turnout, results by district, and any irregularities identified.
 
+   (f) Verification of candidate disclosures regarding nuclear family members holding elected office, as required by Constitution, Article 4(8)(i). The Commission shall bar ineligible candidacies where a nuclear family member already holds elected office at the same level.
+
+   (g) Administration of the Single Transferable Vote counting process, including surplus distribution, candidate exclusion, and transfer of ballots, as prescribed in Organic Statute 700(7) and 700(14).
+
+   (h) Allocation of standing committee seats by the Sainte-Laguë method, including cap enforcement, tie resolution by public lot, and assignment of independent legislators, as prescribed in Organic Statute 700(13).
+
+   (i) Supervision of the election of members of the National Council by standing committees, as prescribed in Organic Statute 700(16).
+
 ### Section 4: Spectrum and Broadcasting.
 
-1. No media regulator or content regulator shall be established. Broadcast spectrum is a finite natural resource. It shall not be treated as permanent property. Spectrum shall be allocated through periodic auction as a time-limited concession. This is established in the Authorization and Market Access Act (Organic Statute 707), Section 6(a). The concession holder pays an annual spectrum rent to the public fund. The concession reverts for re-auction at the end of the term. No content regulation, speech condition, or editorial requirement shall be imposed as a condition of any spectrum concession.
+1. No media regulator or content regulator shall be established. Broadcast spectrum is a finite natural resource. It shall not be treated as permanent Property. Spectrum shall be allocated through periodic auction as a time-limited concession. This is established in the Authorization and Market Access Act (Organic Statute 707(6)(a)). The concession holder pays an annual spectrum rent to the public fund. The concession reverts for re-auction at the end of the term. No content regulation, speech condition, or editorial requirement shall be imposed as a condition of any spectrum concession.
 
 2. No Person or entity holding spectrum rights shall be subject to content regulation by any government authority. They shall not be subject to licensing conditions on speech. They shall not be subject to regulatory oversight of publication or broadcast content.
 
-3. Disputes arising from speech, publication, or broadcast shall be resolved through the ordinary courts. This is in accordance with Article 2 of the Constitution and the non-aggression principle established in Article 1 of the Constitution. No specialized media tribunal or regulatory body shall be established for this purpose.
+3. Disputes arising from speech, publication, or broadcast shall be resolved through the ordinary courts. This is in accordance with Constitution, Article 2 and the non-aggression principle established in Constitution, Article 1. No specialized media tribunal or regulatory body shall be established for this purpose.
 
-4. Technical matters related to spectrum interference, frequency coordination, and signal standards shall be governed by the Telecommunications and Spectrum Act (Statute 4006). They shall also be governed by voluntary industry standards accredited under the National Accreditation Body.
+4. Technical matters related to spectrum interference, frequency coordination, and signal standards shall be governed by the Telecommunications and Spectrum Act (Ordinary Statute 4006). They shall also be governed by voluntary industry standards accredited under the National Accreditation Body.
 
 ---
 
@@ -194,7 +212,7 @@
 
 1. The legislature may, by statute, create experimental governance zones within the national territory. An experimental governance zone is a defined geographic area. In such an area, alternative regulatory and administrative frameworks are authorized for a limited period. This is subject to the requirements and limitations established in this Annex.
 
-2. No person shall be compelled to remain within an experimental governance zone. Any resident or property owner may exit the zone without penalty. They may exit without loss of property rights. They may exit without diminishment of citizenship or residency rights. The legislature shall establish by statute the procedures for exit. These procedures shall include a reasonable notice period not exceeding ninety days. They shall also include the mechanism for restoring the application of national law to the exiting person or property.
+2. No Person shall be compelled to remain within an experimental governance zone. Any resident or Property owner may exit the zone without penalty. They may exit without loss of Property rights. They may exit without diminishment of citizenship or residency rights. The legislature shall establish by statute the procedures for exit. These procedures shall include a reasonable notice period not exceeding ninety days. They shall also include the mechanism for restoring the application of national law to the exiting Person or Property.
 
 ### Section 2: Consent Requirements.
 
@@ -202,11 +220,11 @@
 
    (a) A majority of registered voters residing within the proposed zone boundaries, voting in a referendum conducted by the Electoral Commission.
 
-   (b) A majority of landowners within the proposed zone boundaries shall consent. This is determined by parcel count. Each landowner shall receive one vote per parcel held. Only natural persons may exercise landowner voting rights. Where a parcel is held by a legal entity, the registered beneficial owner of that entity may cast the vote. No person may cast more than five landowner votes. This limit applies regardless of the number of parcels held.
+   (b) A majority of landowners within the proposed zone boundaries shall consent. This is determined by parcel count. Each landowner shall receive one vote per parcel held. Only natural Persons may exercise landowner voting rights. Where a parcel is held by a legal entity, the registered beneficial owner of that entity may cast the vote. No Person may cast more than five landowner votes. This limit applies regardless of the number of parcels held.
 
 2. If fewer than twenty percent of registered voters residing within the proposed zone boundaries participate in the establishment referendum, the establishment shall fail. This failure is for insufficient engagement. It applies regardless of the vote outcome.
 
-3. The referendum required by this Section shall be administered by the Electoral Commission in accordance with the election procedures established in Article 4 of the Constitution.
+3. The referendum required by this Section shall be administered by the Electoral Commission in accordance with the election procedures established in Constitution, Article 4.
 
 ### Section 3: Operational Requirements.
 
@@ -240,13 +258,13 @@
 
 ### Section 5: Exit Rights.
 
-1. Any person residing within an experimental governance zone may relocate outside the zone. There shall be no penalty, fee, or restriction.
+1. Any Person residing within an experimental governance zone may relocate outside the zone. There shall be no penalty, fee, or restriction.
 
-2. Any property owner within an experimental governance zone may sell property at fair market value. The designation of the area as an experimental governance zone shall not reduce the fair market value of property without compensation to the owner. If the owner demonstrates that zone designation has reduced property value, the zone administration or the national government shall pay compensation. The compensation shall equal the difference between the fair market value before designation and the fair market value at the time of sale.
+2. Any Property owner within an experimental governance zone may sell Property at fair market value. The designation of the area as an experimental governance zone shall not reduce the fair market value of Property without compensation to the owner of record as of the date of the first public notice of the proposed designation, or to a successor by gift or inheritance from that owner. A purchaser for value after that notice acquires no compensable claim based solely on zone designation. If an eligible owner demonstrates that zone designation, rather than general market conditions or owner neglect, reduced Property value, the zone administration or the national government shall pay compensation. The compensation shall equal the difference between the fair market value immediately before the first public notice of the proposed designation and the fair market value at the time of sale, adjusted only for general market movement unrelated to the designation.
 
 ### Section 6: Revenue Sharing.
 
-1. An experimental governance zone remains subject only to the generally applicable national tax system established in Article 6 of the Constitution. Any administrative fees retained by a zone shall be published. They shall be cost-based. They shall be limited to zone administrative revenue. No separate zone revenue-sharing charge shall be imposed unless an organic statute defines it with precision.
+1. An experimental governance zone remains subject only to the generally applicable national tax system established in Constitution, Article 6. Any administrative fees retained by a zone shall be published. They shall be cost-based. They shall be limited to zone administrative revenue. No separate zone revenue-sharing charge shall be imposed unless an organic statute defines it with precision.
 
 ### Section 7: Dispute Resolution.
 
@@ -266,7 +284,7 @@
 
    (b) Tax rates, tax base definitions, and the structure of taxation.
 
-   (c) Individual rights protections. This includes the rights to speech, property, due process, and equal application of law.
+   (c) Individual rights protections. This includes the rights to speech, Property, due process, and equal application of law.
 
    (d) Criminal law and criminal procedure.
 
@@ -280,34 +298,34 @@
 
 ### Section 1: Authorization and Establishment.
 
-1. The legislature may, by statute, establish citizens' assemblies selected by sortition. These assemblies shall examine specific policy questions referred to them by the legislature. They may also examine questions proposed by the assembly itself.
+1. The legislature may, by statute, establish Citizens' assemblies selected by sortition. These assemblies shall examine specific policy questions referred to them by the legislature. They may also examine questions proposed by the assembly itself.
 
-2. A citizens' assembly shall be advisory only. No citizen's assembly shall have binding legislative, executive, or judicial authority. The recommendations of a citizens' assembly shall not carry the force of law.
+2. A Citizens' assembly shall be advisory only. No Citizen's assembly shall have binding legislative, executive, or judicial authority. The recommendations of a Citizens' assembly shall not carry the force of law.
 
 ### Section 2: Selection and Service.
 
-1. Members of a citizens' assembly shall be selected by random sampling from the electoral roll. The sampling method shall be stratified to ensure broad demographic representativeness. This applies across age, sex, geographic region, and economic background.
+1. Members of a Citizens' assembly shall be selected by random sampling from the electoral roll. The sampling method shall be stratified to ensure broad demographic representativeness. This applies across age, sex, geographic region, and economic background.
 
-2. Service on a citizens' assembly shall be voluntary. A person selected by lot may decline to serve without penalty.
+2. Service on a Citizens' assembly shall be voluntary. A Person selected by lot may decline to serve without penalty.
 
-3. Members who agree to serve shall receive compensation for their time and expenses at a rate established by statute. Compensation shall be sufficient to enable persons of all economic backgrounds to participate without financial hardship.
+3. Members who agree to serve shall receive compensation for their time and expenses at a rate established by statute. Compensation shall be sufficient to enable Persons of all economic backgrounds to participate without financial hardship.
 
 ### Section 3: Powers and Limitations.
 
-1. A citizens' assembly shall have the following powers.
+1. A Citizens' assembly shall have the following powers.
 
    (a) Agenda-setting. the assembly may propose topics for legislative consideration. It shall transmit proposals to the legislature in the form of a written report.
 
-   (b) Reasoned response. upon receipt of a proposal from a citizens' assembly, the legislature shall publish a reasoned response within ninety days. The response shall state whether the legislature intends to act on the proposal. If not, it shall state the reasons for declining to act.
+   (b) Reasoned response. upon receipt of a proposal from a Citizens' assembly, the legislature shall publish a reasoned response within ninety days. The response shall state whether the legislature intends to act on the proposal. If not, it shall state the reasons for declining to act.
 
-2. A citizens' assembly shall not have the power to enact legislation. It shall not have the power to issue binding directives. It shall not have the power to override executive action. It shall not have the power to exercise judicial review.
+2. A Citizens' assembly shall not have the power to enact legislation. It shall not have the power to issue binding directives. It shall not have the power to override executive action. It shall not have the power to exercise judicial review.
 
-3. The proceedings and reports of a citizens' assembly shall be public and available without fee.
+3. The proceedings and reports of a Citizens' assembly shall be public and available without fee.
 
 ### Section 4: Duration.
 
-1. Each citizens' assembly shall have a maximum duration of eighteen months from the date of its first meeting.
+1. Each Citizens' assembly shall have a maximum duration of eighteen months from the date of its first meeting.
 
-2. A citizens' assembly shall dissolve automatically upon producing and transmitting its final report to the legislature. It shall also dissolve upon expiration of the eighteen-month period. Whichever occurs first shall trigger dissolution.
+2. A Citizens' assembly shall dissolve automatically upon producing and transmitting its final report to the legislature. It shall also dissolve upon expiration of the eighteen-month period. Whichever occurs first shall trigger dissolution.
 
-3. No extension of the eighteen-month period shall be permitted. If a citizens' assembly has not completed its work within the allotted period, it shall transmit a partial report and dissolve.
+3. No extension of the eighteen-month period shall be permitted. If a Citizens' assembly has not completed its work within the allotted period, it shall transmit a partial report and dissolve.
