@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This is a **legal drafting repository**, not a codebase. The deliverables are seven Markdown documents forming a complete libertarian constitution and legal framework for a hypothetical country. There is no build system, no tests, and no git history.
+This is a **legal drafting repository**, not a codebase. The deliverables are Markdown documents forming a complete libertarian constitution and legal framework for a hypothetical country. A Typst and Pandoc PDF build pipeline exists under `tools/`. QA gates run under `.sisyphus/drafts/gates/`.
 
 ## Deliverables
 
@@ -79,6 +79,20 @@ These are repo-specific style rules, enforced across all seven document groups. 
   ```
 - Prefer the `edit` tool over full rewrites whenever possible to avoid touching encoding.
 - When inserting a new Statute or Annex between existing ones, also verify renumbering and cross-references across all affected documents.
+
+### Build pipeline
+
+PDF generation uses Typst (preferred) or Pandoc with XeLaTeX (fallback). The build script groups source Markdown by document group and produces 14 PDFs including a consolidated legal framework.
+
+```powershell
+pwsh -File tools/build-pdfs.ps1 -Target all -Engine typst
+```
+
+Output goes to `output/en/files/`. See `tools/AGENTS.md` for the full pipeline reference.
+
+### Software catalog
+
+The `software/` directory contains a government technology stack catalog (`README.md`, 940 lines). It maps open-source software (ERPNext, Keycloak, Decidim, etc.) to constitutional mandates and statute requirements. This is a technology reference, not legal text. See `software/AGENTS.md` for guidance.
 
 ### Legal Code System
 
