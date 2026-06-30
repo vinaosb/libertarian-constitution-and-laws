@@ -8,8 +8,8 @@ This is a **legal drafting repository**, not a codebase. The deliverables are se
 |---|---|
 | `en/national/constitution/` (8 files) | Preamble + Articles 1-13 split into 7 modular files + 00-full-constitution.md consolidated copy |
 | `en/national/annexes/` (3 files) | Annexes 1-12 (detailed frameworks cross-referenced to the constitution, including Regional Governance Framework) |
-| `en/national/statutes/` (7 volumes) | 63 statutes (15 organic: 3-digit 700-714; 48 ordinary: 4-digit volume-prefixed 1001-7999) |
-| `en/national/treaties/` (3 files) | Treaty implementation guide (27 international conventions, 3 priority tiers, roadmap) |
+| `en/national/statutes/` (7 volumes) | 84 statutes (17 organic: 3-digit 700-716; 67 ordinary: 4-digit volume-prefixed 1001-7999) |
+| `en/national/treaties/` (3 files) | Treaty implementation guide (76 international conventions across 3 priority tiers: 13 essential, 29 important, 34 beneficial) |
 | `en/national/regulations.md` | Executive regulations implementing statutes (tax procedures, water quality standards, air quality thresholds, food labeling, spectrum parameters, customs valuation) |
 | `en/regional/model-statutes/` (5 files) | Model regional legislation (education delivery, healthcare delivery, transport coordination, watershed management, fire response) |
 | `en/local/model-ordinances/` (9 files) | Model local authority ordinances (governance, waste collection, streets, fire coordination, zoning, services transition, drinking water, wastewater, district heating) |
@@ -56,7 +56,8 @@ These are repo-specific style rules, enforced across all seven document groups. 
 - **"No law shall..."** = prohibition on the legislature
 
 ### Defined terms
-- Capitalize defined terms on every use after first definition in Article 1(1): Aggression, Person, Individual, Citizen, Property, Quantifiable Harm, Peaceful Activity, Adult, National Security, District, Vertical Property Extent, and institution names (Constitutional Court, National Council, Fiscal Council, Electoral Commission, etc.).
+- Capitalize defined terms on every use after first definition in Article 1(1): Aggression, Person, Individual, Citizen, Property, Quantifiable Harm, Peaceful Activity, Adult, National Security, District, Vertical Property Extent, Reasonable Person, and institution names (Constitutional Court, National Council, Fiscal Council, Electoral Commission, etc.).
+- The term "Reasonable Person" is capitalized on every use after first definition in Article 1(1)(l).
 - When "non-aggression principle" is used, it is always spelled out and lowercased (it is a principle, not a defined Proper Noun term).
 
 ### Cross-reference format
@@ -83,7 +84,7 @@ These are repo-specific style rules, enforced across all seven document groups. 
 
 The legal code uses a digit-count hierarchy: each digit position represents a level in the legal order. See `docs/LEGAL-NUMBERING.md` for the full specification.
 
-**Statute volume mapping caution.** Two organizing principles apply to statutes and they do not always align. Statute numbers follow functional category ranges defined in `docs/CONVENTIONS.md` Section 6 (1001 to 1999 foundations, 2001 to 2999 rights, 3001 to 3999 criminal, 4001 to 4999 commerce, 5001 to 5999 infrastructure, 6001 to 6999 social, 7001 to 7999 security). Volume files in `en/national/statutes/` group statutes by traditional legal subject instead (criminal, commercial, financial, environmental). When placing a new statute, verify the number against the category range in `CONVENTIONS.md` and place the file in the matching subject volume.
+**Statute volume mapping caution.** Two organizing principles apply to statutes and they do not always align. Statute numbers follow functional category ranges defined in `docs/CONVENTIONS.md` Section 6 (1001 to 1999 foundations, 2001 to 2999 rights, 3001 to 3999 criminal, 4001 to 4999 commerce, 5001 to 5999 social, 6001 to 6999 infrastructure and environment, 7001 to 7999 security). Volume files in `en/national/statutes/` group statutes by traditional legal subject instead (criminal, commercial, financial, environmental). When placing a new statute, verify the number against the category range in `CONVENTIONS.md` and place the file in the matching subject volume.
 
 ### Modular Framework
 
