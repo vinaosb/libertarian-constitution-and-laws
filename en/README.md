@@ -4,7 +4,7 @@
 
 This repository contains a complete legal framework for a hypothetical libertarian country. It is not a commentary or a proposal sketch. It is a set of operative legal texts ready for adoption by any adopting country that fills in the bracketed placeholders.
 
-The framework comprises a constitution with thirteen articles, twelve annexes, sixty-three national statutes, and guidance for forty-two international treaties. Below the national level, it provides model regional legislation (education, healthcare, transport, watershed management, fire response) and model local ordinances (governance, waste, streets, fire coordination, zoning, privatization transition). Executive regulations cover tax procedures, water and air quality standards, food labeling, spectrum parameters, and customs valuation.
+The framework comprises a constitution with thirteen articles, twelve annexes, eighty-four national statutes (seventeen organic and sixty-seven ordinary), and guidance for seventy-six international conventions. Below the national level, it provides model regional legislation (education, healthcare, transport, watershed management, fire response) and model local ordinances (governance, waste, streets, fire coordination, zoning, privatization transition). Executive regulations cover tax procedures, water and air quality standards, food labeling, spectrum parameters, and customs valuation.
 
 The approach is minimalist codified law. Public law is kept as small and specific as possible. Private law is left free. Every provision uses precise operative language with specific thresholds, timelines, and penalties. No aspirational clauses, no philosophical preambles in the operative text.
 
@@ -26,7 +26,7 @@ Subordinate levels of government (regional, local) may set standards that exceed
 
 ### Non-Aggression Principle
 
-The foundation of the entire framework is the non-aggression principle: no person or institution may initiate force or fraud against another. All criminal law, property law, and government authority derive from this single principle. Government exists to protect against aggression, not to direct the lives of citizens.
+The foundation of the entire framework is the non-aggression principle: no person or institution may initiate force or fraud against another. All criminal law, property law, and government authority derive from this single principle. Government exists to protect against aggression, not to direct the lives of Citizens.
 
 ### Two Governance Configurations
 
@@ -48,6 +48,32 @@ The numbering system is self-documenting. The number of digits in a legal code t
 
 Organic statutes (700-999) require a supermajority to enact and amend, and have a higher amendment threshold than ordinary statutes. See [docs/LEGAL-NUMBERING.md](../docs/LEGAL-NUMBERING.md) for the full reference.
 
+## Drafting Conventions
+
+All legal texts in this framework follow strict style rules to ensure consistency and readability:
+
+- **No acronyms.** Every term is spelled out on every use ("non-aggression principle", not "NAP").
+- **No country references.** Mechanisms are described in full prose, never by country name.
+- **No Latin legal terms.** Plain English equivalents only ("void from inception", not "void ab initio").
+- **No em dashes or en dashes.** Commas, parentheses, or restructured sentences instead.
+- **Numbers written as words.** "Fifteen percent", "ninety days" (section numbers may use digits).
+- **Readability target: Grade 12 or below** (Flesch-Kincaid Grade Level).
+- **Operative language only.** "Shall" = mandatory, "may" = permissive, "must not" = prohibition.
+- **Cross-reference format:** `Article 5(3)`, `Annex 2(2)`, `Organic Statute 701(15)`, `Ordinary Statute 1001(3)`.
+
+For the complete reference, see [AGENTS.md](../AGENTS.md).
+
+## Key Documentation
+
+| File | Description |
+|------|-------------|
+| [docs/CONVENTIONS.md](../docs/CONVENTIONS.md) | Six core design principles and volume-to-category mapping |
+| [docs/LEGAL-NUMBERING.md](../docs/LEGAL-NUMBERING.md) | Digit-count hierarchy, conflict resolution, governance matrix |
+| [docs/FRAMEWORK-ARCHITECTURE.md](../docs/FRAMEWORK-ARCHITECTURE.md) | Modular composition model for regional charters and ordinances |
+| [docs/TRANSLATION-GUIDE.md](../docs/TRANSLATION-GUIDE.md) | Translation instructions for adapting the framework to other languages |
+| [docs/GLOSSARY.md](../docs/GLOSSARY.md) | Defined terms and their canonical definitions |
+| [AGENTS.md](../AGENTS.md) | Agent workspace guidance, full drafting rules, and operational notes |
+
 ## Document Structure
 
 `
@@ -55,7 +81,7 @@ en/
   national/
     constitution/       Constitution (Articles I-XIII)
     annexes/            Annexes A-L
-    statutes/           Statutes 1-68
+    statutes/           84 national statutes (17 organic, 67 ordinary)
     treaties/           Treaty implementation guide
     regulations.md      Executive regulations
   regional/
@@ -71,8 +97,33 @@ en/
     Governance configuration files (standard and compact)
 `
 
-The root directory also contains flat-file drafts of the national-level texts. The en/ directory is the canonical location for the structured English version.
+The `en/` directory is the canonical location for all English legal texts.
 
-## Known Issues
+## Suggested Reading Order
 
-Statute numbers 59 through 63 are referenced elsewhere in the legal text but have no drafted content. This gap is intentional. The numbers are reserved for statutes that the adopting country will need to write to fill regulatory areas that this framework intentionally leaves open. The references exist so that cross-references from other statutes and annexes remain valid once those statutes are added.
+For first-time readers, this sequence provides the best introduction to the full framework:
+
+1. **Constitution (consolidated):** [`00-full-constitution.md`](national/constitution/00-full-constitution.md): read the entire constitution in one file
+2. **This README**: understand the legal system approach and document structure
+3. **Annexes:** [`en/national/annexes/`](national/annexes/): detailed implementation frameworks that flesh out constitutional provisions
+4. **Numbering system:** [`docs/LEGAL-NUMBERING.md`](../docs/LEGAL-NUMBERING.md): understand how the digit-count hierarchy works
+5. **Statutes:** [`en/national/statutes/`](national/statutes/): browse by subject area (7 volumes)
+6. **Model regional and local legislation:** [`en/regional/`](regional/) and [`en/local/`](local/): see how subnational governance works in practice
+7. **Generate PDFs** for offline review (see below)
+
+## Generating PDFs
+
+The framework includes a build script that converts all Markdown sources to print-ready PDFs.
+
+```powershell
+# Generate all PDFs (consolidated + per-group)
+pwsh -File tools/build-pdfs.ps1
+
+# Generate only the consolidated single-file PDF
+pwsh -File tools/build-pdfs.ps1 -Target consolidated
+
+# Clean (remove all generated PDFs)
+pwsh -File tools/build-pdfs.ps1 -Target clean
+```
+
+Requires pandoc 3.0+ and typst 0.10+ (or xelatex as an alternative). Output goes to `output/en/files/`. See [`output/README.md`](../output/README.md) for the full list of generated files.
