@@ -1,10 +1,10 @@
-# Local Ordinance 01005: Local Services Transition
+# local Ordinance 01005: local Services Transition
 
 > Part of the Libertarian Legal Framework. See [en/README.md](../../../README.md) for the full document set.
 
 <!--
-  Code Level: Local Ordinance (5-digit)
-  Local Ordinance: 01005
+  Code Level: local Ordinance (5-digit)
+  local Ordinance: 01005
   Language: en
   File: en/local/model-ordinances/01005-local-services-transition.md
   Source: local-draft.md (split)
@@ -12,7 +12,7 @@
 
 ### Section 1: Transition Planning
 
-(a) The Local Authority shall carry out the transition of government services to private provision. The transition shall follow the timelines in the Transitional and Miscellaneous Provisions Act (Statute 7002). Fire protection shall comply with Constitution, Article 5(7). All other services shall comply with Constitution, Article 5(1) and Constitution, Article 12(8).
+(a) The Local Authority shall carry out the transition of government services to private provision. The transition shall follow the timelines in the Transitional and Miscellaneous Provisions Act (Ordinary Statute 7002). Fire protection shall comply with Constitution, Article 5(7). All other services shall comply with Constitution, Article 5(1) and Constitution, Article 12(8).
 
 (b) The Local Authority shall publish a transition plan within ninety days of the start of each fiscal year. The plan shall list every service scheduled for transition during the following twenty-four months. The plan shall state the target completion date for each service and the chosen private delivery method.
 
@@ -20,7 +20,7 @@
 
 | Service group | Governing rule |
 |---|---|
-| waste management | the timelines and procedures established by the Waste Management and Circular Economy Act (Statute 6006) |
+| waste management | the timelines and procedures established by the Waste Management and Circular Economy Act (Ordinary Statute 6006) |
 | fire protection | the timelines and procedures established by Constitution, Article 5(7) |
 | other services that the private sector can provide | Constitution, Article 5(1) and Constitution, Article 12(8) |
 
@@ -38,20 +38,20 @@
 
 (b) The inventory shall be completed not later than one hundred twenty days before the scheduled transition date for the service. The inventory shall be signed by the chief financial officer of the Local Authority and shall be published in the official public register.
 
-(c) For each asset with a carrying value exceeding five thousand dollars, the Local Authority shall obtain an independent valuation from a qualified valuer. The valuer shall be selected through the electronic procurement system described in Section 3 of the Procurement and Public Administration Act (Statute 7001).
+(c) For each asset with a carrying value exceeding ten percent of the median annual national income, the Local Authority shall obtain an independent valuation from a qualified valuer. The valuer shall be selected through the electronic procurement system described in Ordinary Statute 7001(3).
 
 (d) If two independent valuations of the same asset differ by more than fifteen percent, the Local Authority shall obtain a third valuation. The Local Authority shall then use the median of the three valuations as the official valuation.
 
-(e) No person who has served as a Local Authority official or senior employee within the preceding five years shall act as the valuer for any asset covered by this Section. No immediate family member of such a person shall act as valuer.
+(e) No Person who has served as a Local Authority official or senior employee within the preceding five years shall act as the valuer for any asset covered by this Section. No immediate family member of such a Person shall act as valuer.
 
 ### Section 3: Asset Disposition
 
 | Matter | Rule |
 |---|---|
-| disposition method | assets used for services subject to mandatory privatization shall be sold or leased to private operators through competitive tender conducted through the electronic procurement system described in Statute 7001(3) |
+| disposition method | assets used for services subject to mandatory privatization shall be sold or leased to private operators through competitive tender conducted through the electronic procurement system described in Ordinary Statute 7001(3) |
 | covered assets | vehicles, equipment, and buildings |
-| use of proceeds | proceeds shall be applied to the reduction of Local debt or to one-time distributions to residents |
-| prohibited use | proceeds shall not be used to fund ongoing Local operations |
+| use of proceeds | proceeds shall be applied to the reduction of local debt or to one-time distributions to residents |
+| prohibited use | proceeds shall not be used to fund ongoing local operations |
 | records | every disposition shall be recorded in the public register within five business days of completion |
 
 ### Section 4: Public School Disposition
@@ -70,7 +70,7 @@
 |---|---|
 | severance payment | not less than one month of base salary for each full year of service, up to a maximum of twelve months |
 | notice period | not less than ninety days written notice before the effective date of separation |
-| retraining allowance | not less than five thousand dollars for approved vocational or professional retraining |
+| retraining allowance | not less than ten percent of the median annual national income for approved vocational or professional retraining |
 | placement assistance | access to a placement service for a period of not less than six months |
 
 (b) The incoming private operator shall offer employment to every transitioning employee who wishes to continue performing the same or substantially similar work. The offer shall preserve the base salary and accrued seniority of the employee as of the transition date.
@@ -89,7 +89,7 @@
 
 (d) The Local Authority shall maintain a contingency reserve for every service under transition. The reserve shall be sufficient to fund substitute service for a period of not less than ninety days. The reserve shall be held in a restricted account and shall not be used for any other purpose.
 
-(e) For fire protection services, the continuity rules of Constitution, Article 5(7) and the Transitional and Miscellaneous Provisions Act (Statute 7002) shall apply in addition to this Section.
+(e) For fire protection services, the continuity rules of Constitution, Article 5(7) and the Transitional and Miscellaneous Provisions Act (Ordinary Statute 7002) shall apply in addition to this Section.
 
 ### Section 7: Public Consultation
 
@@ -115,15 +115,15 @@
 
 ### Section 9: Relationship to Other Law
 
-(a) This Ordinance is adopted under Constitution, Article 5 and Constitution, Article 6(9). This Ordinance is subordinate to the Constitution. This Ordinance is also subordinate to the Transitional and Miscellaneous Provisions Act (Statute 7002) and to the Procurement and Public Administration Act (Statute 7001).
+(a) This Ordinance is adopted under Constitution, Article 5 and Constitution, Article 6(9). This Ordinance is subordinate to the Constitution. This Ordinance is also subordinate to the Transitional and Miscellaneous Provisions Act (Ordinary Statute 7002) and to the Procurement and Public Administration Act (Ordinary Statute 7001).
 
-(b) Where any provision of this Ordinance conflicts with Statute 7002 or Statute 7001, the statute shall prevail. Where any provision of this Ordinance conflicts with another Local Ordinance, this Ordinance shall prevail for matters concerning service transition.
+(b) Where any provision of this Ordinance conflicts with Ordinary Statute 7002 or Ordinary Statute 7001, the statute shall prevail. Where any provision of this Ordinance conflicts with another local Ordinance, this Ordinance shall prevail for matters concerning service transition.
 
-(c) Nothing in this Ordinance shall be construed to impair any obligation of contract existing before the effective date of a transition. The savings rules of Statute 7002 shall apply.
+(c) Nothing in this Ordinance shall be construed to impair any obligation of contract existing before the effective date of a transition. The savings rules of Ordinary Statute 7002 shall apply.
 
-(d) The electronic procurement rules of Statute 7001(3) shall govern every tender and procurement action under this Ordinance. The Local Authority shall publish every award and amendment in the procurement system within five business days of finalization.
+(d) The electronic procurement rules of Ordinary Statute 7001(3) shall govern every tender and procurement action under this Ordinance. The Local Authority shall publish every award and amendment in the procurement system within five business days of finalization.
 
-(e) No provision of this Ordinance shall be construed to authorize any privatization that Statute 7002 prohibits. No provision of this Ordinance shall be construed to delay any privatization that Statute 7002 requires.
+(e) No provision of this Ordinance shall be construed to authorize any privatization that Ordinary Statute 7002 prohibits. No provision of this Ordinance shall be construed to delay any privatization that Ordinary Statute 7002 requires.
 
 ### Section 10: Review
 

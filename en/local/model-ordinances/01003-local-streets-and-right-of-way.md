@@ -1,10 +1,10 @@
-# Local Ordinance 01003: Local Streets and Right-of-Way
+# local Ordinance 01003: local Streets and Right-of-Way
 
 > Part of the Libertarian Legal Framework. See [en/README.md](../../../README.md) for the full document set.
 
 <!--
-  Code Level: Local Ordinance (5-digit)
-  Local Ordinance: 01003
+  Code Level: local Ordinance (5-digit)
+  local Ordinance: 01003
   Language: en
   File: en/local/model-ordinances/01003-local-streets-and-right-of-way.md
   Source: local-draft.md (split)
@@ -12,22 +12,22 @@
 
 ### Section 1: Street Classification and Inventory
 
-(a) The Local Authority shall maintain a public inventory of all streets, sidewalks, access roads, and pedestrian pathways within Local boundaries, as established by Annex 10(3), item (b). The inventory shall record the classification, surface type, length, and responsible maintenance operator for each street. The inventory shall be updated not less than once per year.
+(a) The Local Authority shall maintain a public inventory of all streets, sidewalks, access roads, and pedestrian pathways within local boundaries, as established by Annex 10(3), item (b). The inventory shall record the classification, surface type, length, and responsible maintenance operator for each street. The inventory shall be updated not less than once per year.
 
-(b) Streets within Local boundaries shall be classified as follows:
+(b) Streets within local boundaries shall be classified as follows:
 
 | Class | Description | Maintenance Lead |
 |---|---|---|
-| local access street | low-volume street serving adjacent properties | private operator under contract |
+| local access street | low-volume street serving adjacent Properties | private operator under contract |
 | collector street | street linking local access streets to higher-order roads | private operator under contract |
 | pedestrian way | sidewalk, path, or lane closed to motor vehicles | adjacent owner or private operator |
 | private road | road on private Property not dedicated to public use | the owner of the Property |
 
-(c) Inter-city roads and limited-access highways are subject to mandatory privatization under Article 5 of the Constitution. They are not the responsibility of the Local Authority. The Local Authority shall not maintain, finance, or regulate those facilities.
+(c) Inter-city roads and limited-access highways are subject to mandatory privatization under Constitution, Article 5. They are not the responsibility of the Local Authority. The Local Authority shall not maintain, finance, or regulate those facilities.
 
 ### Section 2: Maintenance Standards
 
-(a) Local streets shall be maintained by private operators under contract with the Local Authority. Contracts shall be awarded through competitive tender open to all qualified bidders. The award shall go to the lowest qualified bidder.
+(a) local streets shall be maintained by private operators under contract with the Local Authority. Contracts shall be awarded through competitive tender open to all qualified bidders. The award shall go to the lowest qualified bidder.
 
 (b) Each maintenance contract shall specify objective, measurable performance standards. The standards shall address surface defects, drainage function, signage condition, and response times for hazards. Minimum contract standards shall include the following:
 
@@ -38,7 +38,7 @@
 | drainage | clearing of blocked drainage within forty-eight hours of notification |
 | snow and ice | treatment of affected streets within twelve hours of accumulation |
 
-(c) Funding for street maintenance shall come from user fees, parking charges where applicable, and the Local share of national tax revenue. No maintenance contract shall be subsidized from general national taxation.
+(c) Funding for street maintenance shall come from user fees, parking charges where applicable, and the local share of national tax revenue. No maintenance contract shall be subsidized from general national taxation.
 
 (d) The Local Authority shall inspect each maintained street not less than twice per year. The Authority shall publish the inspection results in a public registry.
 
@@ -70,7 +70,7 @@
 
 (c) The Local Authority may charge market rates for on-street parking where demand exceeds supply. Parking revenue shall first cover the cost of parking enforcement and signage. Any surplus shall fund local street maintenance.
 
-(d) No person shall obstruct a local street, sidewalk, or pedestrian way without a permit. Temporary obstruction for loading, delivery, or construction may be permitted for periods not exceeding forty-eight hours.
+(d) No Person shall obstruct a local street, sidewalk, or pedestrian way without a permit. Temporary obstruction for loading, delivery, or construction may be permitted for periods not exceeding forty-eight hours.
 
 ### Section 5: Street Lighting
 
@@ -79,38 +79,38 @@
 | Model | Rule |
 |---|---|
 | private operator | a private operator under contract financed by a local lighting charge |
-| beneficiary funding | property owners on a street may fund lighting through a voted street lighting district |
+| beneficiary funding | Property owners on a street may fund lighting through a voted street lighting district |
 | developer obligation | new subdivisions shall install lighting at the developer's expense as a condition of approval |
 
-(b) Any local lighting charge shall be approved by a majority of the affected property owners voting in a public meeting. The charge shall appear as a separate line on the billing statement. It shall not exceed the documented cost of the lighting service.
+(b) Any local lighting charge shall be approved by a majority of the affected Property owners voting in a public meeting. The charge shall appear as a separate line on the billing statement. It shall not exceed the documented cost of the lighting service.
 
 (c) Street lighting shall meet the illumination standards published by the Scientific Authority. Lights shall be directed downward to minimize light trespass onto adjacent Property.
 
 ### Section 6: Sidewalks and Pathways
 
-(a) The Local Authority shall maintain an inventory of sidewalks and pedestrian pathways. New sidewalks shall be constructed where pedestrian traffic is expected to exceed two hundred persons per day based on the most recent census of pedestrian movement.
+(a) The Local Authority shall maintain an inventory of sidewalks and pedestrian pathways. New sidewalks shall be constructed where pedestrian traffic is expected to exceed two hundred Persons per day based on the most recent census of pedestrian movement.
 
-(b) Construction and maintenance of a sidewalk adjacent to a parcel shall be the responsibility of the property owner. The owner may engage any qualified contractor. The Local Authority shall not impose a sole-source requirement.
+(b) Construction and maintenance of a sidewalk adjacent to a parcel shall be the responsibility of the Property owner. The owner may engage any qualified contractor. The Local Authority shall not impose a sole-source requirement.
 
 (c) Where an owner fails to maintain an adjacent sidewalk in a safe condition, the Local Authority shall give written notice. The notice shall allow thirty days for repair. If the owner does not complete the repair within thirty days, the Local Authority may perform the repair and bill the owner. The bill shall become a lien on the Property if unpaid for ninety days.
 
-(d) Sidewalks shall meet the minimum width and gradient standards for accessibility published by the Scientific Authority. No person shall obstruct a sidewalk with permanent fixtures, signs, or plantings that reduce the clear path below the minimum width.
+(d) Sidewalks shall meet the minimum width and gradient standards for accessibility published by the Scientific Authority. No Person shall obstruct a sidewalk with permanent fixtures, signs, or plantings that reduce the clear path below the minimum width.
 
 ### Section 7: Naming and Addressing
 
 | Matter | Rule |
 |---|---|
-| assignment | the Local Authority shall assign street names and property numbers for identification and emergency response |
+| assignment | the Local Authority shall assign street names and Property numbers for identification and emergency response |
 | naming system | street naming and numbering shall follow a logical and consistent system |
-| display duty | property owners shall display the assigned number in a visible location |
-| duplication bar | no new street name shall duplicate or closely resemble an existing name within Local boundaries |
+| display duty | Property owners shall display the assigned number in a visible location |
+| duplication bar | no new street name shall duplicate or closely resemble an existing name within local boundaries |
 
 ### Section 8: Dispute Resolution, Relationship to Other Law, and Review
 
-(a) A dispute between a property owner and the Local Authority over street classification, maintenance charges, or right-of-way permits shall first be referred to mediation. Mediation shall be conducted under the Civil Procedure Act (Statute 2001). Either party may escalate to the courts if mediation does not resolve the dispute within sixty days.
+(a) A dispute between a Property owner and the Local Authority over street classification, maintenance charges, or right-of-way permits shall first be referred to mediation. Mediation shall be conducted under the Civil Procedure Act (Ordinary Statute 2001). Either party may escalate to the courts if mediation does not resolve the dispute within sixty days.
 
-(b) A dispute between two or more utilities competing for access to the right-of-way shall be resolved under the Transport, Maritime and Aviation Act (Statute 7005).
+(b) A dispute between two or more utilities competing for access to the right-of-way shall be resolved under the Transport, Maritime and Aviation Act (Ordinary Statute 7005).
 
-(c) This Ordinance shall be read together with the Transport, Maritime and Aviation Act (Statute 7005), the Civil Procedure Act (Statute 2001), and Article 5 of the Constitution. Where a conflict exists, the higher instrument in the legal hierarchy under Annex 10(2) shall prevail.
+(c) This Ordinance shall be read together with the Transport, Maritime and Aviation Act (Ordinary Statute 7005), the Civil Procedure Act (Ordinary Statute 2001), and Constitution, Article 5. Where a conflict exists, the higher instrument in the legal hierarchy under Annex 10(2) shall prevail.
 
 (d) The Local Authority shall review this Ordinance not less than once every five years. The review shall consider maintenance performance, permit processing times, and the adequacy of the street inventory. The Authority shall publish the review and shall propose amendments where required.
