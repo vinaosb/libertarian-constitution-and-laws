@@ -183,7 +183,7 @@ A healthcare provider licensed by a recognized authority of another jurisdiction
 
 ## Water Supply Module
 
-> Parameterized module for water supply service delivery. Sources: Regional Act 01004 and Local Ordinance 01007.
+> Parameterized module for water supply service delivery. Sources: Regional Act 01004 and local Ordinance 01007.
 
 ### Section 1. Private Franchise
 
@@ -227,7 +227,7 @@ The operator shall not disconnect supply for non-payment without notice and an o
 
 ## Waste Collection Module
 
-> Parameterized module for waste collection service delivery. Source: Local Ordinance 01002.
+> Parameterized module for waste collection service delivery. Source: local Ordinance 01002.
 
 ### Section 1. Private Collection
 
@@ -249,7 +249,7 @@ The authority shall maintain a public registry of licensed waste facilities with
 
 ### Section 4. Illegal Dumping
 
-Any Person who dumps waste in a location other than a licensed facility shall be liable for the full cost of remediation. The authority may impose a penalty of monetary penalty proportionate to environmental harm per violation. Each day of continued dumping constitutes a separate violation.
+Any Person who dumps waste in a location other than a licensed facility shall be liable for the full cost of remediation. The authority shall impose a civil penalty of not less than one tenth and not more than five times the median annual national income for each violation. Each day of continued dumping constitutes a separate violation.
 
 ### Section 5. Transitional Subsidy
 
@@ -259,7 +259,7 @@ During the transitional period established by Statute 6006, Section 3(c), the au
 
 ## Fire Response Module
 
-> Parameterized module for fire and emergency response service delivery. Sources: Regional Act 01005 and Local Ordinance 01004.
+> Parameterized module for fire and emergency response service delivery. Sources: Regional Act 01005 and local Ordinance 01004.
 
 ### Section 1. Private Fire Companies
 
@@ -293,7 +293,7 @@ The administering council shall maintain a regional wildfire risk map, updated a
 
 During the transitional period under Constitution, Article 5(7), the authority may run a transitional fire service. This authority ends when private coverage reaches eighty percent of the population.
 
-The transitional fire service shall be funded from the local land value fee authorized by Annex 10(5). The service shall be reduced annually as private coverage expands. Operational services shall be contracted to private providers where feasible.
+The transitional fire service shall be funded from the local land value fee authorized by Annex 10(5). The service shall be reduced annually as private coverage expands. Operational services shall be contracted to private providers when at least one private provider is available.
 
 The authority shall publish an annual report on the percentage of the population covered by private fire companies and shall report that percentage to the Audit Office.
 
@@ -351,17 +351,17 @@ User fees, including tolls, shall be published in advance and applied uniformly 
 
 | Service | Standard (3-Level) | Compact (2-Level) | Notes |
 |---------|-------------------|------------------|-------|
-| Education | Regional (framework) + Local (delivery) | National (framework) + Local (delivery) | Local always handles delivery |
-| Healthcare | Regional (framework) + Local (delivery) | National (framework) + Local (delivery) | Local always handles delivery |
-| Water Supply | Regional (framework) + Local (delivery) | National (framework) + Local (delivery) | Watershed management differs |
-| Waste Collection | Local | Local | Not redistributed in compact |
-| Fire Response | Regional (coordination) + Local (response) | Local (full) | Regional mutual aid absorbed |
-| Transport Coordination | Regional (coordination) | National (framework) + Local (delivery) | Inter-municipal routes differ |
+| Education | Regional (framework) + local (delivery) | National (framework) + local (delivery) | local always handles delivery |
+| Healthcare | Regional (framework) + local (delivery) | National (framework) + local (delivery) | local always handles delivery |
+| Water Supply | Regional (framework) + local (delivery) | National (framework) + local (delivery) | Watershed management differs |
+| Waste Collection | local | local | Not redistributed in compact |
+| Fire Response | Regional (coordination) + local (response) | local (full) | Regional mutual aid absorbed |
+| Transport Coordination | Regional (coordination) | National (framework) + local (delivery) | Inter-municipal routes differ |
 
 ### Notes
 
-In the standard configuration, three levels of government exist: national, regional, and local. Regional government provides a coordination and framework role for services that cross local boundaries. Local government handles direct service delivery.
+In the standard configuration, three levels of government exist: national, regional, and local. Regional government provides a coordination and framework role for services that cross local boundaries. local government handles direct service delivery.
 
-In the compact configuration, two levels exist: national and local. Regional framework functions are absorbed by the national level. Local delivery functions remain unchanged. Services that were purely local in the standard configuration remain local in the compact configuration.
+In the compact configuration, two levels exist: national and local. Regional framework functions are absorbed by the national level. local delivery functions remain unchanged. Services that were purely local in the standard configuration remain local in the compact configuration.
 
 The compact configuration does not create new powers for the national government over local delivery. National framework functions are limited to coordination across local boundaries where the regional level previously performed that role.

@@ -12,21 +12,21 @@
 
 ### Section 1: Purpose
 
-(a) This Act coordinates water management across Local boundaries within a single watershed. It complements the Water Rights, Watershed, and Wetlands Act (Statute 6002). It establishes regional procedures for watershed coordination, water quality monitoring, water rights administration, drought management, inter-regional coordination, and dispute resolution.
+(a) This Act coordinates water management across local boundaries within a single watershed. It complements the Water Rights, Watershed, and Wetlands Act (Ordinary Statute 6002). It establishes regional procedures for watershed coordination, water quality monitoring, water rights administration, drought management, inter-regional coordination, and dispute resolution.
 
-(b) This Act enables the Regional Council to perform coordinating functions that individual Local Authorities cannot perform alone because a watershed crosses Local boundaries. No single Local Authority can manage water resources that extend beyond its jurisdiction. The Regional Council fills this gap through coordination, not through ownership or control of water rights.
+(b) This Act enables the Regional Council to perform coordinating functions that individual local Authorities cannot perform alone because a watershed crosses local boundaries. No single Local Authority can manage water resources that extend beyond its jurisdiction. The Regional Council fills this gap through coordination, not through ownership or control of water rights.
 
-(c) This Act is based on the principle that water rights are property rights under Article 1, Section 1(j) of the Constitution. The Regional Council shall not expropriate, diminish, or reallocate a water right. It shall not impose a restriction on the use of land or water that would constitute a regulatory taking under Article 6, Section 10 of the Constitution without just compensation.
+(c) This Act is based on the principle that water rights are Property rights under Constitution, Article 1(1)(j). The Regional Council shall not expropriate, diminish, or reallocate a water right. It shall not impose a restriction on the use of land or water that would constitute a regulatory taking under Constitution, Article 6(10) without just compensation.
 
 (d) This Act respects the non-aggression principle. No Person shall be required to reduce a lawful water use except as expressly provided in this Act. Water management decisions under this Act shall be transparent and based on published scientific evidence. A decision that is not based on published scientific evidence is void.
 
 (e) This Act is based on the principle of subsidiarity. The Regional Council shall perform only those functions that cannot be performed effectively by a single Local Authority. A function that can be performed by a Local Authority shall remain with that Local Authority.
 
-(f) Nothing in this Act creates a right to water. Water rights arise under Article 1, Section 1(j) of the Constitution and under Statute 6002. This Act provides the administrative framework for the exercise of those rights within a watershed context.
+(f) Nothing in this Act creates a right to water. Water rights arise under Constitution, Article 1(1)(j) and under Ordinary Statute 6002. This Act provides the administrative framework for the exercise of those rights within a watershed context.
 
 ### Section 2: Watershed Coordination
 
-(a) The Regional Council shall coordinate the application of Statute 6002 across Local boundaries within the region.
+(a) The Regional Council shall coordinate the application of Ordinary Statute 6002 across local boundaries within the region.
 
 (b) Watershed boundary designation.
 
@@ -34,11 +34,11 @@
 
 (2) The map shall be published in a public registry. The Regional Council shall review the map every ten years. It shall update the map after a significant hydrological change.
 
-(3) A watershed boundary designated under this subsection is a reference boundary for coordination purposes. It does not create, modify, or extinguish any property right. It does not impose any restriction on the use of land within the watershed.
+(3) A watershed boundary designated under this subsection is a reference boundary for coordination purposes. It does not create, modify, or extinguish any Property right. It does not impose any restriction on the use of land within the watershed.
 
 (c) Scientific Authority role.
 
-(1) The Scientific Authority under Statute 6001, Section 5, as supplemented under Statute 6002, Section 11, shall provide the science for regional water management decisions under this Act. The Scientific Authority serves in an advisory capacity. It is not a decision-making body for the purposes of this Act.
+(1) The Scientific Authority under Ordinary Statute 6001(5), as supplemented under Ordinary Statute 6002(11), shall provide the science for regional water management decisions under this Act. The Scientific Authority serves in an advisory capacity. It is not a decision-making body for the purposes of this Act.
 
 (2) The Scientific Authority shall publish written opinions on matters referred to it by the Regional Council. The opinions shall include the scientific basis for each finding. The opinions shall be published in a public registry within thirty days of issuance.
 
@@ -46,11 +46,11 @@
 
 (d) Aquifer recharge area protection.
 
-(1) Within a designated aquifer recharge area under Statute 6002, Section 7, the non-aggression principle governs the use of land. A landowner may use the land for any Peaceful Activity. The landowner may do so even if the use reduces recharge to the underlying aquifer.
+(1) Within a designated aquifer recharge area under Ordinary Statute 6002(7), the non-aggression principle governs the use of land. A landowner may use the land for any Peaceful Activity. The landowner may do so even if the use reduces recharge to the underlying aquifer.
 
 (2) A landowner bears strict liability only where the use creates a demonstrable contamination pathway to the aquifer and causes Quantifiable Harm to an overlying landowner's groundwater rights. A demonstrable contamination pathway exists where the Scientific Authority determines, on the basis of published hydrogeological evidence, that a specific land use on a specific site creates a probable route for a hazardous substance to reach the aquifer.
 
-(3) The Regional Council shall maintain a public map of designated aquifer recharge areas within the region for reference purposes. The Regional Council shall not designate an aquifer recharge area. Designation is a national function under Statute 6002.
+(3) The Regional Council shall maintain a public map of designated aquifer recharge areas within the region for reference purposes. The Regional Council shall not designate an aquifer recharge area. Designation is a national function under Ordinary Statute 6002.
 
 (e) Environmental flow maintenance.
 
@@ -62,7 +62,7 @@
 
 (f) Inter-basin transfer review.
 
-(1) The Regional Council shall review each application for an inter-basin transfer permit under Statute 6002, Section 8. The review shall include a published scientific assessment of ecological impact prepared by the Scientific Authority. The assessment shall address the volume of water relative to the environmental flow, the impact on aquatic species, the impact on downstream rights holders, the impact on aquifer recharge, and the cumulative impact of all transfers.
+(1) The Regional Council shall review each application for an inter-basin transfer permit under Ordinary Statute 6002(8). The review shall include a published scientific assessment of ecological impact prepared by the Scientific Authority. The assessment shall address the volume of water relative to the environmental flow, the impact on aquatic species, the impact on downstream rights holders, the impact on aquifer recharge, and the cumulative impact of all transfers.
 
 (2) The Regional Council shall open a public comment period of ninety days after publication of the scientific assessment. Any Person may submit written comments. The Regional Council shall publish all comments in a public registry.
 
@@ -102,13 +102,13 @@
 
 (2) Reports shall be published in machine-readable format. Where feasible, the Regional Council shall provide a real-time data feed from each monitoring station accessible to the public without charge.
 
-(e) Laboratory accreditation. All chemical and biological analyses under this Section shall be performed by a laboratory accredited under the Conformity Assessment and Accreditation Act (Statute 3010). The Regional Council shall maintain a public list of accredited laboratories and shall update it annually.
+(e) Laboratory accreditation. All chemical and biological analyses under this Section shall be performed by a laboratory accredited under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010). The Regional Council shall maintain a public list of accredited laboratories and shall update it annually.
 
 (f) Data admissibility.
 
-(1) Monitoring data collected under this Section shall be admissible as evidence in any judicial or arbitral proceeding, including proceedings under Statute 6002 or Article 1 of the Constitution.
+(1) Monitoring data collected under this Section shall be admissible as evidence in any judicial or arbitral proceeding, including proceedings under Ordinary Statute 6002 or Constitution, Article 1.
 
-(2) The data shall be admissible without the testimony of the person who collected the sample, provided that the laboratory is accredited under subsection (e) and the chain of custody is documented.
+(2) The data shall be admissible without the testimony of the Person who collected the sample, provided that the laboratory is accredited under subsection (e) and the chain of custody is documented.
 
 ### Section 4: Water Rights Administration
 
@@ -126,7 +126,7 @@
 
 (c) Priority administration.
 
-(1) The priority of water rights shall be administered on the principle of first in time, first in right, as established by Statute 6002, Section 3.
+(1) The priority of water rights shall be administered on the principle of first in time, first in right, as established by Ordinary Statute 6002(3).
 
 (2) The Regional Council shall publish a priority list for each water body, ranking each registered right by priority date. The list shall be updated within thirty days of any change to the registry.
 
@@ -134,7 +134,7 @@
 
 (d) Transfer procedures.
 
-(1) A water right may be sold, leased, or bequeathed in accordance with Statute 6002, Section 3(e). The transfer shall be registered with the Regional Council within thirty days of the effective date.
+(1) A water right may be sold, leased, or bequeathed in accordance with Ordinary Statute 6002(3)(e). The transfer shall be registered with the Regional Council within thirty days of the effective date.
 
 (2) No approval by the Regional Council is required for the transfer of a water right that is appurtenant to land and transferred together with the land. The Regional Council shall update the registry within five business days of receiving a properly documented transfer notice.
 
@@ -162,7 +162,7 @@
 
 (c) Mandatory curtailment.
 
-(1) The Regional Council shall not order mandatory curtailment except during a declared emergency under Constitution, Article 9. A drought condition shall constitute a natural disaster for the purposes of Article 9, Section 1(a), when the Regional Council certifies that the objective indicators show the critical threshold has been met.
+(1) The Regional Council shall not order mandatory curtailment except during a declared emergency under Constitution, Article 9. A drought condition shall constitute a natural disaster for the purposes of Constitution, Article 9(1)(a), when the Regional Council certifies that the objective indicators show the critical threshold has been met.
 
 (2) The declaration shall specify the geographic area, the hydrological basis including the indicator values that triggered it, the duration not exceeding ninety days, and the specific rights subject to curtailment.
 
@@ -174,7 +174,7 @@
 
 (2) Fair market value shall be determined by independent appraisal. The appraiser shall be selected by agreement between the Regional Council and the affected holder. If the parties cannot agree on an appraiser within thirty days, each party shall select one, and the two shall select a third.
 
-(3) Compensation shall be paid within ninety days of the end of the curtailment period. Where curtailment exceeds thirty consecutive days, interim payments shall be made monthly. A holder who accepts compensation waives any claim for a regulatory taking under Article 6, Section 10 of the Constitution arising from the same curtailment.
+(3) Compensation shall be paid within ninety days of the end of the curtailment period. Where curtailment exceeds thirty consecutive days, interim payments shall be made monthly. A holder who accepts compensation waives any claim for a regulatory taking under Constitution, Article 6(10) arising from the same curtailment.
 
 ### Section 6: Inter-Regional Coordination
 
@@ -182,11 +182,11 @@
 
 (1) Where a watershed crosses the boundary between two or more regions, the Regional Councils of the affected regions shall coordinate through a published Watershed Coordination Agreement.
 
-(2) The Agreement shall address the sharing of monitoring data, the coordination of environmental flow determinations, the coordination of inter-basin transfer reviews, the coordination of drought management, and the procedure for amendment. The Agreement shall be consistent with Statute 6002 and with this Act.
+(2) The Agreement shall address the sharing of monitoring data, the coordination of environmental flow determinations, the coordination of inter-basin transfer reviews, the coordination of drought management, and the procedure for amendment. The Agreement shall be consistent with Ordinary Statute 6002 and with this Act.
 
 (3) The Agreement shall be published in a public registry in each affected region and shall be reviewed every five years.
 
-(b) Dispute resolution. A dispute between two or more Regional Councils arising from a shared watershed shall be resolved by arbitration under the Civil Procedure Act (Statute 2001). The arbitration shall be conducted by a panel of three arbitrators. Each Regional Council shall appoint one. The two appointed arbitrators shall select the third. The decision of the majority is binding.
+(b) Dispute resolution. A dispute between two or more Regional Councils arising from a shared watershed shall be resolved by arbitration under the Civil Procedure Act (Ordinary Statute 2001). The arbitration shall be conducted by a panel of three arbitrators. Each Regional Council shall appoint one. The two appointed arbitrators shall select the third. The decision of the majority is binding.
 
 (c) No superior regional authority.
 
@@ -194,13 +194,13 @@
 
 (2) A Regional Council may request action by another Regional Council. The requested Regional Council may accept or reject the request. It shall publish a written response within sixty days.
 
-(3) This subsection does not limit the authority of the National Council under Statute 6002.
+(3) This subsection does not limit the authority of the National Council under Ordinary Statute 6002.
 
 ### Section 7: Dispute Resolution
 
 (a) Private arbitration.
 
-(1) A dispute between two or more Persons concerning a water right shall be submitted to private arbitration under the Civil Procedure Act (Statute 2001). The parties shall select the arbitrator by agreement. Before arbitration, the parties shall attempt mediation. Mediation shall be voluntary.
+(1) A dispute between two or more Persons concerning a water right shall be submitted to private arbitration under the Civil Procedure Act (Ordinary Statute 2001). The parties shall select the arbitrator by agreement. Before arbitration, the parties shall attempt mediation. Mediation shall be voluntary.
 
 (2) If the parties cannot agree on an arbitrator within thirty days, either party may petition the Regional Administrative Court to appoint an arbitrator from a list maintained by the Regional Council. The arbitration decision is binding. A party may appeal to the Regional Administrative Court on the grounds that the arbitrator exceeded authority or that the decision is contrary to this Act.
 
@@ -210,13 +210,13 @@
 
 ### Section 8: Relationship to Other Law
 
-(a) This Act implements the coordinating functions of the Regional Council under the Water Rights, Watershed, and Wetlands Act (Statute 6002). It supplements, and does not replace, the provisions of Statute 6002. Where a conflict exists between this Act and Statute 6002, Statute 6002 shall prevail.
+(a) This Act implements the coordinating functions of the Regional Council under the Water Rights, Watershed, and Wetlands Act (Ordinary Statute 6002). It supplements, and does not replace, the provisions of Ordinary Statute 6002. Where a conflict exists between this Act and Ordinary Statute 6002, Ordinary Statute 6002 shall prevail.
 
 (b) Water quality under this Act shall conform to the standards in Regulations 600201 through 600204. Regulation 600201 establishes ambient water quality standards. Regulation 600204 establishes environmental flow determination. This Act does not modify any standard or determination made under those regulations.
 
-(c) Agricultural environmental standards are governed by the Agricultural Environmental Standards Act (Statute 6008). Agricultural water use shall comply with both this Act and Statute 6008. Where the requirements overlap, the more specific requirement shall govern.
+(c) Agricultural environmental standards are governed by the Agricultural Environmental Standards Act (Ordinary Statute 6008). Agricultural water use shall comply with both this Act and Ordinary Statute 6008. Where the requirements overlap, the more specific requirement shall govern.
 
-(d) This Act operates under the authority of Constitution, Article 5. The coordination of watershed management across Local boundaries is a collective function authorized by Article 5. The Regional Council shall not perform a function under this Act that exceeds the limits of Article 5.
+(d) This Act operates under the authority of Constitution, Article 5. The coordination of watershed management across local boundaries is a collective function authorized by Article 5. The Regional Council shall not perform a function under this Act that exceeds the limits of Article 5.
 
 (e) This Act shall not be construed to limit the Property rights protected by Constitution, Article 1. The powers granted to the Regional Council are limited to those expressly stated herein. No implied power shall be inferred.
 

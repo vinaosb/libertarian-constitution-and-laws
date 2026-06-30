@@ -12,7 +12,7 @@
 
 ### Section 1: Purpose
 
-This Act applies Organic Statute 703 within the region. It administers the healthcare savings account system. It coordinates the safety net for indigent persons. It coordinates emergency medical services.
+This Act applies Organic Statute 703 within the region. It administers the healthcare savings account system. It coordinates the safety net for indigent Persons. It coordinates emergency medical services.
 
 The regional government does not provide healthcare directly. It does not operate hospitals, clinics, or employ physicians. Instead, it performs the administrative functions that private markets cannot perform alone. These functions include maintaining the savings account infrastructure, verifying eligibility for the safety net, and coordinating emergency response logistics across local boundaries.
 
@@ -28,13 +28,13 @@ The non-aggression principle requires that the state not initiate force against 
 
 (c) **Contribution calculation.** Contributions shall be calculated as a percentage of the account holder's taxable income. The percentage and the income brackets shall be those set by Organic Statute 703. The Regional Council shall not alter the contribution rate or the brackets. It shall remit contributions to the assigned fund manager within ten business days of receipt. Contributions shall be deducted at source by employers or, for self-employed Persons, remitted quarterly with the tax filing. The Regional Council shall maintain a reconciliation system that matches contributions received against the contribution schedule for each account holder. Any discrepancy shall be investigated within thirty days.
 
-(d) **Fund manager requirements.** Each fund manager shall be accredited under Ordinary Statute 3010. The Regional Council shall maintain a public list of accredited fund managers. The list shall specify the investment options each manager offers, the fees charged, and the historical rate of return for each option over the preceding five years. The Regional Council shall not limit the number of accredited fund managers. Account holders shall select their own fund manager from the list. A fund manager shall maintain minimum capital reserves equal to five percent of total assets under management. A fund manager shall process withdrawal requests within five business days. A fund manager that fails to meet capital reserve requirements shall be suspended from accepting new accounts until reserves are restored. The Regional Council shall monitor fund manager compliance quarterly.
+(d) **Fund manager requirements.** Each fund manager shall be accredited under Ordinary Statute 3010. The Regional Council shall maintain a public list of accredited fund managers. The list shall specify the investment options each manager offers, the fees charged, and the historical rate of return for each option over the preceding five years. The Regional Council shall not limit the number of accredited fund managers. Account holders shall select their own fund manager from the list. A fund manager shall segregate account-holder assets from the manager's own assets, maintain positive net equity, and maintain liquid reserves reasonably sufficient to process ordinary withdrawals and operating costs under published objective criteria. A fund manager shall process withdrawal requests within five business days. A fund manager that fails to satisfy those solvency standards shall be suspended from accepting new accounts until compliance is restored. The Regional Council shall monitor fund manager compliance quarterly.
 
 (e) **Account portability.** Healthcare savings accounts shall be portable across regional and local boundaries. A Person who moves from one region to another shall retain the existing account balance. The originating region shall transfer the account record to the receiving region within twenty business days of receiving proof of the new residency registration. The account holder shall not pay any transfer fee. The fund manager relationship shall continue uninterrupted unless the account holder elects a new manager.
 
 (f) **Withdrawal rules.** Withdrawals from a healthcare savings account shall be permitted only for the following purposes:
 
-&nbsp;&nbsp;&nbsp;&nbsp;(i) Payment for medical expenses incurred by the account holder or a dependent, as defined by Organic Statute 703. Medical expenses shall include physician fees, hospital charges, diagnostic tests, prescription pharmaceuticals, dental care, vision care, and mental health services. Cosmetic procedures shall be included only if medically necessary as certified by a licensed physician.
+&nbsp;&nbsp;&nbsp;&nbsp;(i) Payment for medical expenses incurred by the account holder or a dependent, as defined by Organic Statute 703. Medical expenses shall include physician fees, hospital charges, diagnostic tests, prescription pharmaceuticals, dental care, vision care, and mental health services. Cosmetic procedures shall be included only if medically necessary as certified by a physician holding a Recognized Qualification under Ordinary Statute 5006.
 
 &nbsp;&nbsp;&nbsp;&nbsp;(ii) Emergency medical expenses that exceed the account balance, in which case the withdrawal shall be limited to the available balance and the remainder shall be billed under Section 4.
 
@@ -42,13 +42,13 @@ The non-aggression principle requires that the state not initiate force against 
 
 Withdrawals for any other purpose shall be prohibited. The Regional Council shall not permit loans against healthcare savings account balances. Each withdrawal shall be accompanied by an itemized invoice from the provider. The invoice shall specify the service rendered, the date of service, and the amount charged. The fund manager shall verify the invoice against the account holder's withdrawal request before releasing funds.
 
-(g) The Regional Council shall publish an annual directory. The directory shall list accredited healthcare providers operating within the region. It shall list their fee schedules. It shall list their performance indicators.
+(g) The Regional Council shall publish an annual directory. The directory shall list healthcare providers qualified to practice within the territory and operating within the region. It shall list their fee schedules. It shall list their performance indicators.
 
-(h) Account holders may use their healthcare savings accounts at any accredited provider within the region. Accounts shall be portable across regional boundaries.
+(h) Account holders may use their healthcare savings accounts at any qualified provider within the region. Accounts shall be portable across regional boundaries.
 
 (i) **Audit requirements.** Each fund manager shall submit to an annual audit conducted by an independent auditor. The auditor shall be selected by the Regional Council from a panel of qualified auditors accredited under Ordinary Statute 3010. The audit shall verify that all transactions comply with the withdrawal rules in subsection (f), that fund balances are accurate, and that the manager has maintained the required reserves. The auditor shall deliver a written report to the Regional Council within sixty days of the audit date. The Regional Council shall publish the report.
 
-(j) **Fraud prevention.** All transactions on healthcare savings accounts shall use cryptographic verification. The Regional Council shall adopt transaction protocols that link each withdrawal to a specific medical provider and a specific service date. The Regional Council shall investigate any transaction flagged by the verification system within fifteen business days. A fund manager or provider found to have submitted fraudulent claims shall be removed from the accredited list and referred to the appropriate law enforcement authority.
+(j) **Fraud prevention.** All transactions on healthcare savings accounts shall use cryptographic verification. The Regional Council shall adopt transaction protocols that link each withdrawal to a specific medical provider and a specific service date. The Regional Council shall investigate any transaction flagged by the verification system within fifteen business days. A fund manager or provider found to have submitted fraudulent claims shall be removed from the public directory and referred to the appropriate law enforcement authority.
 
 (k) **Employer withholding.** Every employer operating within the region shall withhold healthcare savings account contributions from the wages of each employee. The employer shall remit withheld amounts to the Regional Council together with the employer's own matching contribution, if any is required by Organic Statute 703. The employer shall remit no later than the fifteenth day of the month following the month in which the wages were paid. An employer that fails to remit on time shall pay interest at the rate of one percent per month on the unpaid amount.
 
@@ -66,7 +66,7 @@ Withdrawals for any other purpose shall be prohibited. The Regional Council shal
 
 (d) **Recertification.** Every Person receiving safety net benefits shall recertify eligibility once per year. The Regional Council shall mail a recertification notice sixty days before the expiration date. The notice shall include a pre-filled recertification form showing the information on file. The Person shall update any changed information and return the form within sixty days. A Person who fails to recertify within the sixty-day period shall have benefits suspended. The Person may reinstate benefits by completing recertification within thirty additional days. Benefits shall be reinstated retroactively to the suspension date if the Person demonstrates good cause for the delay.
 
-(e) **Qualifying providers.** Safety net payments shall be accepted by any provider who holds a valid license or certification issued by a recognized professional body. The Regional Council shall not restrict safety net patients to a specific network of providers. Providers shall not refuse to treat safety net patients on the basis of the safety net status. A provider who refuses treatment solely on the basis of safety net status shall be reported to the Regional Council. The Regional Council shall publish a list of providers who have been found to have refused treatment on this basis.
+(e) **Qualifying providers.** Safety net payments shall be accepted by any provider who is lawfully qualified to practice within the territory, including a provider holding a Recognized Qualification under Ordinary Statute 5006 where applicable. The Regional Council shall not restrict safety net patients to a specific network of providers. Providers shall not refuse to treat safety net patients on the basis of the safety net status. A provider who refuses treatment solely on the basis of safety net status shall be reported to the Regional Council. The Regional Council shall publish a list of providers who have been found to have refused treatment on this basis.
 
 (f) **Payment rates.** The Regional Council shall negotiate payment rates with providers. The negotiated rates shall be published in the annual directory described in Section 2(g). Payment shall be on a fee-for-service basis unless the Regional Council and a specific provider agree to a capitated arrangement in writing. Capitated arrangements shall be limited to primary care services. The Regional Council shall publish the methodology used to set payment rates. The methodology shall include a comparison to average market rates for the same services in the private market. Payment rates shall be adjusted annually for inflation using the consumer price index published by the Statistical Authority.
 
@@ -84,7 +84,7 @@ Withdrawals for any other purpose shall be prohibited. The Regional Council shal
 
 (b) This coordination includes ambulance dispatch. It also includes inter-facility transfer. It does not include the operation of emergency facilities or the employment of emergency medical personnel.
 
-(c) Emergency medical services shall be provided by private operators. They may serve under contract with the Regional Council. They may also serve under contract directly with Local Authorities. A private operator may serve multiple jurisdictions under a single contract.
+(c) Emergency medical services shall be provided by private operators. They may serve under contract with the Regional Council. They may also serve under contract directly with local Authorities. A private operator may serve multiple jurisdictions under a single contract.
 
 (d) The Regional Council shall not operate ambulances directly. It shall not operate emergency facilities directly. It shall not employ emergency medical dispatchers or paramedics.
 
@@ -128,7 +128,7 @@ For non-life-threatening calls, the target shall be thirty minutes in all areas.
 
 (f) **Data standardization.** The Regional Council shall adopt a single data format for outcomes reporting. The format shall be machine-readable and shall be consistent across all providers. The Regional Council shall publish the format specification and shall update it at least every three years. Providers shall not be required to submit outcomes data in more than one format.
 
-(g) **Accuracy obligation.** A provider that knowingly publishes false or misleading outcomes data shall be liable under the fraud prevention provisions of Section 2(j) and shall be removed from the accredited provider list.
+(g) **Accuracy obligation.** A provider that knowingly publishes false or misleading outcomes data shall be liable under the fraud prevention provisions of Section 2(j) and shall be removed from the public directory.
 
 ### Section 6: Pharmaceutical Coordination
 
@@ -140,13 +140,13 @@ For non-life-threatening calls, the target shall be thirty minutes in all areas.
 
 (d) The Regional Council shall publish a quarterly comparison of pharmaceutical prices within the region against prices in neighboring jurisdictions. The comparison shall cover the fifty most-prescribed pharmaceutical products.
 
-(e) **Pharmacy licensing.** Every pharmacy operating within the region shall hold a valid license issued by a recognized professional body for pharmacy practice. The Regional Council shall not restrict the number of pharmacies. The Regional Council shall not require a pharmacy to stock any specific pharmaceutical product.
+(e) **Pharmacy qualifications.** Every pharmacy operating within the region shall hold the qualification or certification required for pharmacy practice within the territory, including a Recognized Qualification under Ordinary Statute 5006 where applicable. The Regional Council shall not restrict the number of pharmacies. The Regional Council shall not require a pharmacy to stock any specific pharmaceutical product.
 
 ### Section 7: Mental Health
 
 (a) Mental health services shall be integrated into the general healthcare system. There shall be no separate mental health authority at the regional or local level. Mental health services shall be funded through the healthcare savings account system on the same terms as physical health services.
 
-(b) Providers of mental health services shall hold a valid license or certification issued by a recognized professional body for mental health practice. Licensing requirements shall be those established by Organic Statute 703.
+(b) Providers of mental health services shall hold the qualification or certification required for mental health practice within the territory, including a Recognized Qualification under Ordinary Statute 5006 where applicable. Qualification requirements shall be those established by Organic Statute 703.
 
 (c) **Involuntary commitment.** No Person shall be committed to a mental health facility against the Person's will except pursuant to the procedures in Organic Statute 701. The committing authority shall be a court of competent jurisdiction. A Person committed under this subsection shall receive a judicial review of the commitment within seventy-two hours of the initial commitment order. The judicial review shall determine whether the commitment criteria continue to be met. If the court finds that the criteria are not met, it shall order immediate release.
 
@@ -174,13 +174,13 @@ For non-life-threatening calls, the target shall be thirty minutes in all areas.
 
 (a) **Organic Statute 703, Healthcare Act.** This Act is subordinate to Organic Statute 703. Where this Act conflicts with any provision of Organic Statute 703, Organic Statute 703 shall prevail. The Regional Council shall implement the national healthcare framework as established by Organic Statute 703 and may supplement it with regional rules that do not conflict with the organic statute.
 
-(b) **Constitution, Article 5.** All provisions of this Act shall be consistent with the rights and prohibitions in Article 5 of the Constitution. No provision of this Act shall authorize the Regional Council to compel any Person to accept or decline medical treatment.
+(b) **Constitution, Article 5.** All provisions of this Act shall be consistent with the rights and prohibitions in Constitution, Article 5. No provision of this Act shall authorize the Regional Council to compel any Person to accept or decline medical treatment.
 
 (c) **Ordinary Statute 5007, Food Safety.** Healthcare providers and facilities that prepare or serve food shall comply with the food safety requirements in Ordinary Statute 5007. Hospital and clinic food services shall be subject to inspection under Ordinary Statute 5007.
 
 (d) **Ordinary Statute 3010, conformity assessment.** All medical devices, laboratory equipment, and pharmaceutical products used within the region shall bear a conformity mark issued under Ordinary Statute 3010. Providers shall not use non-conforming equipment or products.
 
-(e) **Ordinary Statute 701, Criminal Procedure Act.** Involuntary commitment of Persons for mental health treatment shall comply with the procedural safeguards in Organic Statute 701, as specified in Section 7(c) of this Act.
+(e) **Organic Statute 701, Criminal Procedure Act.** Involuntary commitment of Persons for mental health treatment shall comply with the procedural safeguards in Organic Statute 701, as specified in Section 7(c) of this Act.
 
 ### Section 10: Review
 
