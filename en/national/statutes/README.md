@@ -14,7 +14,7 @@ Detailed legislative implementation of constitutional principles. Organized into
 - `04-financial-regulation.md`: 10 statutes (4001-4010). Banking, securities, insurance, telecommunications, customs, pharmaceuticals, postal services.
 - `05-social-law.md`: 11 statutes (5001-5011). Social welfare, labor standards, healthcare, education, food safety, housing, migration, asylum.
 - `06-environmental-and-natural-resources.md`: 13 statutes (6001-6013). Environmental protection, water rights, forestry, mining, chemicals, waste, coastal, agriculture, biosafety, protected areas, carbon, energy, animal welfare.
-- `07-property-transport-admin.md`: 13 statutes (1001, 7001-7014). Property registration, transport, defense, immigration, space, civil defense, statistics, extractive revenue.
+- `07-property-transport-admin.md`: 14 statutes (1001, 6401, 7001-7014). Property registration, transport, defense, immigration, space, civil defense, statistics, extractive revenue, network infrastructure interoperability.
 
 **Total: 84 statutes** (17 organic, 67 ordinary) covering all areas of national law.
 

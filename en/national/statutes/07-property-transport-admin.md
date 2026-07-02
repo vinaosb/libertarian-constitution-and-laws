@@ -5,7 +5,7 @@
 <!--
   Code Level: Statute
   Volume: 7
-  Statutes: 1001, 7001-7014
+  Statutes: 1001, 6401, 7001-7014
   Language: en
   File: en/national/statutes/07-Property-transport-admin.md
   Source: statutes-draft.md (split)
@@ -117,6 +117,511 @@ This Act is enacted pursuant to the authority of Article 5 (Collective Functions
 ### Section 11: International Humanitarian Law Compliance
 
 (a) All militia members shall receive training in the law of armed conflict, including the Geneva Conventions and their Additional Protocols, prior to deployment. Violations of international humanitarian law by militia members constitute offenses under military discipline. They are also subject to prosecution under the Criminal Procedure Act (Organic Statute 701).
+
+---
+
+## Statute 6401: Network Infrastructure Interoperability and Open Access Act
+
+### Section 1: Short Title and Scope
+
+(a) This Act may be cited as the Network Infrastructure Interoperability and Open Access Act.
+
+(b) This Act applies to all network infrastructure. It applies on equal terms. Network infrastructure includes railways. It includes roads. It includes telecommunications fibre. It includes pipelines. It includes electricity grids. It includes charging networks. It includes refueling networks. It includes ports. It includes airports. It includes internet exchange points. No section of this Act applies to one type alone. Every section applies to all types.
+
+(c) This Act is a law of general application. The basis is Constitution, Article 6(16)(a). No provision targets a specific Person. No provision targets a specific company. No provision targets a specific industry. No provision targets a specific region.
+
+(d) This Act is enacted under three constitutional provisions. The first is Constitution, Article 6(9). That Article protects freedom of contract. The second is Constitution, Article 6(11). That Article governs authorization of economic activity. The third is Constitution, Article 6(12). That Article governs private certification and arbitration.
+
+(e) This Act provides the property, contract, and access layer for network infrastructure. Sector-specific statutes provide the operational and market layer. For electricity, the Energy Market Act (Ordinary Statute 6012) governs generation, transmission, distribution, and sale. For telecommunications fibre, the Telecommunications and Spectrum Act (Ordinary Statute 4006) governs spectrum, the interconnection of telecommunications networks, and number portability. Where this Act and a sector-specific statute address the same subject, the boundary follows Annex 10(2). The more specific provision prevails. This Act governs the corridor, the easement, and the slot. The sector-specific statute governs the market, the licence, and the operational code.
+
+### Section 2: Definitions
+
+(a) "Easement" means a right to use another Person's Property for a specific purpose. An easement is recorded in the property registry maintained under Ordinary Statute 7004. An easement binds all successors in title to the parcel that grants it. An easement is a form of encumbrance under Ordinary Statute 7004(2)(d).
+
+(b) "Prescriptive easement" means an easement recognized under Section 5(g) of the Property Registration Act (Ordinary Statute 7004). A prescriptive easement is acquired through open and notorious use of another Person's Property. The use must be continuous. The use must last for not fewer than fifteen years. Recognition requires a court order. Recognition requires payment of compensation to the registered owner. The compensation amount is set by an independent valuer under Ordinary Statute 7004(5)(g).
+
+(c) "Interoperability covenant" means a property covenant recorded against a corridor deed for network infrastructure. The covenant requires the corridor to meet published conditions for interoperability. The covenant also requires the owner to honour access terms recorded with the covenant. The covenant binds all successors in title to the corridor deed. It runs with the land. An interoperability covenant is a form of encumbrance under Ordinary Statute 7004(2)(d).
+
+(d) "Network infrastructure" means any physical corridor, fixed asset, or node used to transport persons, goods, energy, signals, or fluids between points.
+
+(e) "Corridor" means a continuous strip of land, sub-surface depth band, or airspace used to carry one or more network infrastructure assets between defined endpoints.
+
+(f) "Slot" means a contractual right to use a defined share of time or capacity on shared network infrastructure.
+
+(g) "Corridor owner" means the Person who holds title to the corridor deed recorded in the property registry under Ordinary Statute 7004.
+
+(h) "Operator" means any Person that operates network infrastructure. An operator may be the corridor owner. An operator may also be a Person that holds a slot, easement, or contractual right to use the corridor.
+
+(i) "Transfer node" means a point where two or more network infrastructure routes or modes meet. Transfer nodes include rail-to-road terminals, port gates, airport terminal connections, pipeline termini, and telecommunications interconnection points.
+
+### Section 3: Interoperability Covenants
+
+(a) Basis. This mechanism extends the conservation-easement pattern at Ordinary Statute 6001(13)(a) to network infrastructure corridors. It treats a covenant recorded against a corridor deed as a registered encumbrance under Ordinary Statute 7004(2)(d). The covenant runs with the land. It binds all successors in title.
+
+(b) Formation. A corridor owner may record an interoperability covenant against the corridor deed. The covenant is signed by the corridor owner and by any operator that accepts the access terms. The covenant is registered in the property registry maintained under Ordinary Statute 7004. Registration is required for the covenant to be effective against third parties under Ordinary Statute 7004(4)(a).
+
+(c) Required contents. The covenant shall state each of the following items:
+   1. The published interoperability conditions the corridor undertakes to meet.
+   2. The access terms the corridor owner undertakes to honour, including any fee formula, duration, and termination triggers.
+   3. The Persons, or classes of Person, entitled to rely on the access terms.
+   4. The dispute-resolution mechanism the parties select, which defaults to Section 6 of this Act if no other mechanism is stated.
+
+(d) Binding effect. Once registered, the covenant binds every successor in title to the corridor deed. A successor takes subject to the covenant on the same terms as the original corridor owner. A successor may not avoid the covenant by transfer, partition, or further conveyance.
+
+(e) Amendment and release. The covenant may be amended or released only by a written instrument signed by the corridor owner and by every Person then entitled to rely on the access terms. The amendment or release is registered in the property registry. The amendment or release takes effect on registration.
+
+(f) Enforcement. Any Person entitled to rely on the access terms may enforce the covenant against the corridor owner or any successor in title. Remedies include specific performance and damages. The court or arbitrator shall apply the recorded terms as written.
+
+### Section 4: Access Easements
+
+(a) Basis. This mechanism rests on the encumbrance and easement framework of Ordinary Statute 7004. An access easement is a form of easement as defined in Section 2(a) of this Act. It is also a form of encumbrance under Ordinary Statute 7004(2)(d). Where a statutory path already exists for easements acquired by long use, that path remains available under Ordinary Statute 7004(5)(g).
+
+(b) Nature. An access easement is a voluntary easement. It grants a designated operator the right to run vehicles, signals, or product over another operator's infrastructure. The right is recorded in the property registry. It is enforceable on the terms recorded.
+
+(c) Required terms. An access easement shall state each of the following items:
+   1. The infrastructure to which access is granted, described by parcel, structure, or system identifier.
+   2. The Person, or class of Person, that holds the access right.
+   3. The fee formula that applies to the access, or a reference to Section 6 of this Act if the parties defer fee-setting to arbitration.
+   4. The duration of the easement, including any renewal terms.
+   5. The events that terminate the easement, including breach, abandonment, and mutual release.
+
+(d) Recording. The access easement is registered in the property registry maintained under Ordinary Statute 7004. Registration is required for the easement to be effective against third parties under Ordinary Statute 7004(4)(a). The easement binds all successors in title to the infrastructure parcel.
+
+(e) Prescriptive alternative. Where a Person has used a defined path or right of way across another Person's infrastructure corridor continuously and openly for not fewer than fifteen years, the Person may petition the court for recognition of a prescriptive easement under Ordinary Statute 7004(5)(g). Recognition requires payment of compensation to the registered owner. This subsection creates no new period. It adds no new ground. It points to the existing statutory provision.
+
+(f) Enforcement. The holder of an access easement may enforce the easement against the corridor owner and against any successor in title. Remedies include specific performance, damages, and injunctive relief. The court or arbitrator shall apply the recorded terms as written.
+
+### Section 5: Slot Allocation
+
+(a) Nature and basis. A slot is a contractual right to use a defined share of time or capacity on shared infrastructure. A slot is created by contract between the corridor owner and the slot holder. A slot is not a property interest in the corridor itself. The contractual basis is freedom of contract under Constitution, Article 6(9). The recording of a slot notice in the property registry is governed by Ordinary Statute 7004.
+
+(b) Transfer. A slot may be transferred to another Person only with the recorded consent of the corridor owner. The corridor owner's consent is recorded in the property registry against the corridor deed. Consent may not be unreasonably withheld.
+
+(c) Unreasonable withholding. If the corridor owner fails to respond to a written transfer request within thirty days, or refuses consent without a stated commercial or operational ground, the refusal is unreasonable. In that case the slot holder may invoke Section 6 of this Act to break the impasse. An arbitrator appointed under Section 6 may confirm the transfer on terms the arbitrator sets.
+
+(d) Default terms. Unless the contract states otherwise, the following defaults apply:
+   1. The slot is valid for the term stated in the contract. The slot reverts to the corridor owner on expiry.
+   2. The slot holder shall use the slot for the purpose stated in the contract.
+   3. The slot holder shall pay the fee stated in the contract or set under Section 6 of this Act.
+   4. Persistent breach by the slot holder, meaning three or more material breaches within twelve months, terminates the slot.
+
+(e) Recording. A slot contract, and any transfer of a slot, may be recorded in the property registry as a notice against the corridor deed. Recording gives notice to third parties. Recording does not convert the slot into a property interest.
+
+(f) Enforcement. The slot holder may enforce the slot contract against the corridor owner. The slot holder may also enforce the contract against any successor in title who has assumed the corridor owner's contractual duties. Remedies are those available for breach of contract.
+
+### Section 6: Arbitration-Set Fees
+
+(a) Basis. This mechanism rests on the arbitration-first default established by the Civil Procedure Act (Ordinary Statute 2001). Private arbitration is the default mechanism for civil disputes under Constitution, Article 6(9). Courts are the mechanism of last resort.
+
+(b) Trigger. This mechanism applies only when both of the following conditions are met:
+   1. An infrastructure owner and an access-seeker have negotiated in good faith and have failed to agree on a fee for access the parties otherwise intend to grant.
+   2. A party requests arbitration in writing.
+
+This mechanism does not apply when no access is sought. It does not apply when access is refused on a ground the corridor owner is entitled to assert. It does not apply when the parties have already agreed on a fee. This mechanism sets a fee only on the request of a party. It does not set fees on its own motion.
+
+(c) Not price control. This mechanism is not price control and is not a tariff. Price control sets prices by rule. Price control applies whether parties request it or not. This mechanism does neither. It is invoked only on party request. It is invoked only to break a good-faith impasse. It is invoked only between parties who otherwise intend to grant and accept access. This mechanism creates no standing body, no supervisory office, and no commission to oversee prices.
+
+(d) Arbitrator selection. The arbitrator is drawn from a rotating accredited roster maintained by a private arbitration body operating under Ordinary Statute 2001. Ordinary Statute 2001 requires a minimum of three competing arbitration bodies. The arbitrator is selected by rotation or random draw from the roster. No party selects a favoured arbitrator. The parties may jointly challenge an arbitrator for conflict of interest under the rules of the selected arbitration body.
+
+(e) Fee formula. The arbitrator shall set the fee by applying a published formula. The formula has two parts:
+   1. Cost recovery. The fee shall cover the incremental cost the corridor owner incurs in providing the access. This includes maintenance, wear, and reasonable administrative cost.
+   2. Reasonable return. The fee shall include a return on the capital the corridor owner has invested in the relevant infrastructure. The return rate is the published long-term government bond yield plus a margin of four percentage points. The return rate applies to the depreciated replacement cost of the relevant infrastructure.
+
+(f) Publication. Each arbitration body shall publish the formula it applies. The publication shall include the source of each input and the dates of any updates. The publication shall be freely available to the public.
+
+(g) Award. The arbitrator's award is final and binding on the parties. The award is subject to the grounds for challenge set out in Ordinary Statute 2001. The award is enforceable as an arbitral award under Ordinary Statute 2001. The award sets the fee only for the access that is the subject of the request. The award does not set fees for any other access, for any other party, or for any other corridor.
+
+(h) No ex officio power. Nothing in this mechanism authorizes an arbitrator to set a fee absent a written party request. Nothing in this mechanism authorizes an arbitrator to set fees for Persons who are not parties to the request. Nothing in this mechanism authorizes an arbitrator to act on the arbitrator's own motion.
+
+### Section 7: Mutual Recognition of Private Standards Bodies
+
+(a) Standards for network infrastructure shall be set by private standards bodies. No exclusive government standards body shall exist. This implements Constitution, Article 6(12).
+
+(b) Each body shall publish objective criteria. The criteria shall cover three areas. The first is safe operation. The second is performance. The third is the ability to connect across operators. The criteria shall be free to the public.
+
+(c) Mutual recognition applies. Every body shall recognize certifications from every other body. The other body must publish equivalent criteria. A Person certified by one body shall be accepted by all others. No duplicate testing shall be required.
+
+(d) Conformity assessment shall use competing markets. The basis is the Conformity Assessment and Accreditation Act (Ordinary Statute 3010). No Person shall be required to use any specific certifier.
+
+(e) Market discipline applies. A body that publishes unsafe criteria shall lose recognition. Other bodies may continue to recognize it. Each body decides for itself.
+
+### Section 8: Shared-Corridor Coordination
+
+(a) Permissive tool. When a network infrastructure corridor is created, the corridor owner may coordinate the installation of compatible utilities within the same right-of-way. This Section creates no obligation. A corridor owner that does not coordinate incurs no penalty and no liability.
+
+(b) Coordination tools. A corridor owner that elects to coordinate may use the interoperability covenant under Section 3 to carry shared-use terms. The shared-use terms may include the following:
+   1. Joint trenching and shared ducts for compatible utilities.
+   2. Shared maintenance access and scheduling.
+   3. Cost apportionment based on duct cross-sectional area or volume occupied.
+   4. Dispute resolution by private arbitration under Section 6.
+
+(c) Recommended baseline. A standard multi-utility corridor cross-section is published as a recommended baseline in Annex 13. The recommended depth bands are as follows:
+   1. Deep band. Water mains and sewer.
+   2. Mid band. Gas and district heating.
+   3. Shallow band. Power and telecommunications.
+   4. Surface band. Road or rail.
+
+(d) Extension of existing provisions. The conduit-installation requirement during road construction at Organic Statute 707(6)(c) extends by analogy to all linear corridor types listed in Section 1(b). A corridor owner creating any linear corridor may coordinate installation of compatible utilities at the time of initial construction.
+
+(e) No mandate. Nothing in this Section requires any corridor owner to share the corridor. Nothing in this Section authorizes the government to compel sharing. Sharing is voluntary. It occurs only when the corridor owner and the sharing parties agree.
+
+(f) Relationship to electricity grids. Where a shared corridor under this Section carries electricity, the operational rules for electricity transmission and distribution remain governed by the Energy Market Act (Ordinary Statute 6012). This Section governs only the physical sharing of the corridor. It governs the recording of shared-use terms. The boundary follows Annex 10(2). The more specific provision prevails.
+
+(g) Corridor assembly covenants. A corridor owner may record a corridor assembly covenant against the corridor deed before construction begins. The covenant binds a defined geographic band around the corridor. The band is described in the covenant by metes and bounds, by parcel identifier, or by reference to a recorded plan. The covenant is a property covenant. It runs with the land. It is a form of encumbrance under Ordinary Statute 7004(2)(d). Registration is required for the covenant to be effective against third parties under Ordinary Statute 7004(4)(a).
+
+(h) Effect of the covenant. Within the recorded band, the covenant restricts competing linear infrastructure. The restriction binds only Persons who voluntarily record their accession to the covenant. A Person records accession by signing and registering an instrument of accession against the corridor deed. The restriction binds the recording Person. It also binds all successors in title to the recording Person's parcel within the band.
+
+(i) No restriction on third parties. The covenant does not restrict any Person who has not recorded an accession. A third party remains free to build linear infrastructure within the band. A third party remains free to build parallel routes. The covenant creates no state prohibition on parallel routes. The covenant creates no prohibition enforceable against non-parties. The restriction is purely a private property arrangement among voluntary parties.
+
+(j) Term. The covenant term shall not exceed the design life of the corridor asset stated in the covenant. The recommended term is twenty-five to fifty years. The term may be renewed on written agreement of the corridor owner and all Persons then holding an interest under the covenant.
+
+(k) Purpose. The covenant gives investors a privately created functional equivalent of corridor exclusivity. The exclusivity binds only voluntary parties. It does not bind the public. It does not bind third parties. It avoids the use of state coercion to prevent parallel routes.
+
+### Section 9: Mesh Redundancy
+
+(a) Interconnection at nodes. Corridor owners may record interoperability covenants requiring interconnection at defined transfer nodes. Interconnection creates a mesh. A mesh is a set of multiple different routes connecting points. A mesh allows traffic to reroute when one route fails.
+
+(b) No prohibition on parallel routes. The state cannot prohibit a parallel route without violating property rights and freedom of contract under Constitution, Article 6(9). A Person who builds a competing parallel route between the same two points acts within that Person's rights.
+
+(c) Three non-coercive mechanisms. The framework discourages wasteful parallel duplication through three mechanisms. None of the three uses coercion.
+   1. Shared-corridor covenants. When a corridor is built, it may be shared under Section 8. A second parallel route therefore adds genuine capacity. The shared corridor spreads cost across all users. Duplication becomes economically irrational when the shared corridor already serves demand.
+   2. Private capacity-publication registries. Corridor owners may voluntarily publish available capacity on private registries. New entrants may evaluate interconnection against duplication on a fully informed basis. This mechanism is purely informational. It is voluntary. It involves no state land-use control.
+   3. Market discipline. If two parallel routes genuinely compete, the market punishes the loser. A private owner who builds a redundant route bears the full commercial risk. Where redundancy adds resilience, the market rewards it. Where it is pure duplication, the market removes it.
+
+### Section 10: Private Cooperatives
+
+(a) Operators may form private groups. The groups are called cooperatives. A cooperative may serve any lawful purpose. The purpose must relate to building, fixing, or running infrastructure. This Section enables cooperatives. It does not require them.
+
+(b) Shared machinery. Operators may pool funds. They may buy shared machinery. They may operate it together. Each member pays a share. The share is based on use. Members may agree to a different basis.
+
+(c) Voluntary data sharing. Operators may record a covenant under Section 3. The covenant may require sharing of operational data. The data includes traffic counts. It includes fault signals. It includes capacity figures. The covenant sets the data formats. It sets how often data is shared. It sets who may see the data.
+
+(d) Group purchasing. Operators may form groups to buy in bulk. Bulk buying lowers unit cost for members. Materials, equipment, and services may be purchased this way.
+
+(e) No restriction. No law shall block the forming of a cooperative. No law shall block its operation. No law shall block its closure. No law shall force membership in any cooperative.
+
+(f) Internal rules. Each cooperative shall adopt written bylaws. The bylaws shall cover membership. They shall cover cost shares. They shall cover decisions. They shall cover closure. Disputes between members shall go to private arbitration. The basis is Ordinary Statute 2001.
+
+### Section 11: Municipal Road Contract-Out
+
+(a) Purchaser model. For municipal and local roads, the Local Authority shall act as purchaser of road services. The Local Authority shall not self-operate road crews. Construction and maintenance shall be contracted to private firms through the competitive electronic procurement system established under Ordinary Statute 7001.
+
+(b) Funding. Contracted road services shall be funded from the roads collective function under Constitution, Article 5 and from the local land value fee under Constitution, Article 6(15). No toll shall be imposed on municipal or local roads by the Local Authority.
+
+(c) Competitive tender. Every road contract shall be awarded through competitive electronic auction under Ordinary Statute 7001(3). Contracts shall be awarded to the lowest qualifying bid. The qualification criteria shall be published in advance.
+
+(d) Term and re-tender. Road maintenance contracts shall be for a term not exceeding ten years. At the end of the term, the contract shall be re-tendered through competitive auction. No contract shall be renewed without competitive tender.
+
+(e) Performance standards. Each contract shall specify measurable performance standards. Standards shall cover response times for repairs, surface condition, and drainage function. Failure to meet performance standards constitutes breach of contract. The Local Authority may terminate the contract and re-tender.
+
+(f) Government never self-operates. No Local Authority shall employ its own road construction crews or road maintenance crews for roads covered by this Section. All construction and maintenance shall be performed by private firms under contract.
+
+### Section 12: Multimodal Transfer Nodes
+
+(a) Transfer node covenants. When a transfer node is created, the operator of the node may record an interoperability covenant under Section 3. The covenant may require all connecting operators to meet standard interface dimensions.
+
+(b) Interface dimensions. Interface dimensions include the following:
+   1. Container loading gauge for rail-to-road and port transfers.
+   2. Berth dimensions and draft depth for port-to-road and port-to-rail transfers.
+   3. Apron and gate dimensions for airport terminal connections.
+   4. Pipeline terminal connection sizes and pressure ratings.
+   5. Fibre interconnection panel and patch standards.
+
+(c) No planning authority. This Section creates no multimodal planning body. No government body shall direct transfer node design. Each node operator records the covenant voluntarily. Connecting operators agree to the interface terms by accepting the access terms recorded with the covenant.
+
+(d) Voluntary formation. Nothing in this Section requires any operator to create a transfer node. Nothing requires any operator to record a covenant. This Section enables transfer node covenants. It does not mandate them.
+
+(e) Relationship to telecommunications. Where a transfer node includes telecommunications interconnection, the logical interconnection between telecommunications networks remains governed by the Telecommunications and Spectrum Act (Ordinary Statute 4006). This Section governs only the physical interface dimensions. It governs the recording of interoperability covenants for fibre. The boundary follows Annex 10(2). The more specific provision prevails.
+
+### Section 13: Axle Weight Enforcement
+
+(a) Contractual conditions. The weight limits in this Section are contractual conditions. They are not state mandates. A road operator sets weight limits as a term of the contract between the operator and the road user. Breach of a weight limit is a breach of contract.
+
+(b) Four weight tiers. The recommended default weight limits by road class are as follows. Each limit states the maximum gross vehicle weight permitted as a contractual condition:
+   1. Freeway, class one and class two. Forty-four thousand kilograms.
+   2. Arterial, class three and class four. Thirty-six thousand kilograms.
+   3. Collector, class five. Twenty-five thousand kilograms.
+   4. Local, class six and class seven. Twenty thousand kilograms.
+
+(c) Route permit. A road operator may require a route permit as a contractual condition for vehicles above twenty-five thousand kilograms gross on roads below class three. The permit shall specify approved routes. The permit is a contract between the road operator and the vehicle operator.
+
+(d) Fourth-power law. Pavement damage scales with axle load to the fourth power. A vehicle at double the contractual weight limit causes approximately sixteen times the pavement damage of a vehicle at the limit.
+
+(e) Liquidated damages. A road operator may include a liquidated damages clause in the road-use contract. The clause shall state the damages payable for breach of the weight limit. The damages shall be calculated from the fourth-power law. The calculation multiplies the base damage per excess kilogram by the fourth power of the ratio of actual load to permitted load.
+
+(f) Simplified schedule. For weak-institution contexts where individual calculation is impractical, the following simplified liquidated damages schedule may be adopted by contract:
+   1. Overweight up to ten percent. Five times the standard road-use fee for the route segment.
+   2. Overweight ten to twenty percent. Twenty times the standard road-use fee.
+   3. Overweight twenty to fifty percent. One hundred times the standard road-use fee.
+   4. Overweight above fifty percent. Five hundred times the standard road-use fee, plus suspension of the route permit.
+
+(g) Enforcement at chokepoints. Contractual enforcement may occur at natural chokepoints where infrastructure already exists. Chokepoints include toll plazas, bridge approaches, port exits, and rail terminal exits. Random spot checks may supplement chokepoint enforcement. No universal weigh-station network is required.
+
+(h) Private arbitration. Disputes over weight violations shall be resolved by private arbitration under Ordinary Statute 2001. The road operator bears the burden of proving the violation by a preponderance of evidence.
+
+### Section 14: Bridge and Tunnel Standards
+
+(a) Recommended baseline. The standards in this Section are a recommended baseline. They apply through voluntary adoption in interoperability covenants under Section 3 or in road-use contracts under Section 13. They are not state mandates.
+
+(b) Bridge design loads. The recommended bridge design load for classes one to three follows the recognized international highway bridge loading standard. The load consists of the following components:
+   1. Design truck. Front axle thirty-five kilonewtons. Two rear axles one hundred forty-five kilonewtons each. Total two hundred twenty kilonewtons.
+   2. Design tandem. Two axles one hundred ten kilonewtons each. Spaced one point two metres apart.
+   3. Design lane load. Nine point two kilonewtons per metre over a two-metre transverse width.
+
+(c) Local road bridges. For classes four to seven, the recommended design load is one hundred sixty kilonewtons total truck. This value is scaled from the standard loading for twenty-tonne gross vehicles.
+
+(d) Bridge fire resistance. The recommended minimum fire resistance ratings are as follows:
+   1. Concrete construction. Two to four hours. The rating depends on structural importance.
+   2. Steel with protective coating. One to two hours. The coating is intumescent paint or concrete encasement.
+   3. Unprotected steel. Not recommended for classes one to three.
+
+(e) Bridge inspection. Bridges on classes one to three shall be inspected every two years. Inspections shall be performed by competing private certification bodies under Section 7. No exclusive government bridge inspectorate shall exist. The road operator contracts the inspection. Inspection results shall be recorded in the property registry under Ordinary Statute 7004. Failure to inspect within the two-year period is a breach of the operating covenant.
+
+(f) Tunnel gradient. The recommended maximum longitudinal gradient for road tunnels is five percent. Gradients between four and six percent are acceptable depending on tunnel length and traffic mix.
+
+(g) Tunnel cross-passages. Road tunnels shall have cross-passages spaced at maximum two hundred metres. Cross-passages shall have a minimum clear width of one point one two metres.
+
+(h) Tunnel ventilation. The recommended critical ventilation velocity is two to four metres per second. The velocity depends on design fire size.
+
+(i) Tunnel fire suppression. Fixed fire suppression shall be installed in tunnels longer than five hundred metres. The design fire heat release rate shall be at least ten megawatts for tunnel heights below nine metres.
+
+(j) Shared utility galleries. For tunnels longer than five hundred metres, the corridor owner may coordinate installation of compatible utilities in dedicated utility galleries under Section 8. Utilities may include power, telecommunications, water, and drainage.
+
+### Section 15: Dual-Mode Fuel Delivery
+
+(a) Recognition of both modes. Fuel delivery to refueling networks may operate by either of two modes, or by both modes simultaneously:
+   1. Pipeline-fed delivery. Fuel arrives by pipeline connected to the refueling station.
+   2. Truck-fed delivery. Fuel arrives by tanker truck and is unloaded into station storage.
+
+No law shall require one mode to the exclusion of the other. No law shall grant a monopoly to either mode.
+
+(b) Underground storage. Underground fuel storage tanks shall be of double-wall construction. The space between the two walls shall have continuous leak monitoring. The monitoring system shall alert the operator to any breach of either wall.
+
+(c) Dispenser flow rates. The recommended dispenser flow rate for liquid fuels is thirty to forty liters per minute. The rate balances customer throughput against splash and vapour generation.
+
+(d) Tanker truck unloading. The tanker truck unloading area shall meet the following specifications:
+   1. The unloading pad shall be impervious to fuel. The pad shall be sized to contain the full volume of the largest single delivery vehicle.
+   2. The unloading connections shall use dry-break couplings to prevent spillage upon disconnection.
+   3. A vapour recovery system shall be connected during unloading to capture displaced vapours.
+
+(e) Leak response. Any confirmed leak from storage or unloading equipment shall be reported to the corridor owner or station operator within twenty-four hours. The operator shall halt the source, contain the release, and begin remediation within forty-eight hours. Failure to remediate is a breach of the operating covenant.
+
+(f) Formalization ladder. Existing fuel station operators and similar informal retail operators may enter a formalization ladder. The ladder is a pathway to compliance with subsection (b). The ladder is not a mandate. The ladder runs for a period of ten years from the effective date of this Act.
+
+(g) Steps. The ladder has five steps. The steps are sequential.
+   1. Step one, by the end of year one. The operator registers the facility under Ordinary Statute 7004.
+   2. Step two, by the end of year three. The operator achieves fire safety compliance. Compliance is certified by a competing private certifier accredited under Ordinary Statute 3010.
+   3. Step three, by the end of year five. The operator installs spill containment meeting the specifications in subsection (d)(1).
+   4. Step four, by the end of year seven. The operator standardizes tanks and piping to a uniform specification published by a private standards body under Section 7.
+   5. Step five, by the end of year ten. The operator achieves double-wall construction under subsection (b).
+
+(h) New operators. A new operator that begins operations after the effective date of this Act shall meet the standard in subsection (b) from the first day of operation. The ladder does not apply to new operators.
+
+(i) Failure to enter. An existing operator that does not enter the ladder by the end of year five loses the transitional protection of this Section. From that date, the standard in subsection (b) applies to that operator in full.
+
+(j) Purpose. The ladder prevents the overnight criminalization of existing informal retail. Overnight criminalization would affect between fifty and eighty percent of retail fuel outlets in adopting countries at early stages of development. The ladder brings informal operators into compliance through a paced, predictable pathway.
+
+### Section 16: Vehicle-to-Grid Interconnection
+
+(a) Future-proofing note. This Section is a future-proofing provision. It applies only in one case. The case is when electric vehicles exceed fifteen percent of all registered vehicles. Below that level, this Section has no effect.
+
+(b) Bidirectional capability. When the threshold in subsection (a) is met, certain charging stations shall comply with the published grid code. The stations are those that can send power back to the grid. The grid code is the set of technical rules for grid connection. The grid code shall be published by the private standards bodies recognized under Section 7.
+
+(c) Communication standard. These stations shall use a standard for two-way communication. The standard shall be published by a recognized private body under Section 7. The standard shall let the station, the vehicle, and the grid exchange signals. The signals cover charging, discharging, and safety.
+
+(d) No mandate before threshold. No Person shall be forced to install bidirectional capability before the threshold in subsection (a) is met. No law shall ban the voluntary installation of such capability before the threshold.
+
+(e) Reference to Annex 13. The technical details for vehicle-to-grid connection are published as a recommended baseline in Annex 13.
+
+(f) Relationship to the Energy Market Act. The grid code published under the Energy Market Act (Ordinary Statute 6012) governs transmission system access in general. The standards published under Section 7 of this Act govern vehicle-to-grid interconnection in particular. Where the two address vehicle-to-grid connection, the more specific provision prevails under Annex 10(2). Nothing in this Section overrides the grid code for matters outside vehicle-to-grid interconnection.
+
+### Section 17: Graduation Reception
+
+(a) Automatic reception. Any network infrastructure facility that graduates from a Tier 3 finding under Constitution, Article 6(11)(c) and (f) is automatically received into the voluntary mechanisms of this Act. No separate application is required. No separate approval is required.
+
+(b) Lapse of Tier 3 terms. Upon graduation, the mandatory access terms imposed under the Tier 3 finding lapse. They are replaced by the voluntary covenant, easement, and slot mechanisms of this Act. Any fees previously set under the Tier 3 finding cease to apply. Fees shall thereafter be set by agreement between the parties, or by arbitration under Section 6 if the parties reach a good-faith impasse.
+
+(c) Recording. The corridor owner shall record a new interoperability covenant under Section 3 within ninety days of graduation. The covenant shall state the new voluntary access terms. If the corridor owner fails to record within ninety days, any Person may petition the Administrative Court for an order directing recording.
+
+(d) Reference to Tier 3 mechanism. The Tier 3 finding mechanism is established by Constitution, Article 6(11)(c) and (f) and Organic Statute 707(7)(a). Graduation occurs when the conditions for the Tier 3 finding no longer hold. The conditions include the absence of mesh redundancy, the absence of alternative routes, and the physical or legal impossibility of more than two concurrent operators.
+
+(e) No gap. A facility graduating under this Section shall not experience any gap in legal infrastructure. The voluntary mechanisms of this Act apply from the moment of graduation. The corridor owner, operators, and access-seekers may rely on Sections 3 through 6 from that moment.
+
+### Section 18: Design Principle Recital
+
+(a) Tier 2 is the default. This Act establishes voluntary legal infrastructure for network infrastructure. Voluntary mechanisms are the default mode of operation. A facility operates under this Act unless and until a Tier 3 finding is made under Constitution, Article 6(11)(c).
+
+(b) Tier 3 is the narrow exception. A Tier 3 finding requires a two-thirds legislative vote, published economic analysis, and proof that fewer than three concurrent operators are physically or legally possible. The threshold is deliberately high.
+
+(c) Shared corridors and mesh reduce Tier 3 triggers. By enabling multiple utilities to share one corridor under Section 8, and multiple owners to build complementary mesh routes under Section 9, this Act creates the conditions for more than one operator. Where mesh redundancy exists, a Tier 3 finding cannot hold.
+
+(d) Maximization principle. The framework maximizes the use of this Act. It reserves the Tier 3 pathway as a narrow exception for genuine unavoidable bottlenecks.
+
+### Section 20: Concession Maintenance Covenant
+
+(a) Nature. This Section supplies a contractual tool. The tool is a concession maintenance covenant. The covenant may be added to any interoperability covenant under Section 3. The covenant may be added to any access easement under Section 4. The covenant may also stand alone as a recorded encumbrance under Ordinary Statute 7004(2)(d). This Section creates no state mandate on private property. It creates no supervision office. It creates no commission.
+
+(b) Threshold. The tool in this Section is designed for concessions above five million dollars in capital value. Below that threshold, the tool remains available. The transaction cost may exceed the benefit for small concessions. The parties decide.
+
+(c) Public tenders. Where a concession is awarded through the competitive electronic procurement system under Ordinary Statute 7001, the tender documents shall require the concession maintenance covenant in this Section. The requirement is a contractual condition of tender. It is not a state mandate. A bidder accepts the condition by submitting a bid.
+
+(d) Private adoption. Private parties may adopt the covenant voluntarily. A corridor owner and an operator may include the covenant in any contract for design, construction, or operation of network infrastructure. The covenant runs with the land on registration under Ordinary Statute 7004(4)(a).
+
+(e) Escrow fund. The covenant shall require the concession holder to fund a maintenance escrow. The escrow is held by an independent escrow agent. The agent is a competing private certifier accredited under Ordinary Statute 3010. The escrow balance shall cover planned preventive maintenance over a rolling period of not fewer than twenty-four months. Deposits to the escrow are made on the schedule stated in the covenant.
+
+(f) Performance bond. The covenant shall require a performance bond. The bond value shall be fifteen to twenty-five percent of construction value. The bond is issued by an independent surety. The surety is selected from competing private insurers. The bond is payable on default, on abandonment, or on failure to perform scheduled maintenance.
+
+(g) Independent maintenance audit. The covenant shall require an independent maintenance audit. The audit occurs at intervals of not more than twelve months. The audit is performed by a competing private certifier accredited under Ordinary Statute 3010. The certifier is selected by rotation or random draw. No party selects a favoured certifier. The audit report is delivered to the corridor owner, to the operator, and to the escrow agent.
+
+(h) Lifecycle costing. The covenant shall state a maintenance reserve. The reserve is calculated over the asset design life. The calculation sums expected preventive maintenance cost. The calculation sums expected renewal cost. The reserve is the basis for the escrow deposit schedule.
+
+(i) Purpose. The covenant prevents a pattern of build and neglect. Build and neglect costs three to five times more than preventive maintenance over the asset life. The pattern externalizes the cost of disrepair. It externalizes the cost onto users. It externalizes the cost onto successors in title. It externalizes the cost onto the public budget that intervenes when assets fail.
+
+(j) No compulsion. This Section confers no power on any government body to require a maintenance covenant on private property. The covenant binds only parties who voluntarily record it. The covenant binds only successors in title to the corridor deed on which it is recorded.
+
+### Section 21: Node Infrastructure Sub-Regime
+
+#### Subsection 1: Scope and Basis
+
+(a) This Section applies the four mechanisms of this Act to three node types. The four mechanisms are interoperability covenants under Section 3, access easements under Section 4, slot contracts under Section 5, and arbitration-set fees under Section 6. The three node types are ports, airports, and internet exchange points. These three types are listed in Section 1(b) of this Act among the network infrastructure types to which this Act applies.
+
+(b) This Section creates no new node-specific regime. It creates no port-specific standing body. It creates no airport-specific standing body. It creates no exchange-point-specific standing body. The same four mechanisms that govern railways, roads, pipelines, electricity grids, charging networks, and refueling networks also govern ports, airports, and exchange points. This satisfies the law of general application under Constitution, Article 6(16)(a). It avoids industry-specific planning offices.
+
+(c) This Section provides operative detail. Annex 13, Section 14, contains the mechanism-mapping statement for nodes. This Section supplies the operative terms that parties record in their covenants, easements, slot contracts, and arbitration requests.
+
+(d) Ports and airports are national infrastructure under Annex 10(4)(h) and Annex 10(8). Internet exchange points are network infrastructure under Section 1(b) of this Act. This Section governs the property, contract, and access relationships at these facilities. It does not govern their national-security or defence function, which remains under Annex 1 and Annex 2.
+
+#### Subsection 2: Definitions for Node Infrastructure
+
+(a) "Node facility" means a port, an airport, or an internet exchange point.
+
+(b) "Node operator" means the Person that holds title to the node facility deed recorded in the property registry under Ordinary Statute 7004.
+
+(c) "Connecting operator" means any Person that holds a slot, an easement, or a contractual right to use the node facility.
+
+(d) "Berth slot" means a slot contract under Section 5 of this Act. It applies to a defined berth at a port for a defined window of time.
+
+(e) "Gate slot" means a slot contract under Section 5 of this Act. It applies to a defined gate at an airport for a defined window of time.
+
+(f) "Interconnection port" means a slot contract under Section 5 of this Act. It applies to a defined interconnection port at an internet exchange point for a defined capacity commitment.
+
+#### Subsection 3: Application of Mechanism A (Interoperability Covenants) to Node Facilities
+
+(a) The node operator may record an interoperability covenant under Section 3 of this Act against the node facility deed. The covenant requires all connecting operators to meet standard interface conditions. The covenant runs with the land. It binds all successors in title under Section 3(d) of this Act.
+
+(b) For ports, the standard interface conditions include the standard container corner-casting interface. The interface follows the international standard for freight containers, standard series one. The conditions also include berth depth and quay crane compatibility. They also include standard tug and pilot coordination points.
+
+(c) For airports, the standard interface conditions include the standard aircraft handling protocols. They include gate dimensions and apron markings. They include standard ground service equipment interface dimensions.
+
+(d) For internet exchange points, the standard interface conditions include open routing protocols. They include standard interconnection panel dimensions. They include standard fibre patch specifications.
+
+(e) Formation, required contents, amendment, release, and enforcement of the covenant follow Section 3 of this Act. No additional formality applies to node facilities.
+
+#### Subsection 4: Application of Mechanism B (Access Easements) to Node Facilities
+
+(a) A connecting operator may obtain an access easement under Section 4 of this Act over the node facility parcel. The easement grants the right to run vehicles, aircraft, vessels, signals, or product over the node operator's infrastructure.
+
+(b) For ports, access easements cover physical connections to the port. These include spur rail lines. They include access roads. They include pipeline termini. They include connections to a common seawall or shared dredged channel.
+
+(c) For airports, access easements cover physical connections to the airport. These include terminal concourse access. They include de-icing pad access. They include ground service equipment routes.
+
+(d) For internet exchange points, access easements cover physical connections to the exchange. These include fibre uplinks to the exchange building. They include access to shared meet-me rooms. They include access to shared fibre distribution frames.
+
+(e) Recording, enforcement, and the prescriptive alternative under Section 4(e) of this Act apply to node access easements on the same terms as to linear corridors.
+
+#### Subsection 5: Application of Mechanism C (Slot Allocation) to Node Facilities
+
+(a) A berth slot, a gate slot, and an interconnection port are each a slot contract under Section 5 of this Act. A slot is created by contract between the node operator and the connecting operator. A slot is not a property interest in the node facility itself.
+
+(b) The contractual basis is freedom of contract under Constitution, Article 6(9). Recording of a slot notice follows Ordinary Statute 7004.
+
+(c) Default terms under Section 5(d) of this Act apply to node slots unless the contract states otherwise. Transfer under Section 5(b) and (c) of this Act requires the recorded consent of the node operator. Consent may not be unreasonably withheld. If the node operator fails to respond to a written transfer request within thirty days, or refuses consent without a stated commercial or operational ground, the refusal is unreasonable. The slot holder may then invoke Section 6 of this Act to break the impasse.
+
+(d) For ports, the berth slot contract states the berth. It states the arrival and departure window. It states the cargo handling rate. It states the conditions of use.
+
+(e) For airports, the gate slot contract states the gate. It states the arrival and departure window. It states the ground handling services. It states the conditions of use.
+
+(f) For internet exchange points, the interconnection port contract states the port speed. It states the exchange fabric access. It states the traffic commitment. It states the conditions of use.
+
+#### Subsection 6: Application of Mechanism D (Arbitration-Set Fees) to Node Facilities
+
+(a) Fee impasses at a node facility are resolved under Section 6 of this Act. The basis is the arbitration-first default under Ordinary Statute 2001.
+
+(b) The trigger under Section 6(b) of this Act applies. A node operator and a connecting operator must have negotiated in good faith and failed to agree on a fee for access the parties otherwise intend to grant. A party must request arbitration in writing. This Subsection does not apply when no access is sought. It does not apply when access is refused on a ground the node operator is entitled to assert. It does not apply when the parties have already agreed on a fee.
+
+(c) The fee formula under Section 6(e) of this Act applies. The first part is cost recovery. The fee covers the incremental cost the node operator incurs in providing the access. This includes maintenance, wear, and reasonable administrative cost. The second part is a reasonable return. The fee includes a return on the capital the node operator has invested in the relevant node infrastructure. The return rate is the published long-term government bond yield plus a margin of four percentage points. The return rate applies to the depreciated replacement cost of the relevant node infrastructure.
+
+(d) This Subsection is not price control. It is invoked only on party request. It is invoked only to break a good-faith impasse. It creates no standing body. It creates no supervisory office. It creates no commission to oversee node fees.
+
+(e) An arbitrator appointed under Section 6(d) of this Act may confirm a slot transfer on terms the arbitrator sets. This applies where a node operator has unreasonably withheld consent to transfer under Subsection 5(c) of this Section.
+
+#### Subsection 7: Tier Application
+
+(a) Three tiers apply to node facilities, on the same terms as to linear infrastructure.
+
+(b) Tier one is pure property and contract. A node operator and connecting operators may rely on general property law under Ordinary Statute 7004 and general contract law. They need not use this Act. This tier is available where the parties have no need for recorded interoperability covenants, access easements, or slot contracts.
+
+(c) Tier two is the default legal infrastructure under this Act. A node facility operates under the voluntary mechanisms of this Act unless and until a Tier three finding is made. The voluntary mechanisms are the covenant under Section 3, the easement under Section 4, the slot under Section 5, and the arbitration under Section 6. Tier two is the recommended mode of operation for the great majority of node facilities.
+
+(d) Tier three is the narrow exception. A Tier three finding requires the procedure in Constitution, Article 6(11)(c) and (f), and Organic Statute 707(7)(a). The procedure requires a two-thirds legislative vote and published economic analysis. The procedure requires proof that fewer than three concurrent operators are physically or legally possible.
+
+(e) A Tier three finding for a node facility may be appropriate where a single deep-water port serves a region and no alternative site has developed. It may be appropriate where a single airport site has no alternative. It may be appropriate where a single exchange point serves a fibre-deficient region. The threshold is deliberately high. The general rule is that mesh redundancy, alternative sites, and market entry prevent a Tier three finding from holding.
+
+(f) Graduation from Tier three to Tier two proceeds under Section 17 of this Act. Upon graduation, the mandatory access terms imposed under the Tier three finding lapse. They are replaced by the voluntary mechanisms of this Act. The node operator shall record a new interoperability covenant under Section 3 within ninety days of graduation. The covenant states the new voluntary access terms.
+
+#### Subsection 8: Intermodal Transfer Node Rules
+
+(a) Where a node facility is also a multimodal transfer point under Section 12 of this Act, the intermodal transfer node rules in this Subsection apply. The technical values in this Subsection are non-binding recommended baselines. They may be adopted by reference in the interoperability covenant under Subsection 3. They extend the multimodal transfer node baselines in Annex 13, Section 13, to node facilities.
+
+(b) Container interface. The container corner-casting spacing follows the international standard for freight containers, standard series one. The longitudinal spacing for the standard twenty-foot container is five thousand eight hundred fifty millimetres. The corner-casting opening is one hundred seventy-eight by one hundred sixty-two millimetres. This is the international twistlock interface. A container moving between vessel, rail, and road at the node uses this interface without modification.
+
+(c) Transfer yard pavement loading. Transfer yard pavement follows the recognized international highway bridge loading standard. It uses a concrete slab on grade. Design life is forty years. This handles reach stackers and heavy truck traffic. The loading matches the design load model used for classes one and two bridges under Section 14(b) of this Act.
+
+(d) Crane rail gauge. Crane rail gauge is one thousand four hundred thirty-five millimetres. This matches standard track gauge. It permits use of standard railway maintenance equipment. It permits container handling by rail-mounted gantry cranes that traverse both rail and road vehicles.
+
+(e) Truck turning radius. The truck turning area has a minimum outer turning radius of twelve metres. This accommodates a standard forty-four thousand kilogram semi-trailer. It permits entry, turn, and exit without mounting curbs or striking adjacent handling equipment.
+
+(f) Rail spur length. The rail spur connecting to the intermodal transfer node has a minimum length of three hundred metres. This permits shunting of a fifteen-wagon train without blocking the main line. It absorbs arrival and departure variability at the node.
+
+(g) Buffer storage. The buffer storage area has capacity for two days of container throughput at the node. This absorbs modal mismatch delays. It permits continued operation when one mode is briefly delayed. It prevents cascading congestion across connected modes.
+
+(h) Vertical clearance on corridors connecting to the node follows Annex 13, Section 13(4). The minimum is four point five metres. This accommodates a high-cube container on a standard chassis with a safety margin.
+
+#### Subsection 9: Fuel Terminal Node Rules
+
+(a) A fuel terminal is a node facility where pipeline delivery and truck delivery meet. It is governed by the dual-mode delivery rules in Section 15 of this Act. This Subsection adds the interface conditions specific to fuel terminals as nodes.
+
+(b) Dual-mode fittings. Both pipeline terminals and truck loading bays at a fuel terminal use standardized fittings. The fittings are recorded in the interoperability covenant under Subsection 3. A connecting operator that accepts the access terms accepts the standardized fitting interface. This permits any qualified carrier to load at any terminal that has adopted the covenant.
+
+(c) Metering accuracy. Custody transfer metering accuracy at a fuel terminal is plus or minus zero point two five percent. This matches the custody transfer standard in Annex 13, Section 9(4), for pipelines. It applies to both pipeline-fed and truck-fed loading. Metering devices are tested by competing private certification bodies under Section 7 of this Act.
+
+(d) Spill containment. The unloading pad at a fuel terminal is impervious to fuel. The pad is sized to contain the full volume of the largest single delivery vehicle. This follows Section 15(d) of this Act. Unloading connections use dry-break couplings to prevent spillage upon disconnection.
+
+(e) Leak response. Leak response follows Section 15(e) of this Act. Any confirmed leak is reported to the node operator within twenty-four hours. Remediation begins within forty-eight hours. Failure to remediate is a breach of the operating covenant. It is enforceable through private arbitration under Ordinary Statute 2001.
+
+#### Subsection 10: Reconciliation with Statute 7005
+
+(a) This Section extends the mechanisms of this Act to ports, airports, and internet exchange points. It does not contradict the operational rules for maritime transport in Ordinary Statute 7005(3). It does not contradict the operational rules for civil aviation in Ordinary Statute 7005(4).
+
+(b) Operational matters governed by Statute 7005 remain governed by Statute 7005. These matters include vessel registration. They include airworthiness certification. They include marine pollution liability under Annex 11. They include safety certification under Tier two of the Authorization and Market Access Act (Organic Statute 707). They include accident liability for common carriers under Statute 7005(8). They include the private operation requirement for ports under Statute 7005(3)(c) and for airports under Statute 7005(4)(d).
+
+(c) Property, contract, and access matters at node facilities are governed by this Act. The boundary between the two statutes is as follows. Statute 7005 governs how a vessel, an aircraft, or a vehicle operates. This Act governs how the berth, the gate, or the interconnection port is allocated, accessed, and made interoperable.
+
+(d) Where any provision of this Section conflicts with Statute 7005, the conflict is resolved under Annex 10(2). The more specific provision prevails. Where specificity is equal, the later provision prevails.
+
+(e) Nothing in this Section authorizes any government body to direct node facility design. Nothing in this Section authorizes any government body to set node fees. The only exceptions are the party-requested arbitration under Section 6 of this Act and a Tier three finding under Subsection 7 of this Section.
+
+(f) The private operation requirements in Statute 7005(3)(c) and 7005(4)(d) are not altered by this Section. A port or airport operated under a build-operate-transfer arrangement or by a private operator remains so operated. This Act supplies the access and interoperability tools. It does not alter the operating model.
+
+### Section 22: Sunset
+
+(a) Administrative sunset. This Act shall expire ten years after its effective date. The expiration is automatic. No further action is required for the Act to expire.
+
+(b) Legislative reenactment. The legislature may reenact this Act before the sunset date. Reenactment requires a fresh vote by the National Assembly. Reenactment shall follow the procedures for ordinary statutes under the Constitution.
+
+(c) Preservation of recorded instruments. Upon sunset, all interoperability covenants, access easements, slot contracts, and arbitral awards recorded under this Act remain in full force. The sunset terminates the statutory mechanisms. It does not terminate the property and contract instruments already created.
+
+(d) Savings. No right, liability, or obligation created under this Act before the sunset date shall be affected by the sunset. All such rights, liabilities, and obligations continue under the general law of property, contract, and arbitration.
 
 ---
 
@@ -765,13 +1270,15 @@ This Act is enacted pursuant to several constitutional authorities. These are Ar
 
 (e) Private toll roads may be constructed and operated on any road type, subject to competitive tender under Tier 3 of the Authorization and Market Access Act where applicable. No operator shall hold a toll monopoly without competitive tender.
 
-### Section 6: Rail Transport
+### Section 6: Rail Transport: Operational Requirements
 
-(a) Any rail infrastructure operator shall provide open access to all licensed rail operators on non-discriminatory terms and at cost-oriented rates. Access terms shall be published and subject to review by the Administrative Court upon complaint.
+(a) Private operation. Rail operations shall be conducted by private operators. The operators shall be licensed under the Authorization and Market Access Act (Organic Statute 707). No government rail operator shall be maintained. No exclusive rail franchise shall be granted. This subsection gives effect to the mandatory privatization principle in Constitution, Article 12.
 
-(b) Rail operations shall be conducted by private operators licensed under the Authorization and Market Access Act. No government rail operator shall be maintained.
+(b) Safety certification. Rail safety certification shall be issued upon verified compliance with published safety standards. The certification covers operators. It covers rolling stock. It covers infrastructure. The standards framework is that of Ordinary Statute 6401(7). The licensing categories are those of Tier 2 of the Authorization and Market Access Act (Organic Statute 707). This subsection adds no rail-specific standard. It points to the general framework.
 
-(c) Rail safety certification for operators, rolling stock, and infrastructure shall be issued upon verified compliance with published safety standards under Tier 2 of the Authorization and Market Access Act.
+(c) Interoperability and access. Rail corridor interoperability is governed by Ordinary Statute 6401. Rail corridor access is governed by the same Act. No rail-specific access regime exists in this Act. This subsection adds no rail-specific access rule. It points to the general framework.
+
+(d) Accident liability for rail common carriers. Liability of rail common carriers is governed by Ordinary Statute 7005(8). That Section applies to all common carriers. It applies across all transport modes. Rail common carriers are covered on the same terms as other transport common carriers. The other modes are maritime. They are aviation. They are road.
 
 ### Section 7: Cross-Border Transport
 
