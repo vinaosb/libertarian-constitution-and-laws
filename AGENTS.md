@@ -7,7 +7,7 @@ This is a **legal drafting repository**, not a codebase. The deliverables are Ma
 | Directory / File | Contents |
 |---|---|
 | `en/national/constitution/` (8 files) | Preamble + Articles 1-13 split into 7 modular files + 00-full-constitution.md consolidated copy |
-| `en/national/annexes/` (3 files) | Annexes 1-12 (detailed frameworks cross-referenced to the constitution, including Regional Governance Framework) |
+| `en/national/annexes/` (3 files) | Annexes 1-13 (detailed frameworks cross-referenced to the constitution, including Regional Governance Framework and Network Infrastructure) |
 | `en/national/statutes/` (7 volumes) | 84 statutes (17 organic: 3-digit 700-716; 67 ordinary: 4-digit volume-prefixed 1001-7999) |
 | `en/national/treaties/` (3 files) | Treaty implementation guide (76 international conventions across 3 priority tiers: 13 essential, 29 important, 34 beneficial) |
 | `en/national/regulations.md` | Executive regulations implementing statutes (tax procedures, water quality standards, air quality thresholds, food labeling, spectrum parameters, customs valuation) |
