@@ -114,3 +114,15 @@
 (c) This Ordinance shall be read together with the Transport, Maritime and Aviation Act (Ordinary Statute 7005), the Civil Procedure Act (Ordinary Statute 2001), and Constitution, Article 5. Where a conflict exists, the higher instrument in the legal hierarchy under Annex 10(2) shall prevail.
 
 (d) The Local Authority shall review this Ordinance not less than once every five years. The review shall consider maintenance performance, permit processing times, and the adequacy of the street inventory. The Authority shall publish the review and shall propose amendments where required.
+
+### Section 9: Corridor Covenants and Shared-Corridor Arrangements
+
+(a) Basis. The Network Infrastructure Interoperability and Open Access Act is Ordinary Statute 6401. This Section applies that Act at the local level. The basis is Constitution, Article 1(7). That Article requires powers at the most local level. The level must be capable of performing each function. The mechanisms support corridor continuity. They support it across boundaries between local Authorities. These tools are voluntary.
+
+(b) Corridor deed covenants. A Local Authority may record an interoperability covenant against a corridor deed within local boundaries. The covenant is recorded under Ordinary Statute 6401(3). It binds every successor in title to the corridor deed. The covenant runs with the land. It supports corridor continuity. It supports interoperability across boundaries between local Authorities. The covenant is voluntary.
+
+(c) Shared-corridor arrangements. Neighbouring corridor owners within local boundaries may enter shared-corridor covenants. The covenants are recorded under Ordinary Statute 6401(8). They govern placement of compatible utilities within the road reserve. The covenants are voluntary. Nothing in this Subsection requires any owner to share a corridor. Nothing authorizes the Local Authority to compel sharing. Sharing is permissive.
+
+(d) Relationship to Section 3. Right-of-way permits under Section 3 govern use of the public right-of-way. They are distinct from covenants under Ordinary Statute 6401. They do not restrict the ability of corridor owners to record covenants. They do not restrict the ability of corridor owners to enter shared-corridor arrangements. Those arrangements are governed by Ordinary Statute 6401(8). The two tools are independent.
+
+(e) No new operative powers. This Section confers on the Local Authority only the ability to act under Ordinary Statute 6401. It creates no new office. It creates no new bureau. It creates no new organ. Disputes under a covenant are resolved by the mechanism stated in that covenant. The default is private arbitration under Ordinary Statute 2001. No new capacity is created.

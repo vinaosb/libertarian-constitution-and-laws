@@ -273,3 +273,37 @@ The audit shall be published in a machine-readable format.
 (3) The Regional Council shall invite written comments from operators, passengers, local Authorities, and the public for at least sixty days before recommending any amendment to this Act. The Regional Council shall publish a summary of the comments received and its response to each substantive comment.
 
 (4) A Person who is affected by a provision of this Act may challenge the provision in the Regional Administrative Court on the ground that the provision exceeds the authority of the Regional Council under Constitution, Article 5 or conflicts with Ordinary Statute 7005. The Court shall set aside any provision that the Regional Council cannot justify within its constitutional and statutory authority.
+
+### Section 10: Regional Application of Network Infrastructure Mechanisms
+
+(1) This Section extends Ordinary Statute 6401 (Network Infrastructure Interoperability and Open Access Act) to corridors that cross Local Authority boundaries within the region. The mechanisms of that Statute apply. They are not restated here.
+
+(2) For this Section, a regional corridor is a corridor defined in Ordinary Statute 6401(2)(d) and (e). It must cross two or more Local Authority boundaries within the region. The terms "corridor owner", "operator", "interoperability covenant", "access easement", and "slot" have the meanings given in Ordinary Statute 6401(2).
+
+(3) Two or more corridor owners may form a voluntary consortium. The purpose is to record interoperability covenants under Section 3 of Ordinary Statute 6401. The covenants may provide for mesh redundancy across the corridors of the members. Mesh redundancy is described in Section 9 of Ordinary Statute 6401.
+
+(4) Membership is voluntary. No corridor owner shall be required to join. No corridor owner shall be required to record a covenant. The Regional Council shall not compel formation of any consortium. The Regional Council shall not direct the terms of any consortium.
+
+(5) Where a regional corridor crosses a Local Authority boundary, the corridor owner may grant an access easement. The easement is granted under Section 4 of Ordinary Statute 6401. The holder is an operator of a connecting corridor in an adjacent Local Authority. The easement is recorded in the property registry under Ordinary Statute 7004. It binds all successors in title on the terms set out in Ordinary Statute 6401(4).
+
+(6) The following mechanisms of Ordinary Statute 6401 are available to corridor owners and operators of regional corridors. They apply on the same terms as they apply to network infrastructure generally:
+
+(a) slot allocation under Section 5 of Ordinary Statute 6401;
+
+(b) arbitration-set fees under Section 6 of Ordinary Statute 6401, on the written request of a party only;
+
+(c) shared-corridor coordination under Section 8 of Ordinary Statute 6401;
+
+(d) mesh redundancy covenants under Section 9 of Ordinary Statute 6401;
+
+(e) multimodal transfer node covenants under Section 12 of Ordinary Statute 6401.
+
+(7) Node infrastructure governed by Section 4 of this Act also benefits from Ordinary Statute 6401. Node infrastructure includes regional ports and regional airports. These tools are voluntary. They are available to every concession holder. A concession holder under Section 4 may record an interoperability covenant under Section 3 of Ordinary Statute 6401 against the corridor deed for the node. A concession holder may grant access easements under Section 4 of Ordinary Statute 6401 to connecting operators. A concession holder may allocate slots under Section 5 of Ordinary Statute 6401 to carriers using the node. Where Section 4 of this Act and Ordinary Statute 6401 address the same subject, Section 4 prevails on the terms of the concession. Ordinary Statute 6401 prevails on the form, recording, and enforcement of covenants, easements, and slots. The two rules divide the field.
+
+(8) The data published by the Regional Council under Section 5 of this Act may include corridor capacity data. The data must come from voluntary publication by corridor owners under Section 9 of Ordinary Statute 6401. Publication by owners is voluntary. The Regional Council shall not require any owner to publish. The role of the Regional Council is limited to republication. It republishes what owners have chosen to make public. It adds nothing of its own.
+
+(9) This Section creates no regional infrastructure body. It creates no commission. It creates no authority. The role of the Regional Council under this Section is limited to publishing information. Formation of consortia is voluntary. It is private. Recording of covenants is voluntary. It is private. Granting of easements is voluntary. It is private. The Regional Council shall not direct any of these acts. It shall not direct their terms. It shall not direct their operation.
+
+(10) A dispute under this Section shall go to private arbitration under Ordinary Statute 2001. The dispute may be between corridor owners, operators, or concession holders. Section 7 of this Act applies.
+
+(11) This Section is subject to Ordinary Statute 6401. Ordinary Statute 6401 prevails on conflict. This Section is also subject to Ordinary Statute 7005 (Transport, Maritime and Aviation Act). Ordinary Statute 7005 prevails on conflict. Both statutes rank above this Act.
