@@ -440,3 +440,72 @@ These regulations are issued under Ordinary Statute 6011(11). That Section autho
 (e) The National Council shall publish the specific origin criteria for each tariff classification.
 
 (f) The criteria shall be consistent with the rules agreed in any applicable trade agreement.
+
+---
+
+## Regulations under the Network Infrastructure Interoperability and Open Access Act (Statute 6401)
+
+### Regulation 640101: Mutual Recognition of Private Standards Bodies
+
+(a) Authority. This regulation is issued under Statute 6401, Section 7. That Section requires private standards bodies to publish objective criteria for network infrastructure standards. It also requires mutual recognition among bodies that publish equivalent criteria.
+
+(b) Objective criteria for recognition. A private standards body seeking recognition under Section 7 shall publish criteria that cover each of the following areas:
+
+1. safe operation of the network infrastructure type;
+2. performance of the network infrastructure type;
+3. the ability of the network infrastructure type to connect across operators.
+
+(c) The criteria shall be expressed in measurable terms. They shall be free to the public. They shall be updated not less than once every three years.
+
+(d) No exclusive government certifier. No government body shall serve as the exclusive certifier of network infrastructure standards. No Person shall be required to use any specific certifier. This implements the competing certification markets principle under Ordinary Statute 3010.
+
+(e) Mutual recognition. A body that publishes criteria meeting the requirements of subsection (b) shall be recognized by every other body that publishes equivalent criteria. A Person certified by one recognized body shall be accepted by all others. No duplicate testing shall be required.
+
+(f) Market discipline. A body that publishes criteria that are unsafe or that fail to achieve the stated performance level may lose recognition. Each other body decides for itself whether to continue recognizing that body.
+
+### Regulation 640102: Interoperability Covenant Registry Format
+
+(a) Authority. This regulation is issued under Statute 6401, Section 3. That Section lets corridor owners record interoperability covenants in the property registry. The covenant is a form of encumbrance under Ordinary Statute 7004(2)(d). Registration makes the covenant effective against third parties. The rule is in Ordinary Statute 7004(4)(a).
+
+(b) Machine-readable format. The property registry shall accept interoperability covenants in a machine-readable format. The format shall be an open standard. The registry authority shall publish it. The format shall be free to the public. It shall not need proprietary software to read or to write.
+
+(c) Required fields. Each covenant record shall contain these fields in the machine-readable format:
+
+1. the unique parcel identifier of the corridor deed from the property registry;
+2. the name and registry identifier of the corridor owner;
+3. the published interoperability conditions the corridor undertakes to meet;
+4. the access terms the corridor owner undertakes to honour, including any fee formula, duration, and termination triggers;
+5. the Persons, or classes of Person, entitled to rely on the access terms;
+6. the dispute-resolution mechanism selected by the parties, or a statement that the default under Statute 6401, Section 6 applies;
+7. the date of registration.
+
+(d) Access easement records. An access easement recorded under Statute 6401, Section 4 shall contain these fields in the same machine-readable format:
+
+1. the unique parcel identifier of the infrastructure parcel;
+2. the name and registry identifier of the corridor owner;
+3. the Person, or class of Person, that holds the access right;
+4. the fee formula that applies to the access, or a reference to Statute 6401, Section 6;
+5. the duration of the easement, including any renewal terms;
+6. the events that terminate the easement;
+7. the date of registration.
+
+(e) The registry authority shall publish the machine-readable format. It shall also publish a human-readable guide. Both shall be free to the public. The guide explains each field. It shows how to fill in a record. It shows how to read a record. The guide is not a binding rule.
+
+### Regulation 640103: Arbitration Roster for Access-Fee Impasses
+
+(a) Authority. This regulation is issued under Statute 6401, Section 6. That Section sets up an arbitration mechanism for access fees. A party must request it. The arbitrator comes from a rotating accredited roster. A private arbitration body keeps the roster. The body operates under Ordinary Statute 2001.
+
+(b) Minimum competing bodies. Ordinary Statute 2001 requires at least three competing private arbitration bodies. Each body may keep its own roster of arbitrators. The arbitrators must be qualified to set access fees under Statute 6401, Section 6.
+
+(c) Roster qualification. An arbitrator on the roster shall meet each of these requirements:
+
+1. the arbitrator is accredited by the arbitration body that keeps the roster;
+2. the arbitrator has shown skill in infrastructure access-fee valuation, including cost-recovery methods and return-on-capital calculation;
+3. the arbitrator has no financial interest in any corridor owner or operator whose fees the arbitrator may be asked to set;
+4. the arbitrator has met a continuing education requirement set by the arbitration body, updated at least once every two years.
+
+(d) Rotating selection. When a party asks for arbitration under Statute 6401, Section 6, the arbitration body shall pick the arbitrator by rotation or random draw from its roster. No party picks a favoured arbitrator. The parties may jointly challenge an arbitrator for conflict of interest. The rules of the selected arbitration body apply.
+
+(e) Roster publication. Each arbitration body shall publish its roster. The publication shall list the name of each arbitrator. It shall list the arbitrator's qualifications. It shall list the date the arbitrator joined the roster. The publication shall be free to the public.
+
+(f) No standing body. This regulation creates no standing body. It creates no supervisory office. It creates no commission to oversee access fees. The roster works through competing private arbitration bodies under Ordinary Statute 2001.
