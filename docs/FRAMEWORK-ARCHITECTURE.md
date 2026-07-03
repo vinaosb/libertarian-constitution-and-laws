@@ -336,7 +336,7 @@ Check the unresolved placeholders section after every build. Any token listed th
 |---|---|---|---|
 | `economic-floor.md` | none | none | Economic freedoms that subordinate governments must preserve, including freedom of contract, occupation, commerce, prohibition on protectionist barriers, and sound money. |
 | `local-floor-acceptance.md` | `regional_name` | conditional on `regional` | Declaration that the local charter accepts the supremacy of the constitution. When regional is true, also accepts the regional charter as an intermediate level. |
-| `procedural-floor.md` | none | none | Procedural protections for criminal proceedings, including fair trial, presumption of innocence, prohibition on ex post facto laws and bills of attainder, double jeopardy, right to counsel, search and seizure rules, and government liability. |
+| `procedural-floor.md` | none | none | Procedural protections for criminal proceedings, including fair trial, presumption of innocence, prohibition on retroactive criminal laws and bills of attainder, double jeopardy, right to counsel, search and seizure rules, and government liability. |
 | `regional-floor-acceptance.md` | none | none | Declaration that the regional charter accepts the supremacy of the constitution and the non-aggression principle as the floor below which no regional legislation may fall. |
 | `rights-floor.md` | none | none | Negative rights that subordinate governments must preserve, including speech, association, religion, property, privacy, and movement. |
 

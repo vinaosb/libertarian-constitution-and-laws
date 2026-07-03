@@ -7,8 +7,8 @@ This is a **legal drafting repository**, not a codebase. The deliverables are Ma
 | Directory / File | Contents |
 |---|---|
 | `en/national/constitution/` (8 files) | Preamble + Articles 1-13 split into 7 modular files + 00-full-constitution.md consolidated copy |
-| `en/national/annexes/` (3 files) | Annexes 1-13 (detailed frameworks cross-referenced to the constitution, including Regional Governance Framework and Network Infrastructure) |
-| `en/national/statutes/` (7 volumes) | 84 statutes (17 organic: 3-digit 700-716; 67 ordinary: 4-digit volume-prefixed 1001-7999) |
+| `en/national/annexes/` (4 files) | Annexes 1-13 (detailed frameworks cross-referenced to the constitution, including Regional Governance Framework and Network Infrastructure) |
+| `en/national/statutes/` (7 volumes) | 88 statutes (18 organic: 3-digit 700-717; 70 ordinary: 4-digit volume-prefixed 1001-7999) |
 | `en/national/treaties/` (3 files) | Treaty implementation guide (76 international conventions across 3 priority tiers: 13 essential, 29 important, 34 beneficial) |
 | `en/national/regulations.md` | Executive regulations implementing statutes (tax procedures, water quality standards, air quality thresholds, food labeling, spectrum parameters, customs valuation) |
 | `en/regional/model-statutes/` (5 files) | Model regional legislation (education delivery, healthcare delivery, transport coordination, watershed management, fire response) |
@@ -98,7 +98,7 @@ The `software/` directory contains a government technology stack catalog (`READM
 
 The legal code uses a digit-count hierarchy: each digit position represents a level in the legal order. See `docs/LEGAL-NUMBERING.md` for the full specification.
 
-**Statute volume mapping caution.** Two organizing principles apply to statutes and they do not always align. Statute numbers follow functional category ranges defined in `docs/CONVENTIONS.md` Section 6 (1001 to 1999 foundations, 2001 to 2999 rights, 3001 to 3999 criminal, 4001 to 4999 commerce, 5001 to 5999 social, 6001 to 6999 infrastructure and environment, 7001 to 7999 security). Volume files in `en/national/statutes/` group statutes by traditional legal subject instead (criminal, commercial, financial, environmental). When placing a new statute, verify the number against the category range in `CONVENTIONS.md` and place the file in the matching subject volume.
+**Statute volume mapping caution.** Two organizing principles apply to statutes and they do not always align. Statute numbers follow functional category ranges defined in `docs/CONVENTIONS.md` Section 6 (1001 to 1999 foundations, 2001 to 2999 criminal and civil procedural, 3001 to 3999 commercial and business, 4001 to 4999 financial regulation and regulated industries, 5001 to 5999 social law, 6001 to 6999 environmental and natural resources, 7001 to 7999 property, transport, and general administration). Volume files in `en/national/statutes/` group statutes by traditional legal subject instead (criminal, commercial, financial, environmental). When placing a new statute, verify the number against the category range in `CONVENTIONS.md` and place the file in the matching subject volume.
 
 ### Modular Framework
 

@@ -18,7 +18,7 @@ Foundational reference specifications. These files define the structural logic t
 
 `CONVENTIONS.md` Section 6 and `LEGAL-NUMBERING.md` are referenced by every other AGENTS.md in the repository. Changing statute category ranges or the digit-count hierarchy requires cross-reference validation across all seven document groups.
 
-The volume-to-category mapping in `CONVENTIONS.md` Section 6 has been erroneously swapped in prior drafting waves (social services vs. infrastructure and environment ranges). Always verify the mapping against actual statute numbers in the volume files before trusting it.
+The volume-to-category mapping in `CONVENTIONS.md` Section 6 has been corrected to match the actual statute numbers in the volume files. Verify the mapping against actual statute numbers if statutes are added, removed, or renumbered.
 
 ## What lives elsewhere
 

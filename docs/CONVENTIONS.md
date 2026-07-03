@@ -43,12 +43,12 @@ Statutes are organized into numbered volumes by subject area. Each volume groups
 
 | Statute Range | Category | Description |
 |---------------|----------|-------------|
-| 1001 to 1999 | Foundations | Core government structure, electoral machinery, and public finance |
-| 2001 to 2999 | Rights and Obligations | Civil rights enforcement, due process, and public accountability |
-| 3001 to 3999 | Criminal Law | Offenses, procedure, evidence, sentencing, and corrections |
-| 4001 to 4999 | Commerce and Property | Contracts, corporate forms, intellectual property, and land |
-| 5001 to 5999 | Social Services | Education delivery, health delivery, and social insurance |
-| 6001 to 6999 | Infrastructure and Environment | Transport, energy, water, spectrum, and environmental standards |
-| 7001 to 7999 | Security and Defense | National defense, intelligence oversight, and emergency powers |
+| 1001 to 1999 | Foundations | Civic service, constitutional structure, and electoral machinery |
+| 2001 to 2999 | Criminal and Civil Procedural | Civil procedure, criminal code, evidence, judgment enforcement, and notarial acts |
+| 3001 to 3999 | Commercial and Business | Intellectual property, bankruptcy, consumer protection, contracts, and conformity assessment |
+| 4001 to 4999 | Financial Regulation and Regulated Industries | Banking, securities, insurance, telecommunications, customs, pharmaceuticals, and postal services |
+| 5001 to 5999 | Social Law | Labor, education, healthcare, family law, food safety, housing, migration, and asylum |
+| 6001 to 6999 | Environmental and Natural Resources | Wildlife, water, forestry, mining, chemicals, waste, energy, and animal welfare |
+| 7001 to 7999 | Property, Transport, and General Administration | Property registration, transport, procurement, immigration, space, civil defense, and statistics |
 | 8000 to 8999 | Reserved | Reserved for future volumes |
 | 9000 to 9999 | Emergency | Emergency-only instruments, subject to strict sunset and renewal |

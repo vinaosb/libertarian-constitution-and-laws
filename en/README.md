@@ -4,7 +4,7 @@
 
 This repository contains a complete legal framework for a hypothetical libertarian country. It is not a commentary or a proposal sketch. It is a set of operative legal texts ready for adoption by any adopting country that fills in the bracketed placeholders.
 
-The framework comprises a constitution with thirteen articles, twelve annexes, eighty-four national statutes (seventeen organic and sixty-seven ordinary), and guidance for seventy-six international conventions. Below the national level, it provides model regional legislation (education, healthcare, transport, watershed management, fire response) and model local ordinances (governance, waste, streets, fire coordination, zoning, privatization transition). Executive regulations cover tax procedures, water and air quality standards, food labeling, spectrum parameters, and customs valuation.
+The framework comprises a constitution with thirteen articles, thirteen annexes, eighty-eight national statutes (eighteen organic and seventy ordinary), and guidance for seventy-six international conventions. Below the national level, it provides model regional legislation (education, healthcare, transport, watershed management, fire response) and model local ordinances (governance, waste, streets, fire coordination, zoning, privatization transition). Executive regulations cover tax procedures, water and air quality standards, food labeling, spectrum parameters, and customs valuation.
 
 The approach is minimalist codified law. Public law is kept as small and specific as possible. Private law is left free. Every provision uses precise operative language with specific thresholds, timelines, and penalties. No aspirational clauses, no philosophical preambles in the operative text.
 
@@ -38,7 +38,7 @@ The numbering system is self-documenting. The number of digits in a legal code t
 
 | Digits | Range | Level |
 |--------|-------|-------|
-| 1-2 | Articles I-XIII, Annexes A-L | Constitutional |
+| 1-2 | Articles 1-13, Annexes 1-13 | Constitutional |
 | 3 | 100-699 | Treaties |
 | 3 | 700-999 | Organic Statutes |
 | 4 | 1001-7999 | Ordinary Statutes |
@@ -79,9 +79,9 @@ For the complete reference, see [AGENTS.md](../AGENTS.md).
 `
 en/
   national/
-    constitution/       Constitution (Articles I-XIII)
-    annexes/            Annexes A-L
-    statutes/           84 national statutes (17 organic, 67 ordinary)
+    constitution/       Constitution (Articles 1-13)
+    annexes/            Annexes 1-13
+    statutes/           88 national statutes (18 organic, 70 ordinary)
     treaties/           Treaty implementation guide
     regulations.md      Executive regulations
   regional/

@@ -7,6 +7,7 @@
 - `CONVENTIONS.md`: Six core design principles and volume-to-category mapping for statutes
 - `LEGAL-NUMBERING.md`: Legal code numbering system (digit count = hierarchy level), conflict resolution, governance matrix
 - `FRAMEWORK-ARCHITECTURE.md`: Modular framework architecture, template syntax, and cross-document composition rules
+- `MUNICIPAL-FRAMEWORK.md`: Municipal Framework architecture reference (local authority formation, tiers, nuisance firewall, inter-local competition)
 - `GLOSSARY.md`: Defined terms and their canonical definitions
 - `TRANSLATION-GUIDE.md`: Instructions for adapting the framework to other languages
 - `RATIFICATION-GUIDE.md`: Guide for adopting countries on ratification procedures and referendum thresholds

@@ -2,7 +2,7 @@
 
 > Part of the Libertarian Legal Framework.
 
-Detailed implementation frameworks cross-referenced to specific constitution articles. Annexes provide the operational detail that the main articles reference, such as governance procedures, security frameworks, and territorial rules. Annexes 1 through 12 are split across three files.
+Detailed implementation frameworks cross-referenced to specific constitution articles. Annexes provide the operational detail that the main articles reference, such as governance procedures, security frameworks, and territorial rules. Annexes 1 through 13 are split across four files.
 
 **Legal hierarchy position:** Equal to the constitution itself. Annex 10(2) establishes that the constitution and annexes together form the supreme law. No statute, regulation, or ordinance may conflict with an annex.
 
@@ -10,9 +10,10 @@ Detailed implementation frameworks cross-referenced to specific constitution art
 
 | File | Annexes | Subject |
 |---|---|---|
-| `01-security-and-defense.md` | 1-4 | National security framework, defense structure, intelligence oversight, border security |
-| `02-governance-and-elections.md` | 5-8 | Electoral system, governance procedures, administrative framework, regional governance |
-| `03-territory-and-environment.md` | 9-12 | Territorial standards, environmental framework, resource management, miscellaneous provisions |
+| `01-security-and-defense.md` | 1-3 | Organized crime framework, military and defense, intelligence and surveillance oversight |
+| `02-governance-and-elections.md` | 4-8 | Succession and continuity, treaty ratification, election rules, experimental governance zones, sortition advisory bodies |
+| `03-territory-and-environment.md` | 9-12 | Space resource rights, territorial organization, environmental framework, regional governance |
+| `04-network-infrastructure.md` | 13 | Network infrastructure open architecture framework |
 
 **Protected annexes:** Annexes 1, 2, 3, 5, and 10 may be amended only through the constitutional amendment process. See Annex 10(2) for the full demotion ladder.
 

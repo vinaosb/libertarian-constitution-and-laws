@@ -6,9 +6,10 @@ Constitutional annexes. Co-supreme with the constitution itself. Annex 10(2) est
 
 | File | Annexes | Subject |
 |---|---|---|
-| `01-security-and-defense.md` | 1-4 | National security, defense framework, intelligence oversight, border security |
-| `02-governance-and-elections.md` | 5-8 | Electoral system, governance procedures, administrative framework, regional governance |
-| `03-territory-and-environment.md` | 9-12 | Territorial standards, environmental framework, resource management, miscellaneous provisions |
+| `01-security-and-defense.md` | 1-3 | Organized crime framework, military and defense, intelligence and surveillance oversight |
+| `02-governance-and-elections.md` | 4-8 | Succession and continuity, treaty ratification, election rules, experimental governance zones, sortition advisory bodies |
+| `03-territory-and-environment.md` | 9-12 | Space resource rights, territorial organization, environmental framework, regional governance |
+| `04-network-infrastructure.md` | 13 | Network infrastructure open architecture framework |
 
 Verify actual annex numbers by reading the files before relying on this table.
 
