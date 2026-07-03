@@ -723,20 +723,6 @@ This Act is enacted pursuant to the authority of Constitution, Article 6. Its pu
 This Act shall be reviewed by the National Council not later than five years after its effective date, with particular attention to (i) the reliability of Electronic signatures and the incidence of forgery, (ii) the finality of settlement and the performance of netting arrangements, (iii) the adequacy of trust segregation of transmitted funds. (iv) the level of participation by Payment systems and the absence of monopoly in the provision of settlement. The National Council shall publish a review report.
 ```
 
-**Notes on compliance:**
-
-- All three statutes follow the established format (`## Statute N`, `### Section X`, lettered `(a)`/`(b)` subsections, numbered `1.`/`2.` sub-items) matched against Statutes 9 and 41.
-- No acronyms: every organization, instrument, and concept is spelled out on every use (no "KYC", "AML", "IPO", "ETF", "LC", "RTGS", "UNCITRAL", "UCP", "SWIFT"). Fraud is tied to existing tort law rather than new named offenses.
-- No em dashes or en dashes; commas and parentheses used throughout.
-- All numbers written as words (`thirty-five`, `ten percent`, `twelve months`, `seven years`, `five business days`). Structural section numbers use digits.
-- No Latin terms (`void`, not `void ab initio`. `appears on its face`, not `prima facie`. `in good faith`, not `bona fide`. `fraud as to the essential nature of the transaction`, not `fraud in the factum`).
-- No country references; mechanisms described in full prose. The country-neutral monetary unit `median annual national income` (already used in Organic Statute 700) replaces all currency thresholds.
-- `must not` used for direct prohibitions on state actors (Registrar, registration officials); `shall`/`No Person shall` elsewhere.
-- Defined terms capitalized on every use (Person, Property, Entity, Quantifiable Harm, Security, Issuer, Exchange, Investment fund, Insurer, Policyholder, Technical provisions, Solvency margin, Actuary, Intermediary, Instrument, Check, Holder, Holder in due course, Indorsement, Electronic record/signature, Letter of credit, Payment system, Participant, Fund transfer, Registrar, Currency Board, National Council, National Accreditation Body, Republic, Constitution).
-- Cross-references use the `the Y Act (Statute Z)` / `Section X of the Y Act (Statute Z)` / `Constitution, Article 6` format throughout. Ordinary Statute 4004 forward-references Ordinary Statute 4005 (both inserted together).
-- 11 sections per statute, each with lettered subsections, a Relationship to Other Law section. A five-year National Council Review section in the standard `(i)/(ii)/(iii)/(iv)` form.
-- No file was written.
-
 ---
 
 ## Statute 4006: Telecommunications and Spectrum Act

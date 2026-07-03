@@ -231,7 +231,7 @@ This mechanism does not apply when no access is sought. It does not apply when a
 
 (g) Award. The arbitrator's award is final and binding on the parties. The award is subject to the grounds for challenge set out in Ordinary Statute 2001. The award is enforceable as an arbitral award under Ordinary Statute 2001. The award sets the fee only for the access that is the subject of the request. The award does not set fees for any other access, for any other party, or for any other corridor.
 
-(h) No ex officio power. Nothing in this mechanism authorizes an arbitrator to set a fee absent a written party request. Nothing in this mechanism authorizes an arbitrator to set fees for Persons who are not parties to the request. Nothing in this mechanism authorizes an arbitrator to act on the arbitrator's own motion.
+(h) No power to act without party request. Nothing in this mechanism authorizes an arbitrator to set a fee absent a written party request. Nothing in this mechanism authorizes an arbitrator to set fees for Persons who are not parties to the request. Nothing in this mechanism authorizes an arbitrator to act on the arbitrator's own motion.
 
 ### Section 7: Mutual Recognition of Private Standards Bodies
 
@@ -1420,7 +1420,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 ---
 
-> Note: Numbers 7008 and 7009 are reserved for future organic statutes within the security and defense range.
+> Note: Numbers 7008 and 7009 are reserved for future ordinary statutes within the property, transport, and general administration range.
 
 ## Statute 7010: Immigration and Visa Act
 

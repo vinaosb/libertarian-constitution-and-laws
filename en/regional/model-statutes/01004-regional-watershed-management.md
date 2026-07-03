@@ -100,7 +100,7 @@
 
 (1) The Regional Council shall publish monthly water quality reports for each managed water body. Each report shall include the measured values for each parameter, a comparison to applicable standards under Regulation 600201, a trend analysis for the preceding twelve months, and a summary of exceedances and responses.
 
-(2) Reports shall be published in machine-readable format. Where feasible, the Regional Council shall provide a real-time data feed from each monitoring station accessible to the public without charge.
+(2) Reports shall be published in machine-readable format. The Regional Council shall provide a real-time data feed from each monitoring station that supports real-time transmission, accessible to the public without charge.
 
 (e) Laboratory accreditation. All chemical and biological analyses under this Section shall be performed by a laboratory accredited under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010). The Regional Council shall maintain a public list of accredited laboratories and shall update it annually.
 

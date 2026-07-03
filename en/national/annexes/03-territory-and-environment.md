@@ -218,7 +218,7 @@ The following matrix allocates each governmental function to the tier responsibl
 
 3. Causation shall be established by scientific preponderance of evidence. Absolute certainty of causation shall not be required.
 
-4. The remedy for a violation of this Section shall include injunction and damages. Where feasible, it shall also include restoration of the affected Property. The restoration shall return the Property to its condition prior to the trespass.
+4. The remedy for a violation of this Section shall include injunction and damages. It shall also include restoration of the affected Property to its condition prior to the trespass.
 
 ### Section 3: Water Pollution.
 

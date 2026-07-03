@@ -2819,19 +2819,19 @@ This Act is an organic statute. It is enacted pursuant to the authority of Const
 
 ### Section 13: Return Assumptions and Spending Rule
 
-(a) The NPF shall use a real return assumption of no more than three percent per year for budget planning purposes.
+(a) The National Prosperity Fund shall use a real return assumption of no more than three percent per year for budget planning purposes.
 
-(b) The maximum annual withdrawal from the NPF shall not exceed three percent of the Fund's real value, calculated as the average market value over the preceding five fiscal years, adjusted for inflation.
+(b) The maximum annual withdrawal from the National Prosperity Fund shall not exceed three percent of the Fund's real value, calculated as the average market value over the preceding five fiscal years, adjusted for inflation.
 
 (c) Withdrawals remain governed by Section 4.
 
 ### Section 14: Penalties for Mismanagement
 
-(a) Any NPF Board member may become personally liable for losses. The same applies to any NPF officer. Liability arises from losses resulting from a prohibited investment. A prohibited investment is one prohibited by this Act. It is also one prohibited by the investment policy established under Section 5. The member or officer must have authorized the investment.
+(a) Any National Prosperity Fund Board member may become personally liable for losses. The same applies to any National Prosperity Fund officer. Liability arises from losses resulting from a prohibited investment. A prohibited investment is one prohibited by this Act. It is also one prohibited by the investment policy established under Section 5. The member or officer must have authorized the investment.
 
 (b) The Audit Office shall refer suspected criminal violations to the Attorney General. The purpose is prosecution.
 
-(c) Willful mismanagement of NPF assets constitutes fraud. The fraud is under Constitution, Article 7(1)(a). It is punishable by imprisonment of up to ten years. It is also punishable by disqualification from holding public office.
+(c) Willful mismanagement of National Prosperity Fund assets constitutes fraud. The fraud is under Constitution, Article 7(1)(a). It is punishable by imprisonment of up to ten years. It is also punishable by disqualification from holding public office.
 
 ---
 
@@ -3537,7 +3537,7 @@ The petition shall also include certification that the territory is geographical
 
 (g) Any Person may apply to file a written friend of the court submission. The application shall state the interest of the applicant and the contribution that the submission will make. The panel shall grant the application when the submission offers information or analysis not already in the record that may assist the Court.
 
-(h) Amicus curiae submissions shall be filed within twenty working days of the filing date. The submission shall not exceed twenty pages. Amicus curiae shall not participate in oral argument without leave of the panel.
+(h) Friend of the court submissions shall be filed within twenty working days of the filing date. The submission shall not exceed twenty pages. A friend of the court shall not participate in oral argument without leave of the panel.
 
 (i) The Court shall maintain order in proceedings. The presiding justice may exclude a Person who disrupts proceedings. Exclusion shall not prevent that Person from following proceedings through the public record.
 
@@ -3675,7 +3675,7 @@ The petition shall also include certification that the territory is geographical
 
 (f) The full panel of nine justices shall hear the proceeding. The Court shall render a decision within one hundred twenty days of the filing date.
 
-(g) Where a region fails to maintain the minimum standards established by national organic statute, the Court may order the region to comply within a specified period. The Petition may be filed by the national government or by any resident of the region, as provided in Annex 3.
+(g) Where a region fails to maintain the minimum standards established by national organic statute, the Court may order the region to comply within a specified period. The Petition may be filed by the national government or by any resident of the region, as provided in Annex 10.
 
 (h) Decisions in inter-governmental disputes are binding on all levels of government. The Court may direct the manner of compliance in its judgment.
 
@@ -3733,13 +3733,13 @@ The petition shall also include certification that the territory is geographical
 
 ### Section 24: Regional Compliance and Local Authority Dissolution
 
-(a) This Section implements Annex 3 on territorial governance.
+(a) This Section implements Annex 10 on territorial governance.
 
 (b) A Petition for regional compliance may be filed when a region fails to maintain the minimum standards established by national organic statute. The Petition may be filed by the national government or by any resident of the region.
 
 (c) The Court shall render a decision within ninety days of the filing date. If the Court finds that the region has failed to maintain the minimum standards, the Court may order the region to comply within a specified period not exceeding one hundred eighty days.
 
-(d) A Petition for Local Authority dissolution may be filed when, within five years of the creation of the Local Authority, a single employer employs more than forty percent of the employed registered voters within the Local Authority. The Petition may be filed by any resident. Subcontractors and dependent contractors, as defined in Annex 3, are included in the calculation.
+(d) A Petition for Local Authority dissolution may be filed when, within five years of the creation of the Local Authority, a single employer employs more than forty percent of the employed registered voters within the Local Authority. The Petition may be filed by any resident. Subcontractors and dependent contractors, as defined in Annex 10, are included in the calculation.
 
 (e) The Court shall hold an oral hearing in every dissolution proceeding. The Local Authority, the affected employer, and any resident may participate.
 
