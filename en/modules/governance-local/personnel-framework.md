@@ -1,4 +1,4 @@
-# local Personnel Framework Module
+# Local Personnel Framework Module
 
 > Parameterized module for local charter personnel.
 

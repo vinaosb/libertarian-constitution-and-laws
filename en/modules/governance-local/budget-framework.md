@@ -1,4 +1,4 @@
-# local Budget Framework Module
+# Local Budget Framework Module
 
 > Parameterized module for local charter budget.
 

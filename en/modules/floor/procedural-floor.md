@@ -12,7 +12,7 @@ Every person charged with an offense by a subordinate government shall receive a
 
 Every person charged with an offense by a subordinate government shall be presumed innocent until proven guilty beyond a reasonable doubt. The burden of proof shall rest on the government throughout the proceeding.
 
-## Section 3. Prohibition on Ex Post Facto Laws
+## Section 3. Prohibition on Retroactive Criminal Laws
 
 No subordinate government shall enact a retroactive criminal law. No act shall be criminalized after it has been committed. No penalty shall be increased after the act has been committed. No subordinate law shall apply retroactively to disadvantage the accused.
 

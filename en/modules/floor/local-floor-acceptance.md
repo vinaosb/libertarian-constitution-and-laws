@@ -1,4 +1,4 @@
-# local Floor Acceptance
+# Local Floor Acceptance
 
 > Module declaring floor principles a local government must accept.
 

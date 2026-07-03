@@ -1,4 +1,4 @@
-# local Amendment Process Module
+# Local Amendment Process Module
 
 > Parameterized module for local charter amendment.
 
