@@ -17,6 +17,13 @@ Model ordinances for the local level of government. Covers governance, waste col
 - `01007-drinking-water-supply.md`: Drinking water supply and distribution
 - `01008-wastewater-and-sewer.md`: Wastewater collection, treatment, and disposal
 - `01009-district-heating-optional.md`: District heating systems (optional service)
+- `01010-city-formation-and-chartering.md`: City formation procedures and charter adoption
+- `01011-density-tier-defaults.md`: Tiered internal structure defaults for villages, towns, cities, and metropolitan federations
+- `01012-unincorporated-areas-default-governance.md`: Default governance for unincorporated areas
+- `01013-boundary-changes-and-neighborhood-secession.md`: Boundary changes and neighborhood secession procedures
+- `01014-dissolution-and-asset-transition.md`: Dissolution triggers and asset transition
+- `01015-inter-local-agreements-and-competition.md`: Inter-local agreements and published comparable metrics
+- `01016-special-purpose-districts.md`: Special-purpose functional authorities as voluntary associations
 
 ## Cross-references
 

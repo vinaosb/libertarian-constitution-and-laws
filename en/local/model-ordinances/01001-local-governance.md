@@ -14,13 +14,13 @@
 
 (a) The governing body of the Local Authority shall be a Local Council elected by the residents of the Local Authority. It shall use the same electoral roll used for national elections.
 
-(b) The Local Council shall consist of members determined by population. The rule shall be one member per two thousand residents or fraction thereof. The Council shall have at least five members and not more than twenty-five members.
+(b) The composition of the Local Council shall conform to the tiered defaults established by Local Ordinance 01011, except where the charter specifies a permitted deviation adopted by referendum under Local Ordinance 01010. For Local Authorities without a tier classification filed under the Local Authority Formation and Organization Act (Ordinary Statute 1003), the default shall be one member per two thousand residents or fraction thereof. The Council shall have at least five members and not more than twenty-five members.
 
 (c) Elections shall be held concurrently with national elections. The Electoral Commission shall administer local elections under the same rules that govern national elections. The term of office shall be four years.
 
 (d) A vacancy on the Local Council shall arise upon death, resignation, recall, removal for cause, or permanent incapacity of a member. A vacancy shall be filled within sixty days. The replacement shall be the next-ranked candidate from the most recent election who remains eligible and willing to serve. If no such candidate exists, a by-election shall be held.
 
-(e) No officer, director, or shareholder holding more than ten percent of any single employer within the Local Authority may hold elected local office during that employment or ownership. The same rule shall continue for two years after that employment or ownership ends. This is required by Annex 10(6), item 3.
+(e) No officer, director, or shareholder holding more than ten percent of any single employer within the Local Authority may hold elected local office during that employment or ownership. The same rule shall continue for two years after that employment or ownership ends. This is required by Annex 10(6), item 3. This rule extends to all tiers, including federation delegates under Local Ordinance 01011. This is a strengthening, not a weakening, of the original protection.
 
 (f) A quorum of the Local Council shall be a majority of its seated members. No business shall be conducted without a quorum. Decisions shall be made by majority vote of those present, except where a higher threshold is required by this Ordinance or by statute.
 

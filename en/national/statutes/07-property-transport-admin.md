@@ -771,6 +771,16 @@ This Act is enacted pursuant to the authority of Constitution, Article 4. It is 
 
 (d) Systemic issues identified by the Ombudsman shall be reported to the legislature. The legislature may hold hearings and direct corrective action. The Ombudsman may not petition the Administrative Court for enforcement of a recommendation, as enforcement is through publication and recommendation only, as provided in Constitution, Article 4(6)(f).
 
+### Section 13: Contractor Concentration Limits
+
+(a) No single contractor, including affiliates under more than twenty-five percent common ownership, may hold more than thirty percent of a Local Authority total contracted service value in any fiscal year.
+
+(b) Every service contract shall be rebid at least every five years through the competitive electronic procurement system established under Section 3 of this Act.
+
+(c) A thirty-six month cooling-off period shall apply to any contractor whose total contracted value exceeds ten percent of a Local Authority budget. During the cooling-off period, no principal, officer, or director of that contractor may serve on the Local Authority council or any of its committees.
+
+(d) Each Local Authority shall publish an annual contract concentration report. The report shall list every contractor holding more than five percent of the total contracted service value. The report shall be filed in the public comparison registry under Local Ordinance 01015.
+
 ---
 
 ## Statute 7002: Transitional and Miscellaneous Provisions Act

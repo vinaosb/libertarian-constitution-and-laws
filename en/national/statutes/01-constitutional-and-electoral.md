@@ -5,7 +5,7 @@
 <!--
   Code Level: Statute
   Volume: 1
-  Statutes: Organic 700-716
+  Statutes: Organic 700-717, Ordinary 1002-1003
   Language: en
   File: en/national/statutes/01-constitutional-and-electoral.md
   Source: statutes-draft.md (split)
@@ -4419,3 +4419,464 @@ Penalties under this Section are monetary-first. Imprisonment with mandatory lab
 (b) The corporate liability rules in Section 5 shall be reviewed twenty years after the date the Act takes effect.
 
 (c) The Whistleblower reward percentages in Section 7 shall be reviewed every ten years. The unexplained wealth threshold in Section 8 shall be reviewed every ten years. Both may be adjusted within the ranges established by this Act.
+
+---
+
+## Ordinary Statute 1003: Local Authority Formation and Organization Act
+
+> Note: This ordinary statute is placed in the constitutional volume because it implements constitutional territorial provisions. It exercises the authority granted by Constitution, Annex 10(2)(2). See docs/CONVENTIONS.md Section 6.
+
+### Section 1: Title and Citation
+
+(a) This Act may be cited as the Local Authority Formation and Organization Act.
+
+(b) This Act is Ordinary Statute 1003.
+
+### Section 2: Authority
+
+(a) This Act is enacted under Constitution, Annex 10(2)(2). That provision states that Local Authorities shall be created by statute. It requires the statute to establish minimum population and geographic thresholds for the creation of a Local Authority.
+
+(b) This Act also exercises the authority of Constitution, Annex 10(3)(3). That provision permits Local Authorities to form voluntary associations for shared services. Such associations have no independent taxing authority.
+
+(c) This Act reproduces the incorporation safeguards of Constitution, Annex 10(6). Those safeguards are reproduced exactly. They may be strengthened by this Act. They must not be weakened.
+
+(d) This Act operates within the regional framework of Constitution, Annex 12. Nothing in this Act preempts regional competence.
+
+### Section 3: Definitions
+
+(a) "Local Authority" means a Village, Town, City, or Metropolitan Federation created under this Act.
+
+(b) "Village" means a Local Authority with a resident population of not fewer than two hundred and not more than one thousand.
+
+(c) "Town" means a Local Authority with a resident population of more than one thousand and not more than ten thousand.
+
+(d) "City" means a Local Authority with a resident population of more than ten thousand and not more than one hundred thousand.
+
+(e) "Metropolitan Federation" means a voluntary association formed under Section 9 of this Act.
+
+(f) "Resident" means a Person whose primary place of abode is located within the boundaries of a proposed or existing Local Authority for not less than one hundred eighty-three days in the preceding twelve months.
+
+(g) "Incorporation Referendum" means the vote held under Section 5 of this Act on the creation of a Local Authority and the adoption of its Charter.
+
+(h) "Charter" means the foundational instrument of a Local Authority adopted under Section 7 of this Act.
+
+(i) "Tier Transition" means a change in the classification of a Local Authority among Village, Town, and City under Section 8 of this Act.
+
+(j) "National Local Governance Commissioner" means the national statutory officer established under Section 10 of this Act.
+
+(k) "Debt-Service Coverage Ratio" means the ratio of projected available revenue to projected debt service obligations for the same period.
+
+(l) "Tier Median Per-Capita Revenue" means the median per-capita recurring revenue of all Local Authorities classified within a given tier, as certified by the Fiscal Council.
+
+(m) "Electoral Commission" means the body established under Constitution, Article 4(8) and Organic Statute 700.
+
+### Section 4: Density Tiers and Geographic Minimums
+
+(a) The minimum population thresholds for each tier are as follows.
+(1) Village: not fewer than two hundred and not more than one thousand Residents.
+(2) Town: more than one thousand and not more than ten thousand Residents.
+(3) City: more than ten thousand and not more than one hundred thousand Residents.
+
+(b) The minimum geographic area for each tier is as follows.
+(1) Village: not less than ten square kilometers.
+(2) Town: not less than fifty square kilometers.
+(3) City: not less than one hundred square kilometers.
+
+(c) A Local Authority is rural when its population density is below fifty Residents per square kilometer. A rural Local Authority may use a larger geographic minimum. The larger minimum shall not exceed five hundred square kilometers.
+
+(d) No Local Authority shall be created with a resident population below two hundred. No Local Authority shall be created with a geographic area below the applicable minimum in subsection (b), except as provided in subsection (c).
+
+(e) A standalone Local Authority with a resident population of one hundred thousand or more shall be classified as a City until it forms or joins a Metropolitan Federation under Section 9.
+
+### Section 5: Incorporation Procedure
+
+(a) Incorporation of a new Local Authority shall begin with a petition. The petition shall be signed by registered voters residing within the proposed boundaries. The number of signatures shall be not less than twenty percent of the registered voters residing within the proposed boundaries.
+
+(b) The petition shall state the proposed name, boundaries, and requested tier classification.
+
+(c) The Electoral Commission shall publish an impact assessment. The assessment shall address every existing Local Authority whose boundaries lie within ten kilometers of the proposed boundaries. The assessment shall be published not less than sixty days before the Incorporation Referendum.
+
+(d) The Incorporation Referendum shall be conducted by the Electoral Commission under Organic Statute 700. The referendum shall require the affirmative vote of a majority of the registered voters participating. The participation shall be not less than fifty percent of the registered voters residing within the proposed boundaries.
+
+(e) The same referendum ballot shall include the question of Charter adoption. A single majority vote on that ballot adopts both the creation of the Local Authority and its Charter.
+
+(f) The Incorporation Referendum shall not be held unless every safeguard in Section 6 of this Act is satisfied.
+
+### Section 6: Incorporation Safeguards
+
+(a) The safeguards in this Section reproduce Constitution, Annex 10(6). They are reproduced exactly. They may be strengthened by this Act. They must not be weakened.
+
+(b) No Local Authority shall be created where a single employer employs more than thirty-five percent of the proposed resident population. For this calculation, employment includes the following. It includes direct employees. It includes subcontractors who work regularly on the employer's premises. It includes subcontractors who work under the employer's operational control. It includes independent contractors deriving more than fifty percent of their annual income from the single employer.
+
+(c) Corporate-group aggregation. For the thresholds in subsection (b) and subsection (g) of this Section, two or more employers shall be treated as a single employer when they are under common ownership exceeding twenty-five percent. Common ownership means that the same Person, or a group of acting-in-concert Persons, directly or indirectly owns more than twenty-five percent of each such employer. Aggregation under this subsection is a strengthening of Constitution, Annex 10(6). It is permitted under the principle that this Act may strengthen but not weaken those safeguards.
+
+(d) The creation of a Local Authority shall require all of the following.
+(1) Demonstration that no single entity controls more than thirty percent of the land area within the proposed boundaries.
+(2) Affirmative vote of a majority of the registered voters within the proposed boundaries, with a minimum participation of fifty percent of registered voters.
+(3) Publication of an impact assessment on existing Local Authorities within ten kilometers of the proposed boundaries.
+(4) Demonstration that no single entity accounts for more than twenty-five percent of total economic activity within the proposed boundaries. Total economic activity shall be measured by revenue or value-added.
+
+(e) No officer, director, or shareholder holding more than ten percent of any single employer within a Local Authority may hold elected local office. This prohibition applies during the period of that employment or ownership. It also applies for two years after that period ends.
+
+(f) If, within five years of the creation of a Local Authority, a single employer employs more than forty percent of the employed registered voters within the Local Authority, any Resident may petition the Constitutional Court for dissolution. This includes subcontractors and dependent contractors as defined in subsection (b) of this Section. The Court may order dissolution. The Court must find that the incorporation safeguard threshold has been exceeded.
+
+(g) The forty percent threshold in subsection (f) is subject to the corporate-group aggregation rule in subsection (c) of this Section.
+
+### Section 7: Charter Contents
+
+(a) Every Charter shall contain, at a minimum, the following elements.
+(1) The name of the Local Authority.
+(2) A description of its boundaries.
+(3) Its tier classification under Section 4.
+(4) Its choice of internal structure. The choice shall be one of the tiered defaults in Local Ordinance 01011, or a permitted deviation adopted by referendum under Local Ordinance 01010.
+(5) Its method of elections.
+(6) Transitional provisions for the first elected officers and the transfer of any functions.
+
+(b) A Charter may include additional elements that do not conflict with this Act or with the Constitution.
+
+(c) No Charter shall grant any taxing authority to a Metropolitan Federation. No Charter shall grant any taxing authority to the National Local Governance Commissioner.
+
+### Section 8: Tier Transition and Census
+
+(a) A Local Authority may upgrade its tier by Incorporation Referendum. The referendum shall meet the participation and majority requirements of Section 5(d).
+
+(b) A Local Authority may also be reclassified upward automatically at the next decennial census when its certified resident population exceeds the maximum of its current tier.
+
+(c) A Local Authority may downgrade its tier by Incorporation Referendum. A Local Authority shall be reclassified downward automatically when its certified resident population falls below the minimum of its current tier for two consecutive decennial censuses.
+
+(d) Four-part viability test. No Tier Transition, whether by referendum or by automatic reclassification, shall take effect unless the Local Authority satisfies all four of the following conditions.
+(1) Population condition. The certified resident population meets the threshold of the target tier.
+(2) Revenue condition. The projected per-capita recurring revenue of the Local Authority is not less than seventy-five percent of the Tier Median Per-Capita Revenue for the target tier.
+(3) Service coverage condition. The projected recurring revenue is sufficient to cover all contracted service obligations in full for each of the three projected years following the transition.
+(4) Debt condition. The projected Debt-Service Coverage Ratio is at least one and one-tenth for each of the three projected years following the transition.
+
+(e) Within twelve months after an automatic reclassification takes effect, the Local Authority shall adopt a Charter amendment selecting the internal structure of its new tier. Failure to adopt within twelve months does not reverse the reclassification. It leaves the default structure of the new tier in effect.
+
+(f) Census. The Electoral Commission shall conduct a national census of Residents every ten years. The census shall use a statistically valid method. The methodology shall be published for review not less than ninety days before the count begins.
+
+(g) Census integrity. A Local Authority may challenge its certified count within one hundred eighty days of publication. The challenge may rest on boundary error, methodology error, or documented population change. The Electoral Commission shall issue a decision on the challenge within one hundred twenty days. A successful challenge adjusts the count prospectively only. The adjustment shall not be applied to past census cycles.
+
+(h) Where a Local Authority fails to cooperate with the census, the higher of any competing counts shall apply. Annual population estimates between censuses are informational only. They do not trigger Tier Transitions.
+
+### Section 9: Metropolitan Federation
+
+(a) Three or more contiguous Local Authorities may form a Metropolitan Federation. The combined resident population of the member Local Authorities shall be not less than one hundred thousand.
+
+(b) Formation shall occur by concurrent referenda in each member Local Authority. Each referendum shall meet the minimum participation threshold of thirty percent of registered voters set in Constitution, Annex 10(2)(3). Each referendum shall require a majority of votes cast.
+
+(c) A Metropolitan Federation is a voluntary association under Constitution, Annex 10(3)(3). It shall have no independent taxing authority. It shall be funded by contributions from its member Local Authorities.
+
+(d) A Metropolitan Federation may coordinate the following matters among its members.
+(1) Public transit.
+(2) Watershed management.
+(3) Fire mutual aid.
+(4) Regional planning.
+
+(e) A Metropolitan Federation shall not operate services directly. It shall contract every service to private providers. Contracting out is absolute.
+
+(f) A member Local Authority may withdraw from a Metropolitan Federation by referendum meeting the requirements of subsection (b). Withdrawal takes effect on the first day of the fiscal year following the referendum and not less than twelve months after the referendum.
+
+### Section 10: National Local Governance Commissioner
+
+(a) The office of National Local Governance Commissioner is established. The Commissioner is a national statutory officer. The Commissioner shall be designated by the National Council.
+
+(b) The Commissioner shall serve as the minimal coordinator for unincorporated areas where no region exists. This covers the five-year window before a region is established under Annex 12. It also covers any period after a region is dissolved.
+
+(c) The Commissioner has no taxing authority. The Commissioner has no regulatory authority over Persons.
+
+(d) The functions of the Commissioner are limited to the following enumerated list.
+(1) Coordinating the application of national minimum standards in unincorporated areas.
+(2) Facilitating Incorporation Referenda in unincorporated areas.
+(3) Maintaining a public register of unincorporated areas and their resident population estimates.
+(4) Publishing an annual report on its activities, expenditures, and recommendations.
+
+(e) The Commissioner shall exercise only the functions listed in subsection (d). No implied or incidental authority shall be inferred.
+
+(f) The office of Commissioner shall expire ten years after the date this Act takes effect. The National Council may reaffirm the office for a further period of ten years by ordinary statute before it expires. If not reaffirmed, the office ceases to exist and its functions terminate.
+
+(g) The Commissioner may be removed for cause by the National Council. Cause means demonstrated misconduct, neglect of duty, or violation of this Act.
+
+### Section 11: Relationship to the Regional Tier
+
+(a) Nothing in this Act preempts regional competence under Constitution, Annex 12.
+
+(b) Regions continue to coordinate cross-boundary matters that exceed the capacity of a single Local Authority.
+
+(c) Where a matter falls within both regional competence and the scope of a Metropolitan Federation, the higher standard prevails. Neither tier may fall below the national minimum.
+
+### Section 12: Transition
+
+(a) Every Local Authority existing on the date this Act takes effect shall retain its current status.
+
+(b) Each such Local Authority shall file a tier classification declaration with the Electoral Commission within twenty-four months of that date.
+
+(c) A Local Authority that fails to file within twenty-four months shall be classified by the Electoral Commission according to the best available resident population data.
+
+### Section 13: Review
+
+(a) The National Council shall conduct a review of this Act ten years after the date it takes effect, and every ten years thereafter.
+
+(b) Each review shall assess the population and geographic thresholds, the operation of the four-part viability test, the incorporation safeguards, and the functions of the National Local Governance Commissioner.
+
+(c) The National Council shall publish the results of each review.
+
+(d) No amendment resulting from a review shall weaken any incorporation safeguard reproduced from Constitution, Annex 10(6). No amendment shall grant taxing authority to a Metropolitan Federation or to the National Local Governance Commissioner.
+---
+
+## Organic Statute 717: Nuisance Firewall and Environmental Standards Act
+
+> Note: This organic statute is placed in the constitutional volume alongside other organic statutes. It implements Constitution, Annex 10(8), items (c) and (e). See docs/CONVENTIONS.md Section 6.
+
+### Section 1: Constitutional Authorization and Scope
+
+(a) This Act is enacted under Constitution, Annex 10(8), items (c) and (e). Those provisions establish environmental protection standards and building safety standards as Shared Competence with Standards Floor.
+
+(b) This Act sets national minimum buffer distances between enumerated high-impact uses and sensitive uses. The State operates under the Shared Competence with Standards Floor established by Annex 10(8). A region or Local Authority may exceed the minimum buffer distances. A region or Local Authority must not reduce them.
+
+(c) This Act does not modify the voluntary land-use framework of Annex 10(3), item (c). That framework remains in full force for all uses not listed in Section 4.
+
+(d) The buffer distances in this Act are environmental protection standards and building safety standards. They are not a form of land-use regulation falling outside national competence.
+
+### Section 2: Purpose
+
+(a) The purpose of this Act is to prevent Quantifiable Harm from high-impact uses to persons in sensitive uses.
+
+(b) The Act establishes objective minimum buffer distances. It provides civil remedies for breach. It does not create any criminal offense. It does not grant any taxing authority.
+
+### Section 3: Definitions
+
+In this Act:
+
+(a) "High-impact use" means a use listed in Section 4.
+
+(b) "Sensitive use" means a use listed in Section 5.
+
+(c) "Buffer distance" means the minimum horizontal distance, measured as the crow flies, from the emission discharge point of a high-impact use to the nearest property line of a sensitive use.
+
+(d) "Emission discharge point" means the point from which an emission is released into the environment. For air emissions, it is the stack or vent opening. For water emissions, it is the pipe outlet. For noise, it is the geometric center of the noisiest operating equipment. For a loading dock, it is the dock face. For a spray zone, it is the outer edge of the sprayed area.
+
+(e) "Property line" means the recorded boundary of the parcel on which a sensitive use is located.
+
+(f) "Existing use" means a high-impact use that, on the effective date of this Act, was lawfully operating at its current location and scale.
+
+(g) "Normal agricultural operation" means the established practice of a farm operation. The practice must be consistent with documented operations during the baseline period under Section 8.
+
+(h) "New intensive agricultural operation" means an agricultural operation that meets any trigger in Section 9.
+
+(i) "Animal unit" means a unit of livestock measurement. One animal unit equals four hundred fifty-four kilograms of live body weight. The Scientific Authority shall publish the conversion factors for each species.
+
+(j) "Expand" means any increase in any of the following. First, the physical footprint of the use. Second, the production capacity. Third, the volume of emissions discharged. Fourth, the hours of operation. Fifth, a change to a feedstock or input that produces higher emission concentrations.
+
+(k) "Material change" means a change in an agricultural operation described in Section 9.
+
+(l) "Dispersion modeling" means a site-specific mathematical simulation of how emissions travel from the emission discharge point to a receptor. The simulation must be performed by an assessor accredited under Ordinary Statute 3010. The simulation must use published, objective methods.
+
+(m) "Siting certification" means a written determination under Section 14. An accredited assessor issues it. The certification confirms that a proposed high-impact use meets the applicable buffer distance. Alternatively, it confirms that dispersion modeling demonstrates compliance with harm thresholds at the nearest sensitive-use property line.
+
+(n) "Screening floor" means the buffer distance listed in Section 6. A proposed use located at or beyond the screening floor passes screening without dispersion modeling.
+
+(o) "Harm threshold" means a published concentration or level of an emission. The level is the level above which the emission causes Quantifiable Harm at a sensitive-use property line. The Scientific Authority shall publish harm thresholds for each emission category.
+
+(p) "Public-Interest Environmental Enforcement Fund" means the fund established under Section 14.
+
+(q) "Scientific Authority" means the Scientific Authority established under Ordinary Statute 6001, serving as the scientific authority for the purposes of this Act.
+
+### Section 4: Enumerated High-Impact Uses
+
+(a) The following uses are high-impact uses for the purposes of this Act:
+
+(1) Smelting or roasting of metallic ores.
+
+(2) Rendering, packing, or slaughtering of animals at industrial scale. Industrial scale means a throughput exceeding one hundred metric tons per day.
+
+(3) Chemical manufacture.
+
+(4) Petroleum refining.
+
+(5) Cement, lime, or asphalt production.
+
+(6) Intensive livestock operations with one thousand or more animal units.
+
+(7) Storage of hazardous substances above the lower-tier quantities in Section 4(b).
+
+(8) Manufacture or storage of explosives.
+
+(9) Any activity producing noise above the levels in Section 6, measured at the nearest sensitive-use property line.
+
+(10) Any activity producing heavy ground vibration.
+
+(11) Facilities generating more than fifty heavy truck trips per day.
+
+(12) Large-scale aerial or mechanized pesticide spraying.
+
+(b) The lower-tier hazardous substance quantities are as follows. Flammable liquids, five thousand metric tons. Flammable gases, fifty metric tons. Acutely toxic substances, five metric tons. Oxidizing substances, fifty metric tons. Explosives, five metric tons. Substances hazardous to the aquatic environment, one hundred metric tons. Pyrophoric substances, five metric tons.
+
+(c) The upper-tier hazardous substance quantities, which trigger the larger buffer distance under Section 6, are as follows. Flammable liquids, fifty thousand metric tons. Acutely toxic substances, fifty metric tons. Explosives, fifty metric tons.
+
+(d) The National Council may add a use to the list in subsection (a) by regulation. The regulation must include a published scientific basis demonstrating that the use produces emissions capable of causing Quantifiable Harm at a sensitive-use property line.
+
+(e) Anti-fragmentation. The emission discharge points of commonly controlled or contiguous operations shall be aggregated. No Person shall divide a single operation into smaller units for the purpose of evading any threshold in this Act.
+
+### Section 5: Enumerated Sensitive Uses
+
+(a) The following uses are sensitive uses for the purposes of this Act:
+
+(1) Residential dwellings.
+
+(2) Schools and educational facilities serving persons under eighteen years of age.
+
+(3) Hospitals and clinics.
+
+(4) Nursing homes and residential care facilities.
+
+(5) Licensed daycares and child care facilities.
+
+### Section 6: Mandatory Buffer Distances
+
+(a) The following minimum buffer distances shall apply between the emission discharge point of a high-impact use and the nearest property line of a sensitive use:
+
+(1) Heavy industry (smelting, roasting, rendering, packing, chemical manufacture, petroleum refining, cement, lime, or asphalt production): five hundred meters.
+
+(2) Hazardous substance storage at or above the lower-tier quantities but below the upper-tier quantities: one thousand meters.
+
+(3) Hazardous substance storage at or above the upper-tier quantities: two thousand meters.
+
+(4) Intensive livestock operations with one thousand or more animal units: eight hundred five meters.
+
+(5) Explosives manufacture or storage: one thousand meters.
+
+(6) Activities producing noise above fifty-five A-weighted decibels during daytime hours or above forty A-weighted decibels during nighttime hours: two hundred meters.
+
+(7) Activities producing heavy ground vibration: two hundred meters.
+
+(8) Facilities generating more than fifty heavy truck trips per day: two hundred meters.
+
+(9) Large-scale aerial or mechanized pesticide spraying: one hundred fifty meters.
+
+(b) The buffer distances in subsection (a) are screening floors. A proposed high-impact use located at or beyond the applicable screening floor passes screening. A proposed high-impact use located within the applicable screening floor must obtain dispersion modeling under Section 7. The modeling governs the final determination.
+
+(c) A Local Authority may widen any buffer distance. A Local Authority must not narrow any buffer distance.
+
+(d) Owning, leasing, or controlling intervening land does not satisfy a buffer distance. The measurement is from emission discharge point to the nearest sensitive-use property line, regardless of land ownership in between.
+
+### Section 7: Measurement Methodology
+
+(a) Buffer distances shall be measured as the crow flies. The measurement runs from the nearest emission discharge point of the high-impact use to the nearest point of the sensitive-use property line.
+
+(b) For mobile or temporary sources, the buffer distance shall be measured from the route corridor. The route corridor is the path along which the source operates. A mobile or temporary source operating in a single area for seventy-two hours or more within any thirty-day period shall be treated as a permanent high-impact use for the purposes of this Act.
+
+(c) The Scientific Authority shall maintain a national registry of high-impact uses and sensitive uses. The registry shall include geospatial coordinates. Local Authorities shall report new uses to the Scientific Authority within thirty days of establishment.
+
+### Section 8: Right-to-Farm for Existing Operations
+
+(a) An agricultural operation established and operating before the effective date of this Act retains protection from nuisance claims for normal operations. This protection applies only where the agricultural operation was established before any nearby sensitive use.
+
+(b) The baseline for normal operations is the documented practice in the twelve months preceding the later of the effective date of this Act or the establishment of the nearest sensitive use.
+
+(c) An expansion allowance applies. The allowance permits documented normal practice plus a modest margin. The margin shall reflect ordinary seasonal and cyclical variation.
+
+(d) An existing agricultural operation does not lose right-to-farm protection under this Section unless one of the triggers in Section 9 applies.
+
+### Section 9: New Intensive Agricultural Operations
+
+(a) An agricultural operation loses right-to-farm protection under Section 8 when any of the following triggers occurs:
+
+(1) The operation crosses the threshold of one thousand or more animal units.
+
+(2) The operation changes its primary livestock species.
+
+(3) The operation converts from pasture-based to confinement-based housing.
+
+(4) The operation commences large-scale aerial or mechanized pesticide spraying.
+
+(5) The number of animal units exceeds one hundred twenty-five percent of the baseline established under Section 8(b).
+
+(b) When any trigger in subsection (a) occurs, the operation becomes a high-impact use subject to all applicable buffer distances and siting certification requirements.
+
+### Section 10: Relationship to Voluntary Land-Use Framework
+
+(a) Constitution, Annex 10(3), item (c), and Local Ordinance 01006 remain in full force for all uses not listed in Section 4 of this Act.
+
+(b) Mixed commercial and residential use, vertical mixed-use development, offices, shops, cafes, and all other non-enumerated uses remain governed by the voluntary land-use covenant framework or by no land-use regulation at all, as the Local Authority chooses.
+
+(c) This Act does not require any Local Authority to adopt land-use regulation for uses not listed in Section 4. This Act does not prohibit any Local Authority from adopting voluntary land-use covenants for any use.
+
+### Section 11: Anti-Recharacterization and Non-Severability
+
+(a) The buffer distances established by this Act are environmental protection standards under Constitution, Annex 10(8), item (c), and building safety standards under Constitution, Annex 10(8), item (e).
+
+(b) No court, region, Local Authority, or experimental governance zone may recharacterize these standards as a form of land-use regulation that falls outside the Shared Competence with Standards Floor established by Annex 10(8).
+
+(c) An experimental governance zone may adopt wider buffer distances. An experimental governance zone must not adopt narrower buffer distances.
+
+(d) Non-severability. If any provision of this Act is held invalid, the remaining provisions shall remain in full force. The buffer distances shall not be invalidated by the invalidity of any single provision.
+
+### Section 12: Existing High-Impact Uses Near New Sensitive Development
+
+(a) Existing high-impact uses do not gain right-to-farm protection under Section 8. Right-to-farm protection applies to agricultural operations only.
+
+(b) For existing industrial uses, the tort framework of Constitution, Annex 11 (Environmental Non-Aggression Principle Framework) handles disputes between the industrial use and nearby sensitive uses. The remedies available include trespass, nuisance, and strict liability as provided in Annex 11.
+
+(c) The buffer distances in Section 6 apply to new high-impact uses locating near existing sensitive uses. They do not require the relocation of existing high-impact uses.
+
+(d) This asymmetry is explicit. The firewall prevents new high-impact uses from locating near existing sensitive uses. It does not prevent new sensitive uses from locating near existing high-impact uses. Persons establishing new sensitive uses near existing high-impact uses do so at their own risk.
+
+### Section 13: Supremacy Over Conflicting Voluntary Covenants
+
+(a) Where a voluntary land-use covenant adopted under Local Ordinance 01006 permits a use that is prohibited by this Act, this Act prevails. The covenant is void to the extent of the conflict.
+
+(b) Where a voluntary land-use covenant uses an ambiguous category, the classification under this Act controls. Ambiguous categories include phrases such as "light manufacturing," "general industrial," or "mixed industrial."
+
+(c) Where the actual physical operations of a use meet the definition of a high-impact use under Section 4, the use is a high-impact use. The applicable buffer distance applies regardless of the label assigned by any voluntary covenant.
+
+### Section 14: Standing and Civil Enforcement
+
+(a) Enforcement of this Act shall be by civil remedies only. The available remedies are injunction, damages, and hearing officer orders.
+
+(b) No criminal penalty shall apply to any violation of this Act. Criminal law and criminal procedure are a matter of national exclusive competence under Constitution, Annex 10(4), item (d).
+
+(c) The following persons have standing to bring a civil action under this Act:
+(1) Any Resident of a sensitive use located within the applicable buffer distance.
+(2) The Local Authority in whose jurisdiction the violation occurs.
+(3) Where the affected area is not within any Local Authority, a member of the National Council elected for the District in which the affected area lies.
+(4) Any Person with standing under Constitution, Annex 11.
+
+(d) An affected Local Authority has standing regardless of whether the emission source is located within its boundaries. Standing extends to any Local Authority whose residents suffer Quantifiable Harm from the emission.
+
+(e) Pre-operational siting certification. Before commencing construction of a new high-impact use, the proponent shall obtain a siting certification from an assessor accredited under Ordinary Statute 3010. The certification shall confirm compliance with the applicable buffer distance or that dispersion modeling demonstrates compliance with harm thresholds at the nearest sensitive-use property line.
+
+(f) Building safety inspectors shall be accredited under the competing certification framework of Ordinary Statute 3010. Inspectors providing certification for high-risk buildings (over thirty meters in height, hospitals, schools, or occupancy exceeding one thousand persons) shall maintain professional insurance of not less than the median annual national income. High-risk building certifications shall be subject to peer review by a second independent certifier.
+
+(g) Personal liability. An assessor or inspector who issues a negligent or fraudulent certification shall be personally liable for damages resulting from the certification. This liability is in addition to any liability of the accreditation body.
+
+(h) Fee-shifting. A prevailing plaintiff in an action under this Act shall recover all reasonable costs and attorney fees from the defendant.
+
+(i) Public-Interest Environmental Enforcement Fund. Civil penalties awarded under this Act shall be paid into the Public-Interest Environmental Enforcement Fund. The Fiscal Council shall administer the Fund. The Fund shall be used to support public-interest environmental enforcement actions, including the costs of investigation and expert analysis.
+
+### Section 15: Transition
+
+(a) Existing non-conforming high-impact uses operating lawfully before the effective date of this Act are grandfathered for their existing footprint.
+
+(b) A grandfathered use may not Expand. Expand means any increase in physical footprint, production capacity, emission volume, operating hours, or change to a higher-emission feedstock, as defined in Section 3(j).
+
+(c) New sensitive uses may locate near grandfathered high-impact uses. Persons establishing such new sensitive uses do so at their own risk. The grandfathered use retains its right to continue normal operations within its existing footprint.
+
+(d) A grandfathered agricultural operation retains its right-to-farm protection under Section 8 until a trigger under Section 9 occurs.
+
+### Section 16: Cumulative Impact
+
+(a) Where a proposed high-impact use would locate within two kilometers of two or more existing high-impact uses, the siting certification under Section 14 shall include a combined dispersion modeling assessment.
+
+(b) The combined assessment shall demonstrate that cumulative emissions from all high-impact uses within two kilometers remain below the harm thresholds at every nearby sensitive-use property line.
+
+(c) No fixed numeric cluster cap applies. The governing test is the combined dispersion modeling assessment.
+
+### Section 17: Review
+
+(a) The National Council shall conduct a review of this Act five years after the date it takes effect, and every five years thereafter.
+
+(b) Each review shall assess whether the buffer distances remain proportionate to the harm prevented. The review shall consider current scientific evidence on emission transport and health effects.
+
+(c) The National Council shall transmit the results of each review to the Constitutional Court. The Constitutional Court shall advise on whether the buffer distances remain consistent with the Shared Competence with Standards Floor.
+
+(d) No amendment resulting from a review shall reduce any buffer distance below the level established by this Act. Amendments may widen buffer distances based on updated scientific evidence.

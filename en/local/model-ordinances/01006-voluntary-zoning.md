@@ -160,7 +160,13 @@
 
 (c) In the event of a conflict between this ordinance and any national statute, the national statute shall prevail.
 
-(d) This ordinance does not create any liability on the part of the Local Authority for failing to enforce its provisions against any Property.
+(d) This ordinance governs voluntary land-use covenants under Constitution, Annex 10(3), item (c). It does not govern the nuisance firewall established by Organic Statute 717 (Nuisance Firewall and Environmental Standards Act). The nuisance firewall operates as a national minimum standards floor under Constitution, Annex 10(8), items (c) and (e), and prevails over any conflicting voluntary covenant adopted under this ordinance.
+
+(e) Where a voluntary zoning covenant adopted under this ordinance permits a use that is prohibited by Organic Statute 717, the statute prevails. The covenant is void to the extent of the conflict. Where a covenant uses an ambiguous category (such as "light manufacturing," "general industrial," or "mixed industrial"), the classification under Organic Statute 717 controls.
+
+(f) Where the actual physical operations of a use meet the definition of a high-impact use under Organic Statute 717, the use is a high-impact use. The applicable buffer distance applies regardless of the label assigned by any voluntary covenant adopted under this ordinance.
+
+(g) This ordinance does not create any liability on the part of the Local Authority for failing to enforce its provisions against any Property.
 
 ### Section 9: Review
 
