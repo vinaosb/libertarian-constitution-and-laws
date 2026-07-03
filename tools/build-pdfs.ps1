@@ -49,7 +49,7 @@ $EngineCmd = $Engine
 if ($Engine -eq "typst") {
     $HasTypst = $null -ne (Get-Command typst -ErrorAction SilentlyContinue)
     if (-not $HasTypst) {
-        Write-Warning "typst not found. Install with: winget install Typst.Typst"
+        Write-Warning "typst not found. Install from https://github.com/typst/typst/releases or your platform package manager."
         Write-Warning "Falling back to xelatex if available."
         $HasXelatex = $null -ne (Get-Command xelatex -ErrorAction SilentlyContinue)
         if ($HasXelatex) {
