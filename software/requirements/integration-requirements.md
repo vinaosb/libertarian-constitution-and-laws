@@ -224,13 +224,99 @@ Every adapter and every pipeline emits structured logs, metrics, and traces comp
 
 The next plan produces a test environment with realistic but synthetic data. No real personal data is used in testing. Tests cover happy paths, deadline-breach paths, exemption paths, and failure paths. Tests run on every change to any adapter.
 
-## 11. Open questions for the next plan
+## 11. Cross-domain event-driven workflows
+
+### 11.1 The problem
+
+Government functions are partitioned by domain: civil registration handles births, deaths, and marriages. Tax handles filings and assessments. Property handles titles and transfers. Pensions handle accounts and benefits. Courts handle cases and judgments. Each domain owns its data. But a single life event often requires coordinated action across many domains simultaneously.
+
+The current architecture in `software/README.md` Section 3.3 describes shared data through the same PostgreSQL database. That solves read-time joins: any module can query any other module's tables at read time. But it does not solve write-time coordination. When a death certificate is registered, multiple downstream domains must act: the pension system must switch to survivor benefits, the property registry must flag for inheritance transfer, the tax authority must close the account and assess the estate. Without an explicit event mechanism, each downstream domain must poll or a human must manually trigger each action.
+
+The requirement is an event-driven layer that propagates state changes across domains automatically, with an audit trail, correction mechanisms, and anti-abuse guardrails.
+
+### 11.2 Event bus requirements
+
+The event bus is the middleware that carries domain events from the emitting domain to all subscribed domains. Requirements:
+
+1. **Free and open-source software only.** No proprietary message broker. Candidate options include NATS (Apache License version two), Apache Kafka (Apache License version two), RabbitMQ (Mozilla Public License version one point one), or PostgreSQL native listen and notify for smaller deployments. The next plan selects the specific technology based on scale, operational complexity, and Frappe Framework integration feasibility.
+
+2. **At-least-once delivery with idempotent consumers.** Every event is delivered at least once. Downstream handlers are idempotent: processing the same event twice produces the same result as processing it once. This prevents duplicate actions (double-triggering a property transfer, for example) when the event bus retries delivery.
+
+3. **Ordered delivery per entity.** Events for the same Citizen or entity are delivered in order. Events for different entities may be delivered in parallel. This prevents a name-change event from arriving after a death event for the same person, which would produce inconsistent state.
+
+4. **Dead-letter queue.** Events that fail processing after the configured retry limit are routed to a dead-letter queue. A human administrator reviews and resolves them. The dead-letter queue is monitored and alerts the responsible team.
+
+5. **Event schema registry.** Every event type has a versioned schema. Schema changes are backward-compatible or explicitly breaking with a migration path. The schema registry prevents a downstream handler from misinterpreting an event after the emitting domain changes its schema.
+
+### 11.3 Vital-events trigger table
+
+The following table specifies the cross-domain workflows that the event bus must support. Each row represents a life event registered in one domain that triggers automated actions in other domains.
+
+| Trigger event | Emitting domain | Downstream domain | Triggered action | Legal basis |
+|---|---|---|---|---|
+| Death registered | Civil Registration | Pension Accounts | Switch individual account to survivor benefits or estate transfer. Notify named beneficiaries. | Organic Statute 704 |
+| Death registered | Civil Registration | Property and Land Administration | Flag all property titles for inheritance transfer. Generate transfer workflow for executor or successor. | Ordinary Statute 7004, family-law statute |
+| Death registered | Civil Registration | Tax and Revenue | Close tax account. Generate estate assessment. Notify executor of filing obligations. | Organic Statute 702 |
+| Death registered | Civil Registration | Electoral Commission | Remove from voter registration. Record date of removal. | Organic Statute 700 |
+| Death registered | Civil Registration | Court Case Management | Transfer pending cases to estate. Notify opposing parties of change in legal capacity. | Ordinary Statute 2001 |
+| Death registered | Civil Registration | Healthcare Savings | Transfer balance to beneficiary or estate. Close active treatment authorizations. | Organic Statute 703 |
+| Death registered | Civil Registration | Identity (Citizen Registry) | Mark record as deceased. Retain record for fraud prevention. Do not delete. Biometric data retained per retention schedule. | Constitution, Article 5(11)(i) |
+| Death registered | Civil Registration | Weapons Registry | Revoke possession authorization. Initiate transfer or surrender procedure with next of kin. | Ordinary Statute 2007 |
+| Death registered | Civil Registration | Business Entity Registry | Trigger ownership succession workflow. Notify remaining partners or shareholders. | Organic Statute 711 |
+| Birth registered | Civil Registration | Healthcare Savings | Create healthcare savings account. Assign contribution schedule. | Organic Statute 703 |
+| Birth registered | Civil Registration | Identity (Citizen Registry) | Assign national identifier. Link to parent records. | Constitution, Article 5(11)(i) |
+| Birth registered | Civil Registration | Education Registry | Enroll in future education eligibility registry. | Constitution, Article 5(11)(f) |
+| Marriage or partnership registered | Civil Registration | Tax and Revenue | Update filing status options. Enable joint filing if elected. | Organic Statute 702 |
+| Marriage or partnership registered | Civil Registration | Property and Land Administration | Enable joint ownership registration option. Update default succession rules. | Ordinary Statute 7004 |
+| Marriage or partnership registered | Civil Registration | Pension Accounts | Update beneficiary designations if elected by account holder. | Organic Statute 704 |
+| Name change approved | Civil Registration | All domains | Propagate new name across every registry: property titles, court records, licenses, identity, electoral, tax, pension, healthcare, weapons, business entities. Each domain updates its records within the statutory deadline. | Constitution, Article 5(11)(i) |
+| Naturalization completed | Immigration | Electoral Commission | Register as voter. | Constitution, Article 8(2), Organic Statute 700 |
+| Naturalization completed | Immigration | Tax and Revenue | Create tax account. Assign taxpayer identifier. | Organic Statute 702 |
+| Naturalization completed | Immigration | Identity (Citizen Registry) | Upgrade Person record to Citizen status. Update rights and privileges. | Constitution, Article 8(2) |
+| Violent felony conviction | Court Case Management | Weapons Registry | Revoke weapons possession authorization. Initiate surrender procedure. | Ordinary Statute 2007 |
+| Violent felony conviction | Court Case Management | Professional Certifications | Flag certifications for review by relevant competing certification body. | Constitution, Article 5(11)(f) |
+| Conviction (any) | Court Case Management | Prison Labor Management | Initiate intake and labor assessment if sentence includes incarceration. | Constitution, Article 2(1)(g), Organic Statute 701 |
+| Bankruptcy or insolvency declared | Court Case Management | Financial Sector Licensing | Freeze accounts per court order. Notify creditors. | Ordinary Statutes 4001 through 4010 |
+| Bankruptcy or insolvency declared | Court Case Management | Property and Land Administration | Flag property for trustee control. Prevent transfers without court authorization. | Ordinary Statute 7004 |
+| Regulatory taking assessed (ten percent threshold) | Property and Land Administration | Tax and Revenue | Adjust land value fee assessment to reflect diminished value. | Constitution, Article 6(7) |
+| Emergency declared | Executive (National Council) | All domains | Activate sunset timer. All emergency-triggered actions carry mandatory expiration date. No action survives past the hard sunset without reauthorization. | Constitution, Article 9(3) |
+
+### 11.4 Correction and rollback
+
+Government records are not immutable in all cases. A death certificate may be issued in error. A conviction may be overturned on appeal. A name change may be rescinded by court order. The event system must support correction:
+
+1. **Reversal events.** When a record is corrected (death certificate rescinded, conviction overturned), the emitting domain publishes a reversal event. Every downstream domain that acted on the original event receives the reversal and restores prior state.
+
+2. **Audit trail of corrections.** Every correction event records who authorized it, the legal basis for correction, and the prior and new state. The audit trail is immutable even though the records it describes are corrected.
+
+3. **Notification of affected parties.** When a correction reverses an action that affected a third party (for example, a property transfer initiated by a death certificate that was later rescinded), the system notifies all affected parties. The notification includes the correction, the reason, and the process for disputing the correction if needed.
+
+4. **Time-bounded reversibility.** Some actions are not reversible after a statutory deadline. For example, a tax payment disbursed to the Fiscal Council cannot be reversed after the fiscal year closes. The event system respects these statutory deadlines and marks non-reversible actions accordingly.
+
+### 11.5 Anti-abuse guardrails
+
+The event system is a powerful automation mechanism. Power invites abuse. The following guardrails are mandatory:
+
+1. **No automated deprivation of rights without human authorization.** The event system may flag, queue, and prepare actions, but it does not automatically deprive a person of property, liberty, or rights without human authorization at the action point. A death event queues a property transfer, but a registrar approves the transfer. A conviction queues a weapons revocation, but a clerk confirms the revocation. This prevents a false or fraudulent event from cascading into automated rights deprivation.
+
+2. **Fraud-resistant event sources.** Only authenticated, authorized government systems may emit events. Events are cryptographically signed by the emitting system. Forged events are rejected. The identity of the emitting system is recorded in the audit trail.
+
+3. **Rate limiting and anomaly detection.** The event system monitors event patterns. An unusual spike in death registrations, name changes, or naturalizations triggers an alert to the Audit Office. Mass events may indicate fraud, system error, or a coordinated attack.
+
+4. **Personal data minimization in events.** Events carry references (Citizen identifiers, case numbers), not personal data payloads. Downstream domains query the emitting domain for details they need, subject to access controls. The event bus itself does not become a secondary database of personal information.
+
+5. **No invisible automated decisions affecting individuals.** Every automated action triggered by an event is logged and visible to the affected individual through the data-subject-access-request mechanism per Constitution, Article 2(7). The individual can see what event triggered what action, when, and on what authority.
+
+6. **Sunset on emergency-triggered event chains.** Events triggered by an emergency declaration carry the emergency's expiration date. When the emergency expires, all event chains initiated by the emergency automatically halt. No emergency-triggered action continues past the hard sunset per Constitution, Article 9(3)(d).
+
+## 12. Open questions for the next plan
 
 1. Exact endpoint-versioning policy and deprecation window.
 2. Exact rate limits and the public-interest escalation process.
 3. Exact retention period for endpoint access logs.
-4. The open-message-broker or event bus selected for cross-module events (must be free and open-source).
+4. The specific event bus technology selected from the candidates in section 11.2 (NATS, Apache Kafka, RabbitMQ, or PostgreSQL native listen and notify), based on scale assessment and Frappe Framework integration feasibility.
 5. The structured-logging format adopted across all adapters.
 6. The synthetic-data generation strategy for the test environment.
 7. The internationalization pipeline for endpoint responses and dataset metadata.
 8. The migration plan for any existing adopting-country systems the framework must absorb.
+9. The exact reversal-event schema and the conflict-resolution rules when a reversal arrives after downstream actions have already been executed by humans (for example, a property transfer already signed by an executor when the death certificate is rescinded).
