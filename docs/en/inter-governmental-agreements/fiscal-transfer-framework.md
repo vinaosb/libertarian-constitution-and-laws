@@ -1,18 +1,18 @@
 # Fiscal Transfer Framework Agreement
 
 **Category**: inter-governmental-agreements
-**Governing provisions**: Constitution, Article 5(12) (fiscal transfers and inter-governmental financial arrangements); Constitution, Article 4(7) (Fiscal Council); Constitution, Article 4(8) (Audit Office); Constitution, Article 6(13) (taxation); Annex 10(2) (legal hierarchy); Annex 10(5)(4) (combined tax burden cap of twenty percent); Annex 12, Section 4 (regional revenue); Organic Statute 702 (Tax Code); Organic Statute 705 (Fiscal Discipline and Debt Brake Act)
+**Governing provisions**: Constitution, Article 6(21) (fiscal transfers and inter-governmental financial arrangements); Constitution, Article 4(7) (Fiscal Council); Constitution, Article 4(8) (Audit Office); Constitution, Article 6(13) (taxation); Annex 10(2) (legal hierarchy); Annex 10(5)(4) (combined tax burden cap of twenty percent); Annex 12, Section 4 (regional revenue); Organic Statute 702 (Tax Code); Organic Statute 705 (Fiscal Discipline and Debt Brake Act)
 **Jurisdiction**: [TO BE DETERMINED BY ADOPTING COUNTRY]
 
 ## Purpose and scope
 
-This agreement template governs the transfer of fiscal resources from the national government to a region or Local Authority of [TO BE DETERMINED BY ADOPTING COUNTRY] under Constitution, Article 5(12). It implements the share of national tax revenue contemplated by Annex 12, Section 4, subsection 1(a). It traces every allocation formula to its statutory basis in Organic Statute 702 (the Tax Code) and Organic Statute 705 (the Fiscal Discipline and Debt Brake Act), and to the combined tax burden cap in Annex 10(5)(4). It does not apply to tax revenue sharing among subnational jurisdictions (use the inter-jurisdictional-tax-sharing template), to fiscal transfers between or among subnational jurisdictions (use the relevant inter-governmental template), or to fiscal transfers from the national government to private parties under a contract (use the relevant government-contracts template). No provision of this agreement imposes a new tax, exceeds the combined tax burden cap, converts a conditional transfer into an unconditional transfer, or dispenses with the audit role of the Fiscal Council and the Audit Office.
+This agreement template governs the transfer of fiscal resources from the national government to a region or Local Authority of [TO BE DETERMINED BY ADOPTING COUNTRY] under Constitution, Article 6(21). It implements the share of national tax revenue contemplated by Annex 12, Section 4, subsection 1(a). It traces every allocation formula to its statutory basis in Organic Statute 702 (the Tax Code) and Organic Statute 705 (the Fiscal Discipline and Debt Brake Act), and to the combined tax burden cap in Annex 10(5)(4). It does not apply to tax revenue sharing among subnational jurisdictions (use the inter-jurisdictional-tax-sharing template), to fiscal transfers between or among subnational jurisdictions (use the relevant inter-governmental template), or to fiscal transfers from the national government to private parties under a contract (use the relevant government-contracts template). No provision of this agreement imposes a new tax, exceeds the combined tax burden cap, converts a conditional transfer into an unconditional transfer, or dispenses with the audit role of the Fiscal Council and the Audit Office.
 
 ## Agreement structure
 
 ### Parties and recitals
 
-The parties to this agreement are the National Government of [TO BE DETERMINED BY ADOPTING COUNTRY], acting through the National Council and the Fiscal Council, and the recipient region or Local Authority of [TO BE DETERMINED BY ADOPTING COUNTRY] listed in Schedule A. The National Government enters this agreement under the authority of Constitution, Article 5(12) (fiscal transfers), Constitution, Article 4(7) (Fiscal Council), Constitution, Article 6(13) (taxation), Annex 12, Section 4 (regional revenue), Organic Statute 702, and Organic Statute 705. The recipient region or Local Authority enters this agreement under the authority of Annex 12, Section 4 (for regions) or the local model ordinances (for Local Authorities).
+The parties to this agreement are the National Government of [TO BE DETERMINED BY ADOPTING COUNTRY], acting through the National Council and the Fiscal Council, and the recipient region or Local Authority of [TO BE DETERMINED BY ADOPTING COUNTRY] listed in Schedule A. The National Government enters this agreement under the authority of Constitution, Article 6(21) (fiscal transfers), Constitution, Article 4(7) (Fiscal Council), Constitution, Article 6(13) (taxation), Annex 12, Section 4 (regional revenue), Organic Statute 702, and Organic Statute 705. The recipient region or Local Authority enters this agreement under the authority of Annex 12, Section 4 (for regions) or the local model ordinances (for Local Authorities).
 
 The parties recite that the recipient requires a defined share of national tax revenue to perform functions within its competence under Annex 12, that the national government is able to provide that share subject to the discipline of the constitution and the statutes cited above, that any conditional transfer specifies the condition, the period, the audit, and the remedy for non-compliance, that the combined tax burden on any individual income stream remains within the cap of twenty percent set by Annex 10(5)(4), that the Fiscal Council monitors compliance with the fiscal discipline framework and the debt brake, and that the Audit Office audits the use of every transfer.
 
@@ -128,7 +128,7 @@ Date: ____________________________
 - Constitution, Article 2(16) (transparency and public access to government information)
 - Constitution, Article 4(7) (Fiscal Council)
 - Constitution, Article 4(8) (Audit Office)
-- Constitution, Article 5(12) (fiscal transfers and inter-governmental financial arrangements)
+- Constitution, Article 6(21) (fiscal transfers and inter-governmental financial arrangements)
 - Constitution, Article 6(9) (arbitration as default dispute resolution)
 - Constitution, Article 6(13) (taxation)
 - Annex 10(2) (legal hierarchy)
@@ -149,7 +149,7 @@ Date: ____________________________
 - [ ] Definitions schedule uses only existing defined terms
 - [ ] Term, sunset clause, termination grounds, notice periods, and exit obligations specified
 - [ ] Rights, obligations, and deliverables enumerated with statutory references
-- [ ] Cost allocation formula references Constitution, Article 5(12) and Organic Statute 705
+- [ ] Cost allocation formula references Constitution, Article 6(21) and Organic Statute 705
 - [ ] Performance standards defined with consequences for non-performance
 - [ ] Dispute resolution provides for arbitration per Constitution, Article 6(9)
 - [ ] Transparency and audit triggers reference Constitution, Article 2(16) and Article 4(8)

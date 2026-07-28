@@ -23,7 +23,7 @@ docs/en/legislative-resources/
 Follow the parent docs/en/AGENTS.md conventions. Additional rules for this category:
 
 - These are structural shells, not operative law. They use placeholder fields marked [TO BE DETERMINED BY ADOPTING COUNTRY] for every local decision.
-- Each aid cites the constitutional provision that governs subnational legislative authority (for example, amendment-procedure cites Constitution, Article 11; budget-drafting cites Constitution, Article 5(12) and Organic Statute 702).
+- Each aid cites the constitutional provision that governs subnational legislative authority (for example, amendment-procedure cites Constitution, Article 11; budget-drafting cites Constitution, Article 6(21) and Organic Statute 702).
 - Ordinance templates align with the local model ordinances in en/local/model-ordinances/ rather than replacing them.
 - Drafting aids describe process (how to draft and adopt), not substance (what the law says).
 
@@ -38,6 +38,6 @@ Follow the parent docs/en/AGENTS.md conventions. Additional rules for this categ
 ## Gotchas
 
 - These aids must not introduce substantive law. They provide structure and process only. If an aid appears to dictate policy, it has exceeded its scope.
-- The budget-drafting aid must respect the debt-brake rules from Constitution, Article 5(12). Subnational borrowing is constrained the same way national borrowing is constrained.
+- The budget-drafting aid must respect the debt-brake rules from Constitution, Article 6(21). Subnational borrowing is constrained the same way national borrowing is constrained.
 - Ordinance templates here are shells. The full model ordinances live in en/local/model-ordinances/. Do not duplicate that content here.
 - Subnational governments have mandatory sunset clauses on all legislation. The amendment-procedure aid must account for reenactment, not treat laws as permanent.

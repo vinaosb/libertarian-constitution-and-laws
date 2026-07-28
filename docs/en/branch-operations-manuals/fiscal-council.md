@@ -1,7 +1,7 @@
 # Fiscal Council Operations Manual
 
 **Category**: branch-operations-manuals
-**Governing provisions**: Constitution, Article 4(7); Constitution, Article 5(12)
+**Governing provisions**: Constitution, Article 4(7); Constitution, Article 6(21)
 **Jurisdiction**: [TO BE DETERMINED BY ADOPTING COUNTRY]
 
 ## Purpose and scope
@@ -12,23 +12,23 @@ This manual covers the operational life of the Fiscal Council, the five-member i
 
 ### Role and responsibilities
 
-The Fiscal Council is the independent guardian of the constitutional fiscal order. Its responsibilities, each established by Constitution, Article 4(7) and Article 5(12), are as follows.
+The Fiscal Council is the independent guardian of the constitutional fiscal order. Its responsibilities, each established by Constitution, Article 4(7) and Article 6(21), are as follows.
 
 Governance and policy-setting functions:
 
-- Certifying whether proposed and enacted government spending complies with the spending cap established by the constitution (Constitution, Article 4(7)(d)(1) and Article 5(12)(b)).
-- Certifying whether an escape from the debt brake is warranted, based on the criteria in Constitution, Article 5(12)(e), namely a declared emergency under Article 9 or a gross domestic product contraction exceeding one percent.
+- Certifying whether proposed and enacted government spending complies with the spending cap established by the constitution (Constitution, Article 4(7)(d)(1) and Article 6(21)(b)).
+- Certifying whether an escape from the debt brake is warranted, based on the criteria in Constitution, Article 6(21)(e), namely a declared emergency under Article 9 or a gross domestic product contraction exceeding one percent.
 - Producing an annual revenue adequacy model that assesses the sustainability of government revenues relative to projected expenditures (Constitution, Article 4(7)(d)(3)).
-- Triggering automatic fiscal correction when spending deviates from constitutional limits, as prescribed by Constitution, Article 5(12)(f).
+- Triggering automatic fiscal correction when spending deviates from constitutional limits, as prescribed by Constitution, Article 6(21)(f).
 
 Operational functions:
 
 - Publishing every certification, analysis, model, and report within ten business days of completion in the official gazette and on a publicly accessible digital registry (Constitution, Article 4(7)(e)).
 - Acting on any petition signed by fifty Citizens within thirty days, by issuing a public compliance determination on any matter within its duties (Constitution, Article 4(7)(f)).
-- Certifying the gross domestic product figure used for every constitutional and statutory spending cap, surplus calculation, and fund threshold, using the International Monetary Fund System of National Accounts 2008 methodology (Constitution, Article 5(12)(f) and related provisions).
+- Certifying the gross domestic product figure used for every constitutional and statutory spending cap, surplus calculation, and fund threshold, using the International Monetary Fund System of National Accounts 2008 methodology (Constitution, Article 6(21)(f) and related provisions).
 - Certifying reserve adequacy when the Currency Board's reserves are proposed to be drawn down, pledged, or encumbered (Constitution, Article 5(9)(f)).
 - Nominating one member of the Currency Board from among professional economists (Constitution, Article 5(9)(c)).
-- Calculating the expected cost of every government loan guarantee annually and counting that cost against the spending cap (Constitution, Article 5(12)(h)).
+- Calculating the expected cost of every government loan guarantee annually and counting that cost against the spending cap (Constitution, Article 6(21)(h)).
 
 The Fiscal Council has no authority to set tax rates, draft the budget, or direct the legislature. Its authority is to certify, to publish, and to trigger the automatic fiscal correction mechanism when constitutional limits are breached.
 
@@ -58,11 +58,11 @@ The Fiscal Council's core operational workflows are the annual certification cyc
 Annual certification cycle:
 
 1. Data intake. The Council Secretary receives consolidated fiscal data from the treasury, the national statistics authority, and the Audit Office no later than ninety days after the close of the fiscal year.
-2. Gross domestic product certification. The Council calculates gross domestic product for the prior fiscal year using the System of National Accounts 2008 methodology under Constitution, Article 5(12)(f). The Council publishes the certified figure within thirty days of data intake.
-3. Spending cap calculation. The Council calculates the applicable spending cap for the upcoming fiscal year under Constitution, Article 5(12)(b). The cap is the lesser of (i) the prior fiscal year's nominal cap multiplied by the factor one plus the nominal gross domestic product growth rate minus two percentage points, and (ii) fifteen percent of the certified gross domestic product. The Council publishes the cap within ten business days of certifying the gross domestic product.
+2. Gross domestic product certification. The Council calculates gross domestic product for the prior fiscal year using the System of National Accounts 2008 methodology under Constitution, Article 6(21)(f). The Council publishes the certified figure within thirty days of data intake.
+3. Spending cap calculation. The Council calculates the applicable spending cap for the upcoming fiscal year under Constitution, Article 6(21)(b). The cap is the lesser of (i) the prior fiscal year's nominal cap multiplied by the factor one plus the nominal gross domestic product growth rate minus two percentage points, and (ii) fifteen percent of the certified gross domestic product. The Council publishes the cap within ten business days of certifying the gross domestic product.
 4. Revenue adequacy model. The Council produces the annual revenue adequacy model assessing sustainability of revenues relative to projected expenditures (Constitution, Article 4(7)(d)(3)). The model is published within sixty days of the close of the fiscal year.
-5. Balanced budget certification. The Council certifies whether the enacted budget for the prior fiscal year complied with the balanced budget requirement of Constitution, Article 5(12)(i). Publication within ten business days of completion.
-6. Off-budget entity review. The Council reviews the list of all government entities, sponsored enterprises, trusts, and funds against the prohibited off-budget entity rule in Constitution, Article 5(12)(h). Publication within ten business days.
+5. Balanced budget certification. The Council certifies whether the enacted budget for the prior fiscal year complied with the balanced budget requirement of Constitution, Article 6(21)(i). Publication within ten business days of completion.
+6. Off-budget entity review. The Council reviews the list of all government entities, sponsored enterprises, trusts, and funds against the prohibited off-budget entity rule in Constitution, Article 6(21)(h). Publication within ten business days.
 
 Spending-cap certification cycle for proposed budgets:
 
@@ -70,14 +70,14 @@ Spending-cap certification cycle for proposed budgets:
 2. Proposed budget certification. The Council certifies whether the proposed budget complies with the spending cap (Constitution, Article 4(7)(d)(1)). The certification is published within twenty business days of receipt and at least ten business days before the legislature's scheduled vote on the budget.
 3. Enacted budget certification. After enactment, the Council certifies whether the enacted budget complies with the cap. Publication within ten business days of enactment.
 
-Escape-clause certification path under Constitution, Article 5(12)(e):
+Escape-clause certification path under Constitution, Article 6(21)(e):
 
 1. Trigger detection. The Council Secretary monitors for either a declared emergency under Article 9 or a published gross domestic product contraction exceeding one percent.
 2. Independent certification. The Council independently certifies whether escape activation is warranted. The certification may not be directed by the National Council, the legislature, or any other government body under Constitution, Article 4(7)(c).
 3. Amortization schedule. When escape is certified, the Council prescribes a mandatory amortization schedule over five to ten years. The schedule is binding on future legislatures until the escape debt is repaid.
 4. Publication. The certification and amortization schedule are published within ten business days of completion.
 
-Automatic fiscal trigger path under Constitution, Article 5(12)(f):
+Automatic fiscal trigger path under Constitution, Article 6(21)(f):
 
 1. Baseline projection. The Council produces baseline projections of structural deficit for each of the next three fiscal years.
 2. Trigger identification. If the Council projects a structural deficit for three consecutive years under baseline assumptions, the trigger fires.
@@ -94,11 +94,11 @@ Citizen-petition response path under Constitution, Article 4(7)(f):
 
 The Council exercises discretion at five points.
 
-Point one, gross domestic product methodology. The Council uses the System of National Accounts 2008 methodology under Constitution, Article 5(12)(f). Methodology is fixed for five-year periods and may not be changed without a three-fifths vote of the National Assembly and Fiscal Council certification that the change reflects genuine economic changes. A change that would increase measured gross domestic product by more than two percent from the prior methodology must be phased in over three years. Documentation: methodology documentation, source data, and the certification. Review body: the Constitutional Court on Citizen petition.
+Point one, gross domestic product methodology. The Council uses the System of National Accounts 2008 methodology under Constitution, Article 6(21)(f). Methodology is fixed for five-year periods and may not be changed without a three-fifths vote of the National Assembly and Fiscal Council certification that the change reflects genuine economic changes. A change that would increase measured gross domestic product by more than two percent from the prior methodology must be phased in over three years. Documentation: methodology documentation, source data, and the certification. Review body: the Constitutional Court on Citizen petition.
 
-Point two, escape-clause certification. The Council applies the two statutory triggers in Constitution, Article 5(12)(e). It independently certifies escape activation and prescribes the amortization period within the five to ten year statutory range, selecting the period that minimizes the cumulative interest cost without breaching the structural deficit cap in any year of the amortization window.
+Point two, escape-clause certification. The Council applies the two statutory triggers in Constitution, Article 6(21)(e). It independently certifies escape activation and prescribes the amortization period within the five to ten year statutory range, selecting the period that minimizes the cumulative interest cost without breaching the structural deficit cap in any year of the amortization window.
 
-Point three, automatic fiscal trigger adjustment recommendation. When the legislature fails to act within ninety days, the Council's recommendation takes effect automatically. The Council's recommendation must be limited to the instruments permitted by Constitution, Article 5(12)(f), namely land value fee calibration, user fee expansion, or spending reduction. The Council may not recommend a change to the consumption tax rate or the flat income tax rate.
+Point three, automatic fiscal trigger adjustment recommendation. When the legislature fails to act within ninety days, the Council's recommendation takes effect automatically. The Council's recommendation must be limited to the instruments permitted by Constitution, Article 6(21)(f), namely land value fee calibration, user fee expansion, or spending reduction. The Council may not recommend a change to the consumption tax rate or the flat income tax rate.
 
 Point four, certification of Currency Board reserve adequacy. When a drawdown, pledge, or encumbrance of Currency Board reserves is proposed under Constitution, Article 5(9)(f), the Council certifies whether reserve adequacy is maintained. The Council applies the reserve composition criteria in Constitution, Article 5(9)(d), including the cash, foreign government bond, and physical gold limits, and the prohibition on equity, corporate debt, domestic government debt, and derivatives.
 
@@ -114,7 +114,7 @@ Trigger two, operational audit referral. The Audit Office conducts operational a
 
 Trigger three, constitutional challenge to a Council certification. Any Citizen, the National Council, the legislature, or one-third of the legislature may petition the Constitutional Court under Constitution, Article 4(5)(g) to challenge a Council certification. The Court has authority to invalidate a certification that contradicts the constitution.
 
-Trigger four, automatic fiscal trigger legislative override. The legislature may, by vote within ninety days of notification under Constitution, Article 5(12)(f), substitute its own adjustment for the Council's recommended adjustment, subject to the limits in the same subsection. If the legislature substitutes an adjustment that the Council certifies as insufficient, the Council publishes its non-certification and the matter may proceed to a constitutional challenge.
+Trigger four, automatic fiscal trigger legislative override. The legislature may, by vote within ninety days of notification under Constitution, Article 6(21)(f), substitute its own adjustment for the Council's recommended adjustment, subject to the limits in the same subsection. If the legislature substitutes an adjustment that the Council certifies as insufficient, the Council publishes its non-certification and the matter may proceed to a constitutional challenge.
 
 ### Records to create and retain
 
@@ -166,18 +166,18 @@ Revolving door prohibition. Members are barred for ten years after departure fro
 
 - Incumbent government pressures the Council to certify an over-cap budget: the operational independence clause in Constitution, Article 4(7)(c) and the Constitutional Court review path on Citizen petition in Constitution, Article 4(7)(f) together foreclose both the pressure tactic and the silent acquiescence tactic.
 - Council delays certification past the legislative vote to enable passage of an over-cap budget: the ten-business-day publication rule in Constitution, Article 4(7)(e) and the Citizen petition mechanism in Constitution, Article 4(7)(f) expose delay; any fifty Citizens can compel a determination within thirty days.
-- Council understates gross domestic product to make a higher nominal spending amount fit the cap: the System of National Accounts 2008 methodology and the five-year methodology freeze in Constitution, Article 5(12)(f) make case-by-case changes impossible; any methodology change requires a three-fifths legislative vote and Council certification that the change reflects genuine economic changes.
+- Council understates gross domestic product to make a higher nominal spending amount fit the cap: the System of National Accounts 2008 methodology and the five-year methodology freeze in Constitution, Article 6(21)(f) make case-by-case changes impossible; any methodology change requires a three-fifths legislative vote and Council certification that the change reflects genuine economic changes.
 - Council uses optimistic revenue assumptions in the revenue adequacy model to mask a structural deficit: the model and its source data are published in full under Constitution, Article 4(7)(e), allowing independent replication; the Audit Office conducts operational audits of the Council under Constitution, Article 4(1)(c).
-- Government creates off-budget entities to escape the cap: Constitution, Article 5(12)(h) prohibits any off-budget entity except the exhaustively enumerated special-purpose funds, and the Council reviews the entity list annually and publishes its findings.
-- Government classifies discretionary spending as a court-ordered constitutional obligation to escape the cap: Constitution, Article 5(12)(c) limits the constitutional-obligation exclusion to judgments for violations of constitutional rights; ordinary breach of contract, regulatory takings, and negligence judgments are inside the cap under Constitution, Article 5(12)(d).
-- Legislature ignores the automatic fiscal trigger: under Constitution, Article 5(12)(f), if the legislature fails to act within ninety days, the Council's recommended adjustment takes effect automatically, eliminating the value of legislative inaction.
-- Council certifies a politically motivated escape from the debt brake: under Constitution, Article 5(12)(e), escape is available only during a declared emergency under Article 9 or when gross domestic product contracts by more than one percent, and the Council must independently certify; the Constitutional Court may invalidate a certification that lacks a statutory basis.
+- Government creates off-budget entities to escape the cap: Constitution, Article 6(21)(h) prohibits any off-budget entity except the exhaustively enumerated special-purpose funds, and the Council reviews the entity list annually and publishes its findings.
+- Government classifies discretionary spending as a court-ordered constitutional obligation to escape the cap: Constitution, Article 6(21)(c) limits the constitutional-obligation exclusion to judgments for violations of constitutional rights; ordinary breach of contract, regulatory takings, and negligence judgments are inside the cap under Constitution, Article 6(21)(d).
+- Legislature ignores the automatic fiscal trigger: under Constitution, Article 6(21)(f), if the legislature fails to act within ninety days, the Council's recommended adjustment takes effect automatically, eliminating the value of legislative inaction.
+- Council certifies a politically motivated escape from the debt brake: under Constitution, Article 6(21)(e), escape is available only during a declared emergency under Article 9 or when gross domestic product contracts by more than one percent, and the Council must independently certify; the Constitutional Court may invalidate a certification that lacks a statutory basis.
 - Council member takes industry employment immediately after the term: the revolving door prohibition in Constitution, Article 4(5)(c)(2), enforced as a felony with forfeiture of government pension, forecloses the most common post-office reward.
 
 ## Citations
 
 - Constitution, Article 4(7) (Fiscal Council composition, appointment, independence, duties, publication, compulsory action on petition)
-- Constitution, Article 5(12) (spending cap, structural deficit cap, debt brake, escape clause, automatic fiscal trigger, off-budget entity prohibition, balanced budget requirement, gross domestic product methodology)
+- Constitution, Article 6(21) (spending cap, structural deficit cap, debt brake, escape clause, automatic fiscal trigger, off-budget entity prohibition, balanced budget requirement, gross domestic product methodology)
 - Constitution, Article 4(1)(c) (oversight pairing for the Fiscal Council)
 - Constitution, Article 4(5)(g) (Constitutional Court standing on Citizen petition)
 - Constitution, Article 5(9)(c) (Fiscal Council nomination of one Currency Board director)

@@ -4,7 +4,7 @@ Budget and reporting templates for fiscal discipline under the constitutional de
 
 ## What this directory is for
 
-The constitution imposes structural fiscal discipline: a debt brake (Constitution, Article 5(12)), a currency board with full reserves (Constitution, Article 5(9)), mandatory private pension savings (Organic Statute 704), and mandatory healthcare savings (Organic Statute 703). These instruments operationalize those requirements into fillable templates and reporting formats.
+The constitution imposes structural fiscal discipline: a debt brake (Constitution, Article 6(21)), a currency board with full reserves (Constitution, Article 5(9)), mandatory private pension savings (Organic Statute 704), and mandatory healthcare savings (Organic Statute 703). These instruments operationalize those requirements into fillable templates and reporting formats.
 
 Each instrument follows the toolkit and framework body structure: purpose, when to use, the actual template (budget, report, worksheet, or assessment), step-by-step completion, citation basis, and recordkeeping. The instruments align with the debt-brake rules and do not assume discretionary fiscal policy.
 
@@ -27,7 +27,7 @@ docs/en/financial-fiscal-instruments/
 
 Follow the parent docs/en/AGENTS.md conventions. Additional rules for this category:
 
-- Every instrument aligns with the debt-brake rules from Constitution, Article 5(12). Borrowing is exceptional and time-limited, not routine.
+- Every instrument aligns with the debt-brake rules from Constitution, Article 6(21). Borrowing is exceptional and time-limited, not routine.
 - The currency-board reserve composition report reflects the full-reserve model. Discretionary monetary policy does not exist in this framework.
 - Each instrument cites its governing provision (for example, pension reporting cites Organic Statute 704; healthcare reporting cites Organic Statute 703).
 - Numbers in templates use placeholders for amounts, but formulas and ratios are fixed by statute.

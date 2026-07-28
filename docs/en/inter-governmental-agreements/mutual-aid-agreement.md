@@ -134,7 +134,7 @@ Date: ____________________________
 - [ ] Definitions schedule uses only existing defined terms
 - [ ] Term, sunset clause, termination grounds, notice periods, and exit obligations specified
 - [ ] Rights, obligations, and deliverables enumerated with statutory references
-- [ ] Cost allocation formula references Constitution, Article 5(12) and Ordinary Statute 7012
+- [ ] Cost allocation formula references Constitution, Article 6(21) and Ordinary Statute 7012
 - [ ] Performance standards defined with consequences for non-performance
 - [ ] Dispute resolution provides for arbitration per Constitution, Article 6(9)
 - [ ] Transparency and audit triggers reference Constitution, Article 2(16)

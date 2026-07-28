@@ -1,20 +1,20 @@
 # Tax Expenditure Reporting
 
 **Category**: financial-fiscal-instruments
-**Governing provisions**: Constitution, Article 5(12); Constitution, Article 2(16); Constitution, Article 6(16); Organic Statute 702
+**Governing provisions**: Constitution, Article 6(21); Constitution, Article 2(16); Constitution, Article 6(16); Organic Statute 702
 **Jurisdiction**: [TO BE DETERMINED BY ADOPTING COUNTRY]
 
 ## Purpose and scope
 
 This instrument is the standardized reporting framework for disclosing every tax expenditure created or maintained by the adopting country. A tax expenditure is any deviation from the general tax baseline that reduces revenue for a specific Person, industry, region, category of income, or category of activity, including exemptions, reduced rates, deductions, credits, deferrals, special accounting treatments, and preferential timing rules. This instrument covers the identification, scoring, classification, and publication of every tax expenditure. It does not cover the annual budget itself, which is handled by the annual budget template in this directory. It does not cover user fees, which are reported under the cost-recovery schedule of the annual budget.
 
-This instrument supports fiscal discipline under Constitution, Article 5(12), the law-of-general-application rule under Constitution, Article 6(16), the proactive publication duty under Constitution, Article 2(16), and the tax framework under Organic Statute 702. The constitution establishes a strict general-application tax baseline: no exemption, reduced rate, or zero rate applies to any category of goods, services, Person, industry, or region. Any departure from that baseline is a tax expenditure and must be scored, disclosed, and counted against the spending cap.
+This instrument supports fiscal discipline under Constitution, Article 6(21), the law-of-general-application rule under Constitution, Article 6(16), the proactive publication duty under Constitution, Article 2(16), and the tax framework under Organic Statute 702. The constitution establishes a strict general-application tax baseline: no exemption, reduced rate, or zero rate applies to any category of goods, services, Person, industry, or region. Any departure from that baseline is a tax expenditure and must be scored, disclosed, and counted against the spending cap.
 
 ## Toolkit structure
 
 ### Purpose of this instrument
 
-This framework converts every tax break into a visible, scored, line-item equivalent to direct spending. Each tax expenditure appears in a public table with its beneficiary class, its revenue forgone, its statutory authority, and its debt brake treatment. The framework connects each entry to the fiscal discipline mandate in Constitution, Article 5(12), the anti-cronyism rule in Constitution, Article 6(16), and the tax framework in Organic Statute 702.
+This framework converts every tax break into a visible, scored, line-item equivalent to direct spending. Each tax expenditure appears in a public table with its beneficiary class, its revenue forgone, its statutory authority, and its debt brake treatment. The framework connects each entry to the fiscal discipline mandate in Constitution, Article 6(21), the anti-cronyism rule in Constitution, Article 6(16), and the tax framework in Organic Statute 702.
 
 ### When to use
 
@@ -115,7 +115,7 @@ Every line in Part B must be scored using one of the following methods. The chos
 
 ### Citation basis
 
-- Constitution, Article 5(12): authorizes the fiscal discipline framework and the debt brake that this instrument operationalizes by making tax expenditures visible as spending equivalents.
+- Constitution, Article 6(21): authorizes the fiscal discipline framework and the debt brake that this instrument operationalizes by making tax expenditures visible as spending equivalents.
 - Constitution, Article 2(16): requires proactive publication of budgets, contracts, audit reports, and regulations, which makes the tax expenditure register a public record.
 - Constitution, Article 6(13): fixes the general-application tax baseline (consumption tax, flat income tax, no exemptions, no reduced rates, no preferential rates for any category).
 - Constitution, Article 6(16): supplies the law-of-general-application rule and the anti-cronyism framework that the concentration test in Part E enforces.
@@ -148,7 +148,7 @@ Every line in Part B must be scored using one of the following methods. The chos
 ## Citations
 
 - Constitution, Article 2(16) (transparency, proactive publication)
-- Constitution, Article 5(12) (fiscal discipline, budget procedures, and debt brake)
+- Constitution, Article 6(21) (fiscal discipline, budget procedures, and debt brake)
 - Constitution, Article 6(13) (taxation, general-application baseline)
 - Constitution, Article 6(16) (anti-cronyism, law of general application)
 - Constitution, Article 6(21) (spending cap, exclusions from the cap)
@@ -163,7 +163,7 @@ Every line in Part B must be scored using one of the following methods. The chos
 - [ ] When to use section identifies the fiscal cycle, preparer, reviewer, and recipient
 - [ ] The instrument itself is fully provided with all fields, rows, columns, or line items present
 - [ ] All country-specific values marked [TO BE DETERMINED BY ADOPTING COUNTRY]
-- [ ] Debt brake compliance calculations included where applicable per Constitution, Article 5(12)
+- [ ] Debt brake compliance calculations included where applicable per Constitution, Article 6(21)
 - [ ] Step-by-step application presents every step with deadlines cited
 - [ ] Citation basis lists every governing provision with a one-line contribution description
 - [ ] Recordkeeping lists every generated record with storage, retention, and publication status

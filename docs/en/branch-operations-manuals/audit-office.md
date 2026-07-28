@@ -179,7 +179,7 @@ Revolving door prohibition. The head is barred for ten years after departure fro
 - Legislature reduces the Audit Office budget to weaken audit capacity: under the standard independent-institution pattern reflected in the Audit Office's statutory framework, the budget cannot be reduced below the prior year's level except by supermajority, and any Citizen may challenge the reduction in the Constitutional Court under Constitution, Article 4(1)(c).
 - Audit management softens findings to preserve relationships with audited bodies: working papers are retained for twenty-five years and are subject to review by the Constitutional Court on Citizen petition, and the criminal referral path operates even when the audited body disputes the finding.
 - Head of the Audit Office biases audits to favor the political coalition that appointed her or him: the two-thirds confirmation threshold means the head is confirmed by a broad coalition, the single non-renewable seven-year term eliminates the reappointment incentive, and the Constitutional Court may review any action on Citizen petition.
-- State-owned enterprises hide spending in subsidiaries or off-budget vehicles: Constitution, Article 5(12)(h) prohibits off-budget entities, and the Audit Office audits state-owned enterprises directly under Constitution, Article 4(8)(a) without relying on the enterprise's own consolidated reports.
+- State-owned enterprises hide spending in subsidiaries or off-budget vehicles: Constitution, Article 6(21)(h) prohibits off-budget entities, and the Audit Office audits state-owned enterprises directly under Constitution, Article 4(8)(a) without relying on the enterprise's own consolidated reports.
 - The Financial Intelligence Unit is used for political surveillance under cover of its audit-office housing: the unit maintains operational independence under Constitution, Article 4(8)(e), removal of its leadership requires Constitutional Court approval for cause, the Audit Office conducts annual operational audits, and classified findings go to the parliamentary intelligence committee and the Inspector-General for intelligence under Annex 3.
 - High dismissal rates mask politically motivated purges: the eight-percent dismissal-rate trigger in Constitution, Article 4(8)(j) requires the Audit Office to audit, the audit examines whether dismissals are based on performance, and the Civil Service Commission's demographic report is reviewed to detect disparate impact.
 - An auditor leaves for immediate employment with a recently audited contractor: the three-year cooling-off period in Constitution, Article 4(8)(d) applies before political activity or related private-sector employment, and the head's ten-year revolving door prohibition in Constitution, Article 4(5)(c)(2) applies after departure.
@@ -198,7 +198,7 @@ Revolving door prohibition. The head is barred for ten years after departure fro
 - Constitution, Article 4(5)(c)(2) (revolving door prohibition applicable to the head of the Audit Office)
 - Constitution, Article 4(5)(g) (Constitutional Court standing on Citizen petition)
 - Constitution, Article 4(6)(i) (independent Director of Public Prosecutions who receives criminal referrals)
-- Constitution, Article 5(12)(h) (prohibition on off-budget entities)
+- Constitution, Article 6(21)(h) (prohibition on off-budget entities)
 - Constitution, Article 2(16) (transparency, applied to Audit Office records)
 - Annex 3(5) (classification framework for classified findings)
 - Organic Statute 702 (tax and fiscal procedures)

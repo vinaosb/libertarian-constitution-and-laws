@@ -38,7 +38,7 @@ The Employing Authority pays the Separation Consideration on the dates in Schedu
 
 ### Risk allocation and liability
 
-Each party bears the risk of its own performance. The Employing Authority represents that it has authority to enter into this agreement and that the consideration has been authorized under Organic Statute 701 and the budget framework of Constitution, Article 5(12). The Separated Employee represents that the Separated Employee has disclosed all material facts relevant to the separation in Schedule 2 and that the Separated Employee is not aware of any pending or threatened claim against the Employing Authority that is not disclosed in Schedule 2.
+Each party bears the risk of its own performance. The Employing Authority represents that it has authority to enter into this agreement and that the consideration has been authorized under Organic Statute 701 and the budget framework of Constitution, Article 6(21). The Separated Employee represents that the Separated Employee has disclosed all material facts relevant to the separation in Schedule 2 and that the Separated Employee is not aware of any pending or threatened claim against the Employing Authority that is not disclosed in Schedule 2.
 
 The Employing Authority does not admit fault or wrongdoing by entering into this agreement. The Separated Employee does not admit fault or wrongdoing unless Schedule 2 expressly states otherwise.
 
@@ -75,7 +75,7 @@ Date: [TO BE DETERMINED BY ADOPTING COUNTRY]
 - Schedule 1: Parties, Separation Date, Senior Official status, transition date if earlier.
 - Schedule 2: Basis for separation, factual disclosures by each party, representations, admission status.
 - Schedule 3: Government property to be returned.
-- Schedule 4: Separation Consideration (payment, benefits, documents, reference), payment dates, interest rate, authorization record under Organic Statute 701 and Constitution, Article 5(12).
+- Schedule 4: Separation Consideration (payment, benefits, documents, reference), payment dates, interest rate, authorization record under Organic Statute 701 and Constitution, Article 6(21).
 - Schedule 5: Post-Separation Restrictions, duration, non-disclosure, cooperation obligations, debriefing or knowledge transfer, remedies for breach.
 - Schedule 6: Released Claims, claims excluded from the release.
 - Schedule 7: Confidential Information list with legal basis per Constitution, Article 2(16).
@@ -86,7 +86,7 @@ Date: [TO BE DETERMINED BY ADOPTING COUNTRY]
 - **Sweetheart separation payment to a favored official**: the Separation Consideration in Schedule 4 reflects the framework in Organic Statute 701 and is benchmarked against standard severance for the role and tenure. Separation Consideration for a Senior Official above the threshold in Schedule 4 triggers a mandatory external audit. The Audit Office verifies the consideration is not a disguised bonus for past favor.
 - **Revolving door to a regulated or contracting party**: the Post-Separation Restrictions in Schedule 5 prohibit the Separated Employee from working for, advising, or holding an interest in any counterparty that materially benefited from a decision the Separated Employee made in the preceding twenty-four months, for the period stated, typically twelve to thirty-six months. Any breach triggers clawback of the Separation Consideration proportionate to the breach and publication under Constitution, Article 2(16). The Separated Employee discloses any post-separation offer or negotiation in Schedule 2 if known at signing, and within fifteen days if received after signing.
 - **Insider information exploitation**: the Separated Employee keeps government information confidential under Schedule 5 and returns all records and devices under Schedule 3. Non-disclosure obligations are enforceable by clawback.
-- **Bypassed review under time pressure**: Schedule 4 records the authorization chain required by Organic Statute 701 and Constitution, Article 5(12). Separation reached without all required approvals is void at the option of the Employing Authority, and any payment made is recoverable.
+- **Bypassed review under time pressure**: Schedule 4 records the authorization chain required by Organic Statute 701 and Constitution, Article 6(21). Separation reached without all required approvals is void at the option of the Employing Authority, and any payment made is recoverable.
 - **Hidden claims released for inadequate consideration**: the Released Claims in Schedule 6 are specific. Any broader release requires written justification and Audit Office certification that the broader release is in the public interest and reflects fair consideration.
 - **Confidentiality abuse to shield the consideration from public scrutiny**: Confidential Information is limited to the categories in Constitution, Article 2(16) and personal information protected under data protection law. Schedule 7 cites the specific basis for each redaction. For Senior Officials, the basis for separation and the Separation Consideration summary are never confidential.
 - **Reassertion of settled claims by either party**: this agreement is a complete defense to any reassertion of Released Claims. The prevailing party in any reassertion action recovers its costs.
@@ -97,7 +97,7 @@ Date: [TO BE DETERMINED BY ADOPTING COUNTRY]
 
 - Constitution, Article 1(1) (Person defined term)
 - Constitution, Article 2(16) (transparency and publication of government contracts and senior official separations)
-- Constitution, Article 5(12) (fiscal framework and debt brake applicable to separation consideration authorization)
+- Constitution, Article 6(21) (fiscal framework and debt brake applicable to separation consideration authorization)
 - Constitution, Article 6(9) (arbitration as default dispute resolution)
 - Constitution, Article 12 (transition authority for separations during transition)
 - Organic Statute 701 (government employment, institutional structure, and disciplinary framework)

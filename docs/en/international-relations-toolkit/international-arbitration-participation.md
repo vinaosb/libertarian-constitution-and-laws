@@ -6,7 +6,7 @@
 
 ## Purpose and scope
 
-This instrument sets the conditions on which the Republic participates in international arbitration, either as a party, as the state of the seat, or as the recognizing authority for an arbitral award. Constitution, Article 6(9), provides that freedom of contract is guaranteed and that private arbitration is the default mechanism for resolving civil disputes. Treaty 115, the Convention on the Recognition and Enforcement of Foreign Arbitral Awards, listed in the treaty tier files, obliges the Republic to recognize and enforce arbitral awards made in other signatory states subject to limited grounds for refusal, and Organic Statute 701(15) puts those terms in full force in domestic law. The instrument also reflects the absolute rule in Annex 6(7) and the experimental governance zone framework that no international arbitration mechanism is available for disputes between investors and the national government arising from regulatory changes.
+This instrument sets the conditions on which the Republic participates in international arbitration, either as a party, as the state of the seat, or as the recognizing authority for an arbitral award. Constitution, Article 6(9), provides that freedom of contract is guaranteed and that private arbitration is the default mechanism for resolving civil disputes. Treaty 115, the Convention on the Recognition and Enforcement of Foreign Arbitral Awards, listed in the treaty tier files, obliges the Republic to recognize and enforce arbitral awards made in other signatory states subject to limited grounds for refusal, and Organic Statute 701(15) puts those terms in full force in domestic law. The instrument also reflects the absolute rule in Annex 7(7) and the experimental governance zone framework that no international arbitration mechanism is available for disputes between investors and the national government arising from regulatory changes.
 
 The instrument covers the recognition and enforcement of foreign arbitral awards, the conduct of the Republic as a party to state-to-state arbitration under a treaty that provides for it, the role of the Republic as the state of the seat for an international commercial arbitration, and the limited immunity of state property from execution. It does not cover the accreditation of private arbitration bodies, which is the arbitration body accreditation standards document in the court and justice documents directory. It does not cover private commercial arbitration between two non-state parties, which is governed by Ordinary Statute 2001 and the freedom of contract default in Article 6(9). It does not cover disputes between investors and the national government, which the Constitution commits to the national courts.
 
@@ -49,7 +49,7 @@ Use this instrument whenever a party seeks recognition and enforcement in the Re
 
 **Section five, the prohibition on investor-state arbitration.**
 
-- No international arbitration mechanism is available for a dispute between an investor and the national government arising from a regulatory change. The national courts have exclusive jurisdiction over such a dispute, on the terms set out in Annex 6(7) and the experimental governance zone framework.
+- No international arbitration mechanism is available for a dispute between an investor and the national government arising from a regulatory change. The national courts have exclusive jurisdiction over such a dispute, on the terms set out in Annex 7(7) and the experimental governance zone framework.
 - No treaty ratified by the Republic may provide for investor-state arbitration in respect of a regulatory change. The foreign affairs office applies this screen on the treaty ratification checklist before any signature.
 - A foreign investor acquiring an interest in the Republic after the date of ratification of this instrument is treated as having accepted the exclusive jurisdiction of the national courts for any such dispute.
 
@@ -70,7 +70,7 @@ Use this instrument whenever a party seeks recognition and enforcement in the Re
 - Section two (state-to-state arbitration): Constitution, Article 5(1) authorizing foreign relations, Annex 5 on treaty ratification, and Article 6(9) on freedom of contract.
 - Section three (state of the seat): Constitution, Article 6(9) and Ordinary Statute 2001 on arbitration procedure and supervisory assistance.
 - Section four (immunity of state property): the customary international law rule on sovereign immunity as applied through Organic Statute 701(15), and the Currency Board immunity under Constitution, Article 5(9).
-- Section five (prohibition on investor-state arbitration): Annex 6(7) and the experimental governance zone framework, with the screen integrated into the treaty ratification checklist in this directory.
+- Section five (prohibition on investor-state arbitration): Annex 7(7) and the experimental governance zone framework, with the screen integrated into the treaty ratification checklist in this directory.
 
 ### Recordkeeping
 
@@ -83,7 +83,7 @@ Use this instrument whenever a party seeks recognition and enforcement in the Re
 ## Incentive and loophole guardrails
 
 - Risk: a party may seek recognition of an award tainted by serious procedural irregularity, fraud, or corruption. Counter mechanism: section one applies the grounds for refusal in Organic Statute 701(15), including procedural irregularity and the public-policy ground, and the court does not review the merits but does verify the procedural integrity of the award.
-- Risk: a foreign state may attempt investor-state arbitration against the Republic to overturn a regulatory change. Counter mechanism: section five restates the absolute prohibition in Annex 6(7), the foreign affairs office refuses to participate in any such arbitration, and a foreign investor is treated as having accepted the exclusive jurisdiction of the national courts.
+- Risk: a foreign state may attempt investor-state arbitration against the Republic to overturn a regulatory change. Counter mechanism: section five restates the absolute prohibition in Annex 7(7), the foreign affairs office refuses to participate in any such arbitration, and a foreign investor is treated as having accepted the exclusive jurisdiction of the national courts.
 - Risk: a treaty presented for ratification may smuggle in an investor-state arbitration clause. Counter mechanism: section five integrates the screen into the treaty ratification checklist, and the National Council does not ratify any treaty that provides for investor-state arbitration in respect of a regulatory change.
 - Risk: execution against state property may disrupt governmental functions or drain the currency reserves. Counter mechanism: section four distinguishes commercial property (executable) from governmental property (immune), the foreign affairs office certificate is conclusive, and the central bank account, the currency reserves, and the assets of the Infrastructure Trust are immune in any case.
 - Risk: the Republic may be drawn into state-to-state arbitration without National Council authorization. Counter mechanism: section two requires express treaty provision, National Council authorization for the specific dispute, and a reservation preserving the constitutional rights floor where the treaty permits.
@@ -98,7 +98,7 @@ Use this instrument whenever a party seeks recognition and enforcement in the Re
 - Organic Statute 701(15) (recognition and enforcement of foreign arbitral awards, grounds for refusal, stay and security)
 - Ordinary Statute 2001 (arbitration procedure, supervisory assistance, grounds for setting aside)
 - Annex 5 (treaty ratification framework)
-- Annex 6(7) (prohibition on international arbitration for investor-state disputes arising from regulatory changes)
+- Annex 7(7) (prohibition on international arbitration for investor-state disputes arising from regulatory changes)
 - Treaty 115, Convention on the Recognition and Enforcement of Foreign Arbitral Awards (listed in the treaty tier files in en/national/treaties/)
 - Arbitration body accreditation standards in docs/en/court-justice-documents/
 

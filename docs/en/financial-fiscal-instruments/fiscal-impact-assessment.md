@@ -1,20 +1,20 @@
 # Fiscal Impact Assessment
 
 **Category**: financial-fiscal-instruments
-**Governing provisions**: Constitution, Article 5(12); Constitution, Article 6(21); Constitution, Article 2(16); Organic Statute 702
+**Governing provisions**: Constitution, Article 6(21); Constitution, Article 6(21); Constitution, Article 2(16); Organic Statute 702
 **Jurisdiction**: [TO BE DETERMINED BY ADOPTING COUNTRY]
 
 ## Purpose and scope
 
 This instrument is the standardized worksheet for scoring the fiscal impact of every bill, every amendment, every regulation, every referendum question, and every executive action that affects revenue, spending, the debt brake, or the spending cap. It covers revenue effects, expenditure effects, debt brake effects, spending cap effects, government guarantee effects, regulatory cost effects, distributional effects, and uncertainty ranges. It does not cover the annual budget itself, which is handled by the annual budget template in this directory. It does not cover tax expenditure scoring methodology, which is governed by the separate tax expenditure reporting instrument, though this worksheet applies the same methodology for consistency.
 
-This instrument supports fiscal discipline under Constitution, Article 5(12), the debt brake parameters under Constitution, Article 6(21), the regulatory cost accountability rule under Constitution, Article 6(16)(d), and the proactive publication duty under Constitution, Article 2(16). The constitution requires consistent scoring methods across all legislation because inconsistent scoring undermines debt brake enforcement. This worksheet enforces that consistency by fixing the methodology, the time horizon, the discount rate, and the presentation format.
+This instrument supports fiscal discipline under Constitution, Article 6(21), the debt brake parameters under Constitution, Article 6(21), the regulatory cost accountability rule under Constitution, Article 6(16)(d), and the proactive publication duty under Constitution, Article 2(16). The constitution requires consistent scoring methods across all legislation because inconsistent scoring undermines debt brake enforcement. This worksheet enforces that consistency by fixing the methodology, the time horizon, the discount rate, and the presentation format.
 
 ## Toolkit structure
 
 ### Purpose of this instrument
 
-This worksheet converts the constitutional requirement for consistent fiscal scoring into a structured form that the Fiscal Council, the finance ministry, the legislative drafting office, and the Audit Office use to score every fiscal action identically. The worksheet connects every scoring field to the fiscal discipline mandate in Constitution, Article 5(12) and the debt brake parameters in Constitution, Article 6(21).
+This worksheet converts the constitutional requirement for consistent fiscal scoring into a structured form that the Fiscal Council, the finance ministry, the legislative drafting office, and the Audit Office use to score every fiscal action identically. The worksheet connects every scoring field to the fiscal discipline mandate in Constitution, Article 6(21) and the debt brake parameters in Constitution, Article 6(21).
 
 ### When to use
 
@@ -94,7 +94,7 @@ The worksheet has ten parts. Fill every placeholder. Do not delete any line. If 
 | E-4 Permitted structural deficit ceiling | Two percent of gross domestic product (first ten fiscal years, restricted categories only) or zero and thirty-five hundredths of one percent thereafter | [TO BE DETERMINED BY ADOPTING COUNTRY] | [TO BE DETERMINED BY ADOPTING COUNTRY] | [TO BE DETERMINED BY ADOPTING COUNTRY] |
 | E-5 Debt brake status with action (PASS or BREACH) | BREACH if line E-3 exceeds line E-4 | [TO BE DETERMINED BY ADOPTING COUNTRY] | [TO BE DETERMINED BY ADOPTING COUNTRY] | [TO BE DETERMINED BY ADOPTING COUNTRY] |
 | E-6 If BREACH, escape clause invoked (yes or no) | Constitution, Article 6(21)(e), with mandatory five-to-ten-year amortization | [TO BE DETERMINED BY ADOPTING COUNTRY] | [TO BE DETERMINED BY ADOPTING COUNTRY] | [TO BE DETERMINED BY ADOPTING COUNTRY] |
-| E-7 If BREACH without escape clause, action is constitutionally prohibited | Constitution, Article 5(12) and Article 6(21)(a), (i) | [TO BE DETERMINED BY ADOPTING COUNTRY] | [TO BE DETERMINED BY ADOPTING COUNTRY] | [TO BE DETERMINED BY ADOPTING COUNTRY] |
+| E-7 If BREACH without escape clause, action is constitutionally prohibited | Constitution, Article 6(21) and Article 6(21)(a), (i) | [TO BE DETERMINED BY ADOPTING COUNTRY] | [TO BE DETERMINED BY ADOPTING COUNTRY] | [TO BE DETERMINED BY ADOPTING COUNTRY] |
 
 #### Part F. Spending cap compliance test
 
@@ -155,7 +155,7 @@ The worksheet has ten parts. Fill every placeholder. Do not delete any line. If 
 2. The preparing office completes Part B (revenue effects) using static scoring as the primary method, with behavioral sensitivity attached, for each of the three time horizons (one year, five years, ten years). Output: revenue effects schedule.
 3. The preparing office completes Part C (expenditure effects), classifying each line as cap-subject or pass-through under Constitution, Article 6(21)(c). Output: expenditure effects schedule.
 4. The preparing office completes Part D (debt service and reserve effects), using the constitutional borrowing rate for interest calculations and the greater-of rule for the National Prosperity Fund deposit. Output: debt service and reserve schedule.
-5. The Fiscal Council completes Part E (debt brake compliance test), certifying the structural deficit with and without the action. If line E-5 reads BREACH and no escape clause applies, line E-7 confirms the action is constitutionally prohibited under Constitution, Article 5(12) and Article 6(21)(a), (i). Output: debt brake certification.
+5. The Fiscal Council completes Part E (debt brake compliance test), certifying the structural deficit with and without the action. If line E-5 reads BREACH and no escape clause applies, line E-7 confirms the action is constitutionally prohibited under Constitution, Article 6(21) and Article 6(21)(a), (i). Output: debt brake certification.
 6. The Fiscal Council completes Part F (spending cap compliance test), certifying the cap headroom with and without the action. If line F-4 reads BREACH, the action requires an offsetting reduction or a constitutional amendment to raise the cap. Output: spending cap certification.
 7. The Fiscal Council completes Part G (government guarantee and regulatory cost effects), confirming the five-percent guarantee cap and the three-percent regulatory cost threshold. Output: guarantee and regulatory cost certification.
 8. The preparing office completes Part H (distributional and concentration analysis), testing for industry concentration, geographic concentration, and law-of-general-application compliance. Output: distributional analysis.
@@ -164,7 +164,7 @@ The worksheet has ten parts. Fill every placeholder. Do not delete any line. If 
 
 ### Citation basis
 
-- Constitution, Article 5(12): authorizes the fiscal discipline framework and the debt brake that this worksheet operationalizes by forcing every fiscal action to be scored consistently against the structural deficit ceiling.
+- Constitution, Article 6(21): authorizes the fiscal discipline framework and the debt brake that this worksheet operationalizes by forcing every fiscal action to be scored consistently against the structural deficit ceiling.
 - Constitution, Article 6(16): supplies the law-of-general-application rule (Part H line H-7), the government guarantee cap (Part G lines G-1 through G-3), and the regulatory cost accountability rule (Part G lines G-4 through G-6).
 - Constitution, Article 6(21): supplies the debt brake parameters (Part E), the spending cap formula and exclusions (Parts C and F), the escape clause (Part E line E-6), the automatic fiscal trigger, and the balanced budget requirement.
 - Constitution, Article 6(24): supplies the National Prosperity Fund deposit rule reflected in Part D line D-5.
@@ -201,7 +201,7 @@ The worksheet has ten parts. Fill every placeholder. Do not delete any line. If 
 ## Citations
 
 - Constitution, Article 2(16) (transparency, proactive publication)
-- Constitution, Article 5(12) (fiscal discipline, budget procedures, and debt brake)
+- Constitution, Article 6(21) (fiscal discipline, budget procedures, and debt brake)
 - Constitution, Article 6(13) (taxation, scoring baseline)
 - Constitution, Article 6(16) (anti-cronyism, government guarantee cap, regulatory cost accountability)
 - Constitution, Article 6(21) (debt brake, spending cap, escape clause, automatic fiscal trigger, balanced budget requirement, off-budget entity prohibition)
@@ -216,7 +216,7 @@ The worksheet has ten parts. Fill every placeholder. Do not delete any line. If 
 - [ ] When to use section identifies the fiscal cycle, preparer, reviewer, and recipient
 - [ ] The instrument itself is fully provided with all fields, rows, columns, or line items present
 - [ ] All country-specific values marked [TO BE DETERMINED BY ADOPTING COUNTRY]
-- [ ] Debt brake compliance calculations included where applicable per Constitution, Article 5(12)
+- [ ] Debt brake compliance calculations included where applicable per Constitution, Article 6(21)
 - [ ] Step-by-step application presents every step with deadlines cited
 - [ ] Citation basis lists every governing provision with a one-line contribution description
 - [ ] Recordkeeping lists every generated record with storage, retention, and publication status

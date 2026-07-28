@@ -18,7 +18,7 @@ This plan converts the constitutional crisis-management and oversight clauses in
 
 ### When to use
 
-Use this plan whenever a declaration under Constitution, Article 9(1)(c) is in effect or imminent. The plan activates on day zero and continues through the day ninety initial period, the optional first renewal to day one hundred eighty under Constitution, Article 9(3)(c), the single permitted ninety-day extension to day two hundred seventy under Constitution, Article 9(9)(d), and the post-expiration restoration period of sixty days under Constitution, Article 9(8)(b). Do not use this plan for war emergencies, which follow the distinct continuity rules in Constitution, Article 9(4) and the separate defense documents.
+Use this plan whenever a declaration under Constitution, Article 9(1)(c) is in effect or imminent. The plan activates on day zero and continues through the day ninety initial period, the optional first renewal to day one hundred eighty under Constitution, Article 9(3)(c), the single permitted ninety-day extension to day two hundred seventy under Constitution, Article 9(3)(d), and the post-expiration restoration period of sixty days under Constitution, Article 9(8)(b). Do not use this plan for war emergencies, which follow the distinct continuity rules in Constitution, Article 9(4) and the separate defense documents.
 
 ### The instrument itself
 

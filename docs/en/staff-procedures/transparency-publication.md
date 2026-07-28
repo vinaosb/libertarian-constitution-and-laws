@@ -105,7 +105,7 @@ The following structural safeguards prevent the transparency publication functio
 
 5. **Deemed denial.** Failure to respond within the statutory deadline constitutes a deemed denial per Constitution, Article 2(16)(c). This prevents agencies from avoiding disclosure through delay.
 
-6. **Ombudsman oversight.** The independent Ombudsman investigates complaints about non-disclosure, recommends corrective action, and publishes findings per Constitution, Article 4(12). The Ombudsman's budget may not be reduced without a three-fourths legislative vote.
+6. **Ombudsman oversight.** The independent Ombudsman investigates complaints about non-disclosure, recommends corrective action, and publishes findings per Constitution, Article 4(6). The Ombudsman's budget may not be reduced without a three-fourths legislative vote.
 
 7. **No criminal penalties for non-classified disclosure.** Criminal penalties for disclosure apply only to classified National Security information per Constitution, Article 2(16)(f). Disclosure of other government information, including information embarrassing to officials, is not a criminal offense.
 
@@ -123,7 +123,7 @@ The following structural safeguards prevent the transparency publication functio
 
 - Constitution, Article 2(16) (transparency)
 - Constitution, Article 2(17) (open standards)
-- Constitution, Article 4(12) (Ombudsman)
+- Constitution, Article 4(6) (Ombudsman)
 - Ordinary Statute 7001(8) (freedom of information)
 - Ordinary Statute 7001(8)(a) (twenty business day response deadline)
 - Ordinary Statute 7001(8)(b) (exemption categories)

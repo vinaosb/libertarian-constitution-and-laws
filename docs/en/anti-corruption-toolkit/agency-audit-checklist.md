@@ -44,7 +44,7 @@ Access to underlying records is governed by Constitution, Article 2(16). The Aud
 
 The audit applies six domains. Each domain uses specific tests; each test produces a finding of compliant, finding (deficiency), or exception.
 
-Domain one, financial compliance, tests whether spending matches appropriation, whether transfers between line items comply with the budget framework, whether payments were properly authorized, and whether the agency stayed within the debt-brake framework of Constitution, Article 5(12) where applicable. Evidence: budget execution reports, payment records, authorization workflow.
+Domain one, financial compliance, tests whether spending matches appropriation, whether transfers between line items comply with the budget framework, whether payments were properly authorized, and whether the agency stayed within the debt-brake framework of Constitution, Article 6(21) where applicable. Evidence: budget execution reports, payment records, authorization workflow.
 
 Domain two, procurement compliance, tests whether procurement above the thresholds in Organic Statute 716 went through the single electronic procurement system under Ordinary Statute 7001, Section 3; whether awards were published within five business days under Section 3(d); whether excluded contractors under Section 3(e) were in fact excluded; and whether contractor concentration under Section 13 stayed below the thirty-percent limit. Evidence: procurement records, contractor concentration report.
 
@@ -60,7 +60,7 @@ A finding of deficiency requires corrective action. An exception requires referr
 
 ### Escalation paths
 
-Escalation is triggered by: refusal to deliver requested documentation; material misrepresentation in the documentation delivered; an exception in domain one exceeding the debt-brake threshold under Constitution, Article 5(12); an exception indicating apparent criminal conduct; a pattern of three or more exceptions in the same domain across consecutive audits; or an exception indicating structural breach of constitutional safeguards.
+Escalation is triggered by: refusal to deliver requested documentation; material misrepresentation in the documentation delivered; an exception in domain one exceeding the debt-brake threshold under Constitution, Article 6(21); an exception indicating apparent criminal conduct; a pattern of three or more exceptions in the same domain across consecutive audits; or an exception indicating structural breach of constitutional safeguards.
 
 The escalation target for refusal to deliver documentation is the Administrative Court on petition by the Audit Office under Constitution, Article 7, with the court empowered to compel delivery. The escalation target for material misrepresentation and for apparent criminal conduct is the Anti-Corruption Commission under Ordinary Statute 7001, Section 11, with onward referral to the Attorney General under Section 11(c). The escalation target for civil-service violations is the Civil Service Commission under Constitution, Article 4(8)(d), including the performance-based dismissal authority of Article 4(8)(j). The escalation target for structural constitutional breach is the Constitutional Court under Constitution, Article 4(5). Each escalation must occur within ten business days of the trigger. The person who reports the concern, including any member of the audit team or any employee of the audited agency, retains the protections of Ordinary Statute 7001, Section 9.
 
@@ -99,7 +99,7 @@ The structural safeguards protecting this tool are six. First, the Audit Office 
 - Constitution, Article 4(8)(f) (civil service compensation multiples)
 - Constitution, Article 4(8)(h) (anti-nepotism)
 - Constitution, Article 4(8)(j) (performance-based dismissal)
-- Constitution, Article 5(12) (debt brake)
+- Constitution, Article 6(21) (debt brake)
 - Constitution, Article 7 (due process and Administrative Court)
 - Ordinary Statute 7001, Section 3 (electronic procurement system, publication of awards, exclusion of corrupt contractors)
 - Ordinary Statute 7001, Section 4 (civil service)

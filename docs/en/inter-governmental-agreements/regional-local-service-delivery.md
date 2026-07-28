@@ -1,7 +1,7 @@
 # Regional-Local Service Delivery Agreement
 
 **Category**: inter-governmental-agreements
-**Governing provisions**: Constitution, Article 5(11)(j); Constitution, Article 5(12); Annex 12 (Regional Governance Framework); regional model statutes
+**Governing provisions**: Constitution, Article 5(11)(j); Constitution, Article 6(21); Annex 12 (Regional Governance Framework); regional model statutes
 **Jurisdiction**: [TO BE DETERMINED BY ADOPTING COUNTRY]
 
 ## Purpose and scope
@@ -119,7 +119,7 @@ Date: ____________________________
 ## Citations
 
 - Constitution, Article 5(11)(j) (authorized government commercial and cooperative activity)
-- Constitution, Article 5(12) (fiscal transfers and inter-governmental financial arrangements)
+- Constitution, Article 6(21) (fiscal transfers and inter-governmental financial arrangements)
 - Constitution, Article 6(9) (arbitration as default dispute resolution)
 - Constitution, Article 2(16) (transparency and public access to government information)
 - Annex 10(2) (legal hierarchy)
@@ -143,7 +143,7 @@ Date: ____________________________
 - [ ] Definitions schedule uses only existing defined terms
 - [ ] Term, sunset clause, termination grounds, notice periods, and exit obligations specified
 - [ ] Rights, obligations, and deliverables enumerated with statutory references
-- [ ] Cost allocation formula references Constitution, Article 5(12)
+- [ ] Cost allocation formula references Constitution, Article 6(21)
 - [ ] Performance standards defined with consequences for non-performance
 - [ ] Dispute resolution provides for arbitration per Constitution, Article 6(9)
 - [ ] Transparency and audit triggers reference Constitution, Article 2(16)

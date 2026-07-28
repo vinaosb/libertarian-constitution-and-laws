@@ -1,7 +1,7 @@
 # [Document Title]
 
 **Category**: inter-governmental-agreements
-**Governing provisions**: Constitution, Article 5(12); Constitution, Article 5(11)(j); Annex on regional governance
+**Governing provisions**: Constitution, Article 6(21); Constitution, Article 5(11)(j); Annex on regional governance
 **Jurisdiction**: [TO BE DETERMINED BY ADOPTING COUNTRY]
 
 ## Purpose and scope
@@ -24,11 +24,11 @@
 
 ### Rights, obligations, and deliverables
 
-[Instruction: Enumerate each right and obligation of every party. List the deliverables each party provides. For each deliverable, state the acceptance criteria, the cost allocation formula, and the timeline. Reference the fiscal transfer provisions of Constitution, Article 5(12) where financial obligations are involved.]
+[Instruction: Enumerate each right and obligation of every party. List the deliverables each party provides. For each deliverable, state the acceptance criteria, the cost allocation formula, and the timeline. Reference the fiscal transfer provisions of Constitution, Article 6(21) where financial obligations are involved.]
 
 ### Cost allocation and fiscal provisions
 
-[Instruction: Describe how costs are shared among the parties. State the payment schedule and the mechanism for adjusting cost shares. Reference the fiscal transfer framework from Constitution, Article 5(12). Address what happens when one party fails to meet its financial obligations.]
+[Instruction: Describe how costs are shared among the parties. State the payment schedule and the mechanism for adjusting cost shares. Reference the fiscal transfer framework from Constitution, Article 6(21). Address what happens when one party fails to meet its financial obligations.]
 
 ### Performance standards and accountability
 
@@ -65,7 +65,7 @@
 ## Citations
 
 - Constitution, Article 5(11)(j) (authorized government commercial and cooperative activity)
-- Constitution, Article 5(12) (fiscal transfers and inter-governmental financial arrangements)
+- Constitution, Article 6(21) (fiscal transfers and inter-governmental financial arrangements)
 - Constitution, Article 6(9) (arbitration as default dispute resolution)
 - Annex on regional governance (subsidiarity and inter-jurisdictional cooperation framework)
 
@@ -77,7 +77,7 @@
 - [ ] Definitions schedule uses only existing defined terms
 - [ ] Term, sunset clause, termination grounds, notice periods, and exit obligations specified
 - [ ] Rights, obligations, and deliverables enumerated with statutory references
-- [ ] Cost allocation formula references Constitution, Article 5(12)
+- [ ] Cost allocation formula references Constitution, Article 6(21)
 - [ ] Performance standards defined with consequences for non-performance
 - [ ] Dispute resolution provides for arbitration per Constitution, Article 6(9)
 - [ ] Transparency and audit triggers reference Constitution, Article 2(16)

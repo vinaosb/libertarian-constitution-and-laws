@@ -197,7 +197,7 @@ The template has nine parts. Fill every placeholder. Do not delete any line. If 
 - [ ] When to use section identifies the fiscal cycle, preparer, reviewer, and recipient
 - [ ] The instrument itself is fully provided with all fields, rows, columns, or line items present
 - [ ] All country-specific values marked [TO BE DETERMINED BY ADOPTING COUNTRY]
-- [ ] Debt brake compliance calculations included where applicable per Constitution, Article 5(12)
+- [ ] Debt brake compliance calculations included where applicable per Constitution, Article 6(21)
 - [ ] Step-by-step application presents every step with deadlines cited
 - [ ] Citation basis lists every governing provision with a one-line contribution description
 - [ ] Recordkeeping lists every generated record with storage, retention, and publication status

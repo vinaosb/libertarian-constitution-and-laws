@@ -1,7 +1,7 @@
 # [Document Title]
 
 **Category**: legislative-resources
-**Governing provisions**: Constitution, Article 11; Constitution, Article 5(12); Organic Statute 702; local model ordinances
+**Governing provisions**: Constitution, Article 11; Constitution, Article 6(21); Organic Statute 702; local model ordinances
 **Jurisdiction**: [TO BE DETERMINED BY ADOPTING COUNTRY]
 
 ## Purpose and scope
@@ -16,11 +16,11 @@
 
 ### Prerequisites and access
 
-[Instruction: List the legal reference materials, template libraries, and consultation requirements a drafter needs before beginning. State which constitutional provisions, annexes, and statutes the drafter must read first. Reference the amendment thresholds in Constitution, Article 11 and the budget framework in Constitution, Article 5(12) and Organic Statute 702 where applicable.]
+[Instruction: List the legal reference materials, template libraries, and consultation requirements a drafter needs before beginning. State which constitutional provisions, annexes, and statutes the drafter must read first. Reference the amendment thresholds in Constitution, Article 11 and the budget framework in Constitution, Article 6(21) and Organic Statute 702 where applicable.]
 
 ### Numbered workflow with statutory deadlines
 
-[Instruction: Present the drafting workflow as a numbered sequence of steps. For each step, state the action, the person responsible, any constitutional or statutory deadline, and the output produced. For amendment procedures, cite the supermajority referendum thresholds and timelines in Constitution, Article 11. For budget drafting, cite the fiscal council review and referendum timelines in Constitution, Article 5(12) and Organic Statute 702.]
+[Instruction: Present the drafting workflow as a numbered sequence of steps. For each step, state the action, the person responsible, any constitutional or statutory deadline, and the output produced. For amendment procedures, cite the supermajority referendum thresholds and timelines in Constitution, Article 11. For budget drafting, cite the fiscal council review and referendum timelines in Constitution, Article 6(21) and Organic Statute 702.]
 
 ### Decision points and criteria
 
@@ -36,7 +36,7 @@
 
 ### Independence and anti-capture safeguards
 
-[Instruction: Describe the structural safeguards that prevent the drafting process from being captured by special interests, executive overreach, or legislative self-dealing. Include mandatory public consultation periods, balanced-summary requirements for referendum questions, fiscal council review of budget items, and constitutional court pre-review of amendment text. Reference Constitution, Article 11 for amendment safeguards and Constitution, Article 5(12) for budget discipline.]
+[Instruction: Describe the structural safeguards that prevent the drafting process from being captured by special interests, executive overreach, or legislative self-dealing. Include mandatory public consultation periods, balanced-summary requirements for referendum questions, fiscal council review of budget items, and constitutional court pre-review of amendment text. Reference Constitution, Article 11 for amendment safeguards and Constitution, Article 6(21) for budget discipline.]
 
 ## Incentive and loophole guardrails
 
@@ -49,7 +49,7 @@
 ## Citations
 
 - Constitution, Article 11 (amendment procedures and entrenched clause protections)
-- Constitution, Article 5(12) (fiscal discipline, budget procedures, and debt brake)
+- Constitution, Article 6(21) (fiscal discipline, budget procedures, and debt brake)
 - Organic Statute 702 (tax assessment and fiscal procedures)
 - Local model ordinances (in `en/local/model-ordinances/`, providing structural templates for local legislative drafting)
 

@@ -1,7 +1,7 @@
 # Competitive Governance Protocol
 
 **Category**: inter-governmental-agreements
-**Governing provisions**: Constitution, Article 5(11)(j); Constitution, Article 5(12); Constitution, Article 6(9); Annex 10(5)(4) (combined tax burden cap); Annex 12 (Regional Governance Framework); local model ordinances; anti-cronyism law of general application
+**Governing provisions**: Constitution, Article 5(11)(j); Constitution, Article 6(21); Constitution, Article 6(9); Annex 10(5)(4) (combined tax burden cap); Annex 12 (Regional Governance Framework); local model ordinances; anti-cronyism law of general application
 **Jurisdiction**: [TO BE DETERMINED BY ADOPTING COUNTRY]
 
 ## Purpose and scope
@@ -12,7 +12,7 @@ This protocol template establishes a framework that permits Local Authorities an
 
 ### Parties and recitals
 
-The parties to this protocol are the Local Authorities and Regional Councils of [TO BE DETERMINED BY ADOPTING COUNTRY] listed in Schedule A. Each party enters this protocol under the authority of Constitution, Article 5(11)(j) (authorized government commercial and cooperative activity), Constitution, Article 5(12) (fiscal transfers), the principle of subsidiarity in Annex 12, Section 1, the combined tax burden cap in Annex 10(5)(4), and the anti-cronyism law of general application that prohibits government coordination that harms the public.
+The parties to this protocol are the Local Authorities and Regional Councils of [TO BE DETERMINED BY ADOPTING COUNTRY] listed in Schedule A. Each party enters this protocol under the authority of Constitution, Article 5(11)(j) (authorized government commercial and cooperative activity), Constitution, Article 6(21) (fiscal transfers), the principle of subsidiarity in Annex 12, Section 1, the combined tax burden cap in Annex 10(5)(4), and the anti-cronyism law of general application that prohibits government coordination that harms the public.
 
 The parties recite that jurisdictional competition among them protects residents and businesses from government overreach, that the constitution preserves the right of every Person to move freely within the country, that any coordination among the parties that has the effect of fixing tax rates, fixing fees, fixing service levels, dividing residents into exclusive territories, or blocking exit is contrary to the non-aggression principle when it compels residents to deal with a jurisdiction on non-competitive terms, and that this protocol both authorizes legitimate cooperation and forecloses cartel-like coordination.
 
@@ -126,7 +126,7 @@ Date: ____________________________
 - Constitution, Article 2(7) (machine-readable data)
 - Constitution, Article 2(16) (transparency and public access to government information)
 - Constitution, Article 5(11)(j) (authorized government commercial and cooperative activity)
-- Constitution, Article 5(12) (fiscal transfers and inter-governmental financial arrangements)
+- Constitution, Article 6(21) (fiscal transfers and inter-governmental financial arrangements)
 - Constitution, Article 6(9) (arbitration as default dispute resolution)
 - Annex 10(2) (legal hierarchy)
 - Annex 10(5)(4) (combined tax burden cap of twenty percent)

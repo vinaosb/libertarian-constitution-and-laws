@@ -1,7 +1,7 @@
 # [Document Title]
 
 **Category**: branch-operations-manuals
-**Governing provisions**: Constitution, Article 4(5); Constitution, Article 4(6); Constitution, Article 4(7); Constitution, Article 4(8); Constitution, Article 4(9); Constitution, Article 5(9); Constitution, Article 5(12); Organic Statute 718
+**Governing provisions**: Constitution, Article 4(5); Constitution, Article 4(6); Constitution, Article 4(7); Constitution, Article 4(8); Constitution, Article 4(9); Constitution, Article 5(9); Constitution, Article 6(21); Organic Statute 718
 **Jurisdiction**: [TO BE DETERMINED BY ADOPTING COUNTRY]
 
 ## Purpose and scope
@@ -20,7 +20,7 @@
 
 ### Numbered workflow with statutory deadlines
 
-[Instruction: Present the institution's core operational workflow as a numbered sequence of steps. For each step, state the action, the office or officer responsible, any constitutional or statutory deadline, and the output produced. Deadlines from the legal text (for example, fiscal council review timelines under Constitution, Article 5(12)) must be cited to their source provision.]
+[Instruction: Present the institution's core operational workflow as a numbered sequence of steps. For each step, state the action, the office or officer responsible, any constitutional or statutory deadline, and the output produced. Deadlines from the legal text (for example, fiscal council review timelines under Constitution, Article 6(21)) must be cited to their source provision.]
 
 ### Decision points and criteria
 
@@ -54,7 +54,7 @@
 - Constitution, Article 4(8) (Audit Office and external audit authority)
 - Constitution, Article 4(9) (National Council and direct democracy procedures)
 - Constitution, Article 5(9) (currency board and monetary framework)
-- Constitution, Article 5(12) (fiscal discipline, budget procedures, and debt brake)
+- Constitution, Article 6(21) (fiscal discipline, budget procedures, and debt brake)
 - Organic Statute 718 (prison oversight commission)
 
 ## Completeness checklist

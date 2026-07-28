@@ -170,7 +170,7 @@ Compensation cap. Each director's total annual compensation may not exceed two t
 - Government raids the reserves during a fiscal crisis: Constitution, Article 5(9)(f) requires a three-fifths National Council vote, a two-thirds legislative supermajority, and Fiscal Council certification of reserve adequacy, making a raid extraordinarily difficult.
 - The basket is quietly reweighted to favor a single currency for political reasons: Constitution, Article 5(9)(e) caps any single currency at thirty-five percent of the basket, sets a floor of five percent, requires four to seven currencies, and derives trade weights exclusively from the International Monetary Fund Direction of Trade Statistics using a fixed methodology; any methodology change requires a three-fifths legislative vote and Fiscal Council certification.
 - A director takes industry employment immediately after the term to reward a friendly custodian: Constitution, Article 5(9)(c) prohibits financial sector employment for three years after departure, and the broader revolving door prohibition in Constitution, Article 4(5)(c)(2) applies for ten years to political party and covered government contractor compensation.
-- A change to the basket methodology is rushed through to take effect before markets can adjust: the basket methodology is an organic statute subject to optional referendum under Constitution, Article 5(9)(e) and Article 4(4)(k)(1), and any methodology change that would increase measured gross domestic product by more than two percent must be phased in over three years (the gross domestic product methodology rule in Constitution, Article 5(12)(f) by analogy to basket methodology).
+- A change to the basket methodology is rushed through to take effect before markets can adjust: the basket methodology is an organic statute subject to optional referendum under Constitution, Article 5(9)(e) and Article 4(4)(k)(1), and any methodology change that would increase measured gross domestic product by more than two percent must be phased in over three years (the gross domestic product methodology rule in Constitution, Article 6(21)(f) by analogy to basket methodology).
 - Reserve custodian selection is steered to a politically connected institution: custodian due diligence files are public except for narrow trade-secret operational details, the Audit Office reviews custodian selection annually, and any unauthorized investment triggers director personal liability.
 
 ## Citations
@@ -186,7 +186,7 @@ Compensation cap. Each director's total annual compensation may not exceed two t
 - Constitution, Article 4(8)(d) (merit civil service for board staff)
 - Constitution, Article 4(8)(f) (civil service compensation cap)
 - Constitution, Article 4(5)(c)(2) (revolving door prohibition applicable to directors)
-- Constitution, Article 5(12)(f) (gross domestic product methodology, by analogy to basket methodology phase-in)
+- Constitution, Article 6(21)(f) (gross domestic product methodology, by analogy to basket methodology phase-in)
 - Constitution, Article 2(16) (transparency, applied to board records)
 - Organic Statute 704 (currency and reserve procedures, including custodian accreditation standards)
 

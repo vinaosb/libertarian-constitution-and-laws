@@ -1,20 +1,20 @@
 # Sovereign Wealth Management
 
 **Category**: financial-fiscal-instruments
-**Governing provisions**: Constitution, Article 5(12); Constitution, Article 6(24); Constitution, Article 2(16)
+**Governing provisions**: Constitution, Article 6(21); Constitution, Article 6(24); Constitution, Article 2(16)
 **Jurisdiction**: [TO BE DETERMINED BY ADOPTING COUNTRY]
 
 ## Purpose and scope
 
 This instrument is the standardized management and reporting framework for the National Prosperity Fund, the sovereign wealth vehicle established by the adopting country under Constitution, Article 6(24). It covers fund governance, principal inviolability tracking, dividend-only withdrawal calculations, the mandatory tax reduction mechanism, surplus deposit verification, investment restriction compliance, and emergency principal draw procedures. It does not cover the Currency Board reserve fund, which is handled by the separate currency board reserve composition report in this directory. It does not cover individual account programs (pension, healthcare), which have their own instruments in this directory.
 
-This instrument supports fiscal discipline under Constitution, Article 5(12), the National Prosperity Fund framework under Constitution, Article 6(24), and proactive publication under Constitution, Article 2(16). The constitution forbids any redirect of fund earnings from uniform tax reduction to any government spending purpose, so the framework is built to make any such redirect immediately visible and voidable.
+This instrument supports fiscal discipline under Constitution, Article 6(21), the National Prosperity Fund framework under Constitution, Article 6(24), and proactive publication under Constitution, Article 2(16). The constitution forbids any redirect of fund earnings from uniform tax reduction to any government spending purpose, so the framework is built to make any such redirect immediately visible and voidable.
 
 ## Toolkit structure
 
 ### Purpose of this instrument
 
-This framework converts the constitutional rules for the National Prosperity Fund into a quarterly and annual management report that the fund board, the Fiscal Council, and the Audit Office use to verify principal inviolability, dividend-only withdrawal, surplus deposit, investment restriction compliance, and emergency draw procedures. The framework connects each calculation to the fiscal discipline mandate in Constitution, Article 5(12) and the fund-specific rules in Constitution, Article 6(24).
+This framework converts the constitutional rules for the National Prosperity Fund into a quarterly and annual management report that the fund board, the Fiscal Council, and the Audit Office use to verify principal inviolability, dividend-only withdrawal, surplus deposit, investment restriction compliance, and emergency draw procedures. The framework connects each calculation to the fiscal discipline mandate in Constitution, Article 6(21) and the fund-specific rules in Constitution, Article 6(24).
 
 ### When to use
 
@@ -144,7 +144,7 @@ Complete this part only if an emergency principal draw was activated this fiscal
 
 ### Citation basis
 
-- Constitution, Article 5(12): authorizes the fiscal discipline framework and the debt brake under which the fund operates as a sink for surpluses rather than a source of discretionary spending.
+- Constitution, Article 6(21): authorizes the fiscal discipline framework and the debt brake under which the fund operates as a sink for surpluses rather than a source of discretionary spending.
 - Constitution, Article 6(24): supplies the principal inviolability rule, the dividend-only withdrawal cap, the mandatory tax reduction mechanism, the surplus deposit rule, the investment restrictions, the emergency principal draw procedure, and the governance structure reflected throughout Parts B through H.
 - Constitution, Article 6(21): supplies the surplus calculation inputs (lines E-1 and E-2) and the off-budget entity prohibition that confirms the fund is one of the exhaustively enumerated special-purpose funds.
 - Constitution, Article 2(16): requires proactive publication of audit reports and budgets, which makes the completed framework a public record.
@@ -178,7 +178,7 @@ Complete this part only if an emergency principal draw was activated this fiscal
 ## Citations
 
 - Constitution, Article 2(16) (transparency, proactive publication of audit reports)
-- Constitution, Article 5(12) (fiscal discipline, budget procedures, and debt brake)
+- Constitution, Article 6(21) (fiscal discipline, budget procedures, and debt brake)
 - Constitution, Article 6(21) (spending cap, surplus calculation inputs, off-budget entity prohibition)
 - Constitution, Article 6(24) (National Prosperity Fund, principal inviolability, dividend-only withdrawal, tax reduction mechanism, surplus deposit, investment restrictions, emergency draw, governance)
 - Organic Statute 702 (Revenue and Funding Act, tax rate reduction calculation, surplus deposit procedures)
@@ -191,7 +191,7 @@ Complete this part only if an emergency principal draw was activated this fiscal
 - [ ] When to use section identifies the fiscal cycle, preparer, reviewer, and recipient
 - [ ] The instrument itself is fully provided with all fields, rows, columns, or line items present
 - [ ] All country-specific values marked [TO BE DETERMINED BY ADOPTING COUNTRY]
-- [ ] Debt brake compliance calculations included where applicable per Constitution, Article 5(12)
+- [ ] Debt brake compliance calculations included where applicable per Constitution, Article 6(21)
 - [ ] Step-by-step application presents every step with deadlines cited
 - [ ] Citation basis lists every governing provision with a one-line contribution description
 - [ ] Recordkeeping lists every generated record with storage, retention, and publication status

@@ -1,18 +1,18 @@
 # Inter-Jurisdictional Tax Sharing Agreement
 
 **Category**: inter-governmental-agreements
-**Governing provisions**: Constitution, Article 5(12) (fiscal transfers and inter-governmental financial arrangements); Constitution, Article 5(11)(j); Constitution, Article 6(13) (taxation); Annex 10(5)(4) (combined tax burden cap of twenty percent); Annex 12 (Regional Governance Framework); Organic Statute 702 (Tax Code)
+**Governing provisions**: Constitution, Article 6(21) (fiscal transfers and inter-governmental financial arrangements); Constitution, Article 5(11)(j); Constitution, Article 6(13) (taxation); Annex 10(5)(4) (combined tax burden cap of twenty percent); Annex 12 (Regional Governance Framework); Organic Statute 702 (Tax Code)
 **Jurisdiction**: [TO BE DETERMINED BY ADOPTING COUNTRY]
 
 ## Purpose and scope
 
-This agreement template governs the sharing of tax revenue between or among Local Authorities, between or among regions, or between a region and its constituent Local Authorities, where the tax base crosses jurisdictional boundaries and a single jurisdiction cannot fairly claim the entire revenue. It applies to cases such as cross-boundary workers, regional sales bases, regional property holdings, and shared infrastructure revenue. It implements the constitutional framework for fiscal transfers in Constitution, Article 5(12), and is bounded by the combined tax burden cap in Annex 10(5)(4). It does not apply to fiscal transfers from the national government to subnational governments (use the fiscal-transfer-framework template), to non-tax revenue from concessions or spectrum rents, or to any tax not expressly authorized under Organic Statute 702 (the Tax Code). No provision of this agreement imposes a new tax, increases a tax rate, or expands a tax base beyond the limits of Organic Statute 702.
+This agreement template governs the sharing of tax revenue between or among Local Authorities, between or among regions, or between a region and its constituent Local Authorities, where the tax base crosses jurisdictional boundaries and a single jurisdiction cannot fairly claim the entire revenue. It applies to cases such as cross-boundary workers, regional sales bases, regional property holdings, and shared infrastructure revenue. It implements the constitutional framework for fiscal transfers in Constitution, Article 6(21), and is bounded by the combined tax burden cap in Annex 10(5)(4). It does not apply to fiscal transfers from the national government to subnational governments (use the fiscal-transfer-framework template), to non-tax revenue from concessions or spectrum rents, or to any tax not expressly authorized under Organic Statute 702 (the Tax Code). No provision of this agreement imposes a new tax, increases a tax rate, or expands a tax base beyond the limits of Organic Statute 702.
 
 ## Agreement structure
 
 ### Parties and recitals
 
-The parties to this agreement are the Local Authorities and Regional Councils of [TO BE DETERMINED BY ADOPTING COUNTRY] listed in Schedule A. Each party enters this agreement under the authority of Constitution, Article 5(12) (fiscal transfers and inter-governmental financial arrangements), Constitution, Article 5(11)(j) (authorized government commercial and cooperative activity), the principle of subsidiarity in Annex 12, Section 1, and Organic Statute 702 (the Tax Code).
+The parties to this agreement are the Local Authorities and Regional Councils of [TO BE DETERMINED BY ADOPTING COUNTRY] listed in Schedule A. Each party enters this agreement under the authority of Constitution, Article 6(21) (fiscal transfers and inter-governmental financial arrangements), Constitution, Article 5(11)(j) (authorized government commercial and cooperative activity), the principle of subsidiarity in Annex 12, Section 1, and Organic Statute 702 (the Tax Code).
 
 The parties recite that the tax base described in Schedule B crosses the boundaries of the parties, that no single party can fairly claim the entire revenue from that tax base, that a transparent and bounded sharing arrangement will reduce double-taxation disputes and will allocate revenue more closely to the place of residence, place of consumption, or place of economic activity, that the combined tax burden on any individual income stream remains within the cap of twenty percent set by Annex 10(5)(4), and that nothing in this agreement imposes a new tax or increases an existing tax rate.
 
@@ -116,7 +116,7 @@ Date: ____________________________
 ## Citations
 
 - Constitution, Article 5(11)(j) (authorized government commercial and cooperative activity)
-- Constitution, Article 5(12) (fiscal transfers and inter-governmental financial arrangements)
+- Constitution, Article 6(21) (fiscal transfers and inter-governmental financial arrangements)
 - Constitution, Article 6(9) (arbitration as default dispute resolution)
 - Constitution, Article 6(13) (taxation)
 - Constitution, Article 2(16) (transparency and public access to government information)
@@ -134,7 +134,7 @@ Date: ____________________________
 - [ ] Definitions schedule uses only existing defined terms
 - [ ] Term, sunset clause, termination grounds, notice periods, and exit obligations specified
 - [ ] Rights, obligations, and deliverables enumerated with statutory references
-- [ ] Cost allocation formula references Constitution, Article 5(12) and the cap in Annex 10(5)(4)
+- [ ] Cost allocation formula references Constitution, Article 6(21) and the cap in Annex 10(5)(4)
 - [ ] Performance standards defined with consequences for non-performance
 - [ ] Dispute resolution provides for arbitration per Constitution, Article 6(9)
 - [ ] Transparency and audit triggers reference Constitution, Article 2(16)

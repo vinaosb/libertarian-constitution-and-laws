@@ -1,7 +1,7 @@
 # Budget Drafting Guide for Subnational Governments
 
 **Category**: legislative-resources
-**Governing provisions**: Constitution, Article 5(12); Organic Statute 702
+**Governing provisions**: Constitution, Article 6(21); Organic Statute 702
 **Jurisdiction**: [TO BE DETERMINED BY ADOPTING COUNTRY]
 
 ## Purpose and scope
@@ -15,7 +15,7 @@ This drafting aid guides regional council budget officers and local council fina
 The drafting body this resource guides is the subnational budget officer: a regional council budget director, a local council finance clerk, or a financial advisor to either body. The budget officer's responsibilities include the following.
 
 - **Revenue estimation**: The budget officer projects subnational revenue from all authorized sources for the upcoming fiscal year. Subnational revenue sources are limited to the land value fee, user fees, and intergovernmental transfers authorized by higher law. Organic Statute 702 establishes the national tax framework. Subnational governments cannot impose taxes beyond those authorized by the constitution and organic statute.
-- **Expenditure planning**: The budget officer drafts the expenditure plan, allocating projected revenue across authorized subnational functions. Constitution, Article 5(12) establishes the fiscal discipline framework that governs subnational spending. Every expenditure line must trace to an authorized function.
+- **Expenditure planning**: The budget officer drafts the expenditure plan, allocating projected revenue across authorized subnational functions. Constitution, Article 6(21) establishes the fiscal discipline framework that governs subnational spending. Every expenditure line must trace to an authorized function.
 - **Debt-brake compliance verification**: The budget officer verifies that the proposed budget does not exceed the debt-brake limits. Subnational borrowing is constrained the same way national borrowing is constrained. The Fiscal Council certifies compliance.
 - **Fiscal Council coordination**: The budget officer transmits the draft budget to the Fiscal Council for review. The Fiscal Council certifies whether the proposed budget complies with the spending cap and the debt brake. The Fiscal Council is independent and cannot be instructed by the subnational council.
 - **Council presentation**: The budget officer presents the draft budget, the Fiscal Council certification, and the revenue and expenditure analysis to the subnational council for debate and vote.
@@ -28,7 +28,7 @@ The role of drafting the budget is separate from the role of reviewing and votin
 Before beginning, the budget officer needs the following materials and access.
 
 - **The current fiscal year budget and actual results**: The budget officer must read the enacted budget for the current fiscal year and compare it against actual revenue and expenditure to date. Variances inform the next year's projections.
-- **Constitution, Article 5(12)**: The budget officer must read Article 5(12) in full. It establishes the fiscal discipline framework, including the spending cap, the debt brake, the balanced budget requirement, and the Fiscal Council's certification role.
+- **Constitution, Article 6(21)**: The budget officer must read Article 6(21) in full. It establishes the fiscal discipline framework, including the spending cap, the debt brake, the balanced budget requirement, and the Fiscal Council's certification role.
 - **Organic Statute 702 (Revenue and Funding Act)**: The budget officer must read Organic Statute 702 in full. Section 1 establishes the scope of the Act, including the debt brake and spending cap. Sections 3 through 8 establish tax rates, the consumption tax base, the flat income tax base, and the consumption tax credit. Section 10 establishes the general anti-avoidance rule. The Act defines what revenue sources exist and how they are administered.
 - **The Fiscal Council's most recent certification**: The budget officer must obtain the Fiscal Council's most recent spending cap certification, which sets the applicable spending limit for the upcoming fiscal year. The Fiscal Council publishes all certifications within ten business days of completion.
 - **The subnational charter's budget provisions**: The charter defines the budget timeline, the voting threshold, the consultation period, and whether a referendum is required. [TO BE DETERMINED BY ADOPTING COUNTRY] specifies the charter's budget provisions.
@@ -44,7 +44,7 @@ The budget drafting workflow proceeds as a numbered sequence. Each step states t
 
 3. **Verify revenue source authority.** The budget officer confirms that every projected revenue source is authorized by the constitution, an organic statute, or an ordinary statute. Subnational governments cannot invent new revenue sources. Organic Statute 702 defines the national tax framework. Any subnational fee must trace to a specific statutory authorization. Output: a revenue authority verification.
 
-4. **Draft the expenditure plan.** The budget officer allocates projected revenue across authorized subnational functions. Each expenditure line includes a description, the amount, the legal authority, and the sunset date of the underlying program. The officer verifies that total projected expenditure does not exceed projected revenue, following the balanced budget requirement in Constitution, Article 5(12). Output: a draft expenditure plan.
+4. **Draft the expenditure plan.** The budget officer allocates projected revenue across authorized subnational functions. Each expenditure line includes a description, the amount, the legal authority, and the sunset date of the underlying program. The officer verifies that total projected expenditure does not exceed projected revenue, following the balanced budget requirement in Constitution, Article 6(21). Output: a draft expenditure plan.
 
 5. **Verify debt-brake compliance.** The budget officer checks whether the proposed budget includes any borrowing. If it does, the officer verifies that the borrowing falls within the debt-brake exceptions. Subnational borrowing is constrained the same way national borrowing is constrained. The structural deficit cannot exceed the limits established by the fiscal discipline framework. The officer documents the amortization schedule for any permitted borrowing. Output: a debt-brake compliance verification.
 
@@ -134,7 +134,7 @@ The budget process includes structural safeguards that prevent capture by specia
 
 - **Citizen petition power.** Any fifty citizens can petition the Fiscal Council for a public compliance determination on any subnational budget matter. The Fiscal Council must respond within thirty days. This gives citizens a direct tool to trigger fiscal review without going through the council. Constitution, Article 4(7)(f) establishes this power.
 
-- **Balanced budget requirement.** The subnational council cannot appropriate expenditures exceeding projected revenues, except in a declared emergency. If actual expenditures exceed revenues, the council must eliminate the deficit in the following fiscal year. This prevents structural deficit accumulation. Constitution, Article 5(12) establishes this requirement.
+- **Balanced budget requirement.** The subnational council cannot appropriate expenditures exceeding projected revenues, except in a declared emergency. If actual expenditures exceed revenues, the council must eliminate the deficit in the following fiscal year. This prevents structural deficit accumulation. Constitution, Article 6(21) establishes this requirement.
 
 - **Spending priority rule.** When the spending cap binds, courts and debt service receive first priority, followed by defense. This prevents a council from protecting pet projects at the expense of essential functions.
 
@@ -164,7 +164,7 @@ The budget process includes structural safeguards that prevent capture by specia
 
 ## Citations
 
-- Constitution, Article 5(12) (fiscal discipline, budget procedures, debt brake, spending cap, balanced budget requirement)
+- Constitution, Article 6(21) (fiscal discipline, budget procedures, debt brake, spending cap, balanced budget requirement)
 - Constitution, Article 4(7) (Fiscal Council: composition, independence, duties, publication, compulsory action on petition)
 - Constitution, Article 4(7)(c) (Fiscal Council independence)
 - Constitution, Article 4(7)(e) (publication of Fiscal Council certifications within ten business days)

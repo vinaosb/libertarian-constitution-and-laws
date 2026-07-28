@@ -12,15 +12,15 @@ These are public-public instruments, not government-to-private contracts. They f
 
 ```
 docs/en/inter-governmental-agreements/
-âââ _template.md                            Structural skeleton for all agreements here
-âââ inter-local-cooperation.md              Cooperation between local governments
-âââ regional-local-service-delivery.md     Regional coordination of local services
-âââ mutual-aid-agreement.md                Emergency resource sharing
-âââ watershed-management-compact.md         Shared watershed governance
-âââ inter-jurisdictional-tax-sharing.md     Revenue sharing across jurisdictions
-âââ boundary-dispute-resolution.md         Resolving territorial disagreements
-âââ competitive-governance-protocol.md     Preventing cartel-like coordination
-âââ fiscal-transfer-framework.md            National-to-regional money flows
+Ã¢ÂÂœÃ¢ÂÂœÃ¢ÂÂœ _template.md                            Structural skeleton for all agreements here
+Ã¢ÂÂœÃ¢ÂÂœÃ¢ÂÂœ inter-local-cooperation.md              Cooperation between local governments
+Ã¢ÂÂœÃ¢ÂÂœÃ¢ÂÂœ regional-local-service-delivery.md     Regional coordination of local services
+Ã¢ÂÂœÃ¢ÂÂœÃ¢ÂÂœ mutual-aid-agreement.md                Emergency resource sharing
+Ã¢ÂÂœÃ¢ÂÂœÃ¢ÂÂœ watershed-management-compact.md         Shared watershed governance
+Ã¢ÂÂœÃ¢ÂÂœÃ¢ÂÂœ inter-jurisdictional-tax-sharing.md     Revenue sharing across jurisdictions
+Ã¢ÂÂœÃ¢ÂÂœÃ¢ÂÂœ boundary-dispute-resolution.md         Resolving territorial disagreements
+Ã¢ÂÂœÃ¢ÂÂœÃ¢ÂÂœ competitive-governance-protocol.md     Preventing cartel-like coordination
+Ã¢ÂÂœÃ¢ÂÂœÃ¢ÂÂœ fiscal-transfer-framework.md            National-to-regional money flows
 ```
 
 ## Conventions
@@ -29,7 +29,7 @@ Follow the parent docs/en/AGENTS.md conventions. Additional rules for this categ
 
 - Every agreement includes sunset clauses and exit provisions. A jurisdiction must be able to leave without penalty.
 - Guardrails address cost-shifting prevention, anti-cartel coordination, and local autonomy preservation.
-- Each agreement cites the constitutional or statutory basis for the inter-governmental relationship (for example, fiscal transfers cite Constitution, Article 5(12)).
+- Each agreement cites the constitutional or statutory basis for the inter-governmental relationship (for example, fiscal transfers cite Constitution, Article 6(21)).
 - Use `[TO BE DETERMINED BY ADOPTING COUNTRY]` for jurisdiction names, authority names, and geographic references.
 
 ## What lives elsewhere

@@ -1,20 +1,20 @@
 # Annual Budget Template
 
 **Category**: financial-fiscal-instruments
-**Governing provisions**: Constitution, Article 5(12); Constitution, Article 2(16); Organic Statute 702
+**Governing provisions**: Constitution, Article 6(21); Constitution, Article 2(16); Organic Statute 702
 **Jurisdiction**: [TO BE DETERMINED BY ADOPTING COUNTRY]
 
 ## Purpose and scope
 
 This instrument is the standardized annual budget template that the finance ministry of an adopting country uses to prepare, present, and certify the national budget for each fiscal year. It covers every revenue line, every expenditure line, every debt service line, every reserve line, and every constitutional and statutory compliance calculation required to bind the budget to the debt brake and the constitutional spending cap. It does not cover tax expenditure reporting, which is handled by the separate tax expenditure reporting instrument in this directory. It does not cover sovereign wealth fund management, currency board reserves, or statutory individual account programs, each of which has its own instrument in this directory.
 
-This instrument supports fiscal discipline under the debt brake in Constitution, Article 5(12), revenue and funding procedures under Organic Statute 702, and proactive publication of budgets under Constitution, Article 2(16). The template is built so that any adopting country fills in the bracketed placeholders and produces a budget document that is immediately auditable by the Fiscal Council, the Audit Office, and the public.
+This instrument supports fiscal discipline under the debt brake in Constitution, Article 6(21), revenue and funding procedures under Organic Statute 702, and proactive publication of budgets under Constitution, Article 2(16). The template is built so that any adopting country fills in the bracketed placeholders and produces a budget document that is immediately auditable by the Fiscal Council, the Audit Office, and the public.
 
 ## Toolkit structure
 
 ### Purpose of this instrument
 
-This template converts the constitutional debt brake and the constitutional spending cap into a line-by-line budget document. Every revenue source, every expenditure category, every debt service obligation, and every reserve transfer appears as a numbered line with a placeholder amount and a fixed formula or statutory reference. The template connects each line to the fiscal discipline mandate in Constitution, Article 5(12), the revenue framework in Organic Statute 702, and the proactive publication duty in Constitution, Article 2(16).
+This template converts the constitutional debt brake and the constitutional spending cap into a line-by-line budget document. Every revenue source, every expenditure category, every debt service obligation, and every reserve transfer appears as a numbered line with a placeholder amount and a fixed formula or statutory reference. The template connects each line to the fiscal discipline mandate in Constitution, Article 6(21), the revenue framework in Organic Statute 702, and the proactive publication duty in Constitution, Article 2(16).
 
 ### When to use
 
@@ -44,8 +44,8 @@ The template has eight parts. Fill every placeholder. Do not delete any line. If
 
 | Line number | Revenue source | Statutory basis | Projected amount |
 |---|---|---|---|
-| B-1 | Consumption tax (final sale of goods and services) | Constitution, Article 5(12); Organic Statute 702 | [TO BE DETERMINED BY ADOPTING COUNTRY] |
-| B-2 | Flat income tax (territorial income) | Constitution, Article 5(12); Organic Statute 702 | [TO BE DETERMINED BY ADOPTING COUNTRY] |
+| B-1 | Consumption tax (final sale of goods and services) | Constitution, Article 6(21); Organic Statute 702 | [TO BE DETERMINED BY ADOPTING COUNTRY] |
+| B-2 | Flat income tax (territorial income) | Constitution, Article 6(21); Organic Statute 702 | [TO BE DETERMINED BY ADOPTING COUNTRY] |
 | B-3 | National land value fee (capped at one and one-half percent of unimproved land value) | Constitution, Article 6(15); Organic Statute 702 | [TO BE DETERMINED BY ADOPTING COUNTRY] |
 | B-4 | User fees at verified reasonable cost (cost-recovery institutions) | Constitution, Article 6(14); Organic Statute 702 | [TO BE DETERMINED BY ADOPTING COUNTRY] |
 | B-5 | Customs valuation and border processing fees | Organic Statute 702 | [TO BE DETERMINED BY ADOPTING COUNTRY] |
@@ -66,7 +66,7 @@ The template has eight parts. Fill every placeholder. Do not delete any line. If
 | C-5 | Fire protection | Constitution, Article 5(7) | [TO BE DETERMINED BY ADOPTING COUNTRY] |
 | C-6 | Border control | Constitution, Article 5(8) | [TO BE DETERMINED BY ADOPTING COUNTRY] |
 | C-7 | Currency Board operating costs | Constitution, Article 5(9) | [TO BE DETERMINED BY ADOPTING COUNTRY] |
-| C-8 | General administration and digital state | Constitution, Article 5(12) | [TO BE DETERMINED BY ADOPTING COUNTRY] |
+| C-8 | General administration and digital state | Constitution, Article 6(21) | [TO BE DETERMINED BY ADOPTING COUNTRY] |
 | C-9 | Means-tested safety net (capped at two percent of gross domestic product) | Constitution, Article 5(11)(h) | [TO BE DETERMINED BY ADOPTING COUNTRY] |
 | C-10 | Public health and emergency medical services (capped at one percent of gross domestic product) | Constitution, Article 5(11)(h) | [TO BE DETERMINED BY ADOPTING COUNTRY] |
 | C-11 | Tax-credit-funded education vouchers (value may not exceed average private school tuition) | Constitution, Article 5(10) | [TO BE DETERMINED BY ADOPTING COUNTRY] |
@@ -145,7 +145,7 @@ The preparing officer certifies that every line is supported by a worksheet reta
 
 ### Citation basis
 
-- Constitution, Article 5(12): authorizes the fiscal discipline framework, the budget procedures, and the debt brake that this template operationalizes.
+- Constitution, Article 6(21): authorizes the fiscal discipline framework, the budget procedures, and the debt brake that this template operationalizes.
 - Constitution, Article 2(16): requires proactive publication of budgets, contracts, salaries, audit reports, and regulations, which makes the completed template a public record.
 - Constitution, Article 5(9): fixes the Currency Board operating cost line (C-7) and confirms that no central bank monetary financing line may appear in the budget.
 - Constitution, Article 5(11): fixes the individual-account and safety-net expenditure rules reflected in lines C-9, C-10, C-11, D-1, D-2, and D-3.
@@ -186,7 +186,7 @@ The preparing officer certifies that every line is supported by a worksheet reta
 - Constitution, Article 2(16) (transparency, proactive publication of budgets)
 - Constitution, Article 5(9) (currency board, prohibition on central bank monetary financing)
 - Constitution, Article 5(11) (individual-account programs and safety-net ceilings)
-- Constitution, Article 5(12) (fiscal discipline, budget procedures, and debt brake)
+- Constitution, Article 6(21) (fiscal discipline, budget procedures, and debt brake)
 - Constitution, Article 6(14) (cost-recovery fees)
 - Constitution, Article 6(15) (land value fee)
 - Constitution, Article 6(16) (anti-cronyism and government guarantee cap)
@@ -203,7 +203,7 @@ The preparing officer certifies that every line is supported by a worksheet reta
 - [ ] When to use section identifies the fiscal cycle, preparer, reviewer, and recipient
 - [ ] The instrument itself is fully provided with all fields, rows, columns, or line items present
 - [ ] All country-specific values marked [TO BE DETERMINED BY ADOPTING COUNTRY]
-- [ ] Debt brake compliance calculations included where applicable per Constitution, Article 5(12)
+- [ ] Debt brake compliance calculations included where applicable per Constitution, Article 6(21)
 - [ ] Step-by-step application presents every step with deadlines cited
 - [ ] Citation basis lists every governing provision with a one-line contribution description
 - [ ] Recordkeeping lists every generated record with storage, retention, and publication status
