@@ -10,10 +10,13 @@ The catalog in `README.md` (940 lines) covers four layers: platform infrastructu
 
 ```
 software/
-  README.md    # Full catalog (940 lines). Single comprehensive file.
+  README.md          Full catalog (940 lines). Single comprehensive file.
+  docs/              Module design documents (3 design docs + template)
+  adapters/          Integration adapter specifications (Keycloak, Decidim, CKAN)
+  press-configs/     Reference deployment configuration (YAML)
 ```
 
-The catalog plans future subdirectories (`modules/`, `e2ee-module/`, `press-configs/`, `adapters/`, `deployment/`) but none exist yet.
+The `modules/`, `e2ee-module/`, and `deployment/` directories are planned but not yet created. The `docs/`, `adapters/`, and `press-configs/` directories were added in Wave 18 of the follow-on-implementation plan.
 
 ## Conventions
 

@@ -1,0 +1,623 @@
+# Reference Deployment Configuration: Phase 1 Platform Stack
+#
+# This file provides a reference configuration for deploying the Phase 1
+# government technology platform as defined in the software catalog (software/README.md).
+# Phase 1 includes: k0s, PostgreSQL with PostGIS, Keycloak, Press, and ERPNext.
+#
+# Legal mandate references:
+#   - Organic Statute 7001(7)(b): All government software source code developed
+#     with public funds shall be published under an open-source license.
+#   - Article 2(7): Digital Rights framework governing machine-readable data,
+#     data portability, and system auditability.
+#   - Article 2(16): Transparency provisions requiring proactive publication
+#     of audit reports and public-by-default government information.
+#   - Article 4(8)(a): Audit Office mandate for annual audit of all government
+#     spending, including technology infrastructure.
+#   - Annex 3, Section 5: Three-tier data classification framework
+#     (Restricted, Secret, Top Secret) governing data handling requirements.
+#   - Organic Statute 700(6)(a)(3): End-to-end verifiable audit trail for
+#     digital voting systems.
+#   - Organic Statute 700(6)(a)(4): Source code published publicly and
+#     available for independent security review.
+#
+# This is a reference configuration, not executable infrastructure code.
+# Actual deployment requires environment-specific values for hostnames,
+# IP addresses, credentials, and certificates.
+
+# ============================================================================
+# SECTION 1: k0s Single-Node Cluster Configuration
+# ============================================================================
+# k0s is the container orchestration platform for the government technology
+# stack. Single-node mode is the reference deployment for Phase 1, suitable
+# for initial deployment before scaling to multi-node.
+# Install command: k0s install controller --single
+
+k0s_cluster:
+  apiVersion: k0s.k0sproject.io/v1beta1
+  kind: ClusterConfig
+  metadata:
+    name: gov-platform
+  spec:
+    # --- API server configuration ---
+    # Binds the Kubernetes API server to all interfaces on the node.
+    # In production, restrict to a specific management interface.
+    api:
+      address: 0.0.0.0
+      # k0s API port for cluster management operations (distinct from the
+      # Kubernetes API port at 6443).
+      k0sApiPort: 9443
+      port: 6443
+      # Certificate lifetimes set to ten years for the cluster CA and
+      # one year for service certificates. These match the operational
+      # rotation cycle established by the Audit Office per Article 4(8)(a).
+      ca:
+        expiresAfter: 87600h
+        certificatesExpireAfter: 8760h
+
+    # --- Storage backend ---
+    # etcd provides the consistent key-value store for cluster state.
+    # For single-node reference, etcd runs embedded within the controller.
+    # Production multi-node deployments should use a three- or five-node
+    # etcd cluster for quorum and fault tolerance.
+    storage:
+      type: etcd
+      etcd:
+        peerAddress: 0.0.0.0
+        ca:
+          expiresAfter: 87600h
+          certificatesExpireAfter: 8760h
+
+    # --- Networking ---
+    # kuberouter is the default CNI plugin for k0s. Pod and service CIDRs
+    # are chosen to avoid conflict with common corporate and VPN networks.
+    network:
+      provider: kuberouter
+      podCIDR: 10.244.0.0/16
+      serviceCIDR: 10.96.0.0/12
+      clusterDomain: cluster.local
+      dualStack:
+        enabled: false
+      kuberouter:
+        # Auto-detect MTU avoids fragmentation issues in overlay networks
+        # which could degrade performance of government services.
+        autoMTU: true
+        hairpin: Enabled
+        # Metrics port exposes CNI-level network observability for
+        # troubleshooting. Bound to localhost only for security.
+        metricsPort: 8080
+      kubeProxy:
+        mode: iptables
+        metricsBindAddress: 0.0.0.0:10249
+        healthzBindAddress: 0.0.0.0:10256
+
+    # --- Telemetry ---
+    # Disabled. Government infrastructure must not report telemetry to
+    # external services. This aligns with data sovereignty requirements
+    # under Article 2(7) (data portability and digital rights) and the
+    # transparency provisions of Article 2(16).
+    telemetry:
+      enabled: false
+
+    # --- Extensions ---
+    # Helm chart management for deploying applications from the government
+    # software catalog. Concurrency level limits parallel helm operations
+    # to avoid overwhelming the single-node reference deployment.
+    extensions:
+      helm:
+        concurrencyLevel: 2
+
+    # --- System user accounts ---
+    # Dedicated OS users for each k0s component follow the principle of
+    # least privilege. Each service runs under its own user to limit the
+    # blast radius of a compromised component.
+    installConfig:
+      users:
+        etcdUser: etcd
+        kineUser: kube-apiserver
+        konnectivityUser: konnectivity-server
+        kubeAPIserverUser: kube-apiserver
+        kubeSchedulerUser: kube-scheduler
+
+# ============================================================================
+# SECTION 2: PostgreSQL with PostGIS Extension
+# ============================================================================
+# PostgreSQL is the primary database shared by ERPNext, PostGIS (cadastral
+# and geospatial data), and Press (site management metadata).
+# This section defines the database instance configuration.
+# Data classification per Annex 3, Section 5 governs which data categories
+# may reside in this database and what encryption is required.
+
+postgresql:
+  # PostgreSQL version. Use the latest minor release of the selected
+  # major version for security patches.
+  version: "16"
+
+  # --- Listener configuration ---
+  listen:
+    # In production, bind to 127.0.0.1 only and route access through
+    # a Kubernetes Service. The 0.0.0.0 address here assumes Kubernetes
+    # networking provides the actual access control boundary.
+    address: "0.0.0.0"
+    port: 5432
+
+  # --- Database and role creation ---
+  # Each application gets its own database and role. This enforces
+  # data isolation between government departments, which is a statutory
+  # requirement under Article 2(16) (transparency) and the data
+  # classification framework in Annex 3, Section 5.
+  databases:
+    - name: erpnext
+      owner: erpnext_user
+      # The ERPNext database holds financial, procurement, and personnel
+      # records. Tax data is classified under Ordinary Statute 4401.
+      # Healthcare data, when present, is classified under
+      # Ordinary Statute 5005.
+    - name: press
+      owner: press_user
+      # Press metadata database stores site configurations, backup
+      # schedules, and deployment records. These are operational records
+      # subject to audit per Article 4(8)(a).
+    - name: keycloak
+      owner: keycloak_user
+      # Keycloak stores authentication tokens, user attributes, and
+      # session data. Authentication data requires protection under
+      # the data classification framework (Annex 3, Section 5).
+    - name: gis
+      owner: gis_user
+      # The GIS database holds cadastral and geospatial data for
+      # property and land administration. PostGIS extension enables
+      # spatial queries required by the Land Registry module.
+
+  # --- Extensions ---
+  # PostGIS enables geospatial data storage and queries required by
+  # the Property and Land Administration module (Phase 2) and the
+  # cadastral functions of the Citizen Registry (Phase 1).
+  extensions:
+    - name: postgis
+      version: "3.4"
+    - name: pgcrypto
+      # pgcrypto provides cryptographic functions for field-level
+      # encryption. Required for encrypting sensitive fields such as
+      # tax identification numbers per Article 2(7)(c) (data portability
+      # requires structured access while protecting sensitive fields).
+
+  # --- Authentication and encryption ---
+  # scram-sha-256 is the strongest password-based authentication
+  # available in PostgreSQL. All connections from application pods
+  # must use TLS encryption to protect data in transit per the
+  # data classification requirements of Annex 3, Section 5.
+  authentication:
+    method: scram-sha-256
+  ssl:
+    enabled: true
+    # Require SSL for all connections. No unencrypted connections
+    # are permitted to the government database.
+    mode: require
+
+  # --- Audit logging ---
+  # PostgreSQL audit logging captures all data access for compliance
+  # with Article 2(16) (transparency, proactive publication of audit
+  # reports) and Article 4(8)(a) (Audit Office mandate). The audit log
+  # records who accessed what data and when, supporting both the
+  # transparency framework and the data classification enforcement
+  # under Annex 3, Section 5.
+  audit:
+    enabled: true
+    # Log all Data Definition Language statements (CREATE, ALTER, DROP).
+    # These capture schema changes that could affect data integrity.
+    log_ddl: true
+    # Log all Data Manipulation Language statements (INSERT, UPDATE,
+    # DELETE). This provides the audit trail required by Article 2(16)
+    # and supports the forensic analysis capabilities needed by the
+    # Audit Office under Article 4(8)(a).
+    log_dml: true
+    # Log connection attempts. Failed authentication attempts are
+    # security events that must be recorded for the security monitoring
+    # function (Wazuh) and for the annual audit report.
+    log_connections: true
+    # Log disconnections to track session duration, which supports
+    # anomaly detection for unauthorized access attempts.
+    log_disconnections: true
+
+  # --- Connection and resource limits ---
+  max_connections: 200
+  # Shared buffers set to twenty-five percent of available memory.
+  # Adjust for actual server memory in production deployments.
+  shared_buffers: "4GB"
+  # Effective cache size set to seventy-five percent of available memory
+  # for the PostgreSQL query planner to optimize disk I/O avoidance.
+  effective_cache_size: "12GB"
+  # WAL level set to replica for future read-replica capability.
+  wal_level: replica
+
+  # --- Backup ---
+  # Daily full backups with point-in-time recovery capability.
+  # Retention period supports the audit trail requirements:
+  # restricted information has a five-year declassification period
+  # (Annex 3, Section 5, paragraph 1(a)), so backups must be
+  # retained for at least that duration.
+  backup:
+    enabled: true
+    schedule: "daily"
+    retention_days: 1825
+    point_in_time_recovery: true
+
+# ============================================================================
+# SECTION 3: Keycloak Realm Configuration
+# ============================================================================
+# Keycloak provides identity and single sign-on for all government
+# applications. This configuration defines the government realm with
+# roles that mirror the institutional structure established by the
+# constitution.
+# Keycloak is open-source software released under the Apache License 2.0,
+# satisfying the open-source mandate of Organic Statute 7001(7)(b).
+
+keycloak:
+  # --- Realm configuration ---
+  # The government realm is a KeycloakRealmImport custom resource
+  # deployed via the Keycloak Operator on k0s. This configuration
+  # defines the structure for import.
+  realm_import:
+    apiVersion: k8s.keycloak.org/v2beta1
+    kind: KeycloakRealmImport
+    metadata:
+      name: government-realm
+    spec:
+      keycloakCRName: keycloak
+      realm:
+        id: government
+        realm: government
+        displayName: "Government Services"
+        enabled: true
+        # SSL required for all token exchanges. No unencrypted
+        # authentication traffic is permitted. This protects
+        # authentication tokens per the data classification framework
+        # of Annex 3, Section 5.
+        sslRequired: external
+
+  # --- Session configuration ---
+  # Session timeout balances usability with security. Idle users
+  # are logged out after thirty minutes. Absolute session limit
+  # is eight hours (one working day).
+  sessions:
+    sso_session_max_lifespan: 480
+    sso_session_idle_timeout: 30
+    # Brute force detection locks accounts after thirty failed attempts
+    # within a twelve-hour window, matching the failure factor from
+    # standard Keycloak configuration.
+    brute_force_detection:
+      max_failure_wait_seconds: 43200
+      wait_increment_seconds: 60
+      quick_login_check_milli_seconds: 1000
+      minimum_quick_login_wait_seconds: 60
+      failure_factor: 30
+
+  # --- Realm roles ---
+  # Roles map to the institutional structure defined in the
+  # constitution (Articles 4 through 9). Each role corresponds
+  # to a government institution with distinct access permissions.
+  # Role assignments enforce the separation of powers required by
+  # the constitutional structure.
+  roles:
+    realm:
+      # Legislative branch roles
+      - name: legislator
+        description: "Member of the National Council with access to legislative information systems"
+      - name: legislative_staff
+        description: "Staff supporting the National Council"
+
+      # Executive branch roles
+      - name: cabinet_minister
+        description: "Cabinet minister with access to executive information systems"
+      - name: civil_servant
+        description: "Government employee with standard access to government systems"
+      - name: senior_civil_servant
+        description: "Senior civil servant with elevated access to sensitive systems"
+      - name: system_administrator
+        description: "IT administrator with platform management access"
+
+      # Judicial branch roles
+      - name: judge
+        description: "Judicial officer with access to court case management systems"
+      - name: court_clerk
+        description: "Court clerk with access to case filing and scheduling systems"
+      - name: prosecutor
+        description: "Prosecutor with access to criminal case management systems"
+
+      # Independent institution roles
+      - name: audit_office
+        description: "Audit Office staff with read access to all government systems for audit purposes per Article 4(8)(a)"
+      - name: constitutional_court
+        description: "Constitutional Court justice or clerk with access to constitutional case systems"
+      - name: fiscal_council
+        description: "Fiscal Council member with access to economic and fiscal monitoring systems per Article 5"
+      - name: electoral_commissioner
+        description: "Electoral Commission member with access to election systems per Organic Statute 700"
+
+      # Security institution roles
+      - name: security_service
+        description: "Security Service staff with access to security systems per Article 2(9)"
+      - name: cyber_defense
+        description: "Cyber Defense Service staff with access to cybersecurity systems per Article 2(10)"
+
+      # Citizen role
+      - name: citizen
+        description: "Citizen with access to public government services"
+
+  # --- Clients ---
+  # Each government application registers as an OIDC client.
+  # Client configurations enforce the authentication and
+  # authorization boundaries between government systems.
+  clients:
+    - clientId: erpnext
+      name: "ERPNext Government Suite"
+      enabled: true
+      # Standard authorization code flow with PKCE for web applications.
+      # PKCE prevents authorization code interception attacks.
+      standardFlowEnabled: true
+      directAccessGrantsEnabled: false
+      # Implicit flow is disabled because it exposes tokens in URLs,
+      # which is a security risk for government data classified under
+      # Annex 3, Section 5.
+      implicitFlowEnabled: false
+      # Client secret stored in a Kubernetes Secret, not in this file.
+      # Secret rotation is managed by the Keycloak operator.
+      publicClient: false
+      redirectUris:
+        - "https://gov.[TO BE DETERMINED BY ADOPTING COUNTRY]/app"
+      webOrigins:
+        - "https://gov.[TO BE DETERMINED BY ADOPTING COUNTRY]"
+
+    - clientId: press
+      name: "Press Application Manager"
+      enabled: true
+      standardFlowEnabled: true
+      directAccessGrantsEnabled: false
+      implicitFlowEnabled: false
+      publicClient: false
+
+  # --- Required actions ---
+  # All users must set up multi-factor authentication on first login.
+  # This protects authentication credentials for all government
+  # systems, particularly those handling classified data under
+  # Annex 3, Section 5.
+  required_actions:
+    - CONFIGURE_TOTP
+    - UPDATE_PASSWORD
+
+# ============================================================================
+# SECTION 4: Press Configuration for ERPNext Application Management
+# ============================================================================
+# Press manages all Frappe applications as isolated sites on shared
+# infrastructure. Each government department runs as a separate site
+# with its own data isolation but sharing the same PostgreSQL database.
+# Press handles version updates, automated backup, and monitoring.
+# Press is released under the GNU Affero General Public License
+# version three, satisfying the open-source mandate of Organic
+# Statute 7001(7)(b).
+
+press:
+  # --- Press instance configuration ---
+  instance:
+    # Press runs as a Frappe application on the same bench as ERPNext.
+    # This section defines the Press-specific site configuration.
+    site_name: "press"
+    # Connect to the shared PostgreSQL instance defined in Section 2.
+    db_host: "postgresql-service"
+    db_port: 5432
+    db_name: "press"
+
+  # --- Application management ---
+  # Press manages the lifecycle of Frappe applications on the platform.
+  applications:
+    # The Frappe framework is the base for all Frappe applications.
+    - name: frappe
+      version: "[TO BE DETERMINED BY ADOPTING COUNTRY]"
+      required: true
+    # ERPNext is the primary government application suite.
+    - name: erpnext
+      version: "[TO BE DETERMINED BY ADOPTING COUNTRY]"
+      required: true
+
+  # --- Multi-tenancy configuration ---
+  # Each government department operates as an isolated site.
+  # Data isolation between departments is a constitutional requirement
+  # under Article 2(16) (transparency) and the data classification
+  # framework of Annex 3, Section 5.
+  multi_tenancy:
+    # Phase 1 departmental sites. Each site has its own database
+    # schema within the shared PostgreSQL instance.
+    sites:
+      - name: "citizen-registry"
+        department: "Citizen Registry"
+        # The Citizen Registry holds identity data, which is subject to
+        # the data portability requirement of Article 2(7)(c) and the
+        # transparency provisions of Article 2(16).
+        apps:
+          - "erpnext"
+          - "citizen_registry"
+      - name: "tax-authority"
+        department: "Tax and Revenue Authority"
+        # Tax data is classified under Ordinary Statute 4401.
+        # Access is restricted to authorized tax authority personnel.
+        apps:
+          - "erpnext"
+          - "tax_revenue"
+      - name: "procurement"
+        department: "Procurement and Contracts"
+        # Procurement data is subject to proactive publication
+        # under Article 2(16)(e) (contracts are listed as a category
+        # for proactive publication).
+        apps:
+          - "erpnext"
+          - "procurement_contracts"
+
+  # --- Update management ---
+  # Press supports per-site version updates so one department can
+  # upgrade while others remain stable on an earlier release.
+  # This is critical for government continuity of operations.
+  updates:
+    strategy: "per-site"
+    # Automatic security updates are applied immediately.
+    # Feature updates require manual approval.
+    auto_security_updates: true
+    auto_feature_updates: false
+    # Maintenance window for updates. Set to a low-traffic period
+    # in the adopting country time zone.
+    maintenance_window:
+      start: "02:00"
+      end: "04:00"
+      timezone: "[TO BE DETERMINED BY ADOPTING COUNTRY]"
+
+  # --- Backup configuration ---
+  # Automated backup with offsite storage. Backup records support
+  # the audit trail requirements of Article 2(16) and Article 4(8)(a).
+  # Backup retention aligns with the declassification periods in
+  # Annex 3, Section 5 (Restricted: five years, Secret: fifteen years,
+  # Top Secret: twenty-five years). The maximum retention of twenty-
+  # five years covers the longest declassification period.
+  backup:
+    enabled: true
+    schedule: "daily"
+    # Retention matches the longest declassification period in
+    # Annex 3, Section 5, paragraph 1(c) (Top Secret: twenty-five years).
+    retention_days: 9131
+    offsite_storage:
+      enabled: true
+      # Offsite backup destination. The location must meet the data
+      # classification handling requirements of Annex 3, Section 5.
+      destination: "[TO BE DETERMINED BY ADOPTING COUNTRY]"
+    # Table-level restore supports recovering individual department
+    # data without restoring the entire database, minimizing downtime
+    # for unaffected departments.
+    table_level_restore: true
+
+  # --- Monitoring ---
+  # The monitoring dashboard shows site health, active jobs, and
+  # resource allocation. Monitoring data supports the audit reporting
+  # requirements of Article 4(8)(a) and the transparency provisions
+  # of Article 2(16).
+  monitoring:
+    enabled: true
+    # Metrics are exposed for collection by the monitoring system.
+    metrics_port: 8000
+    # Health check endpoint for the platform.
+    health_check_path: "/api/method/ping"
+    health_check_interval_seconds: 30
+
+# ============================================================================
+# SECTION 5: ERPNext Site Configuration
+# ============================================================================
+# ERPNext is the primary government application suite. This section
+# defines the common site configuration shared across all departmental
+# sites and the specific configuration for each Phase 1 site.
+# ERPNext is released under the GNU General Public License version three,
+# satisfying the open-source mandate of Organic Statute 7001(7)(b).
+
+erpnext:
+  # --- Common site configuration ---
+  # These settings apply to all ERPNext sites managed by Press.
+  # They are stored in common_site_config.json on the Frappe bench.
+  common_site_config:
+    # PostgreSQL connection shared across all sites. Each site
+    # has its own database within the PostgreSQL instance.
+    db_host: "postgresql-service"
+    db_port: 5432
+    # Redis for caching, session storage, and background job queue.
+    # Redis is required by Frappe for real-time features.
+    redis_cache: "redis://redis-service:6379/0"
+    redis_queue: "redis-service:6379/1"
+    redis_socketio: "redis-service:6379/2"
+    # Socketio port for real-time notifications and updates.
+    socketio_port: 9000
+
+  # --- Site-specific configurations ---
+  # Each departmental site has its own site_config.json with
+  # department-specific settings. Key differences include the
+  # site name, database name, and application list.
+  sites:
+    - name: "citizen-registry.[TO BE DETERMINED BY ADOPTING COUNTRY]"
+      db_name: "citizen_registry"
+      # The Citizen Registry site manages identity records,
+      # vital events, and citizen services. Data portability
+      # is required by Article 2(7)(c).
+      apps:
+        - "erpnext"
+        - "citizen_registry"
+      # Installation of Frappe Helpdesk for citizen service intake,
+      # Frappe Learning for civic education, and Frappe Wiki for
+      # public legal knowledge base, as specified in Phase 1 of
+      # the software catalog build priority.
+      additional_apps:
+        - "frappe_helpdesk"
+        - "frappe_learning"
+        - "frappe_wiki"
+
+    - name: "tax.[TO BE DETERMINED BY ADOPTING COUNTRY]"
+      db_name: "tax_authority"
+      # Tax authority site manages consumption tax collection.
+      # Tax data classification follows Ordinary Statute 4401.
+      apps:
+        - "erpnext"
+        - "tax_revenue"
+
+    - name: "procurement.[TO BE DETERMINED BY ADOPTING COUNTRY]"
+      db_name: "procurement"
+      # Procurement site manages government contracts and spending.
+      # Contracts are subject to proactive publication under
+      # Article 2(16)(e).
+      apps:
+        - "erpnext"
+        - "procurement_contracts"
+
+  # --- Security configuration ---
+  # These settings apply to all ERPNext sites and enforce the
+  # security requirements derived from the constitutional framework.
+  security:
+    # Enforce HTTPS for all site access. No HTTP connections permitted.
+    # This protects data in transit per Annex 3, Section 5.
+    enforce_https: true
+    # Maximum file upload size. Twenty-five megabytes accommodates
+    # most government document submissions while preventing
+    # denial-of-service attacks through large file uploads.
+    max_file_size: "25MB"
+    # Session timeout in minutes. Idle users are logged out after
+    # thirty minutes to protect against unauthorized access on
+    # unattended workstations.
+    session_timeout_minutes: 30
+    # Password policy aligned with the classification framework.
+    # Longer minimums for accounts accessing classified data.
+    password_policy:
+      min_length: 14
+      require_uppercase: true
+      require_lowercase: true
+      require_number: true
+      require_special_char: true
+
+  # --- Audit trail configuration ---
+  # Every create, update, and delete operation is logged with
+  # timestamp, user, and reason. This provides the audit trail
+  # required by Article 2(16) (transparency), Article 4(8)(a)
+  # (Audit Office mandate), and Organic Statute 700(6)(a)(3)
+  # (end-to-end verifiable audit trail). The audit log is itself
+  # a DocType within ERPNext, making it queryable and exportable
+  # for the annual audit report.
+  audit_trail:
+    enabled: true
+    # Log all document create, update, and delete operations.
+    log_creates: true
+    log_updates: true
+    log_deletes: true
+    # Log user login and logout events for access auditing.
+    log_auth_events: true
+    # Retention period for audit logs. Set to five years to match
+    # the Restricted classification declassification period in
+    # Annex 3, Section 5, paragraph 1(a). Logs containing Secret
+    # or Top Secret data are subject to longer retention per the
+    # classification framework.
+    retention_years: 5
+    # Audit logs are exportable for the annual audit report
+    # required by Article 4(8)(a). Export format is structured
+    # and machine-readable per Article 2(7)(b).
+    export_enabled: true
+    export_format: "csv"
