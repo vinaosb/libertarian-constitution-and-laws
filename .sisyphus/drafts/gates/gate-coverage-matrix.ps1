@@ -3,7 +3,7 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
-$matrixFile = Join-Path (Resolve-Path "$PSScriptRoot\..\..\..") "docs\country-implementation-playbook\coverage-matrix.md"
+$matrixFile = Join-Path (Resolve-Path "$PSScriptRoot\..\..\..") "docs\en\country-implementation-playbook\coverage-matrix.md"
 
 if (-not (Test-Path $matrixFile)) {
     Write-Output "FAIL: Coverage Matrix not found at $matrixFile"

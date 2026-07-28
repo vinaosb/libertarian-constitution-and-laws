@@ -1,4 +1,4 @@
-# docs/country-implementation-playbook/
+# docs/en/country-implementation-playbook/
 
 Practical implementation guidance for adopting countries. Translates constitutional mandates and statute requirements into actionable steps across fourteen framework areas and three adoption tiers.
 
@@ -11,7 +11,7 @@ This is NOT legal text. It does not use operative language. It uses normal prose
 ## Structure
 
 ```
-docs/country-implementation-playbook/
+docs/en/country-implementation-playbook/
 ├── coverage-matrix.md       Master acceptance artifact (14 areas × 3 tiers = 42 cells)
 ├── _template.md             Template for new area guides
 ├── 01-identity.md           Identity and civil registry implementation

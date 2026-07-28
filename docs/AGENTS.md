@@ -13,7 +13,8 @@ Foundational reference specifications. These files define the structural logic t
 | `TRANSLATION-GUIDE.md` | Instructions for adapting the framework to other languages. Terminology consistency rules. |
 | `RATIFICATION-GUIDE.md` | Adoption procedure. Referendum thresholds. Entry-into-force timeline. |
 | `MIGRATION-ROADMAP.md` | Phased transition from existing legal systems. Privatization timelines. |
-| `country-implementation-playbook/` | Practical implementation guidance for adopting countries. Fourteen framework areas across three adoption tiers. |
+| `en/` | English-language documentation including the Country Implementation Playbook and the Government Documentation Suite (35 categories, 246 production-ready documents). |
+| `en/country-implementation-playbook/` | Practical implementation guidance for adopting countries. Fourteen framework areas across three adoption tiers. |
 
 ## Critical files
 

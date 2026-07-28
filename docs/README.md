@@ -12,4 +12,5 @@
 - `TRANSLATION-GUIDE.md`: Instructions for adapting the framework to other languages
 - `RATIFICATION-GUIDE.md`: Guide for adopting countries on ratification procedures and referendum thresholds
 - `MIGRATION-ROADMAP.md`: Phased transition roadmap from existing legal systems to this framework
-- `country-implementation-playbook/`: Country Implementation Playbook with tier-aware practical guidance covering 14 framework areas across three adoption tiers
+- `en/`: English-language documentation (Country Implementation Playbook and Government Documentation Suite)
+- `en/country-implementation-playbook/`: Country Implementation Playbook with tier-aware practical guidance covering 14 framework areas across three adoption tiers
