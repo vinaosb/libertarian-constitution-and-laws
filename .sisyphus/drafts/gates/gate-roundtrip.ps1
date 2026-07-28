@@ -5,32 +5,46 @@ param(
 $ErrorActionPreference = "Stop"
 $repoRoot = Resolve-Path "$PSScriptRoot\..\..\.."
 $baselineFile = "$PSScriptRoot\..\baselines\roundtrip-baseline.json"
-$sourceFiles = @(
-    "constitution-draft.md",
-    "annexes-draft.md",
-    "statutes-draft.md",
-    "treaties-draft.md",
-    "regional-draft.md",
-    "regulations-draft.md",
-    "local-draft.md"
-)
+$utf8NoBom = [System.Text.UTF8Encoding]::new($false)
+# Aggregate per document group instead of flat consolidated files
+$docGroups = @{
+    "constitution" = "en\national\constitution"
+    "annexes"      = "en\national\annexes"
+    "statutes"     = "en\national\statutes"
+    "treaties"     = "en\national\treaties"
+    "regional"     = "en\regional"
+    "local"        = "en\local"
+}
 
 $results = @{}
 
-foreach ($file in $sourceFiles) {
-    $path = Join-Path $repoRoot $file
-    if (-not (Test-Path $path)) {
-        Write-Output "FAIL: $file not found"
-        continue
+foreach ($group in $docGroups.Keys) {
+    $dir = Join-Path $repoRoot $docGroups[$group]
+    $totalLines = 0
+    $totalBytes = 0
+    if (Test-Path $dir) {
+        foreach ($f in (Get-ChildItem -Path $dir -Recurse -File -Filter "*.md")) {
+            # Use explicit UTF-8 encoding for cross-platform consistency
+            $content = [System.IO.File]::ReadAllText($f.FullName, $utf8NoBom)
+            $lines = ($content -split "`r`n|`n").Count
+            if ($content.EndsWith("`n") -or $content.EndsWith("`r`n")) { $lines-- }
+            $totalLines += $lines
+            $totalBytes += $utf8NoBom.GetByteCount($content)
+        }
     }
-    $content = Get-Content -Path $path -Raw
+    $results[$group] = @{ lines = $totalLines; bytes = $totalBytes }
+    Write-Output "PASS: $group - $totalLines lines, $totalBytes bytes"
+}
+
+# Include regulations.md
+$regPath = Join-Path $repoRoot "en\national\regulations.md"
+if (Test-Path $regPath) {
+    $content = [System.IO.File]::ReadAllText($regPath, $utf8NoBom)
     $lines = ($content -split "`r`n|`n").Count
-    if ($content.EndsWith("`n") -or $content.EndsWith("`r`n")) {
-        $lines--  # trailing newline doesn't count as a line
-    }
-    $bytes = [System.Text.Encoding]::UTF8.GetBytes($content).Length
-    $results[$file] = @{ lines = $lines; bytes = $bytes }
-    Write-Output "PASS: $file - $lines lines, $bytes bytes"
+    if ($content.EndsWith("`n") -or $content.EndsWith("`r`n")) { $lines-- }
+    $bytes = $utf8NoBom.GetByteCount($content)
+    $results["regulations"] = @{ lines = $lines; bytes = $bytes }
+    Write-Output "PASS: regulations - $lines lines, $bytes bytes"
 }
 
 if ($Baseline) {
@@ -40,8 +54,7 @@ if ($Baseline) {
 } elseif (Test-Path $baselineFile) {
     $savedBaseline = Get-Content $baselineFile -Raw | ConvertFrom-Json
     $allPass = $true
-    foreach ($file in $sourceFiles) {
-        if (-not $results.ContainsKey($file)) { continue }
+    foreach ($file in $results.Keys) {
         $b = $savedBaseline.$file
         $r = $results[$file]
         if ($b.lines -ne $r.lines -or $b.bytes -ne $r.bytes) {

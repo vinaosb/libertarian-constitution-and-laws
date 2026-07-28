@@ -5,26 +5,20 @@ param(
 $ErrorActionPreference = "Stop"
 $repoRoot = Resolve-Path "$PSScriptRoot\..\..\.."
 $baselineFile = "$PSScriptRoot\..\baselines\placeholder-count-baseline.json"
-$sourceFiles = @(
-    "constitution-draft.md",
-    "annexes-draft.md",
-    "statutes-draft.md",
-    "treaties-draft.md",
-    "regional-draft.md",
-    "regulations-draft.md",
-    "local-draft.md"
-)
+$sourceFiles = @()
+$sourceDirs = @("en\national\constitution", "en\national\annexes", "en\national\statutes", "en\national\treaties", "en\regional", "en\local")
+foreach ($dir in $sourceDirs) {
+    $fullDir = Join-Path $repoRoot $dir
+    if (Test-Path $fullDir) { $sourceFiles += (Get-ChildItem -Path $fullDir -Recurse -File -Filter "*.md" | Select-Object -ExpandProperty FullName) }
+}
+$regPath = Join-Path $repoRoot "en\national\regulations.md"
+if (Test-Path $regPath) { $sourceFiles += $regPath }
 
 $total = 0
 $perFile = @{}
 
 foreach ($file in $sourceFiles) {
-    $path = Join-Path $repoRoot $file
-    if (-not (Test-Path $path)) {
-        Write-Output "FAIL: $file not found"
-        continue
-    }
-    $content = Get-Content -Path $path -Raw
+    $content = Get-Content -LiteralPath $file -Raw
     $matches = [regex]::Matches($content, '\[TO BE DETERMINED BY ADOPTING COUNTRY\]')
     $count = $matches.Count
     $perFile[$file] = $count

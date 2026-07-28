@@ -5,23 +5,21 @@ param(
 $ErrorActionPreference = "Stop"
 $repoRoot = Resolve-Path "$PSScriptRoot\..\..\.."
 $baselineFile = "$PSScriptRoot\..\baselines\statute-coverage-baseline.json"
-$statutesFile = Join-Path $repoRoot "statutes-draft.md"
-
-if (-not (Test-Path $statutesFile)) {
-    Write-Output "FAIL: statutes-draft.md not found"
+$statutesDir = Join-Path $repoRoot "en\national\statutes"
+if (-not (Test-Path $statutesDir)) {
+    Write-Output "FAIL: en/national/statutes directory not found"
     exit 1
 }
 
-# Match both old format "## Statute N:" and new format "## Statute NNNN"
-$matches = Select-String -Path $statutesFile -Pattern "^## Statute \d+" -AllMatches
-$count = $matches.Matches.Count
-
-# Check for duplicates
-$headings = @()
-foreach ($m in $matches.Matches) {
-    $headings += $m.Value
+# Scan all statute volume files for statute headings
+$allMatches = @()
+foreach ($f in (Get-ChildItem -Path $statutesDir -File -Filter "*.md")) {
+    $matches = Select-String -LiteralPath $f.FullName -Pattern "^## Statute \d+" -AllMatches
+    foreach ($m in $matches.Matches) { $allMatches += $m.Value }
 }
-$dupes = $headings | Group-Object | Where-Object { $_.Count -gt 1 }
+
+$count = $allMatches.Count
+$dupes = $allMatches | Group-Object | Where-Object { $_.Count -gt 1 }
 
 if ($dupes) {
     Write-Output "FAIL: Duplicate statute headings found:"
