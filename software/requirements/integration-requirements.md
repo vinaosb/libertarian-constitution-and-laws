@@ -238,7 +238,7 @@ The requirement is an event-driven layer that propagates state changes across do
 
 The event bus is the middleware that carries domain events from the emitting domain to all subscribed domains. Requirements:
 
-1. **Free and open-source software only.** No proprietary message broker. Candidate options include NATS (Apache License version two), Apache Kafka (Apache License version two), RabbitMQ (Mozilla Public License version one point one), or PostgreSQL native listen and notify for smaller deployments. The next plan selects the specific technology based on scale, operational complexity, and Frappe Framework integration feasibility.
+1. **Selected technology: NATS.** NATS is a lightweight, high-performance messaging system released under the Apache License version two. It is selected over the alternatives for the following reasons. PostgreSQL native listen and notify lacks persistence, dead-letter queue support, and performance under load, making it unsuitable for production government use. Apache Kafka adds operational complexity (Zookeeper or KRaft, partition management, consumer group coordination) that is disproportionate for a government transactional workload. RabbitMQ is viable but its routing model is more complex than needed for this publish-subscribe pattern. NATS provides persistent messaging through NATS JetStream, supports at-least-once delivery, dead-letter queues, ordered delivery per subject, and schema validation through headers. It has minimal infrastructure footprint (single binary, no external dependencies), making it deployable alongside the existing k0s container orchestration layer. The next plan verifies Frappe Framework integration feasibility and produces the adapter under `software/adapters/`.
 
 2. **At-least-once delivery with idempotent consumers.** Every event is delivered at least once. Downstream handlers are idempotent: processing the same event twice produces the same result as processing it once. This prevents duplicate actions (double-triggering a property transfer, for example) when the event bus retries delivery.
 
@@ -293,6 +293,8 @@ Government records are not immutable in all cases. A death certificate may be is
 
 4. **Time-bounded reversibility.** Some actions are not reversible after a statutory deadline. For example, a tax payment disbursed to the Fiscal Council cannot be reversed after the fiscal year closes. The event system respects these statutory deadlines and marks non-reversible actions accordingly.
 
+5. **Reversal conflict resolution.** When a reversal event arrives after a human has already acted on the original event, the system creates a reversal-conflict record rather than silently overwriting state. The conflict is routed to the authority that has jurisdiction over the affected domain. For property transfers, the property registrar resolves the conflict. For court actions, the presiding judge resolves it. For financial transactions, the Fiscal Council resolves it. The authority reviews the original event, the human action taken, the reversal event, and the legal basis for correction. The authority then issues one of three resolutions: full reversal (restore prior state and undo the human action), partial reversal (undo some but not all effects, with written justification), or denial of reversal (the human action stands, with written justification and appeal rights for the affected party). The entire conflict and resolution is recorded in the audit trail. If the authority cannot resolve the conflict within the statutory correction deadline, the matter escalates to the Ombudsman for investigation.
+
 ### 11.5 Anti-abuse guardrails
 
 The event system is a powerful automation mechanism. Power invites abuse. The following guardrails are mandatory:
@@ -309,14 +311,69 @@ The event system is a powerful automation mechanism. Power invites abuse. The fo
 
 6. **Sunset on emergency-triggered event chains.** Events triggered by an emergency declaration carry the emergency's expiration date. When the emergency expires, all event chains initiated by the emergency automatically halt. No emergency-triggered action continues past the hard sunset per Constitution, Article 9(3)(d).
 
-## 12. Open questions for the next plan
+## 12. Database scalability strategy
+
+### 12.1 The design principle
+
+The existing catalog in `software/README.md` Section 3.2 specifies a single PostgreSQL database instance shared by ERPNext, PostGIS, and Press. This is correct for an initial deployment and for small to medium adopting countries. The requirement here specifies how the database layer scales as the country grows, without requiring a rip-and-replace migration.
+
+The guiding principle is: **government workloads partition cleanly by domain.** Courts do not write to the property database. Tax filings do not modify civil registration records. Pension contributions do not touch court case records. This natural partitioning means the system scales horizontally by giving each domain its own database, not by making one database distributed.
+
+### 12.2 Phase one: single database (day zero to year one)
+
+A single PostgreSQL primary with streaming read replicas. All ERPNext modules, PostGIS, and Press share this instance. PgBouncer provides connection pooling. This handles countries with populations up to approximately five million without write throughput concerns. Read-heavy workloads (citizen portals, reporting, dashboards) hit read replicas.
+
+### 12.3 Phase two: domain-partitioned databases (year one to year five)
+
+As transaction volume grows, partition the database by government domain. Each domain gets its own PostgreSQL primary with its own read replicas:
+
+- Identity and Civil Registry database (Citizen records, vital events, border registration)
+- Tax and Revenue database (returns, payments, assessments)
+- Property and Land Administration database (parcels, titles, encumbrances, PostGIS spatial data)
+- Court Case Management database (cases, filings, judgments)
+- Financial database (pensions, healthcare savings, currency board, customs)
+- Procurement and Contracts database (notices, bids, contracts)
+
+Cross-domain queries that previously used SQL joins now use the event bus (section 11) for write coordination and the visibility analytics layer (section 12.5) for read aggregation. Frappe multi-site architecture supports this natively: each department runs as an isolated site with its own database, sharing data through the application programming interface and event subscriptions.
+
+### 12.4 Phase three: per-domain distributed migration (year five and beyond, only if needed)
+
+If a specific domain outgrows single-node PostgreSQL (unlikely for most government functions, but possible for civil registration in a large country or property transactions in a high-volume real-estate market), migrate that domain to a distributed SQL database. The candidate is YugabyteDB (PostgreSQL-compatible, Apache License version two) because it preserves the existing SQL interface, Frappe Framework compatibility, and operational model. Migration is per-domain, not whole-stack: only the domain that needs it pays the complexity cost of distributed consensus.
+
+PostGIS compatibility must be verified before migrating the Property domain. If YugabyteDB does not support the required PostGIS functions at migration time, the Property domain stays on vanilla PostgreSQL with read replicas until the gap closes.
+
+### 12.5 Visibility analytics layer
+
+The cross-branch visibility system specified in `cross-branch-visibility-system.md` requires heavy read queries across all government data. Running these queries against OLTP databases would degrade transactional performance. The analytics layer solves this:
+
+1. **Separate analytics database.** A dedicated PostgreSQL instance (or cluster) that contains materialized views, summary tables, and pre-computed aggregates from all domain databases.
+
+2. **Population via logical replication.** Each domain database publishes selected tables through PostgreSQL logical replication to the analytics database. The analytics database subscribes and maintains its materialized views in near real time.
+
+3. **Read isolation.** The visibility system, Frappe Insights dashboards, CKAN open-data exports, and all reporting queries hit the analytics database. They never touch the OLTP databases. This eliminates the risk of an analytics query blocking a transaction.
+
+4. **No write-back.** The analytics database is read-only relative to the OLTP databases. Corrections and updates happen in the OLTP domain, then propagate to the analytics database through replication. The analytics layer never writes back to OLTP.
+
+5. **Personal data minimization.** The analytics database stores aggregates and summaries, not raw personal records, wherever possible. Where individual records are needed (for example, case backlog by judge), access is governed by the same role-based controls as the OLTP system, and all queries are logged.
+
+### 12.6 Disaster recovery and geographic redundancy
+
+1. **Streaming replication within region.** Each PostgreSQL primary has at least one synchronous standby in the same data center for zero-data-loss failover.
+
+2. **Asynchronous replication across regions.** For countries with multiple data centers or geographic disaster-recovery requirements, an asynchronous standby in a secondary region provides disaster recovery with a small replication lag (typically under one second for government workloads).
+
+3. **Point-in-time recovery.** All databases maintain write-ahead log archives for point-in-time recovery to any moment within the retention period (minimum thirty days).
+
+4. **No multi-region active-active writes on day one.** Active-active multi-region write capability adds significant complexity (conflict resolution, split-brain scenarios, consensus overhead). It is not needed for a single-country deployment. If a future adopting country spans multiple continents or requires sub-millisecond write latency across regions, the per-domain distributed migration in phase three addresses that specific need.
+
+## 13. Open questions for the next plan
 
 1. Exact endpoint-versioning policy and deprecation window.
 2. Exact rate limits and the public-interest escalation process.
 3. Exact retention period for endpoint access logs.
-4. The specific event bus technology selected from the candidates in section 11.2 (NATS, Apache Kafka, RabbitMQ, or PostgreSQL native listen and notify), based on scale assessment and Frappe Framework integration feasibility.
-5. The structured-logging format adopted across all adapters.
-6. The synthetic-data generation strategy for the test environment.
-7. The internationalization pipeline for endpoint responses and dataset metadata.
-8. The migration plan for any existing adopting-country systems the framework must absorb.
-9. The exact reversal-event schema and the conflict-resolution rules when a reversal arrives after downstream actions have already been executed by humans (for example, a property transfer already signed by an executor when the death certificate is rescinded).
+4. The structured-logging format adopted across all adapters.
+5. The synthetic-data generation strategy for the test environment.
+6. The internationalization pipeline for endpoint responses and dataset metadata.
+7. The migration plan for any existing adopting-country systems the framework must absorb.
+8. The Frappe Framework integration approach for NATS JetStream (custom Frappe integration or webhook-based bridge).
+9. The exact materialized-view refresh strategy for the visibility analytics layer (trigger-based, scheduled, or hybrid).
