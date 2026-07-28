@@ -75,7 +75,7 @@ Taxes fund only the enumerated collective functions. The constitution lists them
 
 Most libertarian constitutional proposals are outlines. They state principles and leave the details to the reader. Some are advocacy documents, written to persuade rather than to govern. This framework is different in four ways.
 
-**It is complete.** Thirteen articles, eighty-eight statutes, seventy-six treaties, executive regulations, model regional legislation, model local ordinances. There is no section that says "to be developed" or "left to the legislature." Every institution the constitution creates has an organic statute defining its structure and powers. Every right the constitution protects has implementing statutes specifying how that protection works in practice.
+**It is complete.** Thirteen articles, eighty-nine statutes, seventy-six treaties, executive regulations, model regional legislation, model local ordinances. There is no section that says "to be developed" or "left to the legislature." Every institution the constitution creates has an organic statute defining its structure and powers. Every right the constitution protects has implementing statutes specifying how that protection works in practice.
 
 **It is operative.** Every threshold is a number. Every procedure has steps. Every penalty has a range. The criminal statutes do not say "crimes shall be punished appropriately." They define sentencing ranges in days, months, or years, calibrated to the severity of harm. The economic statutes do not say "taxes shall be reasonable." They specify rates, brackets, filing deadlines, and appeal procedures.
 
@@ -174,7 +174,7 @@ For the full specification, see [docs/LEGAL-NUMBERING.md](docs/LEGAL-NUMBERING.m
 |---|---|---|
 | Constitution | thirteen articles, seven modular files plus one consolidated copy | Preamble plus Articles one through thirteen |
 | Annexes | fourteen annexes across five files | Security, governance, territory, environmental, network infrastructure, and country adoption path frameworks |
-| Statutes | eighty-eight statutes (eighteen organic, seventy ordinary) across seven volumes | Complete national statute code |
+| Statutes | eighty-nine statutes (nineteen organic, seventy ordinary) across seven volumes | Complete national statute code |
 | Treaties | seventy-six conventions across three priority tiers (thirteen essential, twenty-nine important, thirty-four beneficial) | Treaty implementation guide |
 | Regulations | executive regulations | Tax procedures, water quality, air quality, food labeling, spectrum parameters, customs valuation |
 | Regional | five model statutes | Education delivery, healthcare delivery, transport coordination, watershed management, fire response |

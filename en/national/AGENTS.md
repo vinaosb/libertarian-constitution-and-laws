@@ -8,7 +8,7 @@ National-level legal text. This directory contains the supreme law of the framew
 en/national/
 ├── constitution/    Thirteen articles plus consolidated copy (8 files)
 ├── annexes/         Fourteen annexes across five files
-├── statutes/        Eighty-eight statutes across seven volumes (10 files)
+├── statutes/        Eighty-nine statutes across seven volumes (10 files)
 ├── treaties/        Treaty implementation guide, three tiers (6 files)
 └── regulations.md   Executive regulations (single file)
 ```

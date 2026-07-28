@@ -6,7 +6,7 @@
 
 This framework is designed for adoption by any new or reforming nation. The constitution contains bracketed placeholders that each adopting country fills in before ratification. Once filled and ratified, the framework becomes the supreme law of the adopting country.
 
-The framework is complete. It contains a constitution with thirteen articles, fourteen annexes, eighty-eight national statutes, seventy-six treaty conventions, executive regulations, model regional legislation, and model local ordinances. No provision says "to be developed" or "left to the legislature." Every institution the constitution creates has an organic statute defining its structure and powers. Every right the constitution protects has implementing statutes specifying how that protection works in practice.
+The framework is complete. It contains a constitution with thirteen articles, fourteen annexes, eighty-nine national statutes, seventy-six treaty conventions, executive regulations, model regional legislation, and model local ordinances. No provision says "to be developed" or "left to the legislature." Every institution the constitution creates has an organic statute defining its structure and powers. Every right the constitution protects has implementing statutes specifying how that protection works in practice.
 
 The adopting country does not need to write new constitutional text, design institutions from scratch, or invent statutory schemes. The adopting country fills in the placeholders listed in Section 2 of this guide, selects a governance configuration (Section 8), chooses a ratification procedure (Section 3), and follows the transition timeline in Article 12 (Section 4 of this guide, detailed in the [Migration Roadmap](MIGRATION-ROADMAP.md)).
 

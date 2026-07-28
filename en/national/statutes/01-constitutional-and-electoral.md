@@ -5,7 +5,7 @@
 <!--
   Code Level: Statute
   Volume: 1
-  Statutes: Organic 700-717, Ordinary 1002-1003
+  Statutes: Organic 700-718, Ordinary 1002-1003
   Language: en
   File: en/national/statutes/01-constitutional-and-electoral.md
   Source: statutes-draft.md (split)

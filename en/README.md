@@ -4,7 +4,7 @@
 
 This repository contains a complete legal framework for a hypothetical libertarian country. It is not a commentary or a proposal sketch. It is a set of operative legal texts ready for adoption by any adopting country that fills in the bracketed placeholders.
 
-The framework comprises a constitution with thirteen articles, fourteen annexes, eighty-eight national statutes (eighteen organic and seventy ordinary), and guidance for seventy-six international conventions. Below the national level, it provides model regional legislation (education, healthcare, transport, watershed management, fire response) and model local ordinances (governance, waste, streets, fire coordination, zoning, privatization transition). Executive regulations cover tax procedures, water and air quality standards, food labeling, spectrum parameters, and customs valuation.
+The framework comprises a constitution with thirteen articles, fourteen annexes, eighty-nine national statutes (nineteen organic and seventy ordinary), and guidance for seventy-six international conventions. Below the national level, it provides model regional legislation (education, healthcare, transport, watershed management, fire response) and model local ordinances (governance, waste, streets, fire coordination, zoning, privatization transition). Executive regulations cover tax procedures, water and air quality standards, food labeling, spectrum parameters, and customs valuation.
 
 The approach is minimalist codified law. Public law is kept as small and specific as possible. Private law is left free. Every provision uses precise operative language with specific thresholds, timelines, and penalties. No aspirational clauses, no philosophical preambles in the operative text.
 
@@ -81,7 +81,7 @@ en/
   national/
     constitution/       Constitution (Articles 1-13)
     annexes/            Annexes 1-14
-    statutes/           88 national statutes (18 organic, 70 ordinary)
+    statutes/           89 national statutes (19 organic, 70 ordinary)
     treaties/           Treaty implementation guide
     regulations.md      Executive regulations
   regional/

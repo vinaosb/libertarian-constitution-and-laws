@@ -1,12 +1,12 @@
 # en/national/statutes/
 
-Statutes of the national legal code. 88 statutes total: 18 organic (3-digit numbers 700 through 717) and 70 ordinary (4-digit numbers 1001 through 7999), grouped into 7 subject-organized volume files.
+Statutes of the national legal code. 89 statutes total: 19 organic (3-digit numbers 700 through 718) and 70 ordinary (4-digit numbers 1001 through 7999), grouped into 7 subject-organized volume files.
 
 ## Files
 
 | File | Subject | Primary statute ranges |
 |---|---|---|
-| `01-constitutional-and-electoral.md` | Constitutional structure and elections | Organic 700-717, Ordinary 1002-1003 |
+| `01-constitutional-and-electoral.md` | Constitutional structure and elections | Organic 700-718, Ordinary 1002-1003 |
 | `02-criminal-civil-procedural.md` | Criminal and civil procedure | 2001-2007 |
 | `03-commercial-and-business.md` | Commerce, contracts, business formation | 3001-3013 |
 | `04-financial-regulation.md` | Banking, securities, insurance, telecommunications | 4001-4010 |
@@ -19,7 +19,7 @@ Statutes of the national legal code. 88 statutes total: 18 organic (3-digit numb
 
 Two organizing principles apply and they do not always align. Confusing them causes misplaced statutes.
 
-- **Statute numbers follow functional category ranges** defined in `docs/CONVENTIONS.md` Section 6: 1001-1999 foundations, 2001-2999 criminal and civil procedural, 3001-3999 commercial and business, 4001-4999 financial regulation and regulated industries, 5001-5999 social law, 6001-6999 environmental and natural resources, 7001-7999 property, transport, and general administration. Organic statutes use 700-717.
+- **Statute numbers follow functional category ranges** defined in `docs/CONVENTIONS.md` Section 6: 1001-1999 foundations, 2001-2999 criminal and civil procedural, 3001-3999 commercial and business, 4001-4999 financial regulation and regulated industries, 5001-5999 social law, 6001-6999 environmental and natural resources, 7001-7999 property, transport, and general administration. Organic statutes use 700-718.
 - **Volume files group statutes by traditional legal subject** (criminal, commercial, financial, environmental, etc.).
 
 A new statute number is dictated by its functional category. Its file placement is dictated by its subject. A statute numbered 4501 (commerce range) about insurance regulation goes in `04-financial-regulation.md`, not `03-commercial-and-business.md`. Always verify both: number against `docs/CONVENTIONS.md`, file placement against the table above and `README.md`.
