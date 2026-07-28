@@ -7,8 +7,8 @@ This is a **legal drafting repository**, not a codebase. The deliverables are Ma
 | Directory / File | Contents |
 |---|---|
 | `en/national/constitution/` (8 files) | Preamble + Articles 1-13 split into 7 modular files + 00-full-constitution.md consolidated copy |
-| `en/national/annexes/` (4 files) | Annexes 1-13 (detailed frameworks cross-referenced to the constitution, including Regional Governance Framework and Network Infrastructure) |
-| `en/national/statutes/` (7 volumes) | 88 statutes (18 organic: 3-digit 700-717; 70 ordinary: 4-digit volume-prefixed 1001-7999) |
+| `en/national/annexes/` (5 files) | Annexes 1-14 (detailed frameworks cross-referenced to the constitution, including Regional Governance Framework, Network Infrastructure, and Country Adoption Path) |
+| `en/national/statutes/` (7 volumes) | 89 statutes (19 organic: 3-digit 700-718; 70 ordinary: 4-digit volume-prefixed 1001-7999) |
 | `en/national/treaties/` (3 files) | Treaty implementation guide (76 international conventions across 3 priority tiers: 13 essential, 29 important, 34 beneficial) |
 | `en/national/regulations.md` | Executive regulations implementing statutes (tax procedures, water quality standards, air quality thresholds, food labeling, spectrum parameters, customs valuation) |
 | `en/regional/model-statutes/` (5 files) | Model regional legislation (education delivery, healthcare delivery, transport coordination, watershed management, fire response) |
@@ -61,7 +61,7 @@ These are repo-specific style rules, enforced across all seven document groups. 
 - When "non-aggression principle" is used, it is always spelled out and lowercased (it is a principle, not a defined Proper Noun term).
 
 ### Cross-reference format
-- Within the constitution: `Article 5(3)` (never `Art 5 §3`).
+- Within the constitution: `Article 5(3)` (never `Art 5` followed by a section sign and `3`).
 - From another document to the constitution: `Constitution, Article 5(3)`.
 - To an annex: `Annex 2(2)`.
 - To an organic statute: `Organic Statute 701(15)`.

@@ -10,6 +10,7 @@ Constitutional annexes. Co-supreme with the constitution itself. Annex 10(2) est
 | `02-governance-and-elections.md` | 4-8 | Succession and continuity, treaty ratification, election rules, experimental governance zones, sortition advisory bodies |
 | `03-territory-and-environment.md` | 9-12 | Space resource rights, territorial organization, environmental framework, regional governance |
 | `04-network-infrastructure.md` | 13 | Network infrastructure open architecture framework |
+| `05-country-adoption-path.md` | 14 | Country adoption path with tiered implementation timelines |
 
 Verify actual annex numbers by reading the files before relying on this table.
 

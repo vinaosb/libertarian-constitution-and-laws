@@ -2,7 +2,7 @@
 
 A complete, ready-to-adopt legal framework for a country founded on one principle: no person or government may initiate force against a peaceful person. Thirteen articles. Eighty-eight statutes. Seventy-six treaties. Every word operative, every threshold a number, every power enumerated or denied.
 
-This is not a thought experiment. It is not a manifesto with gaps left for the reader to fill. It is a working legal code: a constitution with thirteen annexes, a full statute book organized across seven volumes, executive regulations with specific numeric standards, model regional legislation, and model local ordinances down to zoning and waste collection. Every provision uses operative legal language. Every procedure has steps. Every penalty has a range. Adopting countries fill in bracketed placeholders for borders, language, and capital, and the framework becomes a functioning legal order.
+This is not a thought experiment. It is not a manifesto with gaps left for the reader to fill. It is a working legal code: a constitution with fourteen annexes, a full statute book organized across seven volumes, executive regulations with specific numeric standards, model regional legislation, and model local ordinances down to zoning and waste collection. Every provision uses operative legal language. Every procedure has steps. Every penalty has a range. Adopting countries fill in bracketed placeholders for borders, language, and capital, and the framework becomes a functioning legal order.
 
 ## Why This Exists
 
@@ -173,7 +173,7 @@ For the full specification, see [docs/LEGAL-NUMBERING.md](docs/LEGAL-NUMBERING.m
 | Document Group | Count | Contents |
 |---|---|---|
 | Constitution | thirteen articles, seven modular files plus one consolidated copy | Preamble plus Articles one through thirteen |
-| Annexes | thirteen annexes across four files | Security, governance, territory, environmental, and network infrastructure frameworks |
+| Annexes | fourteen annexes across five files | Security, governance, territory, environmental, network infrastructure, and country adoption path frameworks |
 | Statutes | eighty-eight statutes (eighteen organic, seventy ordinary) across seven volumes | Complete national statute code |
 | Treaties | seventy-six conventions across three priority tiers (thirteen essential, twenty-nine important, thirty-four beneficial) | Treaty implementation guide |
 | Regulations | executive regulations | Tax procedures, water quality, air quality, food labeling, spectrum parameters, customs valuation |
