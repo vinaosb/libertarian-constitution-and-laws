@@ -23,7 +23,7 @@ Legal hierarchy (Annex 10(2)): Constitution and Annexes are supreme. Below them,
 - **`.sisyphus/boulder.json`**, Tracks the active plan and session history. Do not hand-edit.
 - **`.sisyphus/evidence/`**, QA review outputs (cross-ref validation, numbering, definition audits) per task.
 - **`.sisyphus/drafts/`**, QA-gated drafting workspace. `gates/` holds gate definitions and checks; `baselines/` holds snapshot references for comparison between drafting waves.
-- **`docs/`**, Supporting documentation index (see `docs/README.md`). Key files: `CONVENTIONS.md` (six core design principles, volume-to-category mapping), `LEGAL-NUMBERING.md` (digit-count hierarchy, conflict resolution, governance matrix), `FRAMEWORK-ARCHITECTURE.md` (modular composition model), `TRANSLATION-GUIDE.md`, `GLOSSARY.md`, `RATIFICATION-GUIDE.md`, `MIGRATION-ROADMAP.md`.
+- **`docs/`**, Supporting documentation index (see `docs/README.md`). Key files: `CONVENTIONS.md` (six core design principles, volume-to-category mapping), `LEGAL-NUMBERING.md` (digit-count hierarchy, conflict resolution, governance matrix), `FRAMEWORK-ARCHITECTURE.md` (modular composition model), `TRANSLATION-GUIDE.md`, `GLOSSARY.md`, `RATIFICATION-GUIDE.md`, `MIGRATION-ROADMAP.md`. The `docs/en/` subdirectory contains the English-language Government Documentation Suite (35 category directories, 246 production-ready documents, plus the Country Implementation Playbook). See `docs/en/README.md` for the full category listing.
 
 ## Drafting conventions (MANDATORY, easy to violate silently)
 
