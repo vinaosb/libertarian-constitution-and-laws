@@ -509,3 +509,69 @@ These regulations are issued under Ordinary Statute 6011(11). That Section autho
 (e) Roster publication. Each arbitration body shall publish its roster. The publication shall list the name of each arbitrator. It shall list the arbitrator's qualifications. It shall list the date the arbitrator joined the roster. The publication shall be free to the public.
 
 (f) No standing body. This regulation creates no standing body. It creates no supervisory office. It creates no commission to oversee access fees. The roster works through competing private arbitration bodies under Ordinary Statute 2001.
+
+---
+
+## Election Technical Standards
+
+These regulations are issued under Organic Statute 700. They establish technical standards for voting machines, cryptographic algorithms, observer accreditation, audit methodology, and indelible ink.
+
+### (a) Voting Machine Certification Requirements
+
+(a) A voting machine shall be tested by an independent accredited laboratory before deployment.
+
+(b) Each voting machine shall be fitted with tamper-evident physical seals and tamper-resistant software controls.
+
+(c) The software source code of every voting machine shall be published for public review. This implements the open-source mandate in Organic Statute 700(6)(a)(4).
+
+(d) Each voting machine shall undergo penetration testing by an independent security firm at least once every year.
+
+(e) Authority. This subsection is issued under Organic Statute 700(6).
+
+### (b) Cryptographic Algorithm Standards for Digital Voting Credentials
+
+(a) Digital voting credentials shall use elliptic-curve cryptography for digital signatures. The curve shall provide a minimum security level equivalent to three hundred fifty-two bits.
+
+(b) The Electoral Commission shall update key lengths and signature schemes at least once every five years.
+
+(c) Cryptographic hash functions used in voting systems shall meet current international standards.
+
+(d) All cryptographic algorithms used shall be published and subject to public academic review.
+
+(e) Authority. This subsection is issued under Organic Statute 700(6)(a) and Organic Statute 700(17).
+
+### (c) Observer Accreditation Procedures
+
+(a) The Electoral Commission shall establish a training curriculum for observers. The curriculum shall cover election procedures, counting rules, and observer rights.
+
+(b) An observer may not be employed by any entity that contracts with the Electoral Commission.
+
+(c) Each accredited observer shall follow a code of conduct requiring neutrality, non-interference, and confidentiality of voter information.
+
+(d) An accreditation shall be valid for one election cycle.
+
+(e) Authority. This subsection is issued under Organic Statute 700(7)(i).
+
+### (d) Audit Sampling Methodology for Risk-Limiting Audits
+
+(a) Risk-limiting audits shall use the Bravo algorithm or an equivalent method approved by the Electoral Commission.
+
+(b) The sample size shall be calculated to achieve at least ninety-five percent confidence that a wrong outcome would be detected.
+
+(c) If the initial sample fails to confirm the reported outcome, the sample size shall double. This escalation shall continue until the outcome is confirmed or until a full hand recount is triggered.
+
+(d) The sample shall be selected using a publicly verifiable source of randomness.
+
+(e) Authority. This subsection is issued under Organic Statute 700(7)(p).
+
+### (e) Indelible Ink Specification
+
+(a) Indelible ink shall contain silver nitrate at a concentration between seven percent and ten percent by volume.
+
+(b) The ink shall remain visible for not less than seventy-two hours after application. Typical durability is seventy-two to ninety-six hours.
+
+(c) The ink shall be applied by immersion of the index finger or by spray application at the polling station immediately after a ballot is cast.
+
+(d) Indelible ink shall be procured by competitive tendering, with quality verification by the Audit Office.
+
+(e) Authority. This subsection is issued under Organic Statute 700(5) and Organic Statute 700(17)(f).

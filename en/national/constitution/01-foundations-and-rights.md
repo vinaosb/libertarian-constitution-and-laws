@@ -202,13 +202,7 @@ The legislature shall further establish the criteria under which monetary sancti
 
 **(g) Imprisonment with mandatory labor.** A sentence of imprisonment may be imposed only in the circumstances specified in Article 7(5).
 Every Person imprisoned under this Constitution shall perform productive work during the period of confinement.
-That work shall cover the operating costs of that Person's own incarceration.
-These costs include housing, food, clothing, medical care, security, and facility operations.
-
-No taxpayer revenue shall fund the operating costs of prison facilities.
-Two exceptions apply.
-The first is the initial construction of facilities.
-The second is the cost of guarding prisoners who, by reason of medical incapacity documented by the facility medical authority or other documented inability, cannot perform productive work.
+The operating costs of prison facilities shall be appropriated by the legislature from the general fund. Prison labor revenue shall not be retained by the facility, the corrections system, or any executive agency. All prison labor revenue shall be deposited in the general fund. The appropriation shall not vary with prison labor revenue in the same or preceding fiscal year.
 
 The legislature shall establish by statute the framework for prison labor.
 That framework shall include wage rates. It shall include working conditions. It shall include anti-competition safeguards. It shall include product restrictions. It shall include revenue distribution. It shall include graduated confinement levels.

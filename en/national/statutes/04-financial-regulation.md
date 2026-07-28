@@ -35,7 +35,7 @@ This Act establishes certain things. These are the resolution framework for fina
 
 (g) "Deposit Insurance Fund" means the fund established under Section 7, financed by bank levies, to insure the deposits of small depositors.
 
-(h) "Taxpayer" means the general revenue of the Republic. No expenditure under this Act shall be made from general revenue.
+(h) "Taxpayer" means the general revenue of the Republic. No expenditure for deposit insurance or bank resolution under this Act shall be made from general revenue of the Republic.
 
 ### Section 3: Resolution Authority
 
@@ -51,11 +51,13 @@ This Act establishes certain things. These are the resolution framework for fina
 
 (a) Establishment. The Banking Resolution Fund is established as a special-purpose fund within the meaning of Constitution, Article 6(21)(h). The Fund shall be maintained separately from general revenue and may be used exclusively for the purposes set forth in this Act.
 
-(b) Funding. Every bank licensed in the Republic shall pay an annual levy to the Banking Resolution Fund. The levy rate shall be set by the Resolution Authority and shall be risk-based: banks whose assets, capital ratios, liquidity positions, or risk profiles present greater risk to the financial system shall pay higher levies. The levy shall not exceed one-half of one percent of a bank's total deposits in any single year.
+(b) Funding. Every bank licensed in the Republic shall pay an annual levy to the Banking Resolution Fund. The levy rate shall be set by the Resolution Authority and shall be risk-based: banks whose assets, capital ratios, liquidity positions, or risk profiles present greater risk to the financial system shall pay higher levies. The levy shall not exceed one-half of one percent of a bank's total deposits in any single year. The operating budget of the Resolution Authority shall be appropriated annually by the legislature from the general fund. The Deposit Insurance Fund retains its self-funding mechanism up to the target of three percent of total insured deposits.
 
 (c) Fund target. The Resolution Authority shall set a target fund size equal to three percent of total insured deposits in the banking system. If the fund exceeds the target, the Resolution Authority shall reduce levy rates. If the fund falls below one percent of total insured deposits, the Resolution Authority shall increase levy rates.
 
 (d) Use of funds. The Banking Resolution Fund may be used exclusively for: financing the orderly resolution of failed banks, including bridge bank operations and asset management; reimbursing the Deposit Insurance Fund for insured deposit payouts; and covering the administrative costs of the Resolution Authority. No Fund resources may be used to bail out shareholders, bondholders, or uninsured depositors.
+
+(e) Surplus distribution. Any fund balance exceeding the target of three percent of total insured deposits shall transfer to the general fund within ninety days of fiscal year end. The Resolution Authority shall not retain balances above target. Levy rates shall be reviewed annually by the Fiscal Council. The Fiscal Council may direct reductions where the fund balance has exceeded target for two consecutive fiscal years.
 
 ### Section 5: Bail-In Hierarchy
 
@@ -111,7 +113,7 @@ This Act establishes certain things. These are the resolution framework for fina
 
 ### Section 9: Prohibition on Taxpayer Bailouts
 
-(a) No expenditure under this Act shall be made from general revenue of the Republic. The Banking Resolution Fund and the Deposit Insurance Fund shall be funded exclusively by bank levies as set forth in Sections 4 and 7.
+(a) No expenditure for deposit insurance or bank resolution under this Act shall be made from general revenue of the Republic. The operating budget of the Resolution Authority shall be appropriated annually by the legislature from the general fund. The Banking Resolution Fund shall be funded exclusively by bank levies as set forth in Sections 4 and 7.
 
 (b) No guarantee shall be issued with respect to the obligations of any bank. The same applies to obligations of any bank's shareholders, creditors, or uninsured depositors. This applies whether the guarantee is express or implied. The ban applies to the Republic. It also applies to the Currency Board. It also applies to any government body. There is one exception. The exception is the deposit insurance provided to small depositors under Section 7.
 

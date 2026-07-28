@@ -33,6 +33,16 @@ This Act governs all national elections, referenda, and recall elections. It als
 
 (e) "Voter register" means the official list of eligible voters maintained by the Electoral Commission.
 
+(f) "Vote-Buying" means offering, giving, or agreeing to give any thing of value to another Person in exchange for that Person's vote, for that Person's not voting, or for that Person's voting in a particular manner.
+
+(g) "Vote-Selling" means accepting, receiving, or agreeing to accept any thing of value in exchange for one's own vote, for not voting, or for voting in a particular manner.
+
+(h) "Voting Credential" means any password, cryptographic key, biometric identifier, physical token, or digital identifier issued to a voter by the Electoral Commission for the purpose of authenticating the voter's identity in an election.
+
+(i) "Credential-Account-Buying" means purchasing, renting, borrowing, or otherwise acquiring possession of another Person's Voting Credential, with intent to cast a vote on behalf of that other Person.
+
+(j) "Credential-Selling" means selling, renting, lending, or otherwise transferring possession of one's own Voting Credential to another Person, with intent that the other Person cast a vote on behalf of the credential holder.
+
 ### Section 3: Voter Registration
 
 (a) The Electoral Commission shall maintain a single national voter register.
@@ -44,6 +54,8 @@ This Act governs all national elections, referenda, and recall elections. It als
 (d) A Citizen may update registration information at any time through a process prescribed by the Electoral Commission.
 
 (e) No voter shall be removed from the register except upon death, loss of citizenship, or written request.
+
+(f) Biometric verification permitted. The Electoral Commission may, but shall not be required to, capture biometric data, including fingerprints and facial photographs, for the purpose of de-duplication of the voter register at the time of registration. Biometric data captured under this subsection shall be used solely for detecting duplicate registrations. Biometric data shall not be retained in the active voter roll. Biometric data shall be retained solely by the civil registry under strict access controls. Verification of voter identity at the polling station using biometric data, where the Electoral Commission has implemented such verification, shall be performed locally against a template embedded in the voter's national identity credential. No centralized biometric database shall be queried for polling-station verification. This subsection is subject to Constitution, Article 6(25). Nothing in this subsection shall be construed to authorize a centralized financial database or a centralized biometric database.
 
 ### Section 4: Ballot Design
 
@@ -69,6 +81,8 @@ This Act governs all national elections, referenda, and recall elections. It als
 
 (e) The Electoral Commission may establish early voting locations beginning fourteen days before election day.
 
+(f) Indelible ink requirement. Indelible ink shall be applied to the finger of each voter immediately after the voter casts a ballot in person. The ink shall remain visible for not less than seventy-two hours. The ink specification, including composition and application method, shall be set by regulation. The Electoral Commission shall ensure adequate supply of indelible ink at every polling place.
+
 ### Section 6: Digital Voting
 
 (a) The Electoral Commission shall develop and maintain a digital voting system that meets the following requirements:
@@ -84,6 +98,10 @@ This Act governs all national elections, referenda, and recall elections. It als
 (c) Any voter who encounters a technical failure with digital voting shall be permitted to cast a provisional paper ballot.
 
 (d) The Electoral Commission shall publish a security audit report within thirty days of each election in which digital voting is used.
+
+(e) Any Person who commits Credential-Account-Buying or Credential-Selling as defined in Section 2 with respect to a Voting Credential issued under this Section shall be punished under Section 12. The authentication infrastructure maintained under subsection (a) shall include technical safeguards against transfer of Voting Credentials. Those safeguards shall include, at minimum, binding credentials to individual devices, rate-limiting authentication attempts, and flagging concurrent use from multiple locations for manual review.
+
+(f) In-Person Pre-Validation. Before a voter may cast a vote through the supplementary digital channel under Section 17(b), the voter shall complete in-person pre-validation once per ten-year credential cycle. The voter shall appear in person at a designated Electoral Commission office or accredited government facility. The voter shall present identity documents issued by the civil registry. The Electoral Commission shall capture biometric data for de-duplication purposes only. Biometric data captured under this subsection shall not be retained in the active voter roll. Biometric data shall be retained solely by the civil registry under strict access controls consistent with Constitution, Article 6(25). Upon completion of pre-validation, the voter shall receive a national identity credential with an embedded cryptographic voting token. The token shall be non-exportable, non-copyable, and non-transferable. Subsequent digital voting shall require both the credential and a knowledge factor known only to the credential holder.
 
 ### Section 7: Vote Counting
 
@@ -103,7 +121,7 @@ This Act governs all national elections, referenda, and recall elections. It als
 
 (h) Ties between candidates at any stage of the count shall be resolved by lot conducted by the presiding election officer in the presence of candidates or their representatives.
 
-(i) Paper ballots shall be counted first at the polling place where cast under the supervision of election officials. Observers from qualifying political parties and independent candidates shall be permitted.
+(i) Paper ballots shall be counted first at the polling place where cast under the supervision of election officials. Observers from qualifying political parties and independent candidates shall be permitted. In addition, the Electoral Commission shall accredit non-partisan citizen observers who are not members of any political party and who have completed a training program established by the Electoral Commission. The Electoral Commission shall also accredit international observers sponsored by recognized international election observation bodies, subject to reciprocity. Accredited observers shall have the right to observe all phases of the electoral process, including voter registration, polling, counting, and audit. The Electoral Commission shall publish observer reports in machine-readable format within thirty days of receipt.
 
 (j) The Electoral Commission shall publish preliminary results within four hours of poll closure. Final results shall be certified within seventy-two hours, subject to any recount.
 
@@ -120,6 +138,10 @@ This Act governs all national elections, referenda, and recall elections. It als
 (n)(2) Party default with individual rankings. If the ballot bears both individual candidate preferences and a valid party default mark, the individual candidate preferences shall be preserved in the order marked by the voter. The remaining unranked positions shall be filled with candidates of the indicated party. Only candidates not individually ranked by the voter shall fill these positions. They shall be placed in the party ordering determined under subsection (m). No candidate shall appear more than once in the expanded ranking.
 
 (o) Treatment of expanded ballots. Ballots expanded under subsection (n) shall be counted under subsections (c) through (l). They shall be counted on the same basis as ballots that rank individual candidates. The first candidate in an expanded ranking shall count as the ballot's first preference for purposes of subsection (c). When a candidate on an expanded ballot is elected with a surplus, the ballot shall transfer to the next candidate in the expanded ranking. The transfer value shall be the fractional value applicable under subsection (d). When a candidate on an expanded ballot is excluded, the ballot shall transfer to the next candidate in the expanded ranking. When all candidates in an expanded ranking have been elected or excluded, the ballot shall be set aside as non-transferable under subsection (g).
+
+(p) Risk-Limiting Audit. A risk-limiting audit shall be conducted within five days of every election. The audit shall compare a statistically significant random sample of paper ballots to the recorded count. The audit sample size shall be calculated to provide at least ninety-five percent confidence that a wrong outcome would be detected. The Electoral Commission shall publish the audit methodology and results in machine-readable format within seven days of completion. The methodology shall be set by regulation.
+
+(q) Automatic Recount Trigger. An automatic full hand recount shall be conducted if the margin between the first and second candidate or between the yes and no options on a referendum is less than one-half of one percent of the total valid votes cast. A full hand recount shall also be conducted if the risk-limiting audit under subsection (p) fails to confirm the reported outcome. A recount under this subsection shall be completed within ten days of the trigger.
 
 ### Section 8: Referendum Triggers
 
@@ -139,7 +161,7 @@ This Act governs all national elections, referenda, and recall elections. It als
 
 (b) All campaign contributions exceeding one percent of the median annual national income shall be disclosed to the Electoral Commission within forty-eight hours of receipt. The Electoral Commission shall publish contributions in a public registry within seventy-two hours of receipt.
 
-(c) Anonymous contributions are permitted without limit. The right to anonymous political association and funding is protected.
+(c) Anonymous contributions are permitted up to one-tenth of one percent of the median annual national income per donor per fiscal year. Contributions at or above that threshold shall comply with the identification and disclosure requirements of Ordinary Statute 1002(5). The right to anonymous political association below that threshold is protected. For entity donors contributing at or above the disclosure threshold of subsection (b), the Electoral Commission and the Audit Office may verify beneficial ownership through the non-public registry authorized under Constitution, Article 6(25).
 
 (d) For each referendum, the Electoral Commission shall publish a balanced information document. The document shall present arguments for and against the proposed measure. It shall be compiled from submissions by qualified parties.
 
@@ -161,6 +183,8 @@ If the legislature fails to confirm a replacement within the holdover period, th
 
 (f) The Electoral Commission shall conduct voter education programs in the ninety days preceding any national election.
 
+(g) Cost-per-voter benchmark. The Electoral Commission shall publish an annual cost-per-voter report. The report shall include the total cost of the most recent national election divided by the number of valid votes cast. The target cost per voter shall not exceed two dollars for the first national election following ratification of this Constitution. The target cost per voter shall not exceed one dollar for each subsequent national election. Both targets shall be adjusted annually by the consumer price index published by the national statistics authority. The Electoral Commission shall report to the National Council within ninety days of any election in which the actual cost per voter exceeds the target. The report shall identify the causes of the exceedance and shall propose corrective action for the next election cycle. This subsection does not override the budget-floor protection of Annex 6(3)(4).
+
 ### Section 11: Recall Procedures
 
 (a) A legislator may be subject to recall upon presentation of signatures equal to at least ten percent of the registered electorate in the legislator's District, as provided in Constitution, Article 4(9)(f). In Districts electing more than one legislator, the recall petition must name the specific legislator sought to be recalled. Any other elected official may be subject to recall upon presentation of signatures equal to at least fifteen percent of the registered electorate in the official's District.
@@ -180,6 +204,20 @@ If the legislature fails to confirm a replacement within the holdover period, th
 (b) Any campaign committee that violates spending limits shall be fined. The fine shall equal twice the excess expenditure.
 
 (c) Any Person who obstructs or intimidates a voter at a polling place shall be subject to imprisonment for a term of up to three years.
+
+(d) Any Person who knowingly structures contributions to evade the identification or disclosure requirements of subsection (9)(c) or Ordinary Statute 1002(5) shall be subject to imprisonment for a term of up to five years.
+
+(e) Any Person who commits Vote-Buying shall be subject to imprisonment for a term of up to five years.
+
+(f) Any voter who commits Vote-Selling shall be subject to imprisonment for a term of up to two years.
+
+(g) Any Person who commits Credential-Account-Buying shall be subject to imprisonment for a term of up to ten years. The penalty for Credential-Account-Buying exceeds the penalty for Vote-Buying because Credential-Account-Buying enables bulk fraud across many voters through a single act.
+
+(h) Any Person who commits Credential-Selling shall be subject to imprisonment for a term of up to five years.
+
+(i) A voter who transfers a Voting Credential to a poll worker at a polling station for the purpose of in-person accessibility assistance does not commit Credential-Selling. This safe harbor applies only to temporary transfers made in the presence of election officials for the purpose of assisting a voter with a disability or limited mobility.
+
+(j) Any Person who attempts to remove or obscure indelible ink applied under Section 5(f) with intent to vote more than once shall be subject to imprisonment for a term of up to three years.
 
 ### Section 13: Standing Committee Composition
 
@@ -240,6 +278,20 @@ If the legislature fails to confirm a replacement within the holdover period, th
 (f) The diversity requirements of Constitution, Article 4(3)(d) apply to the National Council as a whole. Each standing committee shall take account of the need for geographic and party diversity across the full National Council when selecting its member.
 
 (g) Vacancies in a National Council seat shall be filled by the standing committee that elected the vacating member. The committee shall elect a replacement within thirty days. The replacement must be a member of the same standing committee.
+
+### Section 17: Multi-Channel Voting Architecture
+
+(a) Primary Channel. Paper ballots cast in person at a polling station shall be the primary voting channel. Biometric voter authentication may be used at the polling station where the adopting country has issued national identity credentials with embedded biometric templates. Biometric verification at the polling station shall be local only, performed against the credential's embedded template. No centralized biometric database shall be created or queried for polling-station verification, consistent with Constitution, Article 6(25).
+
+(b) Supplementary Channel. Digital voting through the system maintained under Section 6 shall be available as a supplementary channel for citizens who have completed In-Person Pre-Validation under Section 6(f). The cryptographic voting token issued upon pre-validation shall be non-exportable, non-copyable, and non-transferable. The token shall be bound to the individual device used for pre-validation.
+
+(c) Revote-in-Person Supersedes Remote. A voter who has cast a vote through the supplementary digital channel may appear in person at any polling station during the voting period and cast a paper ballot. The in-person paper ballot shall invalidate the prior digital vote. The Electoral Commission shall maintain a real-time synchronization system to prevent double-counting. The system shall flag any attempt to cast a second digital vote after an in-person revote.
+
+(d) Fallback Channel. Provisional paper ballots shall be available at any polling station for any voter unable to vote through the primary or supplementary channel for any reason. No proof of technical failure shall be required. Provisional ballots shall be counted within seventy-two hours of poll closure after verification of voter eligibility.
+
+(e) Disaster Recovery Trigger. The Electoral Commission shall initiate disaster recovery procedures upon any of the following conditions: first, the digital voting system is unavailable for more than four consecutive hours during the voting period; second, the parallel paper audit reveals a discrepancy exceeding one-half of one percent between the digital count and the paper count in any sample batch; third, the Constitutional Court orders disaster recovery upon petition by any fifty Citizens. The disaster recovery response shall include extension of paper voting by twenty-four hours, a mandatory risk-limiting audit within five days under Section 7, and an automatic full hand recount if the margin between the first and second candidate is less than one-half of one percent.
+
+(f) Anti-Coercion Safeguards. No voting channel shall issue a receipt to the voter. Indelible ink shall be applied to the voter's finger immediately after in-person voting, consistent with Section 5 and the standards published under regulation. The ink shall remain visible for not less than seventy-two hours. Photography of marked ballots shall be prohibited at all polling stations. The digital voting system shall implement a coercion-resistant cryptographic protocol that prevents the voter from proving to a third party how the voter voted.
 
 ---
 
@@ -1672,6 +1724,54 @@ This Act is enacted pursuant to Constitution, Article 5(11)(c). That provision a
 (c) The references in this Act to the basic needs basket, the median annual national income, the consumer price index, and the national average wage shall be to the values published by the Fiscal Council or, where the Fiscal Council has not yet published the value, by the Audit Office.
 
 (d) This Act shall be read together with Constitution, Article 5(11), with Organic Statute 702 (Revenue and Funding Act), with Organic Statute 706 (Defense Act), and with Organic Statute 710 (National Prosperity Fund Act). In the event of a conflict, the Constitution prevails. Among organic statutes, this Act prevails on pension matters.
+
+### Section 25: Fiduciary Duties
+
+(a) Definitions. For purposes of this Section:
+
+(1) "fiduciary" means any Person who exercises discretionary authority or control over account assets or over the administration of an individual savings account. The term includes a fund manager, any director, officer, or employee of a fund manager acting in such capacity, any custodian holding account assets, and any other Person appointed to act in a fiduciary capacity over account assets;
+
+(2) "related party", with respect to a fiduciary, means any of the following: the spouse of the fiduciary; any minor child of the fiduciary; any entity in which the fiduciary, alone or together with the spouse or any minor child of the fiduciary, holds a beneficial interest of ten percent or more; and any entity that controls, is controlled by, or is under common control with the fiduciary or with the fund manager that employs the fiduciary; and
+
+(3) "self-dealing" means any transaction in which a fiduciary causes account assets to be used for the direct or indirect benefit of the fiduciary, of a related party of the fiduciary, or of any Person other than the account holder and the Beneficiary of the account.
+
+(b) Duty of Loyalty. Every fiduciary shall act solely in the interest of account holders and Beneficiaries. A fiduciary shall discharge duties exclusively for the purpose of providing benefits to account holders and Beneficiaries. A fiduciary shall defray reasonable expenses of administering the account only to the extent provided by the contract between the fund manager and the account holder.
+
+(c) Duty of Prudence. Every fiduciary shall discharge duties with the care, skill, prudence, and diligence that a prudent Person acting in a like capacity and familiar with such matters would use. The duty of prudence shall include all of the following:
+
+(1) diversification of account investments so as to minimize the risk of large losses, unless the account holder has expressly directed otherwise under Section 8;
+
+(2) ensuring that all costs and fees charged to the account are reasonable in relation to the services rendered and to the assets of the account;
+
+(3) engaging professional management, custody, and recordkeeping services that meet the standards published by the Audit Office;
+
+(4) reviewing the investment strategy of each account at least annually and adjusting the strategy where the interests of the account holder so require; and
+
+(5) maintaining documentation of investment decisions sufficient to demonstrate compliance with this subsection for not less than seven years.
+
+(d) Prohibition on Self-Dealing, Conflicts of Interest, and Related-Party Transactions. No fiduciary shall engage in self-dealing. No fiduciary shall cause or permit any of the following transactions between account assets and the fiduciary or any related party of the fiduciary:
+
+(1) any sale, exchange, or lease of property;
+
+(2) any loan, extension of credit, or furnishing of goods or services;
+
+(3) any transfer of account assets to, or investment of account assets in, any instrument issued or guaranteed by the fiduciary or by any related party of the fiduciary;
+
+(4) any purchase from or sale to account assets of any asset on terms other than arm's length terms; or
+
+(5) any receipt of compensation, gifts, or other benefit from any third party in connection with the investment or administration of account assets, other than the regular Compensation paid by the fund manager that employs the fiduciary.
+
+(e) Conflict of Interest Disclosure. Every fiduciary shall disclose to the Audit Office and to the audit committee of the fund manager any actual or potential conflict of interest involving account assets within ten business days of becoming aware of the conflict. The disclosure shall be in writing. The disclosure shall describe the nature of the conflict and the proposed manner of resolution. A fiduciary who has disclosed a conflict shall refrain from participating in any decision affected by the conflict pending resolution by the audit committee.
+
+(f) Civil Liability for Breach. A fiduciary who breaches any duty imposed by this Section shall be personally liable to restore to the affected account or accounts all losses resulting from the breach. The fiduciary shall also be liable to restore any profits made by the fiduciary or by any related party through use of account assets. Where the breach is found to be in reckless disregard of the duties under this Section, the court may impose additional liability not exceeding three times the amount of the losses. A fiduciary found liable under this subsection shall also be liable for the reasonable costs and fees of the prevailing account holder, including reasonable attorney fees.
+
+(g) Criminal Penalty for Knowing and Intentional Breach. A fiduciary who knowingly and intentionally breaches any duty imposed by this Section, with intent to obtain a financial benefit for the fiduciary or for any related party, or with intent to defraud an account holder, shall be guilty of an offense. The offense shall be punishable by imprisonment for a term of up to five years. The court may also impose a fine not exceeding the greater of two hundred fifty thousand dollars or three times the financial benefit obtained. A conviction under this subsection shall not discharge any civil liability under subsection (f) or any restitution obligation under the criminal law.
+
+(h) Standing and Limitation Period. An action to enforce this Section may be brought by an affected account holder, by a Beneficiary acting on behalf of an account holder, by the Audit Office in its supervisory capacity, or by the prosecutor of competent jurisdiction. The Audit Office shall have authority to bring a representative civil action on behalf of all affected account holders. A civil action under subsection (f) shall be commenced within six years after the date on which the breach was discovered or reasonably should have been discovered. A criminal prosecution under subsection (g) shall be commenced within ten years after the date of the breach.
+
+(i) Relationship to Other Sections. This Section supplements, and does not replace, the obligations imposed by Section 7, Section 8, Section 13, Section 14, and Section 15. Where this Section and Section 15 both address the same conduct, the provision that imposes the more stringent obligation or the greater penalty shall apply. Nothing in this Section shall be construed to limit any claim that an account holder may have against a fiduciary under general law, except to the extent of a direct conflict with this Act.
+
+(j) No Exculpation. No provision of any contract between a fund manager and an account holder shall exonerate a fiduciary from liability for a breach of duty under this Section. Any such provision shall be void as against public policy.
 
 ---
 
@@ -3917,7 +4017,7 @@ The petition shall also include certification that the territory is geographical
 
 ### Section 5: Anonymous Contributions
 
-(a) No Person shall make an anonymous Campaign Contribution above one-tenth of one percent of the median annual national income to any Candidate, Political Party, or Political Committee.
+(a) No Person shall make an anonymous Campaign Contribution above one-tenth of one percent of the median annual national income to any Candidate, Political Party, or Political Committee. This subsection implements the anonymous contribution limit established in Organic Statute 700(9)(c).
 
 (b) Every Person making a Campaign Contribution at or above one-tenth of one percent of the median annual national income shall provide identifying information sufficient for the Electoral Commission to verify the identity of the Donor.
 
@@ -4420,6 +4520,36 @@ Penalties under this Section are monetary-first. Imprisonment with mandatory lab
 
 (c) The Whistleblower reward percentages in Section 7 shall be reviewed every ten years. The unexplained wealth threshold in Section 8 shall be reviewed every ten years. Both may be adjusted within the ranges established by this Act.
 
+### Section 12: Post-Government Employment Registry
+
+(a) Every former member of the National Council, every former legislator, every former senior civil servant at the rank of director or above, every former judge, and every former military officer at the rank of colonel or above shall file an annual public disclosure of compensation sources for five years following the end of government service.
+
+(b) The disclosure shall identify each source of compensation by the name of the employer or contracting party and the nature of the work performed. The disclosure shall not be required to state the amount of compensation.
+
+(c) The disclosure shall be filed with the Audit Office within ninety days of the end of each fiscal year following the end of government service. The Audit Office shall publish the disclosures in a publicly searchable registry within thirty days of receipt.
+
+(d) A Person who fails to file a disclosure required by this Section, or who files a disclosure containing a material false statement, commits an offense. The offense shall be punishable by imprisonment for a term of up to three years.
+
+### Section 13: Blind Trust or Divestment Option for Senior Officials
+
+(a) Every senior official with portfolio-relevant asset holdings shall, before taking office, choose one of the following three options. First, divest the assets through an arm's-length sale to an unrelated party. Second, place the assets in a blind trust administered by an independent trustee approved by the Audit Office. Third, recuse from all official actions affecting the assets, with recusal enforced by the Audit Office.
+
+(b) "Portfolio-relevant asset" means any direct ownership interest in an entity regulated by the official's portfolio, any direct ownership interest in an entity that contracts with the official's portfolio, or any direct ownership interest in an entity whose business is materially affected by the decisions of the official's portfolio.
+
+(c) A senior official who chooses the recusal option under subsection (a)(3) and who knowingly participates in an official action affecting the official's portfolio-relevant assets commits an offense. The offense shall be punishable by imprisonment for a term of up to five years.
+
+(d) The Audit Office shall maintain a public registry of all blind trusts established under this Section. The registry shall identify the trustee and the date of establishment but shall not identify the underlying assets.
+
+### Section 14: Asset Ownership Restrictions for Regulators
+
+(a) An official in a regulatory portfolio shall not hold direct ownership in any regulated entity during the period of service and for three years after the end of service. Regulatory portfolios include banking, securities, insurance, environmental protection, telecommunications, food safety, pharmaceuticals, and transportation.
+
+(b) "Regulated entity" means any entity that is subject to the licensing, supervision, or enforcement authority of the official's regulatory portfolio.
+
+(c) The prohibition in subsection (a) shall not apply to holdings through diversified mutual funds or index funds where the regulator does not exercise selective investment discretion and where the fund holds no more than five percent of its portfolio in any single regulated entity.
+
+(d) A Person who violates this Section commits an offense. The offense shall be punishable by imprisonment for a term of up to three years and a fine equal to twice the value of the prohibited holdings.
+
 ---
 
 ## Ordinary Statute 1003: Local Authority Formation and Organization Act
@@ -4880,3 +5010,53 @@ In this Act:
 (c) The National Council shall transmit the results of each review to the Constitutional Court. The Constitutional Court shall advise on whether the buffer distances remain consistent with the Shared Competence with Standards Floor.
 
 (d) No amendment resulting from a review shall reduce any buffer distance below the level established by this Act. Amendments may widen buffer distances based on updated scientific evidence.
+
+## Organic Statute 718: Prison Oversight Commission Act
+
+### Section 1: Constitutional Authorization and Scope
+
+This Act is enacted under Constitution, Article 7(5). It establishes the Prison Oversight Commission as an independent institution. The Commission shall oversee prison conditions, incarceration rates, and the operation of prison labor programs.
+
+### Section 2: Definitions
+
+(a) "Commission" means the Prison Oversight Commission established under this Act.
+
+(b) "Imprisonment Rate" means the number of Persons incarcerated per one hundred thousand population, as calculated by the national statistics authority.
+
+(c) "Reported Aggression" means the number of reported offenses constituting Aggression under Constitution, Article 1, as recorded by the national police authority.
+
+### Section 3: Commission Composition
+
+(a) The Commission shall consist of five members appointed for single seven-year terms.
+
+(b) Members shall be nominated by the Constitutional Court. The National Council shall confirm appointments by two-thirds majority. The Ombudsman may veto any nomination within thirty days of nomination. A vetoed nomination shall be replaced by a new Constitutional Court nomination within sixty days.
+
+(c) No Person who has served as a member of the Commission may be employed by any prison facility, corrections agency, or prison labor contractor during the five-year period following the end of the Person's term.
+
+### Section 4: Reporting Duties
+
+(a) The Commission shall publish quarterly public reports on the following: (1) total imprisoned population; (2) imprisonment rate; (3) average and median sentence lengths by offense category; (4) prison labor assignments and revenue; (5) demographic distribution of the imprisoned population disaggregated by career, level of educational attainment, and protected characteristic; (6) reported Aggression for the same period.
+
+(b) The Commission shall transmit each quarterly report to the National Council, the Ombudsman, and the Audit Office.
+
+### Section 5: Public Inquiry Trigger
+
+(a) The Commission shall conduct a public inquiry when the Imprisonment Rate increases by more than five percent over a sustained twelve-month period compared to the preceding twelve-month period, and the increase is not attributable to a corresponding increase in Reported Aggression.
+
+(b) The public inquiry shall examine the causes of the increase. It shall examine sentencing practices, prosecution charging decisions, parole release rates, and any legislative changes affecting criminal liability.
+
+(c) The Commission shall publish the inquiry report within ninety days of the trigger. The report shall include recommendations. The Commission shall transmit the report to the National Council and publish it in full.
+
+### Section 6: Independence
+
+(a) The Commission shall operate independently of the executive branch, the corrections agency, and any prosecutorial authority.
+
+(b) The Commission shall have unrestricted access to all prison facilities, records, and personnel. Access shall not require prior notice.
+
+(c) The Commission's budget shall be appropriated from the general fund. The appropriation shall not be reduced below the prior fiscal year's level without a two-thirds vote of the National Council.
+
+### Section 7: Annual Report
+
+(a) In addition to quarterly reports under Section 4, the Commission shall publish an annual report synthesizing findings and recommendations for the fiscal year.
+
+(b) The annual report shall include a perverse-incentive audit. The audit shall examine whether any funding mechanism, sentencing practice, or administrative procedure creates an incentive to increase incarceration, extend sentences, or expand prison labor revenue outside the framework established by Constitution, Article 2(1)(g).
