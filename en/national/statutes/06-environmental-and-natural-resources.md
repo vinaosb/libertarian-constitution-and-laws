@@ -5,7 +5,7 @@
 <!--
   Code Level: Statute
   Volume: 6
-  Statutes: 6001-6013
+  Statutes: 6001-6019
   Language: en
   File: en/national/statutes/06-environmental-and-natural-resources.md
   Source: statutes-draft.md (split)
@@ -1802,3 +1802,736 @@ This Act shall be reviewed by the National Council not later than five years aft
 ### Section 11: Review
 
 This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall pay particular attention to the following matters. First, the effectiveness of Animal Welfare Standards in preventing demonstrable suffering. Second, the operation of the Animal Welfare Certification framework. Third, the enforcement of cruelty prohibitions and the adequacy of penalties. Fourth, the operation of the Institutional Animal Care and Use Committee review process. The National Council shall publish a review report.
+
+---
+
+## Statute 6014: Atmospheric and Marine Commons Trust Act
+
+### Section 1: Purpose and Principles
+
+(a) This Act establishes the Atmospheric Trust and the Marine Commons Trust as Property-holding entities. The trusts hold the ambient atmosphere and the marine commons in trust for the benefit of present and future Citizens. This Act cures the unowned commons problem identified in Annex 11. Without a Property owner, no Person has standing to sue for ambient harm. This Act creates the standing.
+
+(b) Trust mechanism. The trust mechanism extends Property rights and the non-aggression principle to resources that cannot be reduced to individual title. The trust holds legal title. Citizens hold beneficial title. Beneficial title confers standing to enforce the trust against trespass.
+
+(c) Consistency with the non-aggression principle. The non-aggression principle established in Constitution, Article 1 applies fully to trust Property. Emissions, discharges, takings, or intrusions into trust Property without a Use Right issued under this Act constitute trespass against the trust and against each Beneficiary.
+
+(d) No new regulatory power. This Act creates no centralized environmental regulatory agency. It creates no command-and-control authority. It creates a Property owner where none existed. The Property owner enforces its rights through the same tort remedies available to any other Property owner under Annex 11.
+
+### Section 2: Definitions
+
+In this Act:
+
+(a) "Atmospheric Trust" means the trust established under Section 3 holding legal title to the ambient atmosphere above the territory of the Republic.
+
+(b) "Marine Commons Trust" means the trust established under Section 4 holding legal title to the water column and seabed of the territorial sea, the exclusive economic zone, and the continental shelf.
+
+(c) "Beneficiary" means every Citizen of the Republic, every Adult lawfully resident in the Republic, and every future generation of Citizens and residents represented by a guardian appointed under Section 5.
+
+(d) "Trustee" means a member of the Board of Trustees of the Atmospheric Trust or of the Marine Commons Trust, appointed under Section 8.
+
+(e) "Use Right" means a tradable authorization issued by a trust permitting the holder to discharge a specified quantity of a specified substance into trust Property during a specified period.
+
+(f) "Baseline Use Right" means a Use Right allocated under Section 6 to an existing facility based on verified historical discharges.
+
+(g) "Trespass against trust Property" means any emission, discharge, taking, or intrusion into trust Property that exceeds a Use Right held by the actor or that exceeds the published baseline for that substance.
+
+### Section 3: Atmospheric Trust Established
+
+(a) Establishment. The Atmospheric Trust is hereby established as a body corporate with perpetual succession. The trust may sue and may be sued in its own name. The trust may hold Property, may enter contracts, and may issue Use Rights.
+
+(b) Trust Property. The Atmospheric Trust holds legal title to the ambient atmosphere above the land territory and the territorial sea of the Republic, from the surface of the earth upward. Trust Property does not include air enclosed within a structure owned by a Person, including a building, a mine, a tunnel, or a vessel.
+
+(c) Beneficial ownership. The beneficial owners of Trust Property are the Beneficiaries, in equal and undivided shares. No Beneficiary may partition, sell, assign, or transfer a beneficial share. The beneficial share passes to future Beneficiaries through the operation of this Act.
+
+(d) No government ownership. The Atmospheric Trust is not an organ of the government. The National Council may not direct the trustees, may not veto trust actions, and may not appropriate trust assets. Trust assets are not public funds within the meaning of Constitution, Article 6.
+
+(e) Purpose. The Atmospheric Trust shall preserve the chemical and physical integrity of Trust Property for the benefit of present and future Beneficiaries, shall issue Use Rights in accordance with this Act, and shall enforce its Property rights against trespassers.
+
+### Section 4: Marine Commons Trust Established
+
+(a) Establishment. The Marine Commons Trust is hereby established as a body corporate with perpetual succession. The trust may sue and may be sued in its own name.
+
+(b) Trust Property. The Marine Commons Trust holds legal title to the water column and the seabed of the territorial sea measured from the baseline established under international law, to the exclusive economic zone extending to two hundred nautical miles from that baseline, and to the continental shelf extending to the outer edge of the continental margin or to a distance of three hundred fifty nautical miles from the baseline where the continental margin does not extend that far.
+
+(c) Beneficial ownership. The beneficial owners of Marine Commons Trust Property are the Beneficiaries, in equal and undivided shares, on the same terms as Section 3(c).
+
+(d) No government ownership. The Marine Commons Trust is not an organ of the government. The relationship to the National Council is the same as in Section 3(d).
+
+(e) Coordination with existing rights. The Marine Commons Trust holds its title subject to existing fishing catch shares issued under Ordinary Statute 6001, to existing marine protected area designations under Ordinary Statute 6007, to existing rights held under Ordinary Statute 6004 with respect to seabed resources, and to existing rights held under Ordinary Statute 6002 with respect to freshwater inflows to the marine environment. These existing rights are recognized in priority to trust title. The trust may not extinguish an existing right without just compensation under Constitution, Article 6(7).
+
+(f) Purpose. The Marine Commons Trust shall preserve the chemical, physical, and ecological integrity of Trust Property, shall issue Use Rights for takings and for discharges, and shall enforce its Property rights against trespassers.
+
+### Section 5: Standing
+
+(a) Beneficiary standing. A Beneficiary has standing to bring an action in tort against any Person who commits a trespass against trust Property. The Beneficiary may recover damages and may seek an injunction.
+
+(b) Standing under this Act does not require proof of personal harm distinct from the harm to the trust. The Beneficiary's interest as a beneficial owner is a sufficient injury in fact. The requirement in Annex 11(7) that standing require personal harm to the claimant's Person or to the claimant's Property is satisfied by the Beneficiary's beneficial ownership of trust Property.
+
+(c) Trust standing. The Atmospheric Trust and the Marine Commons Trust each have standing to bring an action in tort in their own name to recover for trespass against trust Property and to enjoin further trespass.
+
+(d) Derivative standing. A Beneficiary may bring a derivative action on behalf of a trust where the trustees have refused or have failed to act within ninety days of a written demand to do so. A Beneficiary who prevails in a derivative action shall recover reasonable costs and reasonable attorney fees from the trust.
+
+(e) Class actions. Where trespass against trust Property has caused harm to a class of Beneficiaries too numerous to join individually, a class action is permitted under the class certification requirements established by Ordinary Statute 3003.
+
+(f) Future generation representation. In any action under this Act, the court may appoint a guardian to represent future Beneficiaries. The guardian shall advocate for the preservation of trust Property for future Beneficiaries. The court shall give weight to the submissions of the guardian.
+
+### Section 6: Baseline Use Rights
+
+(a) Homesteading of historic use. A Person who, on the effective date of this Act, operates a facility that lawfully discharges a substance into Atmospheric Trust Property or into Marine Commons Trust Property shall receive a Baseline Use Right for that facility.
+
+(b) Verification. The Baseline Use Right shall be based on the arithmetic mean of the verified annual discharges of each substance for the five years preceding the effective date of this Act. The operator shall submit to the trust a verified statement of historical discharges certified by a certifier accredited under Ordinary Statute 3010.
+
+(c) Reduction. The Baseline Use Right shall be reduced by ten percent from the verified historical level. The reduction reflects the homesteading discount appropriate to the first-time recognition of use rights on a previously unowned commons.
+
+(d) Sunset of baselines. Baseline Use Rights expire on the tenth anniversary of the effective date of this Act. A facility that wishes to continue discharging after that date shall acquire Use Rights under Section 7.
+
+(e) Revocation for non-use. A Baseline Use Right that is not exercised for two consecutive years lapses.
+
+### Section 7: Use Right Auctions
+
+(a) Authority. Each trust shall auction additional Use Rights at intervals of not less than once per year.
+
+(b) Open auction. Auctions shall be open to any Person. Use Rights shall be sold to the highest bidders.
+
+(c) No free allocation. After the expiration of Baseline Use Rights under Section 6(d), no Use Right shall be allocated free of charge to any Person or to any sector.
+
+(d) Trading. A Use Right may be bought, sold, leased, or bequeathed freely among Persons. Each trust shall maintain a public registry of Use Right ownership and of transactions.
+
+(e) Banking. A holder of a Use Right may bank it for use in a subsequent period. Banked Use Rights remain valid subject to the cap established under Section 7A.
+
+### Section 7A: Cap-Setting Standards
+
+(a) Purpose. This Section removes political discretion from the setting of the total annual cap on Use Rights for each substance subject to this Act. The cap shall be determined by formula, not by Board judgment. The role of the Board in cap-setting is ministerial. The Board shall apply the formula. The Board shall not substitute its judgment for the formula.
+
+(b) Transition trajectory toward carrying capacity. For each substance, the cap shall decline from the initial cap toward the scientifically assessed assimilative capacity under subsection (c) at a rate of not less than two percent per year, compounded. This decline obligation applies only while the cap exceeds the carrying capacity. Once the cap reaches the carrying capacity, the cap shall stabilize at that level and subsection (k) shall govern. The cap for the first full year of operation shall be the initial cap established under Section 12(c).
+
+(c) Scientific carrying capacity anchor. The cap for each substance shall not exceed the scientifically assessed assimilative capacity of the trust Property for that substance. The assimilative capacity is the maximum quantity of the substance that the trust Property can receive without causing Quantifiable Harm to Beneficiaries or to the beneficial integrity of trust Property. The assimilative capacity shall be determined by an independent scientific assessment prepared by a certifier accredited under Ordinary Statute 3010. The certifier shall be selected by the Fiscal Council from the roster of accredited certifiers. The certifier shall not be affiliated with the trust, with the Board, with any Person that holds or that seeks Use Rights, or with the government.
+
+(d) Binding rule. The cap for each year shall be determined as follows. While the current cap exceeds the carrying capacity assessed under subsection (c), the cap shall decline under subsection (b) toward the carrying capacity. The cap shall not be set above the trajectory value calculated under subsection (b). The cap shall not be set below the carrying capacity. The cap shall not decline by more than five percent from the cap of the preceding year, except where subsection (i) establishes a lower carrying capacity and the Board publishes a finding that a steeper decline is necessary to reach the carrying capacity within a reasonable period. In that case, the maximum annual decline shall not exceed ten percent. Once the cap has reached the carrying capacity, the cap shall equal the carrying capacity and subsection (k) shall govern. Where no assimilative capacity assessment has been completed for a substance, the trajectory under subsection (b) alone shall govern until an assessment is completed.
+
+(e) Annual stability bound. The cap in any year shall not exceed one hundred ten percent of the cap of the preceding year. This bound prevents disruptive cap increases while permitting upward adjustment where a scientific reassessment under subsection (i) establishes a higher carrying capacity. The downward adjustment permitted under subsection (d) provides the corresponding protection against disruptive cap decreases.
+
+(f) Ministerial application. The Board shall calculate the cap for each year by applying the formula in this Section. The Board shall publish the calculation, the trajectory, the assimilative capacity assessment, the resulting cap, and the phase that applies under subsection (d) not less than ninety days before the start of the year to which the cap applies.
+
+(g) Pre-adoption challenge. Any Beneficiary may challenge the proposed cap in the Constitutional Court before the cap takes effect. The court may enjoin a cap that violates any provision of this Section. The court may order the Board to recalculate the cap in accordance with this Section.
+
+(h) No cap increase for revenue. The Board shall not increase the cap above the level determined by this Section for the purpose of increasing trust revenue, for the purpose of reducing the price of Use Rights, or for the purpose of benefiting any Person, sector, or industry. Any such increase is void and is a breach of fiduciary duty enforceable under Section 8(e).
+
+(i) Scientific assessment cycle. An assimilative capacity assessment under subsection (c) shall be completed for each substance not less than once every five years. The assessment shall be published in full. The raw data, the methodology, and the assumptions shall be published alongside the assessment. Any Person may submit comments on the assessment within sixty days of publication. The certifier shall publish a response to all material comments before the assessment is finalized. Where a reassessment establishes a lower carrying capacity, the cap shall adjust downward under subsection (b) from the new difference. Where a reassessment establishes a higher carrying capacity, the cap may adjust upward by not more than five percent per year until the new carrying capacity is reached. A carrying capacity assessment that relies on data or on methodology funded by any Person that holds or that seeks Use Rights shall be flagged as such in the published assessment. Where an assessment is so flagged, the Board shall apply a rebuttable presumption that the assessment is biased toward a higher carrying capacity. The presumption may be overcome by independent verification of the flagged data or methodology by a second certifier selected by the Fiscal Council.
+
+(j) Verified removal credits. Where a sector faces technological infeasibility in eliminating residual emissions at the carrying capacity level, a facility in that sector may offset its emissions through verified removal credits. A verified removal credit represents one unit of the substance removed from trust Property by a method approved under this subsection. Removal methods shall be certified by a certifier accredited under Ordinary Statute 3010. The certifier shall verify that the removal is additional, permanent, and measurable. Removal credits shall be registered on the same public registry as Use Rights under Section 7(d). A facility may surrender removal credits in place of Use Rights on a one-for-one basis, subject to the volume limit in this subsection. A facility may satisfy not more than fifteen percent of its annual obligation through removal credits. The Board shall set the percentage by sector on the basis of the technological feasibility of direct emission reduction for that sector, not to exceed fifteen percent. Removal credits do not increase the cap. The total volume of removal credits surrendered in any year shall be published in the trust registry. The trust shall not issue removal credits for activities funded by the trust under Section 9(c)(ii).
+
+(k) Steady state operation. Once the cap has reached the carrying capacity for a substance under subsection (d), the following rules apply. The cap shall remain at the carrying capacity until a reassessment under subsection (i) changes the carrying capacity. The mandatory annual decline under subsection (b) ceases. Where a reassessment under subsection (i) establishes a lower carrying capacity, the mandatory decline under subsection (b) shall reactivate and shall continue until the cap equals the new carrying capacity, after which this subsection shall again govern. Where a reassessment under subsection (i) establishes a higher carrying capacity, the cap may adjust upward under the terms of subsection (i) without reactivating the mandatory decline. The Board shall publish an annual statement confirming that the cap equals the carrying capacity and identifying the scientific basis. Any Beneficiary may challenge the steady state cap in the Constitutional Court on the ground that the carrying capacity assessment is outdated or was prepared in violation of this Section. Use Rights continue to be allocated under Section 7B and auctioned under Section 7. Trading, banking, and enforcement under Sections 7, 7B, and 10 are unaffected.
+
+(l) Essential industry transitional permit pool. The Board shall reserve not more than five percent of the annual cap as a transitional permit pool for facilities in sectors that demonstrate, on the basis of a report by a certifier accredited under Ordinary Statute 3010, that no technologically feasible alternative exists for reducing their residual emissions to the carrying capacity level. A facility applying for transitional permits shall submit a binding deployment plan with specific milestones and a completion date not exceeding ten years. Transitional permits are valid for one year and may be renewed only upon demonstration of progress against the deployment plan. The Board shall publish each application, each deployment plan, and each renewal decision. No facility shall receive transitional permits for more than fifteen consecutive years. This pool does not increase the cap. Transitional permits are drawn from the cap already established under this Section.
+
+### Section 7B: Benchmark-Based Allocation
+
+(a) Purpose. This Section rewards facilities that achieve lower emissions intensity per unit of output than their sector peers. Efficient facilities shall receive a surplus of Use Rights that they may sell. Inefficient facilities shall receive fewer Use Rights than they require and shall reduce emissions or shall buy additional Use Rights.
+
+(b) Sector benchmarks. For each sector that consumes Use Rights, the trust shall establish a sector benchmark intensity for each regulated substance. The benchmark intensity shall be expressed as a quantity of the substance per unit of verified output for that sector.
+
+(c) Benchmark formula. The sector benchmark shall be set at the upper quartile of verified facility performance within the sector. The upper quartile means the emissions intensity of the facility at the twenty-fifth percentile from the cleanest end of the distribution of all facilities in the sector. Where fewer than twenty facilities operate in a sector, the benchmark shall be set at the median intensity. The benchmark shall be recalculated every three years from verified facility data.
+
+(d) Allocation by benchmark. After the expiration of Baseline Use Rights under Section 6(d), a facility that operates in a sector for which a benchmark has been established shall receive an annual allocation of Use Rights calculated as follows. The allocation shall equal the verified output of the facility multiplied by the sector benchmark intensity. The allocation shall be made free of charge from the portion of the annual cap not reserved for auction under subsection (e).
+
+(e) Auction and benchmark split. The annual cap for each substance, after reserving any transitional permit pool under Section 7A(l), shall be divided into two portions. The benchmark allocation portion shall comprise seventy percent of the remaining cap for the first ten years after the expiration of Baseline Use Rights. The benchmark allocation portion shall decline by five percentage points every three years thereafter. The remainder shall be auctioned under Section 7. The portion allocated by benchmark shall never fall below thirty percent of the remaining cap.
+
+(f) Surplus and deficit. A facility whose actual emissions per unit of output are below the sector benchmark shall receive more Use Rights than it requires for its actual emissions. The surplus is the property of the facility and may be sold, leased, banked, or bequeathed under Section 7(d) and Section 7(e). A facility whose actual emissions per unit of output exceed the sector benchmark shall receive fewer Use Rights than it requires. The deficit shall be covered by purchase of Use Rights at auction or from other holders, or by reduction of emissions.
+
+(g) New entrants. A facility that commences operation after the effective date of this Section shall receive an allocation under this Section based on its verified output in its first full year of operation. A facility that has not yet completed a full year of operation shall receive a provisional allocation based on its design capacity multiplied by the sector benchmark. The provisional allocation shall be trued up after the first full year of verified output.
+
+(h) Output verification. Verified output under this Section shall be certified by a certifier accredited under Ordinary Statute 3010. The certifier shall not be affiliated with the facility. The cost of certification shall be borne by the facility. Falsification of output data is fraud under Ordinary Statute 2004 and is obstruction of justice under Organic Statute 701.
+
+(i) No benchmark manipulation. The benchmark under this Section shall be derived solely from verified facility data by the formula in subsection (c). The Board shall not negotiate benchmarks with any Person, sector, or industry association. The Board shall not adjust benchmarks except by recalculating the formula from new verified data every three years. Any deviation from the formula is void.
+
+(j) Relationship to auctions. Use Rights allocated under this Section and Use Rights purchased at auction under Section 7 are identical in all respects. Both are tradeable, bankable, and enforceable under this Act. The sole difference is the mechanism of initial allocation.
+
+### Section 8: Board of Trustees
+
+(a) Composition. Each trust shall be governed by a Board of seven Trustees. Trustees shall be appointed by the National Council from a shortlist prepared by an independent nominating committee. The nominating committee shall consist of one judge of the Constitutional Court, one dean of a faculty of law or of environmental science appointed by the universities, and one Citizen selected by sortition under Organic Statute 708.
+
+(b) Qualifications. A Trustee shall be an Adult Citizen of good standing. A Trustee shall have demonstrated expertise in fiduciary management, in environmental science, in economics, or in law. No Person who has been employed by, has owned a material interest in, or has received material compensation from an entity that holds or that seeks Use Rights may serve as a Trustee within five years of that relationship.
+
+(c) Term. A Trustee shall serve a single term of nine years. No Trustee may be reappointed. A vacancy shall be filled for the remainder of the term only.
+
+(d) Removal. A Trustee may be removed only for cause by the Constitutional Court on application of the National Council. Cause means gross misconduct, sustained incapacity, or violation of fiduciary duty.
+
+(e) Fiduciary duty. Trustees owe the Beneficiaries a fiduciary duty of loyalty, of prudence, and of impartiality across present and future generations. The duty is enforceable by any Beneficiary through an action in the Constitutional Court.
+
+(f) Compensation. Trustees shall be compensated at a rate fixed by the Fiscal Council. Compensation shall not depend on trust revenue, on the volume of Use Rights issued, or on the outcome of any enforcement action.
+
+### Section 9: Trust Revenue and Distribution
+
+(a) Revenue. Trust revenue consists of (i) the proceeds of Use Right auctions, (ii) damages recovered in enforcement actions, (iii) interest on trust assets, and (iv) gifts and bequests.
+
+(b) Distribution. Not less than seventy five percent of trust revenue in each fiscal year shall be distributed as a per-capita dividend to Beneficiaries. The dividend shall be paid annually.
+
+(c) Trust expense. The remainder of trust revenue shall be applied to (i) the costs of trust administration and of enforcement, (ii) the acquisition of conservation easements and of restoration projects, (iii) scientific monitoring of trust Property, and (iv) a reserve fund not to exceed twenty percent of annual revenue.
+
+(d) No government use. Trust revenue shall not be transferred to the general revenue of the government, shall not be used to fund general government expenditure, and shall not be pledged as security for government borrowing.
+
+### Section 10: Trespass and Enforcement
+
+(a) Trespass. A Person who, without a Use Right authorizing the discharge, emits or discharges a substance into trust Property commits a trespass against the trust and against each Beneficiary.
+
+(b) Strict liability. Liability for trespass against trust Property is strict. The trust need not prove negligence, intent, or fault. The trust shall prove the occurrence of the discharge, the presence of the substance in trust Property, and the absence of a valid Use Right authorizing the discharge.
+
+(c) Damages. Damages for trespass against trust Property shall be the greater of (i) the cost of restoration of Trust Property to its condition prior to the trespass, and (ii) the market value of the Use Right that would have been required to authorize the discharge, multiplied by three.
+
+(d) Injunction. The court shall enjoin further trespass upon a showing of ongoing or threatened discharge without a Use Right.
+
+(e) Cumulative trespass. Where the same substance is discharged by multiple Persons, each Person is liable for the full trespass, subject to contribution from other trespassers. The trust shall not be required to attribute specific quantities to specific trespassers where scientific preponderance of the evidence establishes that the group as a whole caused the trespass.
+
+### Section 11: Relationship to Existing Environmental Law
+
+(a) Greenhouse gases. The Atmospheric Trust is the Property owner for the purposes of Ordinary Statute 6011. Emission allowances issued under Ordinary Statute 6011 are Use Rights within the meaning of this Act. Auction revenue under Ordinary Statute 6011 shall be administered by the Atmospheric Trust in accordance with Section 9 of this Act.
+
+(b) Other atmospheric pollutants. Substances regulated under Ordinary Statute 6005, under Ordinary Statute 6006, and under Ordinary Statute 6008 that enter Atmospheric Trust Property are subject to this Act.
+
+(c) Marine discharges. Discharges into Marine Commons Trust Property are subject to this Act in addition to Ordinary Statute 6007 and Ordinary Statute 6006.
+
+(d) Annex 11 tort remedies. The tort remedies established in Annex 11 remain available to any Person who suffers personal harm from environmental trespass. A recovery under this Act does not displace a recovery under Annex 11. A recovery under Annex 11 does not displace a recovery under this Act.
+
+(e) No preemption. This Act does not preempt tort liability under Constitution, Article 1, or under Annex 11. Compliance with this Act and with the conditions of a Use Right does not constitute a defense to a tort action where the actual harm caused exceeds the authorized level.
+
+### Section 12: Initial Implementation
+
+(a) Initial trustees. The initial Boards of Trustees shall be appointed within one hundred twenty days of the effective date of this Act.
+
+(b) Initial shortlists. The nominating committee shall publish shortlists within sixty days of the effective date of this Act.
+
+(c) Initial cap. The Atmospheric Trust shall publish the initial cap on Use Rights for greenhouse gases within twelve months of the effective date of this Act. The initial cap shall not exceed ninety percent of the verified total national emissions for the year preceding the effective date. This initial cap is the starting point for the declining trajectory formula in Section 7A. The annual cap for each subsequent year shall be calculated under Section 7A.
+
+(d) Marine use inventory. The Marine Commons Trust shall publish an inventory of existing marine rights within twelve months of the effective date of this Act. The inventory shall identify rights held under Ordinary Statutes 6001, 6002, 6007, 6004, and 7005.
+
+### Section 13: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall pay particular attention to the following matters. First, the integrity and the independence of the trusts. Second, the effectiveness of trust enforcement. Third, the adequacy of the per-capita dividend distribution. Fourth, the integrity of the homesteading allocation and of the auction process. The National Council shall publish a review report.
+
+---
+
+## Statute 6015: Nuclear Operations Liability and Assurance Act
+
+### Section 1: Purpose and Trigger
+
+(a) This Act establishes a strict liability regime, financial assurance requirements, and trust funding obligations for the operators of nuclear installations. This Act applies only if a referendum authorizes the nuclear generation of Electricity under Ordinary Statute 6012(10)(b). If no such referendum is held, or if the referendum fails, this Act has no practical operation.
+
+(b) No limitation. This Act establishes no financial cap on liability for harm from nuclear installations. No other provision of this framework may be construed to impose such a cap.
+
+### Section 2: Definitions
+
+In this Act:
+
+(a) "Nuclear Installation" means (i) a nuclear fission reactor of any type used for the generation of Electricity or for research, (ii) a facility for the enrichment of uranium or for the reprocessing of spent nuclear fuel, and (iii) a facility for the storage, conditioning, or disposal of high-activity radioactive waste generated by an installation described in clause (i) or in clause (ii).
+
+(b) "Operator" means the Person holding the legal right to operate a Nuclear Installation. The Operator shall be a single identified Person.
+
+(c) "Nuclear Incident" means any occurrence at a Nuclear Installation that causes or that threatens to cause a discharge of radioactive material capable of producing harm.
+
+(d) "Affected Person" means any Person who suffers harm to Person, to Property, to livelihood, or to environment as a result of a Nuclear Incident or as a result of radioactive waste from a Nuclear Installation.
+
+(e) "Spent Fuel" means nuclear fuel that has been irradiated in a nuclear reactor and that has been permanently removed from the reactor.
+
+(f) "Decommissioning" means the process of permanently shutting down a Nuclear Installation, removing its fuel, dismantling its structures, and restoring its site.
+
+### Section 3: Strict and Unlimited Liability
+
+(a) Liability of the Operator. The Operator of a Nuclear Installation is strictly liable for all harm caused by a Nuclear Incident at that installation. Liability is strict. The Operator is liable regardless of intent, regardless of negligence, and regardless of precaution.
+
+(b) Scope of harm. The harm for which the Operator is liable includes (i) personal injury and death, (ii) property damage and loss of use, (iii) economic loss, including the loss of income from a business unable to operate as a result of the Nuclear Incident, (iv) environmental restoration, including restoration of soil, of water, of flora, and of fauna, and (v) the cost of medical monitoring of populations exposed to a credible risk of latent disease.
+
+(c) No cap. The liability of the Operator under this Section is unlimited. No judgment against the Operator shall be reduced on the ground that the judgment exceeds the financial assurance maintained under Section 4. The Operator remains personally liable for the unsatisfied portion of any judgment.
+
+(d) No exclusion. The Operator may not exclude from liability any category of harm, any type of damage, any geographic area, or any period of time. The Operator may not exclude harm that becomes manifest after a long latency period.
+
+(e) Channeling of Operator liability. The Operator is the principal Person liable for harm from a Nuclear Incident. A Person harmed may elect to sue the Operator alone. A Person harmed retains the right to sue any other Person whose negligence, whose fraud, or whose defective product caused or contributed to the Nuclear Incident. This subsection does not limit the liability of any Person other than the Operator for its own negligence, for its own fraud, or for its own defective product.
+
+### Section 4: Financial Assurance
+
+(a) Layered assurance. The Operator shall maintain financial assurance in layers before the commencement of operation and continuously thereafter.
+
+(b) Layer one, primary insurance. Layer one is primary insurance obtained from an insurer admitted under Ordinary Statute 4004. Layer one shall be in an amount not less than the verified estimated maximum harm per Nuclear Installation per Nuclear Incident, as assessed by a certifier accredited under Ordinary Statute 3010. The assessment shall consider population density within the precautionary planning zone, prevailing property values within that zone, the cost of long-term medical monitoring of exposed populations, and the cost of environmental restoration of contaminated land and water. The assessment shall be updated every twenty-four months.
+
+(c) Layer two, mutual pool. Layer two is participation in a mutual insurance pool composed of all Operators of Nuclear Installations in the Republic. Each Operator shall contribute to the pool in proportion to the thermal capacity of its installations. The pool shall hold assets not less than two and one half times the aggregate verified estimated maximum harm across all Nuclear Installations in the Republic, as assessed under subsection (b). No Operator may commence operation until the pool meets this threshold.
+
+(d) Layer three, retained assets. Layer three is the unencumbered assets of the Operator and of its ultimate parent corporation. Layer three shall be not less than one and one half times the verified estimated maximum harm per Nuclear Installation, as assessed under subsection (b). The Operator shall maintain a letter of credit, a surety bond, or a parent corporation guarantee in this amount, in a form acceptable to the Fiscal Council.
+
+(e) Sufficiency review. The Fiscal Council shall review the sufficiency of each layer every twelve months. The Fiscal Council may require an increase in any layer on the basis of the cost of living, the construction cost index, and the loss experience of nuclear installations in other jurisdictions.
+
+(f) No corporate veil. The financial assurance under this Section is the joint and several obligation of the Operator, of every corporation that controls the Operator, and of every corporation under common control with the Operator. The corporate form shall not be used to limit or to shield liability under this Act.
+
+(g) Pre-operation compliance. No Nuclear Installation may commence operation, may load fuel, or may be connected to the Transmission System until the Fiscal Council certifies that the financial assurance under this Section is in place.
+
+### Section 5: Decommissioning Trust
+
+(a) Establishment. An Operator shall establish a Decommissioning Trust before the commencement of construction of a Nuclear Installation. The trust shall be a separate legal entity.
+
+(b) Independent trustee. The trustee shall be independent of the Operator and of every corporation that controls the Operator. The trustee shall be a trust company admitted under Ordinary Statute 3007.
+
+(c) Funding schedule. The Operator shall fund the Decommissioning Trust according to the following schedule. By the date of first operation, the trust shall hold not less than ten percent of the verified estimated decommissioning cost. By the midpoint of the design life of the installation, the trust shall hold not less than fifty percent of the verified estimated decommissioning cost. By the end of the design life of the installation, the trust shall hold not less than one hundred percent of the verified estimated decommissioning cost.
+
+(d) Cost estimate. The verified estimated decommissioning cost shall be prepared by an independent assessor accredited under Ordinary Statute 3010. The estimate shall be reviewed every twenty four months. The estimate shall be expressed in current monetary terms and shall be updated to reflect changes in the construction cost index, in regulatory requirements, and in decommissioning technology.
+
+(e) Segregation. Trust assets shall be segregated from the assets of the Operator. Trust assets may not be pledged as security for the obligations of the Operator. Trust assets may not be transferred to the Operator except to pay for decommissioning work actually performed.
+
+(f) Use. Trust assets shall be used exclusively for the decommissioning of the Nuclear Installation for which the trust was established. Any surplus after decommissioning shall be returned to the contributing Operator, subject to the satisfaction of all claims under Section 3.
+
+### Section 6: National Spent Fuel and Radioactive Waste Trust
+
+(a) National trust. The National Spent Fuel and Radioactive Waste Trust is hereby established as a body corporate. The trust shall receive, store, condition, and dispose of Spent Fuel and high-activity radioactive waste generated by Nuclear Installations in the Republic.
+
+(b) Per-megawatt-hour surcharge. An Operator shall contribute to the National Spent Fuel and Radioactive Waste Trust a surcharge per megawatt-hour of Electricity generated by each Nuclear Installation. The surcharge shall be set by the Fiscal Council. The surcharge shall be sufficient to fund (i) the construction and operation of a geological repository, (ii) the operation of interim storage facilities, (iii) the long-term monitoring of disposed waste, and (iv) the cost of remediation of any future repository failure.
+
+(c) Title transfer. When Spent Fuel is accepted by the trust, title to the Spent Fuel transfers from the Operator to the trust. The trust assumes responsibility for the long-term management of the Spent Fuel. The Operator remains liable for harm caused by the Spent Fuel prior to the transfer of title and for harm caused by defects in the Spent Fuel that existed at the time of the transfer.
+
+(d) Perpetuity. The trust shall be maintained in perpetuity, or for so long as Spent Fuel and high-activity radioactive waste in its custody presents a risk of harm, whichever period is longer.
+
+(e) No liability discharge. The transfer of Spent Fuel to the trust does not discharge the Operator from any liability under Section 3 in respect of that Spent Fuel. The trust and the Operator are jointly and severally liable for harm caused by Spent Fuel after the transfer of title. The trust may seek contribution from the Operator in respect of harm caused by defects in the Spent Fuel that existed at the time of the transfer.
+
+### Section 7: Limitation Periods
+
+(a) Personal injury. A claim for personal injury or for death caused by a Nuclear Incident or by exposure to radioactive material from a Nuclear Installation may be brought at any time within forty years of the date on which the claimant first knew, or reasonably should have known, that the claimant had suffered harm caused by the Nuclear Installation.
+
+(b) Minors. A claim by a Person who was under the age of eighteen at the time of the harm may be brought at any time before the claimant reaches the age of sixty.
+
+(c) Property and environmental harm. A claim for property damage or for environmental harm may be brought at any time within forty years of the discovery of the harm.
+
+(d) Waste and latent harm. A claim for harm caused by Spent Fuel or by radioactive waste may be brought at any time. No limitation period applies. The cause of action accrues anew on each discovery of harm.
+
+(e) No extinguishment. No limitation period, no rule based on the passage of time alone, and no rule based on the delay of the claimant shall extinguish a claim under this Act before judgment.
+
+### Section 8: Mandatory Disclosure and Incident Reporting
+
+(a) Immediate disclosure. An Operator shall disclose every Nuclear Incident, every unplanned release of radioactive material, every emergency shutdown, and every breach of safety limits to the Fiscal Council, to the local authority in whose territory the installation is located, and to the public, within twenty four hours of the occurrence.
+
+(b) Public registry. The Operator shall maintain a public registry of (i) all reported Nuclear Incidents and unplanned releases, (ii) all enforcement actions against the Operator, (iii) all financial assurance documents and trust account balances, (iv) all decommissioning cost estimates and updates, and (v) all Spent Fuel transfers to the National Spent Fuel and Radioactive Waste Trust.
+
+(c) Whistleblower protection. An employee, a contractor, or a former employee of an Operator who reports a safety concern in good faith to the Fiscal Council, to a law enforcement officer, or to the public is protected under Organic Statute 701 on public integrity and under Ordinary Statute 2001 on civil procedure.
+
+(d) Penalty for non-disclosure. An Operator who fails to disclose under subsection (a), who falsifies a record under subsection (b), or who retaliates against a whistleblower under subsection (c), is liable on conviction to a fine not exceeding four thousand times the Median Annual National Income as defined in Organic Statute 702(24) per violation, or to imprisonment for a term not exceeding fifteen years, or to both.
+
+### Section 9: Emergency Preparedness and Precautionary Evacuation
+
+(a) Emergency plan. An Operator shall maintain an emergency response plan, updated annually, that provides for the evacuation of populations within the precautionary planning zone established for the installation.
+
+(b) Precautionary planning zone. The precautionary planning zone for a Nuclear Installation shall extend to a radius of not less than thirty kilometers from the installation. The radius may be enlarged by the Fiscal Council on the basis of population density, of meteorological conditions, and of emergency response capacity.
+
+(c) Evacuation compensation. An Operator shall compensate any Person who incurs evacuation costs, lost income, or property damage as a result of a precautionary evacuation ordered in response to a Nuclear Incident at the installation, regardless of whether the Nuclear Incident ultimately causes a release of radioactive material.
+
+(d) No recovery. The Operator may not recover evacuation compensation from any Person who was ordered to evacuate.
+
+### Section 10: Relationship to Other Law
+
+(a) Referendum required. The nuclear generation of Electricity is prohibited unless approved by a mandatory referendum under Ordinary Statute 6012(10)(b). This Act does not authorize, does not encourage, and does not facilitate the nuclear generation of Electricity. This Act applies only in the event that the referendum is held and succeeds.
+
+(b) Other environmental law. A Nuclear Installation is subject to all applicable environmental law, including Ordinary Statutes 6001 through 6014. A Nuclear Installation is subject to the Atmospheric Trust under Ordinary Statute 6014 in respect of thermal and non-radiological emissions.
+
+(c) Insurance law. Insurance products required under this Act shall be regulated under Ordinary Statute 4004.
+
+(d) Trust law. Trusts established under this Act shall be administered in accordance with the law of trusts and with Ordinary Statute 3007 where applicable.
+
+(e) No substitution. The financial assurance under Section 4, the Decommissioning Trust under Section 5, and the National Spent Fuel and Radioactive Waste Trust under Section 6 do not substitute for, and do not limit, the personal liability of the Operator under Section 3.
+
+### Section 11: Review
+
+This Act shall be reviewed by the National Council not later than five years after the referendum that activates it. The review shall pay particular attention to the following matters. First, the adequacy of the financial assurance layers. Second, the funding status of each Decommissioning Trust. Third, the funding status of the National Spent Fuel and Radioactive Waste Trust. Fourth, the integrity of mandatory disclosure and of the public registry. Fifth, the cost and the adequacy of precautionary evacuation compensation. The National Council shall publish a review report.
+
+---
+
+## Statute 6016: Cumulative and Ambient Harm Standards Act
+
+### Section 1: Purpose
+
+(a) This Act implements the relaxed trigger conditions established in Annex 11(8) and in Annex 11(11). This Act provides the procedural and the evidentiary framework for actions based on cumulative harm, on population level harm, and on ambient harm.
+
+(b) No new cause of action. This Act creates no new cause of action. The causes of action are established in Annex 11, in Constitution, Article 1, and in Ordinary Statute 6014. This Act specifies the evidence that may be used to meet the existing causes of action.
+
+### Section 2: Definitions
+
+In this Act:
+
+(a) "Cumulative harm" means harm caused by the aggregate effect of multiple sources of the same category of pollutant or of stressor on the same receptor population or ecosystem.
+
+(b) "Ambient harm" means harm caused by exposure to a pollutant that has accumulated in air, in water, in soil, or in biota above a level that causes Quantifiable Harm.
+
+(c) "Population level harm indicator" means a statistical measure that shows, with at least ninety five percent confidence, that a defined population suffers a higher rate of disease, of death, of ecological damage, or of economic loss than an unexposed comparison population.
+
+(d) "Exposure zone" means a geographic area defined by monitoring data, by dispersion modeling, or by hydrological modeling in which a population is exposed to a pollutant above a level associated with Quantifiable Harm.
+
+(e) "Exposure cohort" means a group of Persons identified by common exposure to a pollutant, by residence or by employment in an Exposure Zone, by consumption of affected water or of affected food, or by medical records indicating biomonitoring results above a defined threshold.
+
+(f) "Statistical inference" means the use of epidemiological, of toxicological, or of ecological studies to estimate the probability that a category of activity caused a category of harm in a defined population.
+
+### Section 3: Evidence in Cumulative Harm Actions
+
+(a) Permitted evidence. In any action for cumulative harm, for ambient harm, or for population level harm, the following evidence may be admitted. (i) Peer reviewed epidemiological studies. (ii) Peer reviewed toxicological studies, including animal studies where human studies are not available. (iii) Peer reviewed ecological studies. (iv) Statistical analyses of monitoring data, including trend analyses and regression analyses. (v) Expert testimony that synthesizes the foregoing. (vi) Dispersion modeling, hydrological modeling, and fate and transport modeling.
+
+(b) Burden of proof. The plaintiff shall establish cumulative harm by scientific preponderance of the evidence. Scientific preponderance of the evidence means that the plaintiff's evidence establishes that more probably than not the category of activity of the defendants caused the harm alleged. Absolute certainty is not required.
+
+(c) Causation. Where multiple sources contribute to a cumulative pollutant load, a defendant is liable if the contribution of the defendant is not negligibly small. A defendant may escape liability only by proving that the contribution of the defendant is less than one tenth of one percent of the total pollutant concentration at the point of harm.
+
+(d) Market share liability. Where the plaintiff cannot identify the specific source of the harm but can identify the category of activity that caused the harm, each defendant in that category is liable in proportion to the market share of the defendant in the relevant activity in the relevant market and time period.
+
+### Section 4: Class Actions for Ambient and Population Harm
+
+(a) Class certification. A class action for cumulative harm, for ambient harm, or for population level harm may be certified under Ordinary Statute 3003 where (i) the class is so numerous that joinder of all members is impracticable, (ii) there are questions of law or of fact common to the class, (iii) the claims or the defenses of the representative parties are typical of the claims or the defenses of the class, and (iv) the representative parties will fairly and adequately protect the interests of the class.
+
+(b) Common proof. The plaintiff may satisfy the commonality requirement by demonstrating that the alleged harm can be proved by evidence common to the class, including monitoring data, modeling, statistical inference, and exposure reconstruction.
+
+(c) Class definition by zone or cohort. A class may be defined by reference to an Exposure Zone, to an Exposure Cohort, or to both. The class definition need not name each member individually.
+
+(d) Distribution of recovery. A class recovery shall be distributed to class members according to a verified exposure or harm gradient. Members with higher exposure or greater harm receive a larger share. Members with lower exposure or lesser harm receive a smaller share. The distribution plan shall be approved by the court.
+
+(e) Residual distribution. Where distribution to individual class members is not practicable after reasonable efforts, residual recovery shall be distributed to a non-profit organization that serves the affected population or that advances the environmental remediation of the affected area. The organization may not be a government agency.
+
+### Section 5: Uniform Emissions Fee Procedure
+
+(a) Petition. Five thousand Citizens may petition the National Council to establish a uniform emissions fee under Annex 11(8), item 6, for a category of activity alleged to cause cumulative harm.
+
+(b) Scientific review. Within ninety days of receiving a petition under subsection (a), the Scientific Authority established under Ordinary Statute 6001(5) shall publish a scientific assessment of the petition. The assessment shall determine whether the trigger conditions in Annex 11(8), item 6 are met.
+
+(c) National Council action. Within one hundred eighty days of the publication of the scientific assessment, the National Council shall vote on whether to establish a uniform emissions fee for the category of activity. A fee is established by ordinary statute in accordance with Constitution, Article 7.
+
+(d) Calibration. The fee shall be calibrated to the estimated marginal damage per unit of emission. The estimate shall be prepared by an independent assessor accredited under Ordinary Statute 3010. The estimate shall be updated every five years.
+
+(e) Revenue distribution. Revenue from the fee shall be distributed as a per-capita dividend to all residents of the Republic, with a multiplier for residents of an Exposure Zone and for members of an Exposure Cohort that exceeds the average exposure by more than one standard deviation.
+
+(f) Sunset. A uniform emissions fee established under this Section shall expire ten years after its effective date. The National Council may renew the fee by ordinary statute on the basis of a fresh scientific assessment.
+
+### Section 6: Relationship to Other Law
+
+(a) Trust remedies. The Atmospheric Trust and the Marine Commons Trust established under Ordinary Statute 6014 are Persons for the purposes of this Act. A trust may bring an action under this Act to recover for trespass against trust Property.
+
+(b) No preemption. This Act does not preempt tort remedies under Annex 11, under Constitution, Article 1, or under any other provision of law.
+
+(c) Burden of proof. In any action under this Act, the plaintiff bears the burden of proving each element of the claim by a preponderance of the evidence. The plaintiff need not prove that the specific conduct of the specific defendant caused the specific harm to the specific plaintiff where the cumulative harm framework of Section 3 applies.
+
+### Section 7: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall pay particular attention to the following matters. First, the frequency and the outcomes of cumulative harm actions. Second, the operation of the class certification framework in Section 4. Third, the operation of the uniform emissions fee procedure in Section 5. Fourth, the integrity of the scientific evidence standards. The National Council shall publish a review report.
+
+---
+
+## Statute 6017: Transboundary Pollution Remedies Act
+
+### Section 1: Purpose
+
+(a) This Act establishes remedies for harm caused by pollution that crosses the borders of the Republic. The Act implements the principle that pollution is trespass regardless of where the pollution originated. The Act gives Persons harmed by transboundary pollution access to the courts of the Republic. The Act provides for the reciprocal enforcement of foreign environmental judgments. The Act provides a framework for the resolution of disputes between the Republic and other states.
+
+(b) Foundation. This Act rests on the non-aggression principle established in Constitution, Article 1. Pollution that crosses a border is no less trespass than pollution that crosses a fence. The Act closes the standing gap that prevents Persons from pursuing cross-border polluters.
+
+### Section 2: Definitions
+
+In this Act:
+
+(a) "Transboundary pollution" means any emission, discharge, or release of a substance that originates outside the territory of the Republic and that enters the territory of the Republic, or that originates within the territory of the Republic and that enters the territory of another state.
+
+(b) "Foreign Polluter" means a Person, including a natural person, a corporation, a partnership, a state-owned enterprise, or any other entity, whose activity causes or contributes to transboundary pollution that enters the territory of the Republic.
+
+(c) "Foreign Environmental Judgment" means a final judgment of a court of another state that awards damages, that grants an injunction, or that orders restitution for harm caused by pollution.
+
+(d) "Reciprocating State" means a state that, by treaty with the Republic or by the domestic law of that state, enforces environmental judgments of the courts of the Republic on terms substantially equivalent to those in Section 4.
+
+(e) "State-Owned Enterprise" means an entity owned or controlled by a state, including a government department, a state corporation, a state-controlled utility, and an entity that exercises delegated governmental authority.
+
+### Section 3: Standing for Transboundary Harm
+
+(a) Standing. A Person who suffers Quantifiable Harm in the territory of the Republic from transboundary pollution may bring an action in tort against the Foreign Polluter in any court of the Republic with jurisdiction over the matter.
+
+(b) Personal jurisdiction. A court of the Republic has personal jurisdiction over a Foreign Polluter where one or more of the following jurisdictional bases exist.
+
+1. Domestic presence. The Foreign Polluter maintains a place of business, a subsidiary, a branch, or a representative office in the Republic, or owns real Property in the Republic.
+
+2. Domestic assets. The Foreign Polluter holds assets in the Republic, including bank accounts, movable Property, intellectual Property rights registered in the Republic, or accounts receivable from Persons in the Republic.
+
+3. Domestic market access. The Foreign Polluter sells goods or provides services in the Republic, whether directly or through a distributor, an agent, or an affiliate, and the annual value of such sales or services exceeds one hundred times the Median Annual National Income as defined in Organic Statute 702(24).
+
+4. Treaty-based jurisdiction. The Republic has a treaty with the state in which the Foreign Polluter is incorporated or has its principal place of business that provides for the recognition and enforcement of environmental judgments, and the treaty establishes a basis for jurisdiction over transboundary pollution claims.
+
+5. Consent. The Foreign Polluter has agreed to the jurisdiction of the courts of the Republic by contract, by submission to jurisdiction in a pending action, or by designation of an agent for service of process in the Republic.
+
+6. Domestic contribution. The Foreign Polluter caused or contributed to the transboundary pollution through an act or through an omission that occurred in part within the territory of the Republic, including the transport, the storage, or the handling of polluting substances within the Republic.
+
+Personal jurisdiction does not exist solely on the basis that pollution originating abroad entered the territory of the Republic. Personal jurisdiction requires at least one of the jurisdictional bases in paragraphs 1 through 6.
+
+(c) Strict liability. A Foreign Polluter is strictly liable for Quantifiable Harm caused by transboundary pollution originating from the activity of the Foreign Polluter. Liability is strict regardless of intent, regardless of negligence, and regardless of the law of the place where the activity occurred.
+
+(d) Choice of law. The court shall apply the law of the Republic to a claim under this Section. The court shall not apply the law of the place where the pollution originated. The law of the Republic includes Constitution, Article 1, Annex 11, Ordinary Statutes 6001 through 6016, and the common law of tort as adopted in the Republic.
+
+(e) Damages. Damages available under this Section include (i) compensation for personal injury and for death, (ii) compensation for property damage and for loss of use, (iii) compensation for economic loss, (iv) restoration of affected Property and ecosystems, (v) injunction against further pollution, and (vi) punitive damages up to three times compensatory damages where the Foreign Polluter acted with willfulness or with reckless indifference to the harm.
+
+(f) Forum. An action under this Section may be brought in the Administrative Court or in any court of general jurisdiction. The plaintiff may elect the forum.
+
+(g) Market access environmental clearance. A Foreign Polluter against whom an action under this Section is pending, or against whom a final judgment remains unsatisfied, is subject to the following restrictions on market access to the Republic.
+
+1. Refusal of authorization. No organ of the government shall issue, renew, or transfer any authorization, license, permit, concession, franchise, or registration required to conduct business in the Republic to the Foreign Polluter, to a subsidiary of the Foreign Polluter, or to an affiliate under common control with the Foreign Polluter, until the action is resolved or the judgment is satisfied.
+
+2. Public registry. The Fiscal Council shall maintain a public registry of pending actions and of unsatisfied judgments under this Section. The registry shall identify the Foreign Polluter, the nature of the claim, the court, the date of filing, and the status of the action. The registry shall be freely accessible to the public.
+
+3. Existing operations. Where the Foreign Polluter, a subsidiary, or an affiliate under common control already holds an authorization, license, permit, concession, franchise, or registration in the Republic at the time an action is filed, the authorization shall remain in effect until the action is resolved, but may not be renewed, expanded, or transferred until resolution.
+
+4. Petition to enforce. Any Person may petition the Fiscal Council to refuse, to revoke, or to decline to renew an authorization on the basis of an entry in the registry. The Fiscal Council shall rule on the petition within thirty days. A refusal to act by the Fiscal Council is appealable to the Administrative Court.
+
+5. Exceptions. The restrictions in this subsection do not apply to authorizations necessary to prevent an imminent threat to public health or to public safety in the Republic, or to authorizations necessary for the Foreign Polluter to participate in the defense of the action or to satisfy the judgment.
+
+(h) Treaty-based alternative. Where a treaty between the Republic and the state of origin of the Foreign Polluter provides a dispute resolution mechanism for transboundary pollution, the plaintiff may elect to pursue either the treaty mechanism or an action under this Section. The election does not preclude parallel proceedings where the treaty permits parallel proceedings.
+
+### Section 4: Recognition and Enforcement of Foreign Environmental Judgments
+
+(a) Recognition. A Foreign Environmental Judgment is recognized and is enforceable in the courts of the Republic if (i) the judgment is final, (ii) the judgment was rendered by a court of competent jurisdiction under the law of the rendering state, (iii) the defendant was given reasonable notice and a fair opportunity to be heard, (iv) the judgment is not inconsistent with a final judgment of a court of the Republic, (v) recognition is not contrary to the public policy of the Republic, and (vi) the rendering state is a Reciprocating State or the Republic has a treaty with the rendering state providing for the recognition of judgments.
+
+(b) Procedure. An action to recognize a Foreign Environmental Judgment is brought in the Administrative Court. The applicant shall file a certified copy of the judgment and a translation into the official language of the Republic. The court shall grant recognition within sixty days unless the respondent establishes a ground for non-recognition under subsection (a).
+
+(c) Enforcement. A Foreign Environmental Judgment recognized under this Section is enforced in the same manner as a judgment of a court of the Republic. The judgment creditor may seek execution against any asset of the judgment debtor located in the territory of the Republic, including bank accounts, real Property, movable Property, and intellectual Property.
+
+(d) No reciprocity requirement where a treaty applies. Where the Republic has a treaty with the rendering state providing for the recognition of environmental judgments, no separate showing of reciprocity is required.
+
+(e) Public policy exception. Recognition may be refused only where recognition would manifestly conflict with a fundamental principle of the law of the Republic. A difference in substantive law, in procedural law, or in the measure of damages does not, by itself, constitute a manifest conflict.
+
+### Section 4A: Exclusion of Goods from Listed Transboundary Polluting Facilities
+
+(a) Purpose. This Section provides a remedy that does not depend on personal jurisdiction over the Foreign Polluter under Section 3(b). It operates through the border authority of the Republic. It is a defensive measure, not a penalty. It imposes no liability on any Person.
+
+(b) Listing. The National Council, on the application of the Atmospheric Trust, the Marine Commons Trust, or any Person harmed by transboundary pollution, may list a foreign facility where a certifier accredited under Ordinary Statute 3010 finds, on the basis of verifiable evidence, that the activity of the facility causes transboundary pollution entering the territory of the Republic that causes or threatens Quantifiable Harm. The listing shall identify the facility, the substance, the finding, and the evidence relied upon.
+
+(c) Effect of listing. Goods produced, in whole or in material part, at a listed facility shall be refused entry at the border of the Republic. Refusal of entry is not confiscation. The importer may redirect the goods, may return them to the supplier, or may abandon them. The Republic shall not take title to refused goods except upon abandonment.
+
+(d) Notice. The list shall be published. The National Council shall use reasonable efforts to notify the operator of the listed facility and any known importer. The notice shall state the basis for the listing and the means of delisting under subsection (e).
+
+(e) Delisting. A listing shall be removed where the operator of the facility establishes any of the following. First, the pollution has ceased and will not recur. Second, the operator has submitted to the jurisdiction of the courts of the Republic under Section 3(b) and has satisfied any judgment or has agreed to a compliance schedule approved by the court. Third, the certifier finding is reversed on review under subsection (f).
+
+(f) Judicial review. Any Person, including the operator of the listed facility and any importer, may challenge a listing or a refusal to delist in the Administrative Court. The court shall set aside a listing that is unsupported by the evidence, that is arbitrary, or that is being used for a purpose other than preventing transboundary pollution.
+
+(g) No liability for the importer. No importer commits an offense by reason of importing goods that are later refused entry under this Section. The importer retains all civil remedies against the foreign supplier for breach of contract, for breach of warranty, or for misrepresentation as to the origin or the environmental status of the goods.
+
+(h) Relationship to other remedies. This Section does not affect any remedy under Section 3, Section 5, Section 6, or any treaty. A listing under this Section may be maintained concurrently with any other proceeding.
+
+### Section 5: Sovereign Immunity of Foreign States and of State-Owned Enterprises
+
+(a) No immunity for commercial activity. A foreign state and a State-Owned Enterprise of a foreign state are not immune from the jurisdiction of the courts of the Republic in respect of harm caused by transboundary pollution that arises from a commercial activity of the foreign state or of the State-Owned Enterprise. The waiver of immunity under this Section does not dispense with the requirement of personal jurisdiction under Section 3(b). A foreign state or State-Owned Enterprise that lacks a jurisdictional basis under Section 3(b) is not subject to the courts of the Republic, regardless of the immunity waivers in this Section.
+
+(b) Commercial activity defined. Commercial activity means an activity that a private Person may engage in, including the operation of a power plant, of a factory, of a mine, of an oil refinery, of a chemical facility, of a waste facility, of an agricultural operation, or of a transport operation. The fact that a public purpose is also served does not change the commercial character of the activity.
+
+(c) No immunity for territorial tort. A foreign state is not immune from the jurisdiction of the courts of the Republic in respect of harm caused by an act occurring in the territory of the Republic. Transboundary pollution that enters the territory of the Republic and that causes harm in the territory of the Republic is an act occurring in the territory of the Republic.
+
+(d) Execution. Execution against the assets of a foreign state or of a State-Owned Enterprise located in the territory of the Republic is permitted against assets used for a commercial activity. Execution against assets used for a sovereign purpose, including diplomatic premises, military equipment, and central bank reserves, is not permitted.
+
+(e) No immunity for the Republic. The Republic waives its own immunity from the jurisdiction of the courts of any Reciprocating State in respect of claims based on transboundary pollution originating in the Republic, on the same terms as in this Section.
+
+### Section 6: State-to-State Dispute Resolution
+
+(a) Diplomatic channels. Where a dispute arises between the Republic and another state concerning transboundary pollution, the states shall first seek resolution through diplomatic channels.
+
+(b) Arbitration. Where diplomatic channels do not resolve the dispute within twelve months, either state may submit the dispute to arbitration under the rules of the Permanent Court of Arbitration, under the rules of the International Centre for Settlement of Investment Disputes where applicable, or under any other rules agreed by the states.
+
+(c) Applicable law. The arbitral tribunal shall apply (i) the treaty in force between the states, where one exists, (ii) the customary international law of state responsibility for transboundary harm, (iii) the law of the Republic, including Annex 11, in respect of harm caused to Persons and to Property in the Republic, and (iv) the principles of the non-aggression principle framework.
+
+(d) Award. An arbitral award shall be final and binding on the states. The award may include (i) a finding of responsibility, (ii) compensation for harm caused to the Republic and to Persons within the Republic, (iii) restoration of affected ecosystems, (iv) injunction against further pollution, and (v) periodic review of compliance.
+
+(e) Domestic enforcement. An award against the Republic shall be enforced in the courts of the Republic in accordance with the law governing the recognition of arbitral awards. An award in favor of the Republic may be enforced in the courts of the respondent state in accordance with the law of that state.
+
+### Section 7: Notice and Consultation
+
+(a) Notification. A Person who becomes aware of transboundary pollution that causes or that threatens to cause Quantifiable Harm in the territory of the Republic shall notify the National Council. The National Council shall notify the state of origin of the pollution within thirty days.
+
+(b) Consultation. The National Council shall consult with the state of origin with a view to (i) identifying the source of the pollution, (ii) reducing or eliminating the pollution, (iii) arranging compensation for affected Persons, and (iv) preventing recurrence.
+
+(c) No preemption. The duty of notification and of consultation under this Section does not delay, does not bar, and does not limit a private action under Section 3 or under Section 4. A Person who notifies the National Council under subsection (a) may immediately bring a private action.
+
+### Section 8: Relationship to Other Law
+
+(a) Treaties. This Act implements, in part, the international conventions referenced in the treaties implementation guide concerning transboundary pollution, including the convention on long range transboundary air pollution and the convention on environmental impact assessment in a transboundary context.
+
+(b) Atmospheric Trust. Where transboundary pollution enters Atmospheric Trust Property under Ordinary Statute 6014, the Atmospheric Trust may bring an action under Section 3 of this Act as a Person harmed.
+
+(c) Marine Commons Trust. Where transboundary pollution enters Marine Commons Trust Property under Ordinary Statute 6014, the Marine Commons Trust may bring an action under Section 3 of this Act as a Person harmed.
+
+(d) Domestic tort law. The tort remedies established in Annex 11 and in Constitution, Article 1 remain available for transboundary pollution on the same terms as for domestic pollution.
+
+(e) No subtraction. Nothing in this Act reduces the rights of any Person to seek remedies under any other provision of the law of the Republic or under any treaty in force.
+
+### Section 9: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall pay particular attention to the following matters. First, the number and the outcomes of actions under Section 3. Second, the operation of the Foreign Environmental Judgment recognition framework in Section 4. Third, the operation of the sovereign immunity exceptions in Section 5. Fourth, any state-to-state arbitrations conducted under Section 6. Fifth, the adequacy of notification and of consultation under Section 7. The National Council shall publish a review report.
+
+---
+
+## Statute 6018: Payment for Ecosystem Services Act
+
+### Section 1: Purpose and Principles
+
+(a) This Act establishes a Payment for Ecosystem Services framework. The framework pays landowners directly for verified conservation outcomes on their Property. The framework is voluntary. No landowner shall be compelled to participate.
+
+(b) Market mechanism. The framework operates through contracts between landowners and the Ecosystem Services Fund. The terms are set by mutual agreement within the rate ranges published under Section 4. The framework does not create a regulatory agency. It creates a market for conservation outcomes.
+
+(c) Relationship to existing mechanisms. This Act supplements, and does not replace, the conservation easement mechanism in Ordinary Statute 6001(13), the wetland mitigation banking mechanism in Ordinary Statute 6002(5), and the carbon sequestration Property rights in Ordinary Statute 6003(7).
+
+### Section 2: Definitions
+
+In this Act:
+
+(a) "Ecosystem Service" means a verified ecological outcome that provides Quantifiable Harm prevention or Quantifiable benefit to Persons other than the landowner. Ecosystem Services include carbon sequestration, watershed protection, biodiversity habitat maintenance, soil conservation, and natural flood attenuation.
+
+(b) "Ecosystem Services Fund" means the fund established under Section 6.
+
+(c) "Service Provider" means a landowner who has entered into an Ecosystem Services Contract.
+
+(d) "Ecosystem Services Contract" means a written agreement between a landowner and the Ecosystem Services Fund under which the landowner commits to maintain or to enhance specified Ecosystem Services on designated Property in exchange for periodic payments.
+
+(e) "Verified Conservation Outcome" means a measurable ecological result confirmed by a certifier accredited under Ordinary Statute 3010.
+
+### Section 3: Eligible Ecosystem Services
+
+(a) The Scientific Authority shall publish and periodically update a list of eligible Ecosystem Services with objective, measurable verification standards for each. The list shall include the following minimum categories.
+
+1. Forest conservation. Maintenance of existing forest cover on land identified as at risk of deforestation. Verification by satellite imagery analysis confirmed by ground survey.
+2. Reforestation. Establishment of new forest cover on previously deforested land. Verification by survival count after three years.
+3. Watershed protection. Maintenance or restoration of riparian buffers, wetlands, and aquifer recharge areas. Verification by water quality monitoring and flow measurement.
+4. Biodiversity habitat. Maintenance or restoration of habitat for species listed under Ordinary Statute 6001(10). Verification by species population survey.
+5. Soil carbon sequestration. Adoption of agricultural practices that increase soil organic carbon. Verification by soil sampling and analysis.
+6. Natural flood attenuation. Maintenance or restoration of natural flood plains and upstream water retention. Verification by hydrological modeling confirmed by flow monitoring.
+
+(b) The Scientific Authority shall assign each category a baseline rate per unit of verified outcome per year. The rate shall reflect the estimated marginal value of the Ecosystem Service to Persons other than the landowner.
+
+(c) The Scientific Authority shall publish risk based targeting data identifying geographic areas where the Ecosystem Service is most at risk of loss without intervention. Contracts in high risk areas shall receive a premium payment of not less than twenty percent above the baseline rate.
+
+### Section 4: Contracts and Payments
+
+(a) Contract terms. An Ecosystem Services Contract shall specify the following. First, the Property subject to the contract. Second, the Ecosystem Services to be maintained or enhanced. Third, the verification methodology and schedule. Fourth, the payment amount and schedule. Fifth, the contract duration, not less than five years and not more than twenty years. Sixth, the consequences of breach, including repayment of payments received for unverified outcomes.
+
+(b) Full enrollment. Where a contract covers forest conservation or biodiversity habitat, the contract shall require enrollment of all forest or habitat land on the Property, not only the land at lowest risk. This condition prevents the selection of only low threat parcels that would have been conserved without payment.
+
+(c) Payment schedule. Payments shall be made annually upon verification of the conservation outcome. No payment shall be made in advance of verification. Where verification confirms that the outcome exceeds the contract target, the landowner shall receive a bonus payment equal to twenty percent of the excess value. Where verification confirms that the outcome falls short of the contract target, the payment shall be reduced proportionally.
+
+(d) Contract transfer. An Ecosystem Services Contract runs with the land. A successor owner is bound by the contract for its remaining term. A landowner who sells Property subject to a contract shall disclose the contract to the buyer before sale.
+
+### Section 5: Verification and Monitoring
+
+(a) Independent verification. Verification of conservation outcomes shall be performed by certifiers accredited under Ordinary Statute 3010. The certifier shall not be affiliated with the landowner or with the Scientific Authority. The cost of verification shall be borne by the Ecosystem Services Fund.
+
+(b) Verification methods. Verification shall use objective, measurable indicators appropriate to the Ecosystem Service. The Scientific Authority shall publish verification protocols for each eligible category.
+
+(c) Public registry. All contracts, verification reports, and payment records shall be published in a public registry maintained by the Fiscal Council. The registry shall be accessible without charge.
+
+(d) Audit. The Audit Office shall conduct an annual audit of a random sample of not less than five percent of active contracts. The audit shall verify the accuracy of the conservation outcome reports. Where the audit identifies a material discrepancy, the Ecosystem Services Fund shall recover payments for the unverified portion and shall not enter into new contracts with the affected landowner for three years.
+
+### Section 6: Ecosystem Services Fund
+
+(a) Establishment. The Ecosystem Services Fund is hereby established as a ring fenced revolving fund administered by the Fiscal Council. The Fund shall not be an organ of the government. The National Council may not appropriate Fund assets.
+
+(b) Revenue. Fund revenue consists of the following sources. First, not less than five percent of the annual revenue of the Atmospheric Trust under Ordinary Statute 6014(9). Second, not less than five percent of the annual revenue of the Marine Commons Trust under Ordinary Statute 6014(9). Third, wildlife use permit fees under Ordinary Statute 6001(15). Fourth, voluntary contributions from Persons, from corporations, and from international organizations. Fifth, interest on Fund assets.
+
+(c) Distribution. Not less than eighty five percent of Fund revenue in each fiscal year shall be distributed as payments to Service Providers under Section 4. The remainder shall be applied to the costs of verification, of audit, of registry maintenance, and of a reserve fund not to exceed twenty percent of annual revenue.
+
+(d) No government use. Fund revenue shall not be transferred to the general revenue of the government, shall not be used to fund general government expenditure, and shall not be pledged as security for government borrowing.
+
+### Section 7: Relationship to Other Law
+
+(a) No double payment. A landowner may not receive payment under this Act and payment under a conservation easement tax rebate under Ordinary Statute 6001(13) for the same Ecosystem Service on the same land. The landowner shall elect one mechanism.
+
+(b) Relationship to carbon credits. A landowner who receives payment for carbon sequestration under this Act may not also sell carbon credits under Ordinary Statute 6003(7) for the same sequestration. The landowner shall elect one mechanism.
+
+(c) No preemption of tort liability. This Act does not preempt liability under Annex 11, under Constitution, Article 1, or under any other provision of law for harm caused by the landowner's activity.
+
+### Section 8: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall assess the following. First, the number and area of active contracts. Second, the verified conservation outcomes achieved. Third, the cost effectiveness of payments compared to regulatory alternatives. Fourth, the adequacy of verification and audit procedures. Fifth, the performance of risk based targeting. The National Council shall publish a review report.
+
+---
+
+## Statute 6019: Wildlife Trust Act
+
+### Section 1: Purpose and Principles
+
+(a) This Act establishes the Wildlife Trust as a Property holding entity. The Trust holds beneficial title to migratory wildlife species and to endangered species listed under Ordinary Statute 6001(10). The Trust holds title in trust for the benefit of present and future Citizens. This Act cures the unowned commons problem identified in Annex 11(6) for wildlife species of concern.
+
+(b) Trust mechanism. The trust mechanism extends Property rights and the non-aggression principle to wildlife resources that cannot be reduced to individual title. The Trust holds legal title as trustee. Citizens hold beneficial title. Beneficial title confers standing to enforce the trust against harm.
+
+(c) Relationship to Ordinary Statute 6001. This Act does not replace the wildlife management framework in Ordinary Statute 6001. Hunting, fishing, catch share fisheries, community conservancies, and sustainable use permits continue to operate under Ordinary Statute 6001. The Trust supplements that framework by creating a Property owner with standing to sue for harm to trust wildlife.
+
+(d) No new regulatory power. This Act creates no centralized wildlife regulatory agency. It creates no command and control authority. It creates a Property owner where Annex 11(6) identified a gap. The Property owner enforces its rights through the same tort remedies available to any other Property owner under Annex 11.
+
+### Section 2: Definitions
+
+In this Act:
+
+(a) "Wildlife Trust" means the trust established under Section 3.
+
+(b) "Trust Wildlife" means migratory wildlife species that cross international borders or that range across multiple regions within the Republic, and endangered species listed under Ordinary Statute 6001(10). Trust Wildlife does not include domesticated animals, captive bred animals held under permit under Ordinary Statute 6001, or invasive species designated under Ordinary Statute 6001(8).
+
+(c) "Beneficiary" means every Citizen of the Republic, every Adult lawfully resident in the Republic, and every future generation of Citizens and residents represented by a guardian appointed under Section 4(f).
+
+(d) "Trustee" means a member of the Board of Trustees of the Wildlife Trust, appointed under Section 5.
+
+(e) "Harm to Trust Wildlife" means any killing, injury, taking, harassment, habitat destruction, or other act that causes Quantifiable Harm to a population of Trust Wildlife. Harm includes indirect harm through pollution, through habitat degradation, or through introduction of invasive species that threaten Trust Wildlife populations.
+
+### Section 3: Trust Established
+
+(a) Establishment. The Wildlife Trust is hereby established as a body corporate with perpetual succession. The Trust may sue and may be sued in its own name. The Trust may hold Property, may enter contracts, and may receive gifts and bequests.
+
+(b) Trust Property. The Wildlife Trust holds beneficial title to Trust Wildlife populations within the territory of the Republic, within the exclusive economic zone, and within the continental shelf of the Republic. The Trust does not hold title to individual specimens lawfully taken under permit under Ordinary Statute 6001. The Trust holds a beneficial conservancy interest in the habitat on which Trust Wildlife populations depend. This interest confers standing to prevent destruction of habitat that causes Harm to Trust Wildlife. This interest does not confer possessory title to land and does not displace the title of the owner of the land.
+
+(c) No government ownership. The Wildlife Trust is not an organ of the government. The National Council may not direct the trustees, may not veto trust actions, and may not appropriate trust assets. Trust assets are not public funds within the meaning of Constitution, Article 6.
+
+(d) Purpose. The Wildlife Trust shall preserve viable populations of Trust Wildlife for the benefit of present and future Beneficiaries, shall enforce its Property rights against persons causing Harm to Trust Wildlife, and shall coordinate with the Scientific Authority under Ordinary Statute 6001(5) on population monitoring and recovery planning.
+
+### Section 4: Standing
+
+(a) Beneficiary standing. A Beneficiary has standing to bring an action in tort against any Person who causes Harm to Trust Wildlife. The Beneficiary may recover damages and may seek an injunction.
+
+(b) Standing under this Act does not require proof of personal harm distinct from the harm to the Trust Wildlife. The Beneficiary's interest as a beneficial owner is a sufficient injury in fact.
+
+(c) Trust standing. The Wildlife Trust has standing to bring an action in tort in its own name to recover for Harm to Trust Wildlife and to enjoin further harm.
+
+(d) Derivative standing. A Beneficiary may bring a derivative action on behalf of the Trust where the trustees have refused or have failed to act within ninety days of a written demand to do so.
+
+(e) Class actions. Where Harm to Trust Wildlife affects a class of Beneficiaries, a class action is permitted under the class certification requirements of Ordinary Statute 3003.
+
+(f) Future generation representation. In any action under this Act, the court may appoint a guardian to represent future Beneficiaries. The guardian shall advocate for the preservation of Trust Wildlife populations for future Beneficiaries.
+
+### Section 5: Board of Trustees
+
+(a) Composition. The Wildlife Trust shall be governed by a Board of seven Trustees. Five members shall be appointed by the National Council from candidates accredited by the National Accreditation Body. Two members shall be appointed by the Constitutional Court from candidates nominated by an independent scientific academy or by an international scientific body. The two Constitutional Court appointed members shall not be Citizens of the Republic.
+
+(b) Qualifications. A Trustee shall have demonstrated expertise in wildlife biology, in ecology, in conservation management, in fiduciary management, or in environmental law. No Person who has been employed by, has owned a material interest in, or has received material compensation from an entity whose activity may cause Harm to Trust Wildlife may serve as a Trustee within five years of that relationship.
+
+(c) Term. A Trustee shall serve a single term of nine years. No Trustee may be reappointed.
+
+(d) Removal. A Trustee may be removed only for cause by the Constitutional Court.
+
+(e) Fiduciary duty. Trustees owe the Beneficiaries a fiduciary duty of loyalty, of prudence, and of impartiality across present and future generations.
+
+(f) Compensation. Trustees shall be compensated at a rate fixed by the Fiscal Council. Compensation shall not depend on trust revenue, on the volume of enforcement actions, or on the outcome of any enforcement action.
+
+### Section 6: Trust Revenue and Distribution
+
+(a) Revenue. Trust revenue consists of the following sources. First, damages recovered in enforcement actions. Second, a portion of wildlife use permit fees under Ordinary Statute 6001(15) as determined by the National Council. Third, interest on trust assets. Fourth, gifts and bequests.
+
+(b) Distribution. Not less than fifty percent of trust revenue in each fiscal year shall be applied to Trust Wildlife population monitoring, to habitat restoration projects, and to recovery plan implementation under Ordinary Statute 6001(10). The remainder shall be applied to the costs of trust administration, of enforcement, and of a reserve fund not to exceed twenty percent of annual revenue.
+
+(c) No government use. Trust revenue shall not be transferred to the general revenue of the government.
+
+### Section 7: Enforcement
+
+(a) Strict liability. A Person who causes Harm to Trust Wildlife is strictly liable. Liability is strict regardless of intent, regardless of negligence, and regardless of precaution. The Trust shall prove the occurrence of the harm and the causal connection to the Person's activity. The Person shall raise any permit as an affirmative defense under subsection (d).
+
+(b) Damages. Damages for Harm to Trust Wildlife shall be the greater of the cost of restoration of the affected population to its condition prior to the harm, and the economic value of the Trust Wildlife population harmed multiplied by three.
+
+(c) Injunction. The court shall enjoin further harm upon a showing of ongoing or threatened activity likely to cause Harm to Trust Wildlife.
+
+(d) Relationship to Ordinary Statute 6001. A Person who holds a valid permit under Ordinary Statute 6001 and who acts in compliance with the permit conditions shall not be liable under this Section for harm within the scope of the permit. This subsection does not immunize a Person who exceeds permit conditions or who causes harm outside the scope of the permit.
+
+(e) Relationship to Ordinary Statute 6014. Where Harm to Trust Wildlife results from pollution entering Atmospheric Trust Property or Marine Commons Trust Property, the Atmospheric Trust or Marine Commons Trust may bring a concurrent action under Ordinary Statute 6014. A recovery under this Act does not displace a recovery under Ordinary Statute 6014.
+
+### Section 8: Relationship to Other Law
+
+(a) Annex 11(6) amended. The provision in Annex 11(6) that "Wildlife shall be regarded as an unowned natural resource" is superseded for Trust Wildlife species by this Act. Trust Wildlife species are Property held by the Wildlife Trust for the benefit of the Beneficiaries. Wildlife species not designated as Trust Wildlife remain unowned natural resources governed by Ordinary Statute 6001.
+
+(b) No preemption. This Act does not preempt tort liability under Constitution, Article 1, or under Annex 11. This Act does not preempt the criminal provisions of Ordinary Statute 6001(12) or Ordinary Statute 6001(14).
+
+(c) Coordination. The Wildlife Trust shall coordinate with the Scientific Authority under Ordinary Statute 6001(5) on all matters affecting Trust Wildlife populations, including quota setting, recovery planning, and habitat designation.
+
+### Section 9: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall assess the following. First, the population trends of Trust Wildlife species. Second, the number and outcomes of enforcement actions. Third, the adequacy of trust revenue. Fourth, the coordination between the Trust and the Scientific Authority. Fifth, whether additional species should be designated as Trust Wildlife. The National Council shall publish a review report.

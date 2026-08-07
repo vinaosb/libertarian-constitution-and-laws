@@ -242,9 +242,11 @@ The following matrix allocates each governmental function to the tier responsibl
 
 ### Section 6: Wildlife.
 
-1. Wildlife shall not receive standalone constitutional protection under this Annex. Wildlife shall be regarded as an unowned natural resource.
+1. Wildlife shall not receive standalone constitutional protection under this Annex. Wildlife shall be regarded as an unowned natural resource, except that wildlife species designated as Trust Wildlife under Ordinary Statute 6019 shall be Property held by the Wildlife Trust for the benefit of present and future Citizens.
 
 2. Hunting, fishing, and wildlife management shall be regulated by statute only, as a matter of resource management, and shall not be grounded in constitutional rights.
+
+3. Standing to bring a claim for harm to Trust Wildlife shall be governed by Ordinary Statute 6019. The Wildlife Trust may bring claims as a Property owner for harm to Trust Wildlife, and Citizens may bring claims as beneficiaries of the Trust.
 
 ### Section 7: Standing.
 
@@ -260,17 +262,19 @@ The following matrix allocates each governmental function to the tier responsibl
 
 2. Where pollution originates from multiple identifiable sources, all contributing sources shall bear shared liability. Each source is individually responsible for the full amount. A plaintiff shall bear the burden of proving personal harm. The plaintiff must also prove that the defendants' activities contributed to the pollutant causing the harm. A defendant may escape liability only by proving a negligibly small contribution. This means less than one-tenth of one percent of the total pollutant concentration at the point of harm.
 
-3. Scientific consensus may establish cumulative harm from multiple sources that cannot be individually attributed. In that case, the legislature may establish a uniform emissions fee. The fee shall apply to the category of activity producing the diffuse pollution. The fee shall be calibrated to the estimated marginal damage per unit of emission. Scientific evidence shall determine that damage. Revenue from the fee shall be distributed as a per-capita dividend to all residents. This makes the mechanism revenue-neutral.
+3. Where pollution originates from multiple identifiable sources and the harm is the cumulative result of all sources, all contributing sources shall bear shared liability. Each source is individually responsible for the full amount. A plaintiff shall bear the burden of proving personal harm. The plaintiff must also prove that the defendants' activities contributed to the cumulative pollutant load that caused the harm. A defendant may escape liability only by proving a negligibly small contribution. A negligibly small contribution means less than one tenth of one percent of the total pollutant concentration at the point of harm.
 
-4. The authority to establish a uniform emissions fee under subsection 3 of this Section shall be triggered only when all of the following conditions are met.
+4. Scientific preponderance of the evidence may establish cumulative harm from a category of activity. Scientific preponderance of the evidence means that more probably than not, on the basis of peer reviewed studies, of statistical inference, of expert testimony, and of monitoring data, the category of activity causes the harm alleged. Absolute certainty is not required. Published scientific consensus is sufficient but is not necessary. A robust body of peer reviewed evidence is sufficient on its own.
 
-   (a) Published scientific consensus establishes cumulative harm from the category of activity.
+5. The legislature may establish a uniform emissions fee applicable to a category of activity producing cumulative pollution. The fee shall be calibrated to the estimated marginal damage per unit of emission, as determined by the best available scientific evidence. Revenue from the fee shall be distributed as a per-capita dividend to all residents of the Republic, making the mechanism revenue neutral. The fee shall function as a price signal and shall not constitute command and control regulation.
 
-   (b) An identifiable harm threshold has been exceeded.
+6. The authority to establish a uniform emissions fee under item 5 of this Section is triggered when any one of the following conditions is met. (a) Scientific preponderance of the evidence establishes cumulative harm from the category of activity. (b) An identifiable harm threshold has been exceeded in a defined area, including a population level risk indicator such as a statistically significant elevation of disease incidence, of contaminant concentration in a human biomonitoring sample, or of ecological damage. (c) Individual source attribution is scientifically impracticable. Impracticable means that attribution is possible only at a cost that exceeds the harm sought to be remedied, or that attribution is possible only with a precision too low to support individual liability.
 
-   (c) Individual source attribution is scientifically impossible.
+7. Where individual victims cannot be identified but harm to a population can be established by statistical inference, the uniform emissions fee mechanism under items 5 and 6 of this Section shall apply exclusively. Revenue shall be distributed to the affected population on a per-capita basis.
 
-5. The uniform emissions fee shall function as a price signal. It shall not constitute command-and-control regulation.
+8. Where individual victims can be identified by registry, by residence in a defined exposure zone, or by membership in a defined exposure cohort, the strict liability regime under Section 11 shall apply. Class certification under Ordinary Statute 2002 shall be available without the need to identify each class member by name.
+
+9. Nothing in this Section requires the legislature to establish a uniform emissions fee. The legislature may instead rely on private tort remedies under this Annex, on trust enforcement under Ordinary Statute 6014, or on any combination of mechanisms.
 
 ### Section 9: Criminal Environmental Law.
 
@@ -298,7 +302,7 @@ The following matrix allocates each governmental function to the tier responsibl
 
 (b) Revenue from any such liability regime shall be distributed to affected Persons as compensation for Quantifiable Harm, not to the government.
 
-(c) The strict liability regime under this Section applies only where affected Persons are identifiable. Individualized compensation must also be practicable. Where victims cannot be individually identified, the uniform emissions fee mechanism under Section 8, items 3 through 5 shall apply exclusively. No operator shall be subjected to both mechanisms for the same emissions category. No operator shall be subjected to both mechanisms for the same time period.
+(c) The strict liability regime under this Section applies where affected Persons are identifiable, whether individually or by membership in a defined class. Individualized compensation must be practicable. Class-wide compensation, distributed according to a verified exposure or harm gradient, satisfies the requirement of individualized compensation. Where victims cannot be identified even by class membership, the uniform emissions fee mechanism under Section 8, items 5 through 9 shall apply exclusively. No Operator shall be subjected to both mechanisms for the same emissions category. No Operator shall be subjected to both mechanisms for the same time period.
 
 ---
 
