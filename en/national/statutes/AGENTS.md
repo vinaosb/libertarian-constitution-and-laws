@@ -1,6 +1,6 @@
 # en/national/statutes/
 
-Statutes of the national legal code. 89 statutes total: 19 organic (3-digit numbers 700 through 718) and 70 ordinary (4-digit numbers 1001 through 7999), grouped into 7 subject-organized volume files.
+Statutes of the national legal code. 98 statutes total: 19 organic (3-digit numbers 700 through 718) and 79 ordinary (4-digit numbers 1001 through 7999), grouped into 7 subject-organized volume files.
 
 ## Files
 
@@ -9,10 +9,10 @@ Statutes of the national legal code. 89 statutes total: 19 organic (3-digit numb
 | `01-constitutional-and-electoral.md` | Constitutional structure and elections | Organic 700-718, Ordinary 1002-1003 |
 | `02-criminal-civil-procedural.md` | Criminal and civil procedure | 2001-2007 |
 | `03-commercial-and-business.md` | Commerce, contracts, business formation | 3001-3013 |
-| `04-financial-regulation.md` | Banking, securities, insurance, telecommunications | 4001-4010 |
-| `05-social-law.md` | Family, education, healthcare, labor | 5001-5011 |
-| `06-environmental-and-natural-resources.md` | Environment, water, land use | 6001-6013 |
-| `07-property-transport-admin.md` | Property, transport, general administration | 1001, 6401, 7001-7014 |
+| `04-financial-regulation.md` | Banking, securities, insurance, telecommunications | 4001-4012 |
+| `05-social-law.md` | Family, education, healthcare, labor | 5001-5012 |
+| `06-environmental-and-natural-resources.md` | Environment, water, land use | 6001-6019 |
+| `07-property-transport-admin.md` | Property, transport, general administration | 1001, 6401, 7001-7007, 7010-7014 |
 | `README.md` | Index of all statutes by number | All ranges |
 
 ## The dual organizing principle (READ BEFORE PLACING A NEW STATUTE)

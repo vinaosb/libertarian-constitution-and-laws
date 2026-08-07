@@ -1,7 +1,7 @@
 # Financial Sector Licensing
 
 **Category**: financial-sector-licensing
-**Governing provisions**: Constitution, Article 5(9); Constitution, Article 6(8); Ordinary Statutes 4001-4010; Organic Statute 704
+**Governing provisions**: Constitution, Article 5(9); Constitution, Article 6(8); Ordinary Statutes 4001-4012; Organic Statute 704
 **Jurisdiction**: [TO BE DETERMINED BY ADOPTING COUNTRY]
 
 ## Purpose and scope
@@ -52,7 +52,7 @@ This section lists every constitutional article, annex section, organic statute,
 
 - Constitution, Article 5(9) (currency board and monetary system)
 - Constitution, Article 6(8) (freedom to issue private currency)
-- Ordinary Statutes 4001-4010 (financial regulation statutes including banking, securities, and insurance)
+- Ordinary Statutes 4001-4012 (financial regulation statutes including banking, securities, and insurance)
 - Organic Statute 704 (pension fund management)
 
 ## Completeness checklist

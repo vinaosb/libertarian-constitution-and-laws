@@ -54,7 +54,7 @@ For Tier 1 countries, this area takes effect on ratification. These countries ha
 5. Issue use-of-force orders to all police personnel. Train on the escalating continuum (Organic Statute 706, Section 25).
 6. Activate body-worn camera program. Set retention at one hundred eighty days for non-use-of-force incidents and three years for use-of-force incidents (Organic Statute 706, Section 25(d)).
 7. Establish police complaint intake with anonymous reporting option. Publish complaint statistics quarterly (Organic Statute 706, Section 26(c)).
-8. Publish the firearm disqualification registry. Link it to the national identity system (Ordinary Statute 2004, Section 12).
+8. Publish the firearm disqualification registry. Link it to the national identity system (Ordinary Statute 2004, Section 20).
 9. Require all police personnel to carry personal liability insurance (Organic Statute 706, Section 18(b)).
 
 ### First Year Actions
@@ -62,7 +62,7 @@ For Tier 1 countries, this area takes effect on ratification. These countries ha
 1. Establish quarterly police training cycle. Cover use-of-force, constitutional rights, and de-escalation (Organic Statute 706, Section 22).
 2. Publish the first annual Police Conduct Review Office report. Include complaint statistics, investigation outcomes, and policy recommendations (Organic Statute 706, Section 26(e)).
 3. Deploy digital evidence management system. Ensure chain of custody and secure storage (see software catalog for evidence management tools).
-4. Audit all existing sentences for compliance with the new sentencing limits. Release inmates whose sentences exceed the maximum (Constitution, Article 7(5); Ordinary Statute 2004, Section 10).
+4. Audit all existing sentences for compliance with the new sentencing limits. Release inmates whose sentences exceed the maximum (Constitution, Article 7(5); Ordinary Statute 2004, Section 18).
 5. Establish private prosecution process. Victims may bring criminal charges when the prosecutor declines (Organic Statute 701, Section 15).
 6. Review use-of-force patterns. Adjust training and policy based on data (Organic Statute 706, Section 25(e)).
 
@@ -71,18 +71,18 @@ For Tier 1 countries, this area takes effect on ratification. These countries ha
 - Every criminal offense must meet the three-element test: specific act, measurable Quantifiable Harm, and required mental state (Constitution, Article 7(2)).
 - Restitution to the victim is the primary sanction. Imprisonment is a sentence of last resort (Constitution, Article 7(5)).
 - Imprisonment is limited to armed offenses, violent offenses against the Person, large-scale property crimes, or willful failure to pay restitution after verified ability to pay (Constitution, Article 7(5)).
-- Maximum imprisonment for any offense is fifty years. Multiple offenses run concurrently, not consecutively (Ordinary Statute 2004, Section 10).
-- Community labor is the default sentence for property crimes where the offender cannot pay restitution (Ordinary Statute 2004, Section 8).
+- Maximum imprisonment for any offense is fifty years. Multiple offenses run concurrently, not consecutively (Ordinary Statute 2004, Section 18).
+- Community labor is the default sentence for property crimes where the offender cannot pay restitution (Ordinary Statute 2004, Section 15).
 - Wage or income garnishment for restitution may not exceed twenty-five percent of earnings (Ordinary Statute 2004, Section 7).
-- Public officials who commit crimes face an aggravator of fifty percent increased penalties (Ordinary Statute 2004, Section 9).
-- Offenses against the Person carry permanent loss of the right to bear arms (Ordinary Statute 2004, Section 12).
+- Public officials who commit crimes face an aggravator of fifty percent increased penalties (Ordinary Statute 2004, Section 17).
+- Offenses against the Person carry permanent loss of the right to bear arms (Ordinary Statute 2004, Section 20).
 - Police must report all use-of-force incidents within twenty-four hours. Body-worn camera footage must be retained for three years for these incidents (Organic Statute 706, Section 25(d)).
 - No military unit may be deployed for domestic law enforcement except under declared emergency with three-fifths legislative authorization (Constitution, Article 5(3)(b)).
 
 ### Common Pitfalls
 
 - Failing to enforce the three-element test for criminal offenses. Every law must specify an act, harm, and mental state. Vague laws that criminalize conduct without these elements are unconstitutional (Constitution, Article 7(2)).
-- Confusing the armed aggravator multiplier with sentence stacking. Armed offenses may double the maximum sentence for that offense. Multiple offense sentences run concurrently, not consecutively (Constitution, Article 7(3); Ordinary Statute 2004, Section 10).
+- Confusing the armed aggravator multiplier with sentence stacking. Armed offenses may double the maximum sentence for that offense. Multiple offense sentences run concurrently, not consecutively (Constitution, Article 7(3); Ordinary Statute 2004, Section 18).
 - Retaining civil asset forfeiture laws. The constitution requires criminal conviction before any property may be forfeited. Administrative forfeiture is prohibited (Migration Roadmap, Phase One).
 - Allowing qualified immunity for police. Officials bear personal liability for unlawful acts from day zero. No immunity applies (Constitution, Article 2(13)).
 - Deploying military units for routine law enforcement. This is prohibited except under declared emergency with three-fifths legislative authorization (Constitution, Article 5(3)(b)).
@@ -99,14 +99,14 @@ Tier 2 countries have basic civil registry and court infrastructure. They lack d
 4. Appoint the head of the Police Conduct Review Office through the Audit Office (Organic Statute 706, Section 26(a)).
 5. Issue use-of-force orders to all police personnel on paper. Train on the escalating continuum (Organic Statute 706, Section 25).
 6. Establish police complaint intake on paper. Allow anonymous reporting. Publish complaint statistics quarterly in the official gazette (Organic Statute 706, Section 26(c)).
-7. Publish the firearm disqualification registry on paper. Maintain the list in court records (Ordinary Statute 2004, Section 12).
+7. Publish the firearm disqualification registry on paper. Maintain the list in court records (Ordinary Statute 2004, Section 20).
 8. Require all police personnel to carry personal liability insurance (Organic Statute 706, Section 18(b)).
 
 ### Phased Build-Out (Year One to Year Five)
 
 1. Deploy body-worn camera program. Start with urban areas. Set retention at one hundred eighty days for non-use-of-force incidents and three years for use-of-force incidents (Organic Statute 706, Section 25(d)).
 2. Deploy digital evidence management system. Begin with electronic chain of custody logs. Move from paper evidence catalogs to digital databases (see software catalog for evidence management tools).
-3. Automate the firearm disqualification registry. Link it to the national identity system as it becomes available (Ordinary Statute 2004, Section 12).
+3. Automate the firearm disqualification registry. Link it to the national identity system as it becomes available (Ordinary Statute 2004, Section 20).
 4. Digitize Police Conduct Review Office records. Move complaint intake, investigation files, and reporting from paper to digital systems (Organic Statute 706, Section 26).
 5. Implement electronic case filing for courts. Start with criminal cases and expand to civil cases (Organic Statute 701).
 
@@ -135,7 +135,7 @@ Tier 3 countries lack a reliable civil registry or adequate institutional capaci
 5. Appoint the head of the Police Conduct Review Office through the interim audit authority (Organic Statute 706, Section 26(a)).
 6. Issue use-of-force orders to all police personnel on paper. Train on the escalating continuum with international assistance (Organic Statute 706, Section 25).
 7. Establish police complaint intake on paper. Allow anonymous reporting. Publish complaint statistics quarterly in the official gazette (Organic Statute 706, Section 26(c)).
-8. Publish the firearm disqualification registry on paper. Maintain the list in court records (Ordinary Statute 2004, Section 12).
+8. Publish the firearm disqualification registry on paper. Maintain the list in court records (Ordinary Statute 2004, Section 20).
 
 ### Capacity Building (Year Three to Year Ten)
 
@@ -179,7 +179,7 @@ Population density does not change criminal law or police rules. The constitutio
 
 ### Economic Base
 
-Countries with a low economic base face challenges in restitution enforcement. The constitutional sentencing framework ties imprisonment for property crimes to Quantifiable Harm exceeding five times the national median annual income. In low-income countries, this threshold may be low. Prisoners fund their own incarceration through mandatory labor. Restitution collection through wage garnishment may be limited where formal employment is scarce. The framework allows community labor as an alternative when monetary restitution is not feasible (Ordinary Statute 2004, Section 8). The rules themselves do not change, but their practical implementation must account for economic reality.
+Countries with a low economic base face challenges in restitution enforcement. The constitutional sentencing framework ties imprisonment for property crimes to Quantifiable Harm exceeding five times the national median annual income. In low-income countries, this threshold may be low. Prisoners fund their own incarceration through mandatory labor. Restitution collection through wage garnishment may be limited where formal employment is scarce. The framework allows community labor as an alternative when monetary restitution is not feasible (Ordinary Statute 2004, Section 15). The rules themselves do not change, but their practical implementation must account for economic reality.
 
 ### Legal Tradition
 

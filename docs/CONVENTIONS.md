@@ -52,3 +52,5 @@ Statutes are organized into numbered volumes by subject area. Each volume groups
 | 7001 to 7999 | Property, Transport, and General Administration | Property registration, transport, procurement, immigration, space, civil defense, and statistics |
 | 8000 to 8999 | Reserved | Reserved for future volumes |
 | 9000 to 9999 | Emergency | Emergency-only instruments, subject to strict sunset and renewal |
+
+> Cross-category placement, Statute 6401. Ordinary Statute 6401 (Network Infrastructure Interoperability and Open Access Act) is numbered in the 6001 to 6999 range but is placed in the property, transport, and administration volume (volume seven) and operates within the property and transport subject area. The placement is intentional. The Act concerns corridors, easements, covenants, slots, and access arrangements across multiple network infrastructure types, which are property and transport mechanisms. The 6401 number is retained to preserve cross-reference stability. For all purposes of volume placement and subject indexing, readers shall treat 6401 as a property and transport statute, even though its number falls in the environmental range.

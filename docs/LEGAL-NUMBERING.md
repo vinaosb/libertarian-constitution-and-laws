@@ -9,7 +9,7 @@ Each legal instrument has a number whose length indicates its position in the hi
 | Level | Digits | Range | Examples |
 |-------|--------|-------|----------|
 | Constitution | 1 or 2 | 1 to 13 | Article 5, Article 13 |
-| Constitution Annexes | 1 or 2 | 1 to 13 | Annex 2, Annex 10 |
+| Constitution Annexes | 1 or 2 | 1 to 14 | Annex 2, Annex 10 |
 | Treaties | 3 | 100 to 699 | Treaty 101, Treaty 215 |
 | Organic Statutes | 3 | 700 to 999 | Organic Statute 700, Organic Statute 714 |
 | Ordinary Statutes | 4 | 1001 to 7999 | Ordinary Statute 1001, Ordinary Statute 6821 |

@@ -1,7 +1,7 @@
 # [Document Title]
 
 **Category**: regulatory-compliance
-**Governing provisions**: environmental Annex; Ordinary Statutes 6001-6013; Ordinary Statute 7004; Ordinary Statute 3004; Ordinary Statute 4002
+**Governing provisions**: environmental Annex; Ordinary Statutes 6001-6019; Ordinary Statute 7004; Ordinary Statute 3004; Ordinary Statute 4002
 **Jurisdiction**: [TO BE DETERMINED BY ADOPTING COUNTRY]
 
 ## Purpose and scope
@@ -65,7 +65,7 @@
 ## Citations
 
 - Environmental Annex (environmental monitoring and compliance frameworks)
-- Ordinary Statute 6001 through Ordinary Statute 6013 (environmental and natural resource statutes)
+- Ordinary Statute 6001 through Ordinary Statute 6019 (environmental and natural resource statutes)
 - Ordinary Statute 3004 (data protection and digital services)
 - Ordinary Statute 4002 (customs and trade procedures)
 - Ordinary Statute 7004 (property, building, and land use)

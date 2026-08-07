@@ -11,12 +11,12 @@ Detailed legislative implementation of constitutional principles. Organized into
 - `01-constitutional-and-electoral.md`: 21 statutes (Organic 700-718, Ordinary 1002-1003). Constitutional procedures, electoral laws, political party regulation, elections finance, civil service, public integrity, defense, local authority formation, nuisance firewall.
 - `02-criminal-civil-procedural.md`: 7 statutes (2001-2007). Criminal code, civil procedure, evidence, judgment enforcement, notarial acts.
 - `03-commercial-and-business.md`: 13 statutes (3001-3013). Commercial law, business formation, contracts, bankruptcy, conformity assessment.
-- `04-financial-regulation.md`: 10 statutes (4001-4010). Banking, securities, insurance, telecommunications, customs, pharmaceuticals, postal services.
-- `05-social-law.md`: 11 statutes (5001-5011). Social welfare, labor standards, healthcare, education, food safety, housing, migration, asylum.
-- `06-environmental-and-natural-resources.md`: 13 statutes (6001-6013). Environmental protection, water rights, forestry, mining, chemicals, waste, coastal, agriculture, biosafety, protected areas, carbon, energy, animal welfare.
-- `07-property-transport-admin.md`: 14 statutes (1001, 6401, 7001-7014). Property registration, transport, defense, immigration, space, civil defense, statistics, extractive revenue, network infrastructure interoperability.
+- `04-financial-regulation.md`: 12 statutes (4001-4012). Banking, securities, insurance, telecommunications, customs, pharmaceuticals, postal services, non-bank credit intermediation, foreign judgments recognition and cross-border cooperation.
+- `05-social-law.md`: 12 statutes (5001-5012). Social welfare, labor standards, healthcare, education, food safety, housing, migration, asylum, juvenile justice.
+- `06-environmental-and-natural-resources.md`: 19 statutes (6001-6019). Environmental protection, water rights, forestry, mining, chemicals, waste, coastal, agriculture, biosafety, protected areas, carbon, energy, animal welfare, atmospheric and marine commons trust, nuclear liability, cumulative harm, transboundary pollution.
+- `07-property-transport-admin.md`: 14 statutes (1001, 6401, 7001-7007, 7010-7014). Property registration, transport, defense, immigration, space, civil defense, statistics, extractive revenue, network infrastructure interoperability.
 
-**Total: 89 statutes** (19 organic, 70 ordinary) covering all areas of national law.
+**Total: 98 statutes** (19 organic, 79 ordinary) covering all areas of national law.
 
 ## Cross-references
 
