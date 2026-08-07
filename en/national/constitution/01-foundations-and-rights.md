@@ -207,16 +207,39 @@ The operating costs of prison facilities shall be appropriated by the legislatur
 The legislature shall establish by statute the framework for prison labor.
 That framework shall include wage rates. It shall include working conditions. It shall include anti-competition safeguards. It shall include product restrictions. It shall include revenue distribution. It shall include graduated confinement levels.
 
-**(h) Prohibition of private prisons.** No private Person may own a confinement facility. The same applies to any private entity. The same applies to any private organization. This covers prisons. It covers jails. It covers detention facilities. It covers work camps. It covers any other facility used for confinement of Persons convicted of criminal offenses. No such facility may be operated by any private Person. The same applies to management. The same applies to administration. This applies to private entities. It applies to private organizations.
+**(h) Confinement facilities.** Confinement facilities are classified into three security tiers.
 
-All such facilities shall be owned, operated, managed, and administered exclusively by the state.
+Maximum-security facilities hold Persons convicted of violent offenses under Section 4 of the principal criminal statute, Persons sentenced to imprisonment for a term exceeding ten years, Persons sentenced to life imprisonment, Persons sentenced to death, and Persons found to have Dangerous Severe Personality Disorder. Maximum-security facilities shall be owned, operated, managed, and administered exclusively by the state. No private Person, private entity, or private organization may own, operate, manage, or administer a maximum-security facility.
 
-The legislature shall establish by statute the transition of any existing privately operated facility to state operation.
-The legislature shall also establish the criminal liability of any private Person or entity that enters into a contract for the operation of a confinement facility.
-The legislature shall further establish the procedures for ensuring that all state-operated facilities comply with the requirements of this Constitution.
+Medium-security and minimum-security facilities hold Persons convicted of non-violent offenses with sentences not exceeding ten years, Persons on work release, and Persons in pre-trial detention for non-violent offenses. Medium-security and minimum-security facilities shall be owned by the state. The state may grant concessions for the management and operation of medium-security and minimum-security facilities to private Persons, private entities, or private organizations, subject to all of the following conditions.
 
-This prohibition does not extend to contracts for medical, mental health, educational, or vocational services provided within a state-operated facility.
-However, the security, custody, and discipline of prisoners remain exclusively under state authority.
+1. Fixed-price concession. The concession fee shall be a fixed annual amount determined by competitive bidding. The fee shall not vary with the number of Persons confined. No payment shall be made on a per-person or per-day basis. This condition prevents the creation of a financial incentive for increased incarceration.
+
+2. State inspection. The state shall inspect each concessioned facility not less than once every ninety days without prior notice. The state shall also inspect immediately upon any report of a serious incident. The state shall publish inspection reports.
+
+3. Independent oversight board. An Independent Prison Oversight Board shall be established by statute. The Board shall consist of five members appointed by the Constitutional Court from candidates nominated by the Fiscal Council. No member may be affiliated with any concessionaire or with the state corrections administration. The Board shall audit each concessioned facility annually, shall receive and investigate complaints from inmates and staff, and shall publish its findings.
+
+4. Strict liability. A concessionaire is strictly liable for any Quantifiable Harm caused to any Person confined in the concessioned facility by an act or omission of the concessionaire, its staff, or its agents. Liability insurance in an amount determined by the Fiscal Council shall be maintained continuously.
+
+5. Incident reporting. The concessionaire shall report every incident involving physical injury to a confined Person, every use of force by staff, every escape, and every death, to the state and to the Independent Prison Oversight Board within twenty-four hours. Falsification of an incident report is a criminal offense.
+
+6. State revocation power. The state may revoke a concession and take immediate operational control of a facility without judicial process where the state determines that an imminent threat to the life or safety of confined Persons exists. The concessionaire may challenge the revocation before the Administrative Court within seventy-two hours.
+
+7. Judicial review of discipline. Every disciplinary action imposed on a confined Person by a concessionaire shall be subject to judicial review by the Administrative Court within seventy-two hours of imposition at the request of the confined Person.
+
+8. Classification independence. Security classification of each Person shall be determined by an independent classifier accredited under the national accreditation body. The concessionaire shall have no role in classification decisions. Classification shall be reviewed not less than once every six months. A confined Person may challenge classification before the Administrative Court.
+
+9. State capacity floor. The state shall maintain operational capacity for not less than fifty percent of the total inmate population in state-operated facilities at all times. The state shall not grant concessions for the confinement of more than fifty percent of the total inmate population.
+
+10. Public transparency. Every concession, every concessionaire, every inspection report, every incident report, every audit, and every disciplinary action shall be published in a public registry maintained by the state.
+
+11. Anti-corruption restriction. No concessionaire, no officer of a concessionaire, and no Person with a material financial interest in a concessionaire may make a political contribution, may lobby any member of the National Council, or may communicate with any judge regarding any matter related to confinement facilities, for the duration of the concession and for five years thereafter.
+
+12. Visitor access. Each concessioned facility shall permit visits by legal representatives of confined Persons, by family members, by accredited journalists, and by members of the Independent Prison Oversight Board, subject to reasonable security procedures. No facility may restrict visitor access as a disciplinary measure.
+
+Contracts for medical, mental health, educational, or vocational services provided within any confinement facility, whether state-operated or concessioned, are not subject to the restrictions of this subsection. However, the security, custody, and discipline of Persons confined remain exclusively under state authority in all facilities. In concessioned facilities, the state shall maintain a continuous presence of at least one state corrections officer per fifty confined Persons to exercise this authority.
+
+The legislature shall establish by statute the procedures for competitive bidding, for concession award, for the transition of any existing privately operated facility to compliance with this subsection, and for the criminal liability of any Person who violates the conditions of this subsection.
 
 **(i) Method of execution.** A sentence of death shall be carried out in accordance with procedures established by statute. The procedures must minimize suffering. They must preserve the dignity of the Person sentenced. The legislature shall prescribe the specific methods of execution authorized.
 
