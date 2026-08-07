@@ -26,7 +26,7 @@ A new statute number is dictated by its functional category. Its file placement 
 
 ## File naming
 
-Volume files use 2-digit subject prefixes (`01-` through `07-`). Statute numbers do NOT appear in filenames. The number is internal to the file as a section header: `### Statute 701: ...` or `### Statute 1001: ...`.
+Volume files use 2-digit subject prefixes (`01-` through `07-`). Statute numbers do NOT appear in filenames. The number is internal to the file as a section header: `### Organic Statute 701: ...` or `### Ordinary Statute 1001: ...`.
 
 ## Cross-reference format
 

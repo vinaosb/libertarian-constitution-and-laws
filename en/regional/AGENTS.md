@@ -34,7 +34,7 @@ Five hand-authored template statutes covering education delivery, healthcare del
 
 ## Cross-reference format
 
-- To regional legislation: `Regional Statute 01001(3)`.
+- To regional legislation: `Regional Ordinary Statute 01001(3)`.
 - To the charter: `Regional Charter, Section 4`.
 
 ## What lives elsewhere
