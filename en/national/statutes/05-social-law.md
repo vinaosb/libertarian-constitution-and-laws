@@ -5,7 +5,7 @@
 <!--
   Code Level: Statute
   Volume: 5
-  Statutes: 5001-5011
+  Statutes: 5001-5012
   Language: en
   File: en/national/statutes/05-social-law.md
   Source: statutes-draft.md (split)
@@ -89,6 +89,18 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 (e) A worker injured in the course of employment shall have the right to recover full compensation under subsection (b) without proving negligence. Proof of negligence remains relevant only to the recovery of punitive or enhanced damages where another statute expressly authorizes such damages.
 
+(f) Incident reporting to insurers. An employer shall report any workplace fatality, amputation, loss of an eye, or inpatient hospitalization of an employee to its workplace injury insurer within forty-eight hours of the employer becoming aware of the event. The report shall describe the date, time, location, nature of the event, and the number of employees affected. An employer that does not maintain workplace injury insurance shall report the same events to the Administrative Court within the same period. The Administrative Court shall maintain the report in a non-public registry accessible to accredited private safety certification bodies under Ordinary Statute 3010 and to insurers underwriting workplace injury coverage.
+
+(g) Injury and exposure records. Every employer shall maintain a record of each workplace injury that results in medical treatment beyond first aid, lost time from work exceeding one shift, or restricted work activity. The record shall include the date, the nature of the injury, the task being performed, and the equipment involved. The employer shall retain the record for seven years. The employer shall make the record available to its workplace injury insurer, to a private safety certification body accredited under Ordinary Statute 3010 upon the request of that body, and to the employee or the employee's authorized representative upon request.
+
+(h) Insurer inspection rights. A workplace injury insurer shall have the right, on reasonable advance notice of not less than seventy-two hours, to inspect any workplace covered by its policy during working hours. The inspection shall be limited to conditions relevant to the assessment and pricing of risk. An insurer that identifies a condition materially increasing the risk of injury may adjust the premium prospectively, may require the employer to adopt specified safety practices as a condition of continued coverage, or may decline to renew the policy on its expiration date. An employer that refuses a lawful inspection under this subsection shall forfeit the right to dispute a coverage denial based on inadequate risk assessment.
+
+(i) Private safety certification. An employer may obtain voluntary certification of its workplace safety practices from a private safety certification body accredited under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010). An employer holding a current safety certification shall be entitled to disclose that certification to insurers, and an insurer shall give weight to a current certification in setting premiums. No employer shall be required to obtain safety certification. No insurer shall be required to accept a particular certification as a basis for premium reduction.
+
+(j) Insurer coordination on systemic risk. Where workplace injury claims data compiled by two or more insurers indicates a pattern of avoidable injury in a specific industry or task, the insurers may jointly publish an advisory safety practice for that industry or task. The advisory shall be non-binding. No employer shall be required to adopt an advisory published under this subsection. An insurer may, however, offer a premium reduction to an employer that adopts and documents the advisory practice.
+
+(k) No expansion of government regulation. Nothing in this Section authorizes the government to prescribe specific workplace safety practices, equipment specifications, training curricula, or exposure limits. The government shall not conduct workplace safety inspections except in aid of a criminal investigation under Constitution, Article 7, or in aid of an Administrative Court proceeding under subsection (f). All safety standards shall remain set by the insurance market, industry associations, and voluntary certification bodies, consistent with subsection (d).
+
 ### Section 8: Employment Dispute Resolution
 
 (a) Private arbitration shall be the default forum for resolving disputes arising under employment contracts.
@@ -115,6 +127,22 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 (e) Genetic discrimination enforcement. A Person who suffers adverse employment action based on the employer's access to, acquisition of, or use of the Person's genetic data shall have a private right of action in the appropriate court. Genetic data includes deoxyribonucleic acid sequence, genetic test results, family medical history, or carrier status.
    1. Where the plaintiff demonstrates that the employer accessed, acquired, or possessed the plaintiff's genetic data prior to the adverse employment action, the burden of proof shall shift to the defendant. The defendant shall then demonstrate by a preponderance of evidence that the adverse action was not motivated in whole or in part by the genetic data.
    2. Damages for willful violation of this subsection shall be trebled. A willful violation exists where the employer acted with knowledge that the use of genetic data in employment decisions was prohibited, or acted with reckless disregard for whether such use was prohibited.
+
+(f) Enforcement through breach of published employment policy.
+
+1. Where an employer publishes an employment policy that represents that hiring, promotion, compensation, discipline, or termination decisions shall be made on specified criteria, that published policy shall constitute a binding representation by the employer to every applicant and employee to whom the policy is directed. The policy need not be the product of negotiation to be binding under this subsection.
+
+2. A complainant who proves by a preponderance of the evidence that an adverse employment decision was made in material departure from the employer's published policy may recover compensatory damages for Quantifiable Harm suffered as a proximate result, without the need to prove that the employer knowingly made a false representation under subsection (b)(2). The complainant shall prove all of the following: (i) the employer published a policy of the kind described in this subsection before the adverse decision; (ii) the adverse decision departed from the published criteria in a manner that was material; and (iii) the complainant suffered specific financial loss as a proximate result, such as lost wages or a lost employment opportunity of measurable value.
+
+3. Burden of proof on departure. Where the complainant establishes the elements in clause (2) by a preponderance of the evidence, the burden of production shall shift to the employer to demonstrate by a preponderance of the evidence that the adverse decision was consistent with the published policy. If the employer meets this burden of production, the complainant shall retain the ultimate burden of persuasion.
+
+4. Remedies. A complainant who prevails under this subsection shall be entitled to compensatory damages for Quantifiable Harm, together with reasonable attorney fees. Treble damages shall be available where the complainant proves by clear and convincing evidence that the employer published the policy with no genuine intention of following it. Treble damages under this clause shall not exceed three times the compensatory award.
+
+5. No obligation to publish. This subsection shall not require any employer to publish an employment policy. An employer that publishes no policy of the kind described in this subsection shall be subject only to the fraud standard in subsections (a) through (c) and to the genetic discrimination standard in subsection (e).
+
+6. No protected classes. This subsection shall not create any protected class, category, or characteristic. This subsection shall not recognize disparate impact liability. The benchmark for liability under this subsection is the employer's own published criteria, not any external standard of demographic outcome. A complainant may not recover under this subsection on the ground that the employer's published criteria themselves were unwise, unfair, or commercially poor, but only on the ground that an actual decision departed from those criteria.
+
+7. Government employers. The direct prohibition on unequal application of law in subsection (d) shall continue to govern government employers. A government employer shall additionally be bound by this subsection with respect to any published employment policy.
 
 ### Section 10: Child Labor
 
@@ -338,6 +366,14 @@ This Act governs the formation and dissolution of registered partnerships, paren
 
 (f) No penalty, imposed by this Act or by any other law, shall attach to the dissolution of a registered partnership.
 
+(g) Prohibition on marriage between close relatives. No registered partnership shall be entered into between Persons related within the following degrees:
+   1. Parent and child.
+   2. Siblings, whether full or half blood.
+   3. Grandparent and grandchild.
+   4. Aunt or uncle and niece or nephew.
+   5. First cousins.
+A partnership entered into in violation of this subsection is void from inception under Section 15 of this Act. The civil registry shall verify the family relationship of the parties before registering a partnership.
+
 ### Section 4: Prenuptial Agreements
 
 (a) The parties to a registered partnership may enter into a prenuptial agreement before or at the time of registration. The agreement shall govern the ownership, division, and disposition of Property upon dissolution or death.
@@ -361,6 +397,8 @@ This Act governs the formation and dissolution of registered partnerships, paren
    3. Emancipation is in the petitioner's best interest.
 
 (d) An emancipated minor shall have the full rights and obligations of an Adult under this Act, including the right to enter into a registered partnership without parental consent, the right to enter into binding contracts, and full parental obligations for any children.
+
+(e) Prohibition on forced marriage. No registered partnership shall be entered into where either party has been subjected to force, threat, fraud, or coercion to obtain consent. A partnership entered into in violation of this subsection is voidable under Section 15 of this Act. The civil registry shall provide each party with a private opportunity to confirm, without the presence of the other party or any family member, that the party consents freely to the partnership.
 
 ### Section 6: Property Division upon Dissolution
 
@@ -449,6 +487,221 @@ This Act governs the formation and dissolution of registered partnerships, paren
 (b) The Administrative Court may order treatment. The order requires a finding by clear and convincing evidence. The finding must establish three things. First, the treatment is medically necessary to prevent death or permanent disability. Second, no less intrusive alternative exists. Third, the child is incapable of making an informed decision.
 
 (c) This Section does not apply to certain treatment decisions. It does not apply to decisions for minors aged sixteen or older. These minors must have capacity to consent under Constitution, Article 3.
+
+### Section 13: Surrogacy and Assisted Reproduction
+
+(a) Constitutional basis and scope. This Section is enacted pursuant to Constitution, Article 6(9), which guarantees freedom of contract. This Section is also enacted pursuant to Constitution, Article 2, which protects the right to life, the right to privacy, and the bodily autonomy of every Person. This Section governs voluntary surrogacy and assisted reproduction contracts among willing Adults. This Section creates no obligation on any Person to participate in surrogacy or assisted reproduction. This Section creates no entitlement to surrogacy services enforceable against any other Person or against the state.
+
+(b) Definitions. For purposes of this Section, the following terms have the meanings given.
+   1. "Surrogacy Contract" means a written agreement under which a Person agrees to carry a pregnancy for one or more other Persons.
+   2. "Gestational Surrogacy" means a surrogacy arrangement in which the Surrogate is not the genetic source of the egg used in the pregnancy.
+   3. "Traditional Surrogacy" means a surrogacy arrangement in which the Surrogate is the genetic source of the egg used in the pregnancy.
+   4. "Surrogate" means the Person who agrees to carry a pregnancy under a Surrogacy Contract.
+   5. "Intended Parents" means the Person or Persons who intend to become the legal parents of the child born under a Surrogacy Contract.
+   6. "Donor" means a Person who provides sperm, eggs, or embryos for use in assisted reproduction and who is not an Intended Parent.
+   7. "Assisted Reproduction" means a medical procedure used to achieve pregnancy other than by sexual intercourse, including in vitro fertilization and artificial insemination.
+   8. "Independent Legal Counsel" means a licensed attorney representing one party to a Surrogacy Contract, with no conflict of interest with any other party.
+   9. "Civil Registry" means the registry established under Section 3 of this Act.
+
+(c) Form and execution of a Surrogacy Contract. A Surrogacy Contract is enforceable only if all of the following requirements are met.
+   1. The contract is in writing.
+   2. The contract is signed by all Intended Parents, by the Surrogate, and by the spouse of the Surrogate if the Surrogate is in a registered partnership under Section 3 of this Act.
+   3. The contract is executed before any medical procedure associated with the surrogacy begins. A contract executed after the start of any such medical procedure is void from inception.
+   4. Each party has been represented by Independent Legal Counsel in the negotiation and review of the contract. A written waiver of Independent Legal Counsel by any party is void and has no legal effect.
+   5. The contract is filed with the Civil Registry before the birth of the child. Filing may occur at any time after execution and shall be completed before the birth.
+
+(d) Types permitted. Both Gestational Surrogacy and Traditional Surrogacy are permitted subject to the requirements of this Section. A Traditional Surrogacy contract shall meet two additional requirements. First, the Surrogate shall complete at least three counseling sessions with a qualified counselor who is independent of the Intended Parents before execution of the contract. Second, the waiting period under subsection (i)(2) of this Section shall apply to the relinquishment of parental rights by the Surrogate.
+
+(e) Compensation. Reasonable compensation to the Surrogate is permitted. Compensation is not prohibited under this Section. The following rules apply to all compensation paid under a Surrogacy Contract.
+   1. Compensation shall cover the medical costs of the pregnancy. Compensation shall cover the lost wages of the Surrogate. Compensation shall cover the reasonable living expenses of the Surrogate during the pregnancy and during the period of medical recovery after birth.
+   2. No payment under the contract shall be contingent on the successful live birth of a child. A clause conditioning payment on live birth is void and has no legal effect. This rule does not prohibit payment for services rendered and expenses incurred regardless of pregnancy outcome.
+   3. All payments under the contract shall be made through an escrow account. The escrow account shall be managed by a Person licensed under the law of the Republic to provide escrow services. Direct payments from Intended Parents to the Surrogate that bypass the escrow account are void.
+
+(f) Eligibility of the Surrogate. A Person is eligible to act as a Surrogate only if all of the following conditions are met at the time of execution of the Surrogacy Contract.
+   1. The Person has attained the age of twenty-one years.
+   2. The Person has previously given birth to at least one live child.
+   3. The Person has passed a medical screening by a licensed physician. The screening shall confirm that the Person is medically fit to carry a pregnancy.
+   4. The Person has passed a psychological screening by a qualified mental health professional. The screening shall confirm that the Person understands the nature of the surrogacy arrangement and is capable of giving informed consent.
+
+(g) Parentage of children conceived through donor gametes. The following rules govern the parentage of a child conceived through Assisted Reproduction using the sperm, eggs, or embryos of a Donor.
+   1. A Donor is not a legal parent of the resulting child unless the Donor is also an Intended Parent under the Surrogacy Contract or under a separate written agreement with the other Intended Parents.
+   2. A Donor shall relinquish all parental rights and obligations with respect to the resulting child by a written agreement signed before the donation occurs. The relinquishment is irrevocable upon execution.
+   3. The Intended Parents are the legal parents of the resulting child from the moment of birth. No adoption and no further court order are required to establish their parentage, provided that the Surrogacy Contract meets all requirements of this Section.
+
+(h) Parentage in Gestational Surrogacy. In a Gestational Surrogacy arrangement, the following rules apply.
+   1. The Surrogate is not a legal parent of the resulting child. The Surrogate has no parental rights and no parental obligations with respect to the child.
+   2. The Intended Parents are the legal parents of the resulting child from the moment of birth. The Civil Registry shall record the Intended Parents as the legal parents based on the Surrogacy Contract filed under subsection (c)(5) of this Section.
+   3. No consent, relinquishment, or court order from the Surrogate is required to establish the parentage of the Intended Parents.
+   4. No adoption proceeding and no termination of parental rights proceeding is required, because the Surrogate has no parental rights to terminate.
+
+(i) Parentage in Traditional Surrogacy. In a Traditional Surrogacy arrangement, the following rules apply.
+   1. The Surrogate is the genetic mother of the resulting child at birth. The Surrogate is therefore a legal parent of the child at birth, subject to relinquishment under this subsection.
+   2. The Surrogate may relinquish parental rights in favor of the Intended Parents. The relinquishment is binding only after a waiting period of thirty days following the birth. During the thirty-day period, the Surrogate may revoke any prior relinquishment at any time and for any reason. The right to revoke during this period may not be waived.
+   3. During the thirty-day period, the Intended Parents shall have temporary custody of the child. The temporary custody is subject to the right of revocation by the Surrogate under subsection (i)(2) of this Section.
+   4. If the Surrogate does not revoke within the thirty-day period, the relinquishment becomes binding. The Civil Registry shall then record the Intended Parents as the legal parents of the child.
+   5. If the Surrogate revokes within the thirty-day period, the Surrogate retains parental rights. The Surrogate may exercise custody rights under Section 7 of this Act. The Intended Parents may pursue parentage establishment under Section 14 of this Act or under other applicable law.
+
+(j) Medical decisions during pregnancy. The following rules apply to medical decisions during the pregnancy.
+   1. The Surrogate retains the right to make all medical decisions during the pregnancy. This right may not be waived.
+   2. A Surrogacy Contract may not override the right of the Surrogate to bodily autonomy. Any clause purporting to override that right is void and has no legal effect.
+   3. A Surrogacy Contract may not require the Surrogate to undergo selective reduction of one or more fetuses. Any such clause is void.
+   4. A Surrogacy Contract may not require the Surrogate to undergo an abortion. Any such clause is void.
+   5. A Surrogacy Contract may not prohibit the Surrogate from taking any action medically necessary to preserve the life or health of the Surrogate or of the fetus. Any such clause is void.
+
+(k) International surrogacy. A Surrogacy Contract executed in another jurisdiction shall be recognized in the Republic only if all of the following conditions are met.
+   1. The contract meets all of the requirements of this Section, adapted to the procedures available in the jurisdiction of execution.
+   2. No party to the contract has engaged in trafficking of any Person as defined by the criminal law of the Republic or as defined by applicable treaties.
+   3. The Surrogate was at least twenty-one years of age at the time of execution, gave informed consent, and was not subjected to coercion, fraud, or force.
+   4. The Intended Parents shall file a petition with the Civil Registry seeking recognition of the contract and establishment of parentage. The Civil Registry shall refer the petition to a court of competent jurisdiction. The court shall grant recognition upon a finding that the requirements of this subsection are met.
+
+(l) Enforcement and remedies. The following rules govern enforcement of Surrogacy Contracts.
+   1. A Surrogacy Contract that meets all requirements of this Section is enforceable in accordance with its terms.
+   2. A Surrogacy Contract that fails to meet any requirement of this Section is void from inception. No party may enforce such a contract.
+   3. A party who violates a Surrogacy Contract that meets all requirements of this Section may be liable for damages to the other party. Damages shall compensate for quantifiable losses incurred as a result of the breach.
+   4. No court shall order specific performance of any custody term of a Surrogacy Contract. A child is not Property and may not be the subject of a property remedy. Custody disputes shall be resolved under Section 7 of this Act and the best interest of the child standard in Section 2(g) of this Act.
+
+### Section 14: Paternity Establishment
+
+(a) Constitutional basis and scope. This Section is enacted pursuant to Constitution, Article 5(11)(i), which authorizes the legislature to provide by statute for the enforcement of parental duty of care toward minor children. This Section is also enacted pursuant to Constitution, Article 2, which protects the right of every Person to due process of law. This Section establishes procedures for the establishment and disestablishment of legal fatherhood. This Section creates no obligation on any Person enforceable against any other Person beyond the obligations of parenthood that arise under Sections 2 and 7 of this Act.
+
+(b) Presumption of paternity. A child born during a registered partnership under Section 3 of this Act is presumed to be the child of the partners to the registered partnership. The same presumption applies to a child born within three hundred days after the dissolution of a registered partnership. The presumption may be rebutted by genetic testing under subsection (d) of this Section.
+
+(c) Voluntary acknowledgment of paternity. An unmarried father may establish paternity by signing a voluntary acknowledgment of paternity at the Civil Registry. The acknowledgment requires the consent of the mother, evidenced by her signature on the acknowledgment. The acknowledgment becomes conclusive sixty days after the date on which it is signed. Within the sixty-day period, either the father or the mother may rescind the acknowledgment by filing a written rescission with the Civil Registry. After the sixty-day period, the acknowledgment may be challenged only on grounds of fraud, duress, or material mistake of fact, and only through a proceeding under subsection (d) or subsection (g) of this Section.
+
+(d) Genetic testing. The following rules govern genetic testing for the purpose of establishing or disproving paternity.
+   1. Any party to a paternity proceeding, or any Person who claims an interest in the parentage of a child, may request genetic testing.
+   2. A court of competent jurisdiction may order genetic testing upon the motion of any interested party.
+   3. Genetic testing shall be performed by a laboratory licensed under the law of the Republic to perform genetic testing.
+   4. Test results showing a probability of paternity of ninety-nine percent or higher create a rebuttable presumption that the tested man is the biological father of the child. The presumption may be rebutted by other credible evidence, including further genetic testing.
+   5. A party who refuses to submit to court-ordered genetic testing without lawful excuse may have paternity established against that party by default. Default establishment under this subsection requires a finding by the court that the party was given notice and an opportunity to comply.
+
+(e) Putative father registry. The following rules govern the registration of putative fathers.
+   1. A man who believes he may be the father of a child may register with the Civil Registry as a putative father. Registration shall state the name of the man, the name of the mother if known, and the expected or actual date of birth of the child.
+   2. Registration must occur before the birth of the child or within thirty days after the birth. A registration filed after the thirty-day period has no effect under this Section.
+   3. A putative father who has registered under this subsection is entitled to notice of any adoption proceeding concerning the child under Section 8 of this Act. Notice shall be served on the putative father at the address recorded in the registry and shall be served not less than thirty days before the entry of any final adoption order.
+   4. A man who has not registered under this subsection within the time limit in subsection (e)(2) of this Section has no right to notice of any adoption proceeding concerning the child. The adoption may proceed without notice to him.
+
+(f) Time limits. A paternity action may be brought at any time before the twenty-first birthday of the child. After the twenty-first birthday of the child, no paternity action may be brought. This time limit applies to all paternity actions, whether brought by the mother, by an alleged father, by the child, or by the state.
+
+(g) Effect of establishment. Upon the establishment of paternity under this Section, the father has all rights and obligations of parenthood under this Act. These rights and obligations include the custody rights under Section 7 of this Act. They also include the support obligations under Section 7(c) of this Act.
+
+(h) Disestablishment. A man who has been established as the father of a child under this Section may seek to disestablish paternity upon genetic testing showing that he is not the biological father. A court of competent jurisdiction may grant disestablishment only upon making each of the following findings on the record.
+   1. The action is brought within two years of the birth of the child, or within one year of the date on which the genetic test results were obtained, whichever period ends later. An action brought after both periods have expired is barred.
+   2. Disestablishment is in the best interest of the child, applying the standard in Section 2(g) of this Act.
+   3. The court has considered the emotional bond between the child and the man seeking to disestablish paternity. The court shall make written findings describing the nature and extent of that bond and the effect of disestablishment on the child.
+   4. The court has considered whether another Person is willing and able to assume the parental role, and the effect of disestablishment on the support obligations under Section 7(c) of this Act.
+
+### Section 15: Annulment
+
+(a) This Section establishes the framework for declaring a registered partnership void from inception or voidable. Annulment under this Section is an alternative to dissolution under Section 3(d) and Section 3(e) of this Act. A party may seek annulment instead of dissolution where a ground for annulment exists under this Section.
+
+(b) A registered partnership is void from inception if any of the following existed at the time of registration:
+   1. One or both parties were under the age of sixteen years, below the minimum age established in Section 5 of this Act.
+   2. One or both parties were already in a valid registered partnership with another Person.
+   3. The parties are related within the prohibited degree. The prohibited degree includes parent and child, siblings, grandparent and grandchild, and aunt or uncle and niece or nephew. First cousins are not within the prohibited degree, subject to the genetic counseling disclosure requirement in subsection (h).
+   4. One or both parties lacked capacity to consent due to mental incapacity or due to intoxication at the time of registration.
+
+(c) A void partnership cannot be cured. It cannot be cured by continued cohabitation. It cannot be cured by ratification. It cannot be cured by the passage of time.
+
+(d) A registered partnership is voidable if any of the following existed at the time of registration:
+   1. Fraud or misrepresentation as to a material fact. Material facts include the identity of a party, an existing pregnancy by another Person, the intent to reside with the other party, and a concealed incurable disease.
+   2. Force, duress, or coercion that induced the registration.
+   3. One party was over the age of sixteen years but under the age of eighteen years, without the parental or judicial consent required by Section 5(b) of this Act.
+   4. Concealment of an existing criminal conviction for a violent felony.
+   5. Inability to consummate the partnership due to a physical condition unknown to the other party at the time of registration.
+
+(e) A voidable partnership is valid until a court grants an annulment under this Section.
+
+(f) For a void partnership under subsection (b), any party may file a petition for annulment. The state, on behalf of the public interest, may also file a petition for annulment.
+
+(g) For a voidable partnership under subsection (d), only the aggrieved party may file a petition for annulment.
+
+(h) Genetic counseling disclosure for first-cousin partnerships. Where the parties to a registered partnership are first cousins, each party shall, prior to registration, receive genetic counseling from a licensed medical practitioner regarding the potential genetic risks of offspring from the partnership. The practitioner shall provide written information about the increased risk of recessive genetic disorders. Each party shall sign a written acknowledgment that the party has received and understood the counseling. The acknowledgment shall be filed with the registration. Failure to comply with this subsection does not void the partnership but constitutes a basis for annulment by either party within one year of registration on the ground of non-disclosure of a material fact. This subsection does not prohibit first-cousin partnerships between consenting Adults.
+
+(h) No time limit applies to a petition to annul a void partnership. A void partnership may be challenged at any time.
+
+(i) A petition to annul a voidable partnership based on fraud under subsection (d)(1) shall be filed within two years of the date the aggrieved party discovered the fraud. The two-year period also runs from the date the aggrieved party should have discovered the fraud with reasonable diligence. The earlier of the two dates governs.
+
+(j) A petition to annul a voidable partnership based on force, duress, or coercion under subsection (d)(2) shall be filed within two years of the date the force, duress, or coercion ceased.
+
+(k) A petition to annul a voidable partnership based on age under subsection (d)(3) shall be filed within one year of the date the aggrieved party attained the age of eighteen years.
+
+(l) A petition to annul a voidable partnership based on a concealed criminal conviction under subsection (d)(4) shall be filed within two years of the date the aggrieved party discovered the conviction. The two-year period also runs from the date the aggrieved party should have discovered the conviction with reasonable diligence. The earlier of the two dates governs.
+
+(m) A petition to annul a voidable partnership based on inability to consummate under subsection (d)(5) shall be filed within one year of the date of registration.
+
+(n) A voidable partnership becomes valid and cannot be annulled if the aggrieved party satisfies all of the following conditions:
+   1. The aggrieved party voluntarily continues cohabitation with the other party.
+   2. The continuation occurs after the ground for annulment ceases to exist.
+   3. The aggrieved party has full knowledge of the right to annul at the time of the continued cohabitation.
+
+(o) Ratification under subsection (n) does not apply to a void partnership under subsection (b).
+
+(p) A declaration that a partnership is void under subsection (b) means the partnership is treated as never having existed. The civil registry shall record the declaration. The civil registry shall remove the registration from the active register.
+
+(q) Children born during a void partnership are legitimate. The parentage, custody, and support of children of a void partnership shall be determined under Section 7 of this Act as if the parents had never been in a registered partnership.
+
+(r) Property acquired during a void partnership shall be divided under the principles of unjust enrichment. The Marital Property rules of Section 6 of this Act shall not apply. Each party shall recover the Property the party contributed. Each party shall also recover the fair value of any contribution that unjustly enriched the other party. The court may order the sale of Property that cannot be practically divided. The court shall distribute the proceeds in accordance with the unjust enrichment principle.
+
+(s) A declaration that a voidable partnership is annulled has retroactive effect to the date of registration. The civil registry shall record the annulment.
+
+(t) Notwithstanding subsection (s), the court may apply the Marital Property rules of Section 6 of this Act to an annulled voidable partnership. The court may do so only if both of the following conditions are met:
+   1. The court finds that one party reasonably believed the partnership was valid.
+   2. The court finds that strict application of retroactive effect would produce substantial injustice.
+
+(u) The court shall state in writing the findings that support the application of Marital Property rules under subsection (t).
+
+(v) Children born during a voidable partnership that is annulled are legitimate. The parentage, custody, and support of such children shall be determined under Section 7 of this Act as if the parents had been in a valid registered partnership.
+
+(w) A party may seek annulment under this Section instead of dissolution under Section 3(d) or Section 3(e) of this Act where a ground for annulment exists.
+
+(x) If the court denies an annulment, the court may, upon the request of either party, convert the proceeding to a dissolution proceeding under Section 3(e) of this Act. The court shall apply the procedures and standards of Section 3(e), Section 6, and Section 7 of this Act to the converted proceeding.
+
+(y) The filing of a petition for annulment does not prevent either party from simultaneously seeking, in the alternative, a dissolution under Section 3(e) of this Act.
+
+(z) A petition for annulment shall be filed in a court of competent jurisdiction. The petition shall state the ground for annulment, the facts supporting the ground, and the relief sought.
+
+(aa) The court shall hold a hearing on the petition not later than sixty days after the petition is filed. The court may extend this period for good cause shown.
+
+(bb) The burden of proof rests on the petitioner. The standard of proof is a preponderance of the evidence, except that the standard of proof for a void partnership based on subsection (b)(2) or (b)(3) is clear and convincing evidence.
+
+(cc) A declaration of annulment or of void status shall be in writing. The declaration shall state the findings of fact and the conclusions of law. The court shall transmit the declaration to the civil registry within ten days of issuance.
+
+(dd) An annulment under this Section does not affect any right of either party to bring a separate civil action. The separate civil action may be for fraud, for assault, for battery, for false imprisonment, or for any other civil claim arising out of the circumstances of the registration.
+
+### Section 16: Criminal Prohibition on Incest
+
+(a) Prohibited relationships. This Section governs sexual intercourse between Persons related within the degrees set out in Section 3(g) of this Act.
+
+(b) Primary prohibition. A Person who engages in sexual intercourse with another Person in the relationship of parent and child, of siblings (whether of full or half blood), or of grandparent and grandchild commits the offense of incest.
+
+(c) Consent not a defense. Consent of either party is not a defense to a charge under subsection (b). The prohibition in subsection (b) applies regardless of consent, because of the inherent power imbalance in these relationships.
+
+(d) Conditional prohibition for other relatives. A Person who engages in sexual intercourse with another Person in the relationship of aunt or uncle and niece or nephew, or in the relationship of first cousins, commits the offense of incest only where the prosecution proves beyond a reasonable doubt that one party exercised undue influence over the other.
+
+(e) Penalties. The offense of incest is punishable by imprisonment as follows:
+   1. For conduct in the relationship of parent and child, or of siblings, the maximum term of imprisonment is ten years.
+   2. For conduct in the relationship of grandparent and grandchild, the maximum term of imprisonment is five years.
+   3. For conduct described in subsection (d), the maximum term of imprisonment is three years.
+
+(f) Application of the Criminal Code. A prosecution under this Section is subject to the sentencing multipliers of Ordinary Statute 2004, namely the Armed Aggravation Multiplier in Section 6 and the Organized Crime Multiplier in Section 7 of that Act. The defenses and the procedural rules of Ordinary Statute 2004 apply to a prosecution under this Section.
+
+### Section 17: Forced Marriage Offense
+
+(a) Definition. "Forced marriage" means causing another Person to enter into a registered partnership through force, threat, fraud, or coercion.
+
+(b) Offense. A Person who commits a forced marriage commits an offense punishable by imprisonment of up to seven years.
+
+(c) Aggravating factors. The maximum term of imprisonment under subsection (b) increases as follows:
+   1. To ten years where the victim is under the age of eighteen years at the time of the offense.
+   2. To twelve years where the offense involved transportation of the victim across national borders.
+   Where both aggravating factors are established, the higher maximum of twelve years applies.
+
+(d) Immigration marriage fraud. A Person who enters into a registered partnership solely for the purpose of obtaining immigration benefits, without genuine intent to form a partnership, commits an offense punishable by imprisonment of up to five years. A Person convicted under this subsection who is not a Citizen is subject to deportation upon completion of the sentence of imprisonment.
+
+(e) Protective measures. The court may issue a protective order under Section 10 of this Act to protect a Person at risk of forced marriage. The court may act under this subsection on the petition of the Person at risk or of any interested Person on that Person's behalf.
+
+(f) Relationship to other offenses. This Section supplements, and does not replace, the offenses of coercion and extortion in Ordinary Statute 2004, Section 5(a) and Section 5(b).
 
 ---
 
@@ -1161,3 +1414,732 @@ In this Act:
 ### Section 13: Review
 
 This Act shall be reviewed by the National Council not later than five years after its effective date. The review shall consider the number of applications received, the average processing time for status determination, the operation of the Safe Third Country provisions, the use of temporary protection, and the effectiveness of fraud prevention measures. The National Council shall publish a review report. If the report demonstrates that any provision of this Act fails to protect Persons from refoulement or imposes unnecessary burdens on genuine asylum seekers, the National Council shall amend the provision within one year of the report.
+
+---
+
+## Statute 5012: Juvenile Justice Act
+
+### Section 1: Constitutional Authorization and Scope
+
+(a) This Act is enacted pursuant to Constitution, Article 3. Constitution, Article 3 establishes graduated age tiers and directs that court proceedings involving individuals below full majority shall be conducted with accommodations appropriate to age and developmental maturity.
+
+(b) This Act is also enacted pursuant to Constitution, Article 7. Constitution, Article 7 establishes the framework for criminal justice derived from the non-aggression principle.
+
+(c) This Act establishes the juvenile justice system of the Republic. The system governs the apprehension, intake, diversion, detention, prosecution, adjudication, sentencing, review, and reintegration of Individuals who are alleged to have committed an offense before reaching the age of eighteen years.
+
+(d) This Act is procedural and sentencing law for juveniles. It does not create new substantive offenses. Substantive offenses are defined in Ordinary Statute 2004. This Act governs how those offenses are prosecuted and punished when the accused is an Individual who was under the age of eighteen at the time of the conduct.
+
+(e) Where this Act and Ordinary Statute 2004 conflict with respect to an Individual subject to this Act, this Act controls. This rule is subject to Constitution, Article 3 and Constitution, Article 7.
+
+(f) This Act creates no welfare entitlement enforceable against any other Person. Education, counseling, treatment, and health services provided under this Act are conditions of state custody or conditions of a court order. They are not independent rights enforceable against other citizens.
+
+### Section 2: Definitions
+
+(a) "Juvenile" means an Individual who has attained the age of twelve years but who has not attained the age of eighteen years.
+
+(b) "Young Child" means an Individual who has not attained the age of twelve years.
+
+(c) "Juvenile Court" means the division or session of the court of competent jurisdiction designated under Organic Statute 708 to exercise the jurisdiction granted by this Act.
+
+(d) "Juvenile Facility" means a facility licensed under Section 9 of this Act for the custody, care, and rehabilitation of Juveniles. A Juvenile Facility is separate from any Adult facility.
+
+(e) "Adult Facility" means any prison, jail, detention center, or holding facility used for the custody of Adults.
+
+(f) "Delinquency Proceeding" means a proceeding in the Juvenile Court concerning an allegation that a Juvenile committed an offense before reaching the age of eighteen years.
+
+(g) "Transfer Hearing" means the hearing conducted under Section 21 of this Act to determine whether a Juvenile shall be transferred to the Adult court for prosecution.
+
+(h) "Restorative Justice Conference" means a structured meeting convened under Section 15 between a Juvenile, the victim of the offense, and a trained facilitator, with the purpose of reaching an agreement under which the Juvenile takes responsibility and the victim agrees to a resolution.
+
+(i) "Residential Treatment" means a placement in a licensed facility providing intensive mental health, substance abuse, or behavioral treatment under Section 15.
+
+(j) "Sealed Record" means a record of a Delinquency Proceeding that is preserved but withheld from public access under Section 11.
+
+(k) "Expunged Record" means a record of a Delinquency Proceeding that is destroyed under Section 11.
+
+(l) "Counsel" means an attorney licensed to practice law in the Republic.
+
+(m) "Parent or Guardian" means a parent, a legal guardian, or a Person who has assumed the daily responsibilities of a parent toward the Juvenile and who has custody of the Juvenile.
+
+(n) "Intake" means the point at which a Juvenile is taken into physical custody by a law enforcement officer or delivered to a Juvenile Facility.
+
+(o) "Diversion" means the handling of a matter through informal processes under Section 5 without the filing of a formal Delinquency Petition.
+
+(p) "Delinquency Petition" means the formal charging document filed in the Juvenile Court alleging that a Juvenile committed an offense.
+
+(q) "Disposition" means the order entered by the Juvenile Court after an adjudication of delinquency, setting out the consequences imposed under Section 15.
+
+(r) "Adjudication" means a finding by the Juvenile Court that the Juvenile committed the offense alleged in the Delinquency Petition.
+
+(s) "Secure Detention" means custody in a Juvenile Facility under conditions of physical restriction on movement pending adjudication or disposition.
+
+(t) "Non-secure Placement" means custody in a licensed setting that does not physically restrict movement, including shelter care and staff-secure settings.
+
+### Section 3: Jurisdiction of the Juvenile Court
+
+(a) Exclusive jurisdiction. The Juvenile Court has exclusive original jurisdiction over Delinquency Proceedings involving any Juvenile alleged to have committed an offense before reaching the age of eighteen years. No Adult court shall exercise jurisdiction over such a matter except upon a Transfer Order issued under Section 21 or Section 21A.
+
+(b) Minimum age of criminal responsibility. No Young Child shall be subject to a Delinquency Proceeding under any circumstance. No Young Child shall be charged with, prosecuted for, or convicted of any criminal offense.
+
+(c) Handling of Young Children. A Young Child alleged to have caused harm to another Person or to Property shall be referred to the child protection authorities under Ordinary Statute 5004 (Family Law Act). The matter shall be handled as a child welfare matter, not as a criminal matter. Any restitution owed for harm caused by a Young Child is a civil matter. The civil matter shall be resolved between the family of the Young Child and the harmed Person under ordinary civil procedure.
+
+(d) Maximum age of juvenile jurisdiction. The Juvenile Court retains jurisdiction over an Individual who was a Juvenile at the time of the alleged offense, even if the Individual attains the age of eighteen during the pendency of the proceeding. Jurisdiction attaches at the time of the offense and is not defeated by the passage of the eighteenth birthday.
+
+(e) Tier-based capacity. The capacity of a Juvenile to form criminal intent shall be determined in accordance with Constitution, Article 3.
+   1. For a Juvenile aged twelve or thirteen years at the time of the offense, the rebuttable presumption of diminished capacity in Constitution, Article 3, Section 1, Tier One(b) applies. The prosecution bears the burden of proving that the Juvenile understood the wrongfulness of the conduct.
+   2. For a Juvenile aged fourteen or fifteen years at the time of the offense, the presumption in Constitution, Article 3, Section 1, Tier Two(b) applies and carries lower evidentiary weight. The prosecution may rebut the presumption by a preponderance of the evidence.
+   3. For a Juvenile aged sixteen or seventeen years at the time of the offense, the presumption does not apply, consistent with Constitution, Article 3, Section 1, Tier Three(c). The Juvenile is subject to the same criminal liability standards as an Adult, subject to the procedures and sentencing framework of this Act.
+
+(f) Venue. A Delinquency Proceeding shall be commenced in the Juvenile Court of the District in which the offense is alleged to have occurred.
+
+(g) Change of venue. The Juvenile Court may grant a change of venue upon a showing that a fair proceeding cannot otherwise be held. The showing shall be supported by specific facts concerning prejudice, safety, or the welfare of the Juvenile. A change of venue shall transfer the proceeding to the Juvenile Court of an adjacent District.
+
+(h) Continuing jurisdiction. Once jurisdiction attaches, the Juvenile Court retains jurisdiction until the entry of the final order of disposition, the completion of all reviews and modifications under Section 19, and the satisfaction of all conditions of the disposition.
+
+(i) No waiver of jurisdiction. The Juvenile Court shall not waive its jurisdiction under this Section except by a Transfer Order under Section 21 or Section 21A. A waiver attempted by any other means is void.
+
+### Section 4: Intake and Screening
+
+(a) Intake officer. Every Juvenile taken into custody shall be seen by an intake officer designated by the Juvenile Court within twelve hours of Intake. The intake officer shall be trained in juvenile development and screening.
+
+(b) Risk screening. The intake officer shall administer a validated risk screening instrument to the Juvenile. The screening shall assess the risk of flight, the risk of re-offense pending adjudication, and any immediate safety or mental health needs.
+
+(c) Detention decision. Based on the risk screening, the intake officer shall make a provisional decision on whether the Juvenile shall be released to a Parent or Guardian, released to a Non-secure Placement, or held in Secure Detention pending a detention hearing under Section 10. The intake officer shall prefer release to a Parent or Guardian in all cases not involving a serious violent offense.
+
+(d) Release conditions. Where a Juvenile is released, the intake officer may impose written conditions. The conditions may include a promise to appear, school attendance, a curfew, restrictions on association, and periodic reporting. The conditions shall be the least restrictive consistent with appearance and public safety.
+
+(e) Notification at intake. At Intake, the Juvenile shall be advised in plain language of the nature of the allegation, the right to Counsel under Section 6, the right to have a Parent or Guardian notified under Section 7, and the right to remain silent.
+
+(f) No statement at intake. No intake officer, law enforcement officer, or other official shall question the Juvenile about the alleged offense at Intake. Any substantive questioning shall occur only under the conditions of Section 8.
+
+(g) Personal data. The intake officer shall record the name, age, address, and family contact information of the Juvenile, the time and location of Intake, the reason for custody, and the provisional detention decision. The record shall be entered into the Juvenile Court file and shall be treated as a Sealed Record under Section 11.
+
+### Section 5: Diversion
+
+(a) Purpose. Diversion permits the handling of suitable matters without a formal Delinquency Petition. Diversion is intended to hold the Juvenile accountable while avoiding the consequences of a formal adjudication where the offense is minor and the Juvenile is amenable to informal intervention.
+
+(b) Eligibility. A matter is eligible for Diversion where all of the following are true.
+   1. The alleged offense is a non-violent offense against Property under Ordinary Statute 2004, Section 3, or a non-violent offense against liberty under Ordinary Statute 2004, Section 5(a) or (b).
+   2. The Juvenile has no prior adjudication of delinquency and no prior Diversion within the preceding twelve months.
+   3. The Juvenile admits responsibility for the conduct, in writing, with the assistance of Counsel.
+   4. The victim has been notified of the proposed Diversion and given an opportunity to object.
+
+(c) Diversion plan. The intake officer, with the Juvenile, Counsel, and a Parent or Guardian, shall develop a written Diversion plan. The plan may include any of the following.
+   1. Counseling or family services.
+   2. Community service calibrated to age under Section 15(d).
+   3. A Restorative Justice Conference under Section 15(e).
+   4. Restitution under Section 16.
+   5. A written apology to the victim.
+   6. School attendance and behavior conditions.
+
+(d) Duration. A Diversion plan shall not exceed ninety days. The Juvenile Court may extend a plan once for up to ninety additional days upon a showing of substantial progress toward completion.
+
+(e) Successful completion. Upon successful completion of a Diversion plan, the matter shall be dismissed with prejudice. No Delinquency Petition shall be filed. The record of the Diversion shall be sealed under Section 11 and expunged upon the twenty-first birthday of the Juvenile.
+
+(f) Failure to complete. Where a Juvenile fails to complete a Diversion plan without lawful excuse, the intake officer shall refer the matter for filing of a Delinquency Petition. The admission of responsibility under subsection (b)(3) shall not be admissible in the subsequent Delinquency Proceeding.
+
+(g) No Diversion for serious offenses. No matter involving an offense against Person under Ordinary Statute 2004, Section 4, that resulted in physical injury shall be eligible for Diversion. No matter eligible for transfer under Section 21 shall be eligible for Diversion.
+
+(h) Prohibition on coercion. No prosecutor shall threaten to file a transfer motion under Section 21, to enhance charges, or to recommend a harsher disposition for the purpose of inducing a Juvenile to admit responsibility under subsection (b)(3) of this Section or to accept Diversion. No statement made by a Juvenile during Diversion negotiations may be used against the Juvenile in any subsequent proceeding, including a Transfer Hearing, if Diversion is not completed. A prosecutor who violates this subsection commits a violation of the ethical obligations of the office. The Juvenile Court shall review any transfer motion filed after a Juvenile declines Diversion for retaliatory intent.
+
+### Section 6: Right to Counsel
+
+(a) Mandatory counsel. Every Juvenile shall be represented by Counsel in every stage of a Delinquency Proceeding. The stages include intake questioning, detention hearings, diversion decisions, motions, trial, disposition, and any post-disposition review.
+
+(b) No waiver. No Juvenile may waive the right to Counsel. No Parent or Guardian may waive the right to Counsel on behalf of a Juvenile. Any purported waiver is void and has no legal effect.
+
+(c) Appointment at public expense. Counsel shall be appointed at public expense for any Juvenile whose family is unable to afford Counsel. The Juvenile Court shall determine inability to afford based on the income and assets of the Parents or Guardians. The standard for indigence shall be no stricter than the standard applied to Adults under Constitution, Article 7.
+
+(d) Timing. Counsel shall be appointed no later than twenty-four hours after Intake. Counsel shall be present for any interrogation of the Juvenile that occurs after Intake.
+
+(e) Continued representation. Counsel appointed for a Juvenile shall continue to represent the Juvenile through the entry of the final order of disposition and through any direct appeal. Counsel shall not withdraw without leave of the Juvenile Court.
+
+(f) Specialization. The Juvenile Court shall maintain a roster of attorneys trained in juvenile defense. Appointment under subsection (c) shall draw from this roster. If no roster attorney is available within forty-eight hours, the Juvenile Court shall appoint the most qualified available attorney and shall state the reasons for departure from the roster in the appointment order.
+
+(g) Consultation before critical stages. Counsel shall consult with the Juvenile before any plea, before any Diversion admission, before any disposition hearing, and before any Transfer Hearing. The consultation shall occur in private and shall not be limited as to duration by any official.
+
+(h) Conflict counsel. Where a conflict of interest exists between the Juvenile and the Parent or Guardian, separate counsel shall be appointed for the Juvenile. The Juvenile Court shall make the conflict determination on the record.
+
+### Section 7: Parental Notification and Presence
+
+(a) Notification. A law enforcement officer who takes a Juvenile into custody shall notify a Parent or Guardian within four hours of Intake. The notification shall state the location of the Juvenile, the nature of the allegation, and the right to Counsel under Section 6.
+
+(b) Presence during interrogation. No Juvenile shall be interrogated without a Parent or Guardian and Counsel present. The presence of Counsel does not substitute for the presence of a Parent or Guardian. The presence of a Parent or Guardian does not substitute for the presence of Counsel. Both shall be present.
+
+(c) Inadmissibility of statements obtained in violation. Any statement made by a Juvenile during an interrogation conducted without the presence required by subsection (b) is inadmissible in any Delinquency Proceeding or any other proceeding. The prohibition on admission is absolute. No exception exists for voluntary statements. No exception exists for statements preceded by a waiver.
+
+(d) Language. All communications with a Juvenile during Intake, interrogation, and court proceedings shall use language that a Reasonable Person of the same age would understand. Legal terminology shall be explained in plain words.
+
+(e) Recording. Every interrogation of a Juvenile shall be recorded by audio and video means in their entirety. A failure to record creates a rebuttable presumption that any resulting statement is inadmissible.
+
+(f) Restraint in court. No Juvenile shall be placed in mechanical restraints during a court appearance unless the Juvenile Court makes a specific finding on the record that restraints are necessary to prevent physical harm or flight. Any restraint applied shall be the least restrictive available.
+
+(g) Interpreter. Where the Juvenile or a Parent or Guardian does not understand the language of the proceeding, a qualified interpreter shall be provided at public expense. The interpreter shall be present at all stages from Intake through disposition.
+
+(h) Emergency medical care. A Juvenile taken into custody who appears to need emergency medical care shall receive such care without delay and without waiting for the notification required by subsection (a). The official with custody shall document the need and the care provided.
+
+### Section 8: Interrogation and Statements
+
+(a) Permitted setting. An interrogation of a Juvenile shall occur only in a facility approved by the Juvenile Court for that purpose. No interrogation shall occur in a police station holding cell, in a vehicle, or in any place designed to intimidate.
+
+(b) Time limits. No interrogation of a Juvenile shall exceed two hours in any continuous session. No more than two sessions shall occur in any twenty-four-hour period. A rest period of not less than thirty minutes shall separate sessions.
+
+(c) Hours. No interrogation of a Juvenile shall begin before six in the morning or after ten in the evening, except upon a specific finding by a judicial officer that an earlier or later time is necessary to preserve evidence or protect public safety.
+
+(d) Refreshment. A Juvenile shall be offered food, water, and rest during any interrogation. A Juvenile held overnight before interrogation shall be offered a full night of sleep before questioning begins.
+
+(e) Explanation of rights. Before any questioning, the Juvenile shall be informed in plain language of the right to remain silent, the right to Counsel, the right to have a Parent or Guardian present, and the consequence that any statement may be used in court. The explanation shall be confirmed on the recording.
+
+(f) Withdrawal of any statement. A Juvenile may halt an interrogation at any time by indicating a desire to remain silent or to consult Counsel or a Parent or Guardian. Upon any such indication, the interrogation shall cease immediately and shall not resume except in the presence of Counsel and a Parent or Guardian.
+
+(g) No threats or promises. No official shall threaten a Juvenile or promise any benefit in exchange for a statement. A statement obtained by threat or promise is inadmissible.
+
+### Section 9: Detention Standards
+
+(a) Prohibition on Adult facilities. No Juvenile shall be held, housed, detained, or confined in an Adult Facility under any circumstance. This prohibition applies before trial, during trial, after disposition, and during any transfer of custody.
+
+(b) Licensed Juvenile Facilities. Every Juvenile Facility shall be licensed by the authority designated by Organic Statute 708. Licensing shall require all of the following.
+   1. Physical separation from any Adult Facility, including separate buildings or separate secure wings with no shared circulation.
+   2. Mandatory education services consistent with the standards of Ordinary Statute 5003.
+   3. Mandatory counseling and mental health services.
+   4. Staff trained in juvenile development, de-escalation, and crisis intervention.
+   5. A staff-to-Juvenile ratio of not less than one trained staff member for every eight Juveniles during waking hours, and not less than one trained staff member for every sixteen Juveniles overnight.
+   6. Reporting and investigation protocols for any allegation of abuse or neglect of a Juvenile in the facility.
+
+(c) Separation within facilities. Juveniles held in Secure Detention shall be separated by age and by status. Juveniles aged twelve through fifteen shall not be housed with Juveniles aged sixteen or seventeen. Juveniles held pretrial shall not be housed with Juveniles serving a disposition. Juveniles held for a non-violent offense shall not be housed with Juveniles held for a violent offense.
+
+(d) Pretrial detention limit. No Juvenile shall be held in pretrial detention for more than twenty-one days without a court order. The initial twenty-one-day period begins at Intake.
+
+(e) Renewal. Pretrial detention beyond the initial twenty-one days may be renewed by the Juvenile Court. Each renewal shall be for a period not exceeding fourteen days. Each renewal shall require a hearing at which the prosecution shall show, by clear and convincing evidence, that the Juvenile presents a specific risk of flight or a specific danger to the safety of another Person.
+
+(f) Prohibition on pretrial detention for non-violent offenses. No Juvenile charged with an offense that does not involve physical injury, the use or threat of use of a Weapon, or the confinement of another Person shall be held in pretrial detention, unless the Juvenile Court makes a specific finding that the Juvenile presents a demonstrated risk of flight.
+
+(g) Conditions. Juveniles held in Secure Detention shall receive daily outdoor recreation of not less than one hour, daily educational instruction, daily access to counseling, and weekly contact with family in person or by video.
+
+(h) No solitary confinement. No Juvenile shall be placed in solitary confinement. Room confinement for safety purposes shall not exceed four hours. Room confinement shall be reviewed by a qualified mental health professional and shall end as soon as the safety basis resolves.
+
+(i) Transportation. A Juvenile transported to or from a Juvenile Facility or court shall not be transported in a vehicle with an Adult detainee. The Juvenile shall be transported by trained personnel and shall not be restrained during transport except where a documented safety basis exists.
+
+(j) Inspection. Every Juvenile Facility shall be inspected by the authority designated under Organic Statute 708 not less than twice each year. Inspection reports shall be public records under Constitution, Article 2(16).
+
+(k) Reporting of deaths and serious injuries. Every death of, and every serious injury to, a Juvenile in a Juvenile Facility shall be reported within twenty-four hours to the Juvenile Court, to the authority designated under Organic Statute 708, and to the Parent or Guardian. Each report shall be investigated by an independent body.
+
+### Section 10: Detention Hearings
+
+(a) Prompt hearing. A Juvenile held in Secure Detention shall receive a detention hearing before the Juvenile Court no later than seventy-two hours after Intake, excluding weekends and holidays.
+
+(b) Purpose. The detention hearing shall determine whether Secure Detention shall continue, whether the Juvenile shall be released to a Parent or Guardian with or without conditions, or whether the Juvenile shall be placed in a Non-secure Placement.
+
+(c) Rights at the hearing. At the detention hearing, the Juvenile has the right to Counsel, the right to be present, the right to present evidence, the right to cross-examine witnesses, and the right to call witnesses.
+
+(d) Standard for continued detention. Continued Secure Detention shall require a finding by clear and convincing evidence that release would create a specific and identifiable risk of flight or a specific and identifiable danger to the safety of the Juvenile or another Person. Generalized concern shall not suffice.
+
+(e) Least restrictive. The Juvenile Court shall order the least restrictive setting consistent with the findings under subsection (d). Where release with conditions can address the risk, release with conditions shall be ordered.
+
+(f) Review. The detention decision shall be reviewed by the Juvenile Court not less than once every fourteen days during the period of Secure Detention. Each review shall require a fresh finding under subsection (d).
+
+(g) Record. The findings and the reasons for the detention decision shall be stated on the record and in writing.
+
+### Section 11: Closed Proceedings and Sealed Records
+
+(a) Closed proceedings. All Delinquency Proceedings shall be closed to the public. Only the following Persons may attend.
+   1. The Juvenile.
+   2. Counsel for the Juvenile.
+   3. The Parent or Guardian.
+   4. The prosecutor.
+   5. The victim and one support person chosen by the victim.
+   6. Court personnel essential to the proceeding.
+   7. Other Persons admitted by the Juvenile Court for a documented purpose.
+
+(b) Publication restriction. No Person shall publish the name, photograph, or other identifying information of a Juvenile involved in a Delinquency Proceeding. A Person who violates this subsection is liable for any Quantifiable Harm caused and is subject to contempt proceedings.
+
+(c) Automatic sealing. Upon entry of the final order of disposition, all records of the Delinquency Proceeding shall be sealed automatically. No application is required. No fee may be charged. Sealed records shall not be accessible to the public. Sealed records shall not be disclosed to employers, landlords, or private parties.
+
+(d) Access to sealed records. Sealed records may be accessed only in the following circumstances.
+   1. By a court solely for the purpose of sentencing in a subsequent Delinquency Proceeding or criminal proceeding involving the same Individual.
+   2. By the Individual who is the subject of the record, or by Counsel for that Individual.
+   3. By the Juvenile Court upon a showing of compelling need, where the need is documented and the access is limited to the minimum necessary.
+
+(e) Expungement. A Sealed Record shall be expunged upon the twenty-first birthday of the Individual who is the subject of the record, provided that the Individual has not been convicted of a subsequent offense between the date of disposition and the twenty-first birthday. Upon expungement, the record shall be destroyed. The disposition shall be treated as though it never occurred for all purposes.
+
+(f) Clean period restart. If the Individual commits a subsequent offense before the expungement takes effect, the expungement is forfeited. The record remains sealed but is not destroyed.
+
+(g) Exception for transfer to Adult court. Where a Juvenile is transferred to Adult court under Section 21 and convicted, the record of the Delinquency Proceeding and the Adult proceeding shall not be sealed or expunged under this Section. The record follows the Individual as an Adult record, subject only to the ordinary rules governing Adult records.
+
+(h) Court order exception. The Juvenile Court may order the release of a Sealed Record upon a petition showing compelling need. Compelling need requires a showing that access is necessary for a specific and documented purpose and that no less intrusive means is available. The court shall state its reasons on the record.
+
+(i) Effect of expungement. An Individual whose record has been expunged may answer that no record exists in response to any inquiry about prior Delinquency Proceedings, arrests, charges, or dispositions. No statute, regulation, contract, or licensing requirement shall require disclosure of an expunged record.
+
+(j) Confidentiality of communications. Mail, telephone, and visitation communications between a Juvenile and Counsel are privileged and shall not be monitored, recorded, or disclosed. Communications between a Juvenile and a Parent or Guardian shall not be monitored except upon a specific court order based on a documented safety basis.
+
+### Section 12: Mental Health and Substance Abuse Screening
+
+(a) Screening at intake. Every Juvenile shall receive a mental health screening and a substance abuse screening within seventy-two hours of Intake. The screening shall be conducted by a qualified mental health professional.
+
+(b) Treatment. Where the screening identifies a mental health condition or a substance abuse condition, treatment shall be provided. Treatment shall be incorporated into the disposition order under Section 15.
+
+(c) Confidentiality. The results of any screening or assessment under this Section are confidential. They shall not be admitted as evidence of the offense. They shall be used solely for treatment planning and disposition.
+
+(d) Ongoing assessment. A Juvenile held in a Juvenile Facility shall receive a renewed mental health assessment not less than every ninety days.
+
+(e) Crisis intervention. A Juvenile experiencing a mental health crisis shall be seen by a qualified mental health professional within four hours. The professional shall determine whether crisis stabilization, hospitalization, or other intervention is required.
+
+(f) Medication. No Juvenile shall be administered psychotropic medication except upon the written order of a qualified physician, with the informed consent of the Juvenile and a Parent or Guardian, and after a documented clinical evaluation. No medication shall be administered for the convenience of staff or as a disciplinary measure.
+
+(g) Suicide prevention. Every Juvenile Facility shall maintain a written suicide prevention policy. The policy shall require screening for suicide risk at Intake, observation protocols, and immediate intervention by a qualified mental health professional upon any indication of risk.
+
+### Section 13: Right to Education
+
+(a) Education during custody. Every Juvenile held in a Juvenile Facility or in Residential Treatment shall receive education services. The education services shall be consistent with the standards established under Ordinary Statute 5003 (Education Standards and Certification Act).
+
+(b) Hours. Education services shall be provided for not less than twenty hours per week during the school year. Services shall include instruction in core subjects and shall accommodate the Individual education plan of the Juvenile where one exists.
+
+(c) Continuity. The Juvenile Court shall order measures to maintain the Juvenile's educational continuity. The measures may include coordination with the Juvenile's prior school, transfer of records, and arrangements for re-entry.
+
+(d) Re-entry. A Juvenile returning to school after a disposition shall be supported in re-entering the prior school or an equivalent placement. No school shall refuse enrollment solely on the basis of a sealed or expunged Delinquency Proceeding.
+
+(e) No denial as discipline. Education services shall not be withheld as a disciplinary measure.
+
+### Section 14: Health and Medical Care
+
+(a) Medical care. A Juvenile in the custody of the state shall receive necessary medical care, dental care, and vision care. Care shall be provided at public expense where the family is unable to afford it.
+
+(b) Routine screening. A Juvenile held in Secure Detention for more than fourteen days shall receive a complete medical examination within the first fourteen days and a follow-up examination every six months.
+
+(c) Reproductive health. A Juvenile shall receive age-appropriate reproductive health information and care consistent with ordinary medical standards.
+
+(d) Immunization. A Juvenile in custody shall receive immunizations consistent with public health standards, subject to any documented medical exemption.
+
+(e) Reporting. Any injury, illness, or adverse medical event shall be documented and reported to the Juvenile Court and to a Parent or Guardian within twenty-four hours.
+
+(f) No experimental treatment. No Juvenile shall be subjected to experimental medical or psychological treatment without the informed consent of the Juvenile, a Parent or Guardian, and specific approval by the Juvenile Court.
+
+### Section 15: Sentencing Alternatives
+
+(a) Sentencing purpose. The purpose of disposition in a Delinquency Proceeding is to hold the Juvenile accountable for the harm caused, to provide for restitution to the victim, and to promote the rehabilitation and reintegration of the Juvenile. The least restrictive disposition that satisfies these purposes shall be ordered.
+
+(b) Priority of alternatives. The Juvenile Court shall impose the least restrictive disposition from the following list that is consistent with the seriousness of the offense and the history of the Juvenile. The alternatives are listed in order of increasing restrictiveness.
+   1. Counseling and family services.
+   2. Community service.
+   3. Restorative Justice Conference.
+   4. Probation.
+   5. Residential Treatment.
+   6. Placement in a Juvenile Facility.
+
+(c) Counseling and family services. For a first-time non-violent offense, the Juvenile Court shall order counseling and family support services. The services may include individual counseling, family counseling, mentoring, and connection to community resources.
+
+(d) Community service. Community service shall be calibrated to the age and capacity of the Juvenile. The maximum hours per week during the school year are as follows.
+   1. For a Juvenile aged twelve or thirteen, not more than five hours per week.
+   2. For a Juvenile aged fourteen or fifteen, not more than ten hours per week.
+   3. For a Juvenile aged sixteen or seventeen, not more than fifteen hours per week.
+   Community service shall not interfere with school attendance.
+
+(e) Restorative Justice Conference. A Restorative Justice Conference may be ordered only with the consent of the victim. The victim may decline without penalty. Where a conference results in a written agreement, the Juvenile Court shall review the agreement. If the Juvenile complies with the agreement, the Juvenile Court shall enter an order of successful completion.
+
+(f) Probation. Probation shall include conditions appropriate to the age and circumstances of the Juvenile. Conditions may include school attendance, counseling, community service, curfew, restrictions on association, and periodic reporting. Probation shall not exceed twelve months for a first offense and shall not exceed twenty-four months for a subsequent offense.
+
+(g) Residential Treatment. Residential Treatment may be ordered where the Juvenile Court finds, by clear and convincing evidence, that the Juvenile has a substance abuse condition or a mental health condition requiring intensive treatment and that the condition contributed to the offense.
+
+(h) Placement in a Juvenile Facility. Placement in a Juvenile Facility is the disposition of last resort. The Juvenile Court shall not order placement in a Juvenile Facility unless it makes written findings on the record that one of the following is true.
+   1. The Juvenile has been adjudicated for a serious violent offense against Person under Ordinary Statute 2004, Section 4, that resulted in physical injury or death.
+   2. The Juvenile has been adjudicated for repeated serious offenses against Property under Ordinary Statute 2004, Section 3, and has previously failed to comply with at least two less restrictive dispositions.
+
+(i) No imprisonment equivalent. No disposition under this Section shall be styled, recorded, or administered as an Adult sentence of imprisonment. Dispositions shall be styled as juvenile dispositions.
+
+(j) Written findings. Every disposition order shall state in writing the findings of fact and the reasons for the disposition selected, including why each less restrictive alternative was rejected.
+
+### Section 16: Restitution for Juveniles
+
+(a) Full restitution required. Restitution ordered against a Juvenile for an offense shall equal the full amount that would apply to an Adult for the same offense under Ordinary Statute 2004, Section 15. The full restitution requirement of Constitution, Article 7(5)(a) applies to Juvenile proceedings. The age of the Juvenile shall not reduce the restitution amount. The payment schedule in subsection (b) of this Section provides the mechanism for satisfaction of the obligation over time but does not reduce the total amount owed.
+
+(b) Schedule. Restitution shall be paid on a schedule proportionate to the Juvenile's own income and assets. The Juvenile Court shall not order a payment that exceeds twenty-five percent of the Juvenile's disposable income. Where the Juvenile has no income, the Juvenile Court may defer payment until the Juvenile attains income.
+
+(c) No parental liability. No Parent or Guardian shall be compelled to pay restitution ordered against a Juvenile beyond the civil liability of the Parent or Guardian under ordinary law. A Parent or Guardian may voluntarily agree in writing to pay an additional amount. No Juvenile Court shall condition disposition on such a voluntary agreement.
+
+(d) Satisfaction through alternatives. The Juvenile Court may permit a Juvenile to satisfy all or part of a restitution obligation through community service under Section 15(d), credited at a rate set by the Juvenile Court.
+
+(e) Victim compensation. Nothing in this Section limits the right of a victim to pursue a civil claim against a Parent or Guardian under ordinary civil law to the extent permitted by the law of the Republic.
+
+### Section 17: Maximum Custodial Terms
+
+(a) General maximum. No Juvenile shall be held in a Juvenile Facility under a disposition beyond the twenty-first birthday of the Juvenile, for any offense committed before the eighteenth birthday.
+
+(b) Homicide exception. For an offense resulting in the death of another Person, the maximum period of placement in a Juvenile Facility extends to the twenty-fifth birthday of the Juvenile. This exception applies only where the Juvenile has been adjudicated for murder or manslaughter under Ordinary Statute 2004, Section 4(c) or (d).
+
+(c) Transfer interaction. Where a Juvenile is transferred to Adult court under Section 21 and convicted, the maximum custodial term shall be determined under Ordinary Statute 2004, subject to the prohibitions in Sections 18 and 20 of this Act and the requirement in Constitution, Article 3, Section 1, Tier Three(c) that imprisonment not be served in an Adult Facility until the Individual reaches the age of eighteen.
+
+(d) Credit. A Juvenile shall receive credit against any custodial disposition for all time spent in detention prior to disposition.
+
+(e) Review. Every Juvenile held in a Juvenile Facility shall have the disposition reviewed by the Juvenile Court not less than once every twelve months. The review shall consider progress toward rehabilitation, compliance with programs, and eligibility for less restrictive placement.
+
+### Section 18: Prohibition on Life Without Parole
+
+(a) Prohibition. No Juvenile shall be sentenced to imprisonment without the possibility of release for any offense committed before the eighteenth birthday. This prohibition applies to offenses adjudicated in the Juvenile Court and to offenses adjudicated in Adult court following transfer under Section 21.
+
+(b) Homicide release review. For an offense resulting in the death of another Person, the Juvenile or transferred Individual shall be eligible for release review not later than fifteen years from the date the disposition or sentence began. Release review shall consider rehabilitation, demonstrated remorse, institutional conduct, completion of programs, and a risk assessment.
+
+(c) No waiver. The right to release review under subsection (b) shall not be waived by plea agreement, by agreement of the parties, or by any other means.
+
+(d) Relationship to Constitution, Article 2. This Section is enacted under the authority of Constitution, Article 2 and Constitution, Article 7. It reflects the principle that an Individual who committed an offense before full majority retains a meaningful prospect of release.
+
+### Section 19: Disposition Review and Modification
+
+(a) Continuing review. The Juvenile Court that entered a disposition retains the power to review and modify the disposition during the period it is in effect.
+
+(b) Motion to modify. The Juvenile, Counsel, a Parent or Guardian, the prosecutor, or the supervising officer may file a motion to modify the disposition. The motion shall state the change sought and the facts supporting it.
+
+(c) Grounds for modification. A disposition may be modified where there has been a substantial change in circumstances, where the Juvenile has made substantial progress toward rehabilitation, or where the original disposition is no longer the least restrictive appropriate alternative.
+
+(d) Hearing. A motion to modify shall be decided after a hearing at which the Juvenile is represented by Counsel and has the right to present evidence.
+
+(e) No increase as punishment. A disposition shall not be increased in severity as a punishment for a violation of conditions. A violation of conditions may be addressed through added services, closer supervision, or, only upon a fresh adjudication of a new offense, a new disposition.
+
+(f) Release before maximum. A Juvenile may be released from a Juvenile Facility before the maximum term under Section 17 where the Juvenile Court finds, after a hearing, that the Juvenile has substantially complied with the rehabilitative programs and that release with services presents no undue risk to public safety.
+
+(g) Re-commitment. A Juvenile released under subsection (f) who violates a condition of release may be re-committed to the Juvenile Facility only upon a hearing and a finding by clear and convincing evidence that the violation presents a specific risk to public safety and that no less restrictive option is adequate.
+
+### Section 20: Prohibition on Capital Punishment for Juveniles
+
+(a) Prohibition. No Person shall be subject to capital punishment for any offense committed before the eighteenth birthday. The prohibition is absolute. It applies regardless of the severity of the offense. It applies regardless of whether the Individual is prosecuted in the Juvenile Court or in Adult court following transfer under Section 21.
+
+(b) Constitutional authority. This Section restricts the death penalty for offenses committed before the age of eighteen. The restriction is enacted under the express authority of Constitution, Article 2(1)(b), which provides that the legislature may restrict or abolish the death penalty by statute.
+
+(c) Age determination. For purposes of this Section, the age of the Individual at the time of the offense shall control. The age at the time of prosecution, conviction, or sentencing is irrelevant.
+
+(d) Mandatory resentencing. Any Individual under a sentence of death for an offense committed before the eighteenth birthday shall be resentenced. The resentencing shall be to imprisonment with the possibility of release consistent with Section 18 of this Act.
+
+### Section 21: Transfer to Adult Court
+
+(a) Eligibility by age. Transfer to Adult court is permitted only for an Individual who was aged sixteen or seventeen years at the time of the alleged offense. No Individual who was under the age of sixteen years at the time of the alleged offense shall be transferred to Adult court, except under the enhanced procedure in Section 21A for heinous offenses.
+
+(b) Eligible offenses. Transfer is permitted only where the Juvenile is charged with one of the following offenses under Ordinary Statute 2004.
+   1. Murder under Section 4(c).
+   2. Manslaughter under Section 4(d).
+   3. Kidnapping under Section 4(f).
+   4. The armed variant of theft or burglary under Section 6, where the offense resulted in serious physical injury to a Person. Serious physical injury has the meaning given in Ordinary Statute 2004, Section 4(b).
+   5. Battery under Section 4(b) that involved sexual penetration accomplished by force or threat of force and that resulted in serious physical injury to a Person.
+
+(c) Procedure. Transfer shall occur only upon the following procedure.
+   1. A motion filed by the prosecution. No Juvenile Court shall initiate transfer on its own motion.
+   2. A Transfer Hearing held not less than twenty-one days after the motion is filed and after notice to the Juvenile, to Counsel, and to the Parent or Guardian.
+   3. The right of the Juvenile to be represented by Counsel at the hearing, to present evidence, to cross-examine witnesses, and to call witnesses on the Juvenile's own behalf.
+
+(d) Findings required. The Juvenile Court shall order transfer only upon making each of the following findings on the record, supported by clear and convincing evidence.
+   1. The Juvenile is not amenable to rehabilitation within the juvenile system. This finding shall consider the nature of the offense, the history of the Juvenile, the available programs in the juvenile system, and the prospects for rehabilitation before the maximum custodial term under Section 17.
+   2. The offense involved violence causing serious Quantifiable Harm to a Person.
+   3. Transfer is necessary for the protection of public safety, meaning that the juvenile system cannot adequately protect the public from a continuing risk of serious harm by the Juvenile.
+
+(e) Burden. The burden of proof on each finding rests with the prosecution. The Juvenile shall be presumed not transferable. The presumption may be overcome only by clear and convincing evidence on each of the three findings in subsection (d).
+
+(f) Written order. A Transfer Order shall be in writing. It shall state the specific findings of fact and conclusions of law supporting each element of subsection (d). The order shall be appealed as of right to the Court of Appeal within fourteen days.
+
+(g) Effect of transfer. Upon a Transfer Order, the Adult court shall exercise jurisdiction over the prosecution. The Adult court shall apply the substantive offense definitions and the procedures of Organic Statute 701 and Ordinary Statute 2005. Sentencing shall follow Ordinary Statute 2004 subject to the prohibitions in Sections 18 and 20 of this Act and the requirement in Constitution, Article 3, Section 1, Tier Three(c) that imprisonment not be served in an Adult Facility until the Individual reaches the age of eighteen.
+
+(h) Reverse transfer. Where the prosecution fails to meet its burden on any element of subsection (d), the Juvenile Court shall deny the motion and retain jurisdiction. The matter shall proceed as a Delinquency Proceeding under this Act.
+
+(i) No transfer for under-sixteen except under Section 21A. No motion under Section 21 may be filed for an Individual who was under the age of sixteen years at the time of the alleged offense. Any such motion filed shall be dismissed. The exception is a motion under Section 21A for heinous offenses, which permits transfer of a Juvenile aged twelve or older under the enhanced procedures and protections of that Section.
+
+(j) Evaluation. The Juvenile Court shall order a comprehensive evaluation of the Juvenile by a qualified psychologist before the Transfer Hearing. The evaluation shall address amenability to rehabilitation, risk of re-offense, and the factors in subsection (d). The evaluation shall be provided to both parties not less than seven days before the hearing.
+
+### Section 21A: Transfer for Heinous Offenses by Juveniles Under Sixteen
+
+(a) Exception to the age floor. Notwithstanding Section 21(a), a Juvenile who was aged twelve years or older but under sixteen years at the time of the alleged offense may be transferred to a special proceeding before the Adult court where the Juvenile is charged with murder under Ordinary Statute 2004, Section 4(c), and the alleged offense resulted in the death of a Person.
+
+(b) Purpose. The purpose of this Section is to prevent Organized Criminal Organizations from using Juveniles under the age of sixteen years to commit murder with the expectation that the Juvenile will face only juvenile consequences. The availability of transfer under this Section is intended to deter the recruitment of Juveniles by Organized Criminal Organizations for heinous offenses.
+
+(c) Procedure. Transfer under this Section shall occur only upon the following procedure.
+1. A motion filed by the prosecution. No Juvenile Court shall initiate transfer under this Section on its own motion.
+2. A Transfer Hearing held not less than thirty days after the motion is filed and after notice to the Juvenile, to Counsel, and to the Parent or Guardian.
+3. The right of the Juvenile to be represented by two Counsel at the hearing, one appointed at public expense where the Juvenile is indigent. The Juvenile shall have the right to present evidence, to cross-examine witnesses, and to call witnesses on the Juvenile's own behalf.
+
+(d) Findings required. The Juvenile Court shall order transfer only upon making each of the following findings on the record, supported by proof beyond a reasonable doubt.
+1. The Juvenile is charged with murder under Ordinary Statute 2004, Section 4(c), and the alleged offense resulted in the death of a Person.
+2. The Juvenile was acting under the direction, influence, or coercion of an Organized Criminal Organization as defined in Annex 1, or the Juvenile demonstrated a level of planning, sophistication, premeditation, or cruelty inconsistent with typical juvenile offending.
+3. The Juvenile is not amenable to rehabilitation within the juvenile system. This finding shall be supported by the unanimous conclusion of a three-member evaluation panel appointed under subsection (e).
+
+(e) Three-member evaluation panel. Before the Transfer Hearing, the Juvenile Court shall order a comprehensive psychological evaluation of the Juvenile by three independent qualified psychologists. One shall be appointed by the court from the roster maintained under Ordinary Statute 2004, Section 13(cm). One shall be selected by the prosecution. One shall be selected by the defense. The panel shall address the amenability of the Juvenile to rehabilitation in the juvenile system, the risk of re-offense, the presence of Dangerous Severe Personality Disorder under Ordinary Statute 2004, Section 13, and the factors in subsection (d). The unanimous conclusion of all three panel members on each finding in subsection (d)(3) is required. The evaluation shall be provided to both parties not less than fourteen days before the hearing.
+
+(f) Burden. The burden of proof on each finding rests with the prosecution. The Juvenile shall be presumed not transferable. The presumption may be overcome only by proof beyond a reasonable doubt on each of the three findings in subsection (d).
+
+(g) Written order. A Transfer Order under this Section shall be in writing. It shall state the specific findings of fact and conclusions of law supporting each element of subsection (d). The order shall be appealed as of right to the Court of Appeal within fourteen days.
+
+(h) Sentencing upon conviction. A Juvenile transferred under this Section who is convicted shall not be sentenced to imprisonment in an Adult Facility. The court shall impose one of the following dispositions.
+
+1. Secure Treatment Facility. Where the evaluation panel identifies Dangerous Severe Personality Disorder under Ordinary Statute 2004, Section 13, the Juvenile shall be placed in a Secure Treatment Facility designated for juveniles under Ordinary Statute 2004, Section 13. The periodic independent review provisions of that Section shall apply. No Juvenile shall be committed under this disposition for a period exceeding ten years without a new commitment hearing.
+
+2. Enhanced juvenile supervision. Where no Dangerous Severe Personality Disorder is identified, the Juvenile Court shall retain jurisdiction for disposition under Sections 15 through 17 of this Act. The maximum custodial term shall extend to the twenty-first birthday of the Juvenile. The Juvenile shall receive intensive rehabilitation services, including mandatory counseling and education. Substance abuse treatment shall be required if a clinical assessment indicates substance dependency.
+
+(i) No life sentence. No Juvenile transferred under this Section, regardless of the severity of the offense or the number of victims, shall be sentenced to life imprisonment or to any indeterminate sentence. The sole exception is a finding of Dangerous Severe Personality Disorder, in which case the Secure Treatment Facility provisions of Ordinary Statute 2004, Section 13, shall apply with the periodic review and maximum duration limits specified in that Section.
+
+(j) No transfer for under twelve. No motion under this Section may be filed for a Juvenile who was under the age of twelve years at the time of the alleged offense. Any such motion shall be dismissed.
+
+(k) Relationship to Section 21. This Section provides the sole mechanism for transferring a Juvenile under the age of sixteen years to Adult court. Section 21 governs transfers of Juveniles aged sixteen or seventeen. No other provision of this Act shall be construed to permit the transfer of a Juvenile under sixteen years to Adult court.
+
+### Section 22: Family Reunification Priority
+
+(a) Presumption. For a Juvenile adjudicated for a non-violent offense, the presumption is that the Juvenile shall remain in the family home with services. The Juvenile Court shall order placement outside the family home only where the Juvenile Court makes the finding required by subsection (b).
+
+(b) Standard for removal. Removal of a Juvenile from the family home shall require a finding by clear and convincing evidence that the home environment poses a substantial risk of further harm to the Juvenile or to another Person. The finding shall be in writing and shall state the specific facts supporting the conclusion.
+
+(c) Least restrictive placement. Where removal is ordered, the Juvenile Court shall select the least restrictive placement consistent with the safety of the Juvenile and the public. Placement with a relative shall be preferred over placement in a Juvenile Facility where the relative placement is available and suitable.
+
+(d) Reunification plan. Where removal is ordered, the Juvenile Court shall enter a written reunification plan. The plan shall specify the conditions under which the Juvenile may return to the family home. The plan shall be reviewed not less than once every ninety days.
+
+(e) Family contact. A Juvenile placed outside the family home shall retain the right to regular contact with the family, including visits and telephone calls, except where the Juvenile Court makes a specific finding that contact would endanger the Juvenile.
+
+### Section 23: Appeals
+
+(a) Right to appeal. The Juvenile and the prosecution each have the right to appeal a final order of disposition and a Transfer Order.
+
+(b) Court of Appeal. Appeals shall be taken to the Court of Appeal. The procedures of Organic Statute 701 governing criminal appeals shall apply, modified as necessary to protect the confidentiality of the Juvenile under Section 11.
+
+(c) Stay. A disposition of placement in a Juvenile Facility shall be stayed pending appeal only upon a finding that the Juvenile is likely to succeed on appeal and that continued placement would cause irreparable harm.
+
+(d) Standard of review. Findings of fact shall not be disturbed unless clearly erroneous. Conclusions of law shall be reviewed without deference to the lower court. A disposition shall not be disturbed except for abuse of discretion.
+
+(e) No waiver of counsel on appeal. The right to Counsel extends through the appeal. No Juvenile may waive Counsel on appeal.
+
+### Section 24: Victims' Rights in Juvenile Proceedings
+
+(a) Notice. The victim shall be notified of the filing of a Delinquency Petition, of the detention status of the Juvenile, of the disposition hearing, of the disposition entered, and of any release, transfer, or modification of disposition.
+
+(b) Right to be heard. The victim has the right to submit a written statement describing the impact of the offense. The victim has the right to be present at the disposition hearing and to address the Juvenile Court.
+
+(c) Restitution. The victim has the right to restitution under Section 16, subject to the cap and the schedule in that Section.
+
+(d) Confidentiality of victim. The identity of the victim shall be protected consistent with Section 11. Where the offense is a sexual offense, the victim's identity shall not be disclosed except as required for the prosecution.
+
+(e) Consultation. The prosecutor shall consult with the victim before any decision to divert, to dismiss, to recommend a disposition, or to move for transfer.
+
+### Section 25: Use of Force and Restraints
+
+(a) Limitation. Force may be used against a Juvenile only where necessary to prevent imminent physical injury to the Juvenile or to another Person, or to prevent an escape. Force shall be the minimum necessary and shall cease when the threat resolves.
+
+(b) Prohibited force. No chokehold, no chemical agent, no stun device, and no striking instrument shall be used against a Juvenile except where necessary to prevent imminent death or serious physical injury and where no lesser means is available.
+
+(c) Restraints. Mechanical restraints shall be used only where necessary to prevent physical harm or flight. Restraints shall be the least restrictive available and shall be removed as soon as the basis resolves.
+
+(d) Documentation. Every use of force or restraint shall be documented in a written report within twenty-four hours. The report shall state the circumstances, the type of force or restraint used, the duration, and the basis. Reports shall be reviewed by the facility administrator and shall be available to the inspecting authority under Section 9(j).
+
+(e) Training. All staff authorized to use force or restraints shall complete documented training in de-escalation, adolescent development, and the limits of this Section before any authorization, and at least annually thereafter.
+
+### Section 26: Re-entry and Transition
+
+(a) Transition planning. For any Juvenile placed in a Juvenile Facility or Residential Treatment for more than thirty days, the Juvenile Court shall order a written transition plan not less than thirty days before release.
+
+(b) Contents. The transition plan shall address education re-entry, housing, continuing counseling or treatment, family reunification if the family consents and no court order prohibits contact, and connection to community services.
+
+(c) Aftercare. A released Juvenile shall be supervised under aftercare conditions set by the Juvenile Court for a period not exceeding twelve months. Aftercare shall include periodic contact with a trained officer and may include the conditions of probation under Section 15(f).
+
+(d) Modification of aftercare. Aftercare conditions may be modified under Section 19 upon a showing of changed circumstances.
+
+(e) No fee for services. No fee shall be charged to a Juvenile or to a family for re-entry or aftercare services provided under this Section.
+
+### Section 27: Data Collection and Reporting
+
+(a) Annual report. The Juvenile Court shall publish an annual statistical report. The report shall include the following.
+   1. The number of Delinquency Proceedings commenced, disaggregated by age, sex, and offense category.
+   2. The number of diversions completed and failed.
+   3. The number of Juveniles held in Secure Detention, the average length of stay, and the demographic breakdown.
+   4. The dispositions ordered, disaggregated by type.
+   5. The number of Transfer Hearings held and the number of Transfer Orders issued.
+   6. The number of Juveniles held in Juvenile Facilities at year-end and the average length of stay.
+   7. The number of uses of force or restraint reported under Section 25.
+   8. The number of deaths and serious injuries reported under Section 9(k).
+
+(b) No identification. The report shall not identify any Individual. Data shall be aggregated to prevent re-identification.
+
+(c) Public availability. The report shall be a public record under Constitution, Article 2(16) and shall be published within ninety days of the end of each year.
+
+(d) Compliance review. The authority designated under Organic Statute 708 shall review the annual report and shall report to the National Council on compliance with this Act.
+
+### Section 28: Training and Qualifications
+
+(a) Juvenile Court judges. A judge designated to the Juvenile Court shall complete documented training in juvenile law, adolescent development, and the provisions of this Act before assignment, and at least annually thereafter.
+
+(b) Counsel roster. Attorneys on the roster under Section 6(f) shall complete documented training in juvenile defense before accepting appointments, and at least annually thereafter.
+
+(c) Facility staff. Staff of a Juvenile Facility shall complete documented training in adolescent development, de-escalation, crisis intervention, suicide prevention, and the limits on force under Section 25, before contact with Juveniles, and at least annually thereafter.
+
+(d) Probation and aftercare officers. Officers supervising Juveniles under probation or aftercare shall complete documented training in adolescent development and the conditions appropriate to Juveniles, before assignment, and at least annually thereafter.
+
+(e) Records. Training records shall be maintained by the employing authority and shall be available to the inspecting authority under Section 9(j).
+
+### Section 29: Status Offenses
+
+(a) No status offenses. No conduct shall constitute an offense, a delinquency ground, or a basis for state custody solely by reason of the juvenile status of the Individual. Conduct that is lawful for an Adult shall not be treated as delinquent conduct when committed by a Juvenile.
+
+(b) Excluded conduct. The following shall not constitute delinquent conduct and shall not support a Delinquency Petition.
+   1. Truancy from school.
+   2. Running away from home.
+   3. Violation of a curfew.
+   4. Possession or consumption of alcohol or tobacco.
+   5. Disobedience of a Parent or Guardian.
+   6. Being beyond the control of a Parent or Guardian.
+
+(c) Voluntary referral. A Juvenile engaging in conduct under subsection (b) may be referred to voluntary services under Ordinary Statute 5004. No such referral shall be compulsory. No such referral shall be conditioned on a finding of delinquency.
+
+(d) No limitation on real offenses. Nothing in this Section limits the authority of the Juvenile Court over conduct that constitutes an offense under Ordinary Statute 2004 when committed by an Adult.
+
+### Section 30: Fees and Costs Prohibited
+
+(a) No fees. No fee shall be charged to a Juvenile or to a family for any service provided under this Act, including intake, diversion, counsel appointed at public expense, detention, evaluation, treatment, education, probation supervision, or re-entry services.
+
+(b) No court costs. No court cost, no filing fee, and no administrative fee shall be assessed against a Juvenile or a family in a Delinquency Proceeding.
+
+(c) No cost of care. No cost of care shall be charged to a family for a Juvenile held in a Juvenile Facility. The cost of care shall be borne by the state.
+
+(d) Refund. Any fee, cost, or charge assessed in violation of this Section is void. Any amount collected shall be refunded within thirty days of the discovery of the violation.
+
+### Section 31: Probation Conditions and Violations
+
+(a) Written conditions. Probation conditions under Section 15(f) shall be set out in a written order. The order shall state each condition in language a Reasonable Person of the same age would understand.
+
+(b) Reasonableness. No condition shall be imposed that is unrelated to the offense, that is unrelated to the rehabilitative needs of the Juvenile, or that the Juvenile lacks the capacity to satisfy.
+
+(c) Review of conditions. A Juvenile may request review of a condition under Section 19 at any time.
+
+(d) Violation procedure. An alleged violation of probation shall be addressed at a hearing. The Juvenile has the right to Counsel, to notice of the alleged violation, to present evidence, and to cross-examine witnesses. The prosecution shall prove the violation by a preponderance of the evidence.
+
+(e) Response to violation. Upon a finding of violation, the Juvenile Court may modify the conditions, add services, or extend the probation period up to the maximum under Section 15(f). A new disposition may be entered only upon a fresh adjudication of a new offense.
+
+(f) No automatic revocation. No probation shall be automatically revoked for any single violation. No violation of a probation condition shall result in placement in a Juvenile Facility unless the violation consists of a new adjudicated offense meeting the criteria of Section 15(h).
+
+### Section 32: Records of Proceedings
+
+(a) Court record. The Juvenile Court shall maintain a complete record of each Delinquency Proceeding. The record shall include the Delinquency Petition, the orders entered, the transcript of hearings, the evaluation reports, and the disposition order.
+
+(b) Confidential. The court record is a Sealed Record under Section 11. Access shall be governed by Section 11(d).
+
+(c) Right to copy. The Juvenile and Counsel have the right to obtain a copy of the court record at any time. No fee shall be charged under Section 30.
+
+(d) Retention. A Sealed Record shall be retained until expungement under Section 11(e) or destruction under Section 11(g). No record shall be destroyed except as provided in this Act.
+
+(e) Agency records. Records maintained by a law enforcement agency, a detention facility, a probation office, or any other agency concerning a Juvenile shall be subject to the sealing and expungement rules of Section 11. The rules apply to the agency record on the same terms as to the court record.
+
+### Section 33: Coordination with Child Protection Authorities
+
+(a) Referral. Where information developed in a Delinquency Proceeding indicates that a Juvenile may be a victim of abuse or neglect, the Juvenile Court shall refer the matter to the child protection authorities under Ordinary Statute 5004.
+
+(b) Dual status. A Juvenile may be the subject of both a Delinquency Proceeding and a child protection proceeding. The Juvenile Court shall coordinate with the child protection authority to avoid conflicting orders and duplicated services.
+
+(c) Information sharing. Information shall be shared between the Juvenile Court and the child protection authority only to the extent necessary for the protection and rehabilitation of the Juvenile. The sharing shall be documented.
+
+(d) Priority of safety. Where a conflict arises between the delinquency disposition and the safety of the Juvenile, the safety of the Juvenile shall control.
+
+(e) Young children. Matters involving Young Children shall be handled exclusively under Ordinary Statute 5004 as provided in Section 3(c).
+
+### Section 34: Accommodations for Juveniles with Disabilities
+
+(a) Reasonable accommodation. A Juvenile with a physical, mental, or developmental disability shall be provided reasonable accommodations necessary to participate in the Delinquency Proceeding and to access services under this Act.
+
+(b) Communication. A Juvenile with a communication disability shall be provided a qualified interpreter or assistive device at all stages from Intake through disposition.
+
+(c) Evaluation. Where a disability may affect capacity, the Juvenile Court shall order an evaluation by a qualified professional. The evaluation shall address competence to participate and any accommodations required.
+
+(d) Placement. A Juvenile with a disability held in a Juvenile Facility shall be placed in a facility able to meet the needs of the disability. No Juvenile shall be placed in a facility unable to meet documented medical or mental health needs.
+
+(e) Consistency with Ordinary Statute 5009. Accommodations under this Section shall be consistent with the standards of Ordinary Statute 5009 (Disability Access and Support Act).
+
+### Section 35: Independent Monitoring and Oversight
+
+(a) Independent monitor. The authority designated under Organic Statute 708 shall designate an independent monitor to oversee compliance with this Act in every Juvenile Facility.
+
+(b) Access. The monitor shall have unannounced access to every Juvenile Facility, to all records, and to every Juvenile, at any time. No facility shall deny access.
+
+(c) Interviews. The monitor may interview any Juvenile privately. The monitor may interview any staff member. No retaliation shall occur against any Person who speaks with the monitor.
+
+(d) Reporting. The monitor shall report findings to the Juvenile Court, to the authority designated under Organic Statute 708, and to the National Council, not less than once each year. The report shall be a public record under Constitution, Article 2(16), subject to the confidentiality protections of Section 11.
+
+(e) Complaints. The monitor shall receive and investigate complaints from Juveniles, families, staff, and any other Person concerning conditions, treatment, or compliance with this Act.
+
+(f) Remedial action. Where the monitor finds a violation of this Act, the authority designated under Organic Statute 708 shall order remedial action within thirty days.
+
+### Section 36: Relationship to Constitution, Article 3
+
+(a) This Act extends and implements Constitution, Article 3. It does not replace, narrow, or override the graduated age tiers established in Constitution, Article 3.
+
+(b) Tier One and Tier Two Individuals. For Individuals aged twelve through fifteen years, this Act provides the specialized procedures and sentencing framework required by Constitution, Article 3, Section 1, Tier One(d) and Constitution, Article 3(2). The diminished capacity presumptions in Constitution, Article 3, Section 1, Tier One(b) and Constitution, Article 3, Section 1, Tier Two(b) apply. This Act operationalizes those presumptions through Sections 6 through 17.
+
+(c) Tier Three Individuals. For Individuals aged sixteen and seventeen years, Constitution, Article 3, Section 1, Tier Three(c) provides that the Individual is subject to the same criminal liability as an Adult, with the exception that a sentence of imprisonment must not be served in an Adult Facility until the Individual reaches the age of eighteen. This Act implements that liability and that exception as follows.
+   1. Default disposition. As a default, a Tier Three Individual is processed in the Juvenile Court under this Act. The Adult criminal liability standard in Constitution, Article 3, Section 1, Tier Three(c) applies to the elements of the offense and to the burden of proof. The Adult sentencing ranges in Ordinary Statute 2004, Section 17 apply as the default disposition framework.
+   2. Facility type. Notwithstanding the application of the Adult sentencing ranges, a sentence of imprisonment imposed on a Tier Three Individual shall be served in a Juvenile Facility until the Individual reaches the age of eighteen. Upon reaching the age of eighteen, the Individual may be transferred to an Adult Facility to serve any remaining portion of the sentence. The transfer shall be ordered by the Juvenile Court on the motion of the prosecution or on the motion of the facility, after a hearing at which the Individual is represented by Counsel.
+   3. Mitigating factor. Within the Adult sentencing range applied under item 1, the Juvenile Court may consider the age and the developmental maturity of the Individual as a mitigating factor. The court may impose a term less than the maximum of the range. The mitigating factor operates within the Adult range. It does not replace the Adult range with the juvenile sentencing alternatives in Section 15 of this Act.
+   4. Availability of Section 15 alternatives. The sentencing alternatives in Section 15 of this Act remain available to the Juvenile Court as alternatives to imprisonment. The alternatives do not replace the Adult sentencing range as the default framework. The maximum custodial terms in Section 17 of this Act continue to apply as an outer limit on any disposition that includes placement in a facility.
+   5. Transfer to Adult court. For serious violent offenses meeting the criteria in Section 21, a Tier Three Individual may be transferred to Adult court. Upon transfer, the Individual is subject to Adult sentencing under Ordinary Statute 2004, subject to Sections 18 and 20 of this Act and the requirement in Constitution, Article 3, Section 1, Tier Three(c) that imprisonment not be served in an Adult Facility until the age of eighteen.
+   6. Continuing prohibitions. The prohibition on life without parole in Section 18 of this Act and the prohibition on capital punishment in Section 20 of this Act apply to every Tier Three Individual, whether the Individual is adjudicated in the Juvenile Court or transferred to Adult court.
+
+(d) No conflict construction. Where any provision of this Act appears to conflict with Constitution, Article 3, the Constitution controls. This Act shall be construed to preserve the graduated age tiers and the protections afforded to Individuals below full majority.
+
+### Section 37: Relationship to Other Law
+
+(a) Ordinary Statute 2004 (Criminal Code). The substantive offenses, the definitions of Quantifiable Harm, Weapon, Armed, and the offense categories in Ordinary Statute 2004 apply to Delinquency Proceedings. The sentencing ranges and multipliers in Ordinary Statute 2004, Sections 6 through 9, apply to a transferred Individual under Section 21 of this Act. They do not apply to a Juvenile adjudicated in the Juvenile Court, which is governed by Sections 15 through 17 of this Act.
+
+(b) Organic Statute 701 (Criminal Procedure Act). The procedures of Organic Statute 701 apply to Delinquency Proceedings except as modified by this Act. The modifications prescribed by this Act are authorized by Constitution, Article 3, Section 1, Tier One(d), which directs that court proceedings involving Individuals below full majority shall be conducted with accommodations appropriate to age and developmental maturity, as prescribed by statute. This Act prescribes those accommodations. Where a modification in this Act is more protective of the rights of the Juvenile than the corresponding provision in Organic Statute 701, the modification operates as an additional protection and does not conflict with the organic procedure. Where this Act provides a specialized procedure, the specialized procedure controls. The specialized procedures include the right to Counsel under Section 6, the parental presence rule under Section 7, the interrogation limits under Section 8, the detention limits under Sections 9 and 10, and the closed proceedings under Section 11.
+
+(c) Ordinary Statute 2005 (Evidence Act). The admissibility of evidence in Delinquency Proceedings is governed by Ordinary Statute 2005, subject to the additional protections in Sections 7 and 8 of this Act.
+
+(d) Ordinary Statute 5004 (Family Law Act). Matters involving Young Children under Section 3(c) of this Act are referred to the child protection framework under Ordinary Statute 5004.
+
+(e) Constitution, Article 2. The rights of the accused under Constitution, Article 2 apply in full to every Delinquency Proceeding and every Transfer Hearing.
+
+(f) Constitution, Article 7. This Act is enacted under and subject to Constitution, Article 7. No provision of this Act shall be construed to criminalize conduct protected by the Constitution.
+
+(g) Private prosecution. The private prosecution right under Ordinary Statute 2004, Section 19(b) applies to Delinquency Proceedings in the Juvenile Court. Where a private prosecution is initiated against a Juvenile, the Juvenile Court shall conduct the proceeding under this Act. The private prosecutor shall comply with all procedural requirements of this Act, including the right to Counsel under Section 6, the parental notification under Section 7, and the closed proceedings under Section 11.
+
+### Section 38: Amendments to Ordinary Statute 2004
+
+(a) Amendment to Ordinary Statute 2004(1)(d). Section 1(d) of Ordinary Statute 2004 is amended to read as follows.
+
+> (d) For the purposes of this Act, an Individual who has attained the age of twelve years but who has not attained the age of eighteen years, and who is alleged to have committed an offense, shall be processed, adjudicated, and sentenced under the Juvenile Justice Act (Ordinary Statute 5012). The graduated age tiers and the diminished capacity presumptions in Constitution, Article 3 apply. For an Individual aged twelve or thirteen years, the rebuttable presumption of diminished capacity in Constitution, Article 3, Section 1, Tier One(b) applies. For an Individual aged fourteen or fifteen years, the presumption in Constitution, Article 3, Section 1, Tier Two(b) applies and may be rebutted by a preponderance of the evidence. For an Individual aged sixteen or seventeen years, the presumption does not apply under Constitution, Article 3, Section 1, Tier Three(c), and the Individual is subject to the same criminal liability standards as an Adult, subject to the procedures and sentencing framework of the Juvenile Justice Act (Ordinary Statute 5012). No Individual under the age of eighteen years shall be sentenced as an Adult except upon a Transfer Order issued under Ordinary Statute 5012, Section 21. No Individual under the age of twelve years shall be subject to a Delinquency Proceeding or to criminal prosecution under any circumstance.
+
+(b) Amendment to Ordinary Statute 2004(1)(f). Section 1(f) of Ordinary Statute 2004 is amended to read as follows.
+
+> (f) Juvenile record disposition. Records of proceedings involving an Individual who committed an offense before the age of eighteen years shall be governed by the Juvenile Justice Act (Ordinary Statute 5012), Section 11. Section 11 establishes the rules for closed proceedings, automatic sealing, access to sealed records, and expungement upon the twenty-first birthday. The provisions of this subsection are superseded by Ordinary Statute 5012, Section 11. Where a Juvenile is transferred to Adult court under Ordinary Statute 5012, Section 21 and convicted, the record follows the Individual as an Adult record under the exception in Ordinary Statute 5012, Section 11(g).
+
+(c) Conforming note. The phrase "juvenile sentencing provisions" in the current text of Ordinary Statute 2004(1)(d) is removed. The phrase referred to no existing provision. It is replaced by the cross-reference to Ordinary Statute 5012.
+
+(d) No other amendments to Ordinary Statute 2004. No other provision of Ordinary Statute 2004 is amended by this Act. Substantive offense definitions, multipliers, restitution rules for Adults, and sentencing ranges for Adults remain in force and apply to Adults and to transferred Individuals as provided in this Act.
+
+### Section 39: Transitional Provisions
+
+(a) Pending cases. A Delinquency Proceeding pending in an Adult court at the effective date of this Act shall be transferred to the Juvenile Court within sixty days, except where a Transfer Order has already been entered.
+
+(b) Juveniles in Adult facilities. Any Juvenile held in an Adult Facility at the effective date of this Act shall be transferred to a licensed Juvenile Facility within thirty days.
+
+(c) Sentences of death. Any Individual under a sentence of death for an offense committed before the eighteenth birthday shall be resentenced under Section 20(d) within one hundred eighty days of the effective date.
+
+(d) Sentences of life without parole. Any Individual serving a sentence of imprisonment without possibility of release for an offense committed before the eighteenth birthday shall be eligible for release review under Section 18(b) within one year of the effective date.
+
+(e) Existing records. Records of prior juvenile proceedings held by any court or agency shall be brought into compliance with Section 11 within one year of the effective date. Records eligible for sealing shall be sealed automatically. Records eligible for expungement shall be expunged.
+
+(f) Licensing. Facilities holding Juveniles at the effective date shall obtain a license under Section 9 within one year. A facility that fails to obtain a license within that period shall not hold Juveniles.
+
+### Section 40: Review
+
+(a) The National Council shall review this Act five years after its effective date and every five years thereafter.
+
+(b) The review shall assess the following.
+   1. Whether the age thresholds remain consistent with Constitution, Article 3 and with developmental science.
+   2. Whether the sentencing alternatives in Section 15 are achieving accountability and rehabilitation.
+   3. Whether the transfer criteria in Section 21 are being applied consistently and lawfully.
+   4. Whether the detention standards in Sections 9 and 10 are being met in practice.
+   5. Whether the record sealing and expungement provisions in Section 11 are operating as intended.
+
+(c) The National Council shall publish the findings of each review.
+
+### Section 41: Plea Agreements in Delinquency Proceedings
+
+(a) Applicability. The plea bargaining framework in Organic Statute 701, Section 28 applies to Delinquency Proceedings with the modifications prescribed in this Section.
+
+(b) Sentencing discount cap. The sentencing discount cap in Organic Statute 701, Section 28(h) shall be calculated by reference to the disposition alternatives in Section 15 of this Act rather than the sentencing ranges in Ordinary Statute 2004, Section 17. The cap shall be no less than two-thirds of the minimum disposition that would apply after adjudication.
+
+(c) Capital cases. The prohibition on plea agreements in capital cases in Organic Statute 701, Section 28(i) is redundant with Section 20 of this Act. No Delinquency Proceeding may result in a sentence of death.
+
+(d) Parental presence. The plea colloquy under Organic Statute 701, Section 28(l) shall be conducted with a Parent or Guardian present, as required by Section 7 of this Act.
+
+(e) Mandatory counsel. The right to Counsel under Section 6 of this Act applies to all plea proceedings. No Juvenile may waive Counsel for purposes of a plea agreement.
+
+(f) Closed proceedings. All plea proceedings shall be conducted under the closed proceeding requirements of Section 11 of this Act.
+
+(g) Diversion alternative. Nothing in this Section precludes the use of Diversion under Section 5 as an alternative to a plea agreement.
