@@ -12,10 +12,11 @@ if (-not (Test-Path $statutesDir)) {
 }
 
 # Scan all statute volume files for statute headings
+# Volume 01 uses "## Ordinary Statute NNNN" format; other volumes use "## Statute NNNN"
 $allMatches = @()
 foreach ($f in (Get-ChildItem -Path $statutesDir -File -Filter "*.md")) {
-    $matches = Select-String -LiteralPath $f.FullName -Pattern "^## Statute \d+" -AllMatches
-    foreach ($m in $matches.Matches) { $allMatches += $m.Value }
+    $fileMatches = Select-String -LiteralPath $f.FullName -Pattern "^## (?:Ordinary )?Statute \d+" -AllMatches
+    foreach ($m in $fileMatches.Matches) { $allMatches += $m.Value }
 }
 
 $count = $allMatches.Count
