@@ -11,16 +11,16 @@
 
 ### Section 1: Purpose and Authority
 
-(a) This Ordinance defines the local-level consequences of Local Authority dissolution. It complements, and does not replace, the court dissolution procedure in Organic Statute 714, Section 24.
+(a) This Ordinance defines the local-level consequences of Local Authority dissolution. It complements, and does not replace, the court dissolution procedure in Organic Statute 714(24).
 
 (b) This Ordinance governs asset disposition, contract reassignment, and service continuity. It does not redefine the court procedure.
 
 ### Section 2: Dissolution Triggers
 
 (a) The following triggers may initiate dissolution.
-(1) Court-ordered dissolution under Organic Statute 714, Section 24, for employer dominance exceeding forty percent.
+(1) Court-ordered dissolution under Organic Statute 714(24), for employer dominance exceeding forty percent.
 (2) Voluntary dissolution by referendum of the Local Authority residents, with thirty percent participation and majority vote.
-(3) Dissolution by failure to maintain minimum population for two consecutive decennial censuses, per Ordinary Statute 1003, Section 8(c).
+(3) Dissolution by failure to maintain minimum population for two consecutive decennial censuses, per Ordinary Statute 1003(8)(c).
 (4) Dissolution by financial failure, where the Local Authority meets any of the following conditions: three consecutive months of unpaid obligations; arrears exceeding ten percent of annual service budget; two months of unremitted withholdings; or debt default. A sixty-day cure period applies before dissolution proceedings begin.
 
 ### Section 3: Asset Inventory and Valuation

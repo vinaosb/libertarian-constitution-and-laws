@@ -599,19 +599,19 @@ No law shall require one mode to the exclusion of the other. No law shall grant 
 
 (e) Leak response. Leak response follows Section 15(e) of this Act. Any confirmed leak is reported to the node operator within twenty-four hours. Remediation begins within forty-eight hours. Failure to remediate is a breach of the operating covenant. It is enforceable through private arbitration under Ordinary Statute 2001.
 
-#### Subsection 10: Reconciliation with Statute 7005
+#### Subsection 10: Reconciliation with Ordinary Statute 7005
 
 (a) This Section extends the mechanisms of this Act to ports, airports, and internet exchange points. It does not contradict the operational rules for maritime transport in Ordinary Statute 7005(3). It does not contradict the operational rules for civil aviation in Ordinary Statute 7005(4).
 
-(b) Operational matters governed by Statute 7005 remain governed by Statute 7005. These matters include vessel registration. They include airworthiness certification. They include marine pollution liability under Annex 11. They include safety certification under Tier two of the Authorization and Market Access Act (Organic Statute 707). They include accident liability for common carriers under Statute 7005(8). They include the private operation requirement for ports under Statute 7005(3)(c) and for airports under Statute 7005(4)(d).
+(b) Operational matters governed by Ordinary Statute 7005 remain governed by Ordinary Statute 7005. These matters include vessel registration. They include airworthiness certification. They include marine pollution liability under Annex 11. They include safety certification under Tier two of the Authorization and Market Access Act (Organic Statute 707). They include accident liability for common carriers under Organic Statute 7005(8). They include the private operation requirement for ports under Organic Statute 7005(3)(c) and for airports under Organic Statute 7005(4)(d).
 
-(c) Property, contract, and access matters at node facilities are governed by this Act. The boundary between the two statutes is as follows. Statute 7005 governs how a vessel, an aircraft, or a vehicle operates. This Act governs how the berth, the gate, or the interconnection port is allocated, accessed, and made interoperable.
+(c) Property, contract, and access matters at node facilities are governed by this Act. The boundary between the two statutes is as follows. Ordinary Statute 7005 governs how a vessel, an aircraft, or a vehicle operates. This Act governs how the berth, the gate, or the interconnection port is allocated, accessed, and made interoperable.
 
-(d) Where any provision of this Section conflicts with Statute 7005, the conflict is resolved under Annex 10(2). The more specific provision prevails. Where specificity is equal, the later provision prevails.
+(d) Where any provision of this Section conflicts with Ordinary Statute 7005, the conflict is resolved under Annex 10(2). The more specific provision prevails. Where specificity is equal, the later provision prevails.
 
 (e) Nothing in this Section authorizes any government body to direct node facility design. Nothing in this Section authorizes any government body to set node fees. The only exceptions are the party-requested arbitration under Section 6 of this Act and a Tier three finding under Subsection 7 of this Section.
 
-(f) The private operation requirements in Statute 7005(3)(c) and 7005(4)(d) are not altered by this Section. A port or airport operated under a build-operate-transfer arrangement or by a private operator remains so operated. This Act supplies the access and interoperability tools. It does not alter the operating model.
+(f) The private operation requirements in Organic Statute 7005(3)(c) and 7005(4)(d) are not altered by this Section. A port or airport operated under a build-operate-transfer arrangement or by a private operator remains so operated. This Act supplies the access and interoperability tools. It does not alter the operating model.
 
 ### Section 22: Sunset
 

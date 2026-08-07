@@ -447,7 +447,7 @@ These regulations are issued under Ordinary Statute 6011(11). That Section autho
 
 ### Regulation 640101: Mutual Recognition of Private Standards Bodies
 
-(a) Authority. This regulation is issued under Statute 6401, Section 7. That Section requires private standards bodies to publish objective criteria for network infrastructure standards. It also requires mutual recognition among bodies that publish equivalent criteria.
+(a) Authority. This regulation is issued under Ordinary Statute 6401(7). That Section requires private standards bodies to publish objective criteria for network infrastructure standards. It also requires mutual recognition among bodies that publish equivalent criteria.
 
 (b) Objective criteria for recognition. A private standards body seeking recognition under Section 7 shall publish criteria that cover each of the following areas:
 
@@ -465,7 +465,7 @@ These regulations are issued under Ordinary Statute 6011(11). That Section autho
 
 ### Regulation 640102: Interoperability Covenant Registry Format
 
-(a) Authority. This regulation is issued under Statute 6401, Section 3. That Section lets corridor owners record interoperability covenants in the property registry. The covenant is a form of encumbrance under Ordinary Statute 7004(2)(d). Registration makes the covenant effective against third parties. The rule is in Ordinary Statute 7004(4)(a).
+(a) Authority. This regulation is issued under Ordinary Statute 6401(3). That Section lets corridor owners record interoperability covenants in the property registry. The covenant is a form of encumbrance under Ordinary Statute 7004(2)(d). Registration makes the covenant effective against third parties. The rule is in Ordinary Statute 7004(4)(a).
 
 (b) Machine-readable format. The property registry shall accept interoperability covenants in a machine-readable format. The format shall be an open standard. The registry authority shall publish it. The format shall be free to the public. It shall not need proprietary software to read or to write.
 
@@ -476,15 +476,15 @@ These regulations are issued under Ordinary Statute 6011(11). That Section autho
 3. the published interoperability conditions the corridor undertakes to meet;
 4. the access terms the corridor owner undertakes to honour, including any fee formula, duration, and termination triggers;
 5. the Persons, or classes of Person, entitled to rely on the access terms;
-6. the dispute-resolution mechanism selected by the parties, or a statement that the default under Statute 6401, Section 6 applies;
+6. the dispute-resolution mechanism selected by the parties, or a statement that the default under Ordinary Statute 6401(6) applies;
 7. the date of registration.
 
-(d) Access easement records. An access easement recorded under Statute 6401, Section 4 shall contain these fields in the same machine-readable format:
+(d) Access easement records. An access easement recorded under Ordinary Statute 6401(4) shall contain these fields in the same machine-readable format:
 
 1. the unique parcel identifier of the infrastructure parcel;
 2. the name and registry identifier of the corridor owner;
 3. the Person, or class of Person, that holds the access right;
-4. the fee formula that applies to the access, or a reference to Statute 6401, Section 6;
+4. the fee formula that applies to the access, or a reference to Ordinary Statute 6401(6);
 5. the duration of the easement, including any renewal terms;
 6. the events that terminate the easement;
 7. the date of registration.
@@ -493,9 +493,9 @@ These regulations are issued under Ordinary Statute 6011(11). That Section autho
 
 ### Regulation 640103: Arbitration Roster for Access-Fee Impasses
 
-(a) Authority. This regulation is issued under Statute 6401, Section 6. That Section sets up an arbitration mechanism for access fees. A party must request it. The arbitrator comes from a rotating accredited roster. A private arbitration body keeps the roster. The body operates under Ordinary Statute 2001.
+(a) Authority. This regulation is issued under Ordinary Statute 6401(6). That Section sets up an arbitration mechanism for access fees. A party must request it. The arbitrator comes from a rotating accredited roster. A private arbitration body keeps the roster. The body operates under Ordinary Statute 2001.
 
-(b) Minimum competing bodies. Ordinary Statute 2001 requires at least three competing private arbitration bodies. Each body may keep its own roster of arbitrators. The arbitrators must be qualified to set access fees under Statute 6401, Section 6.
+(b) Minimum competing bodies. Ordinary Statute 2001 requires at least three competing private arbitration bodies. Each body may keep its own roster of arbitrators. The arbitrators must be qualified to set access fees under Ordinary Statute 6401(6).
 
 (c) Roster qualification. An arbitrator on the roster shall meet each of these requirements:
 
@@ -504,7 +504,7 @@ These regulations are issued under Ordinary Statute 6011(11). That Section autho
 3. the arbitrator has no financial interest in any corridor owner or operator whose fees the arbitrator may be asked to set;
 4. the arbitrator has met a continuing education requirement set by the arbitration body, updated at least once every two years.
 
-(d) Rotating selection. When a party asks for arbitration under Statute 6401, Section 6, the arbitration body shall pick the arbitrator by rotation or random draw from its roster. No party picks a favoured arbitrator. The parties may jointly challenge an arbitrator for conflict of interest. The rules of the selected arbitration body apply.
+(d) Rotating selection. When a party asks for arbitration under Ordinary Statute 6401(6), the arbitration body shall pick the arbitrator by rotation or random draw from its roster. No party picks a favoured arbitrator. The parties may jointly challenge an arbitrator for conflict of interest. The rules of the selected arbitration body apply.
 
 (e) Roster publication. Each arbitration body shall publish its roster. The publication shall list the name of each arbitrator. It shall list the arbitrator's qualifications. It shall list the date the arbitrator joined the roster. The publication shall be free to the public.
 

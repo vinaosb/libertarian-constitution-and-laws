@@ -7,7 +7,7 @@
   Annex: 14
   Language: en
   File: en/national/annexes/05-country-adoption-path.md
-  Companion to: Constitution, Article 12 (Transition); Organic Statute 700, Section 17 (Multi-Channel Voting Architecture)
+  Companion to: Constitution, Article 12 (Transition); Organic Statute 700(17) (Multi-Channel Voting Architecture)
 -->
 
 This Annex forms part of this Constitution and has the same legal force. It may be amended only by the constitutional amendment process prescribed in Article 11. It defines the three Adoption Tiers that an adopting country may be assigned upon ratification. It does not lower any constitutional standard for any country. It does not modify any right, threshold, or procedure established elsewhere in this Constitution.
@@ -44,7 +44,7 @@ This Annex forms part of this Constitution and has the same legal force. It may 
 
 (a) Qualification criteria. The adopting country shall demonstrate all of the following upon ratification. First, an existing national identity system with biometric de-duplication capacity operating across the entire civil registry. Second, a civil registry with verified coverage of at least ninety percent of the eligible population. Third, an operational Audit Office capable of conducting independent financial and performance audits of the government. Fourth, cryptographic-credential issuance capacity, meaning the country can issue national identity credentials with embedded cryptographic voting tokens that are non-exportable, non-copyable, and non-transferable.
 
-(b) Immediate-effect provisions. All provisions of this Constitution take effect upon ratification. All provisions of Organic Statute 700 take effect upon ratification, including Organic Statute 700, Section 17 (Multi-Channel Voting Architecture). All provisions of Organic Statute 718 (Prison Oversight Commission Act) take effect upon ratification. The country shall operate the primary paper-ballot channel, the supplementary digital channel, the fallback provisional ballot channel, and the disaster recovery procedures described in Organic Statute 700, Sections 5 through 7 and Section 17.
+(b) Immediate-effect provisions. All provisions of this Constitution take effect upon ratification. All provisions of Organic Statute 700 take effect upon ratification, including Organic Statute 700(17) (Multi-Channel Voting Architecture). All provisions of Organic Statute 718 (Prison Oversight Commission Act) take effect upon ratification. The country shall operate the primary paper-ballot channel, the supplementary digital channel, the fallback provisional ballot channel, and the disaster recovery procedures described in Organic Statute 700(5) through 700(7) and 700(17).
 
 (c) Phased-in provisions. None required. A Tier 1 country implements the full framework of this Constitution from the date of ratification.
 
@@ -56,7 +56,7 @@ This Annex forms part of this Constitution and has the same legal force. It may 
 
 (a) Qualification criteria. The adopting country shall demonstrate all of the following upon ratification. First, a basic civil registry with verified coverage of at least seventy percent of the eligible population. Second, operational polling-station infrastructure sufficient to meet the ten-kilometer maximum distance specified in Organic Statute 700(5)(a). Third, a reliable supply chain for indelible ink meeting the requirements of Organic Statute 700(5)(f). A Tier 2 country lacks national identity credentials with cryptographic capability. A Tier 2 country lacks biometric de-duplication capacity across the civil registry.
 
-(b) Immediate-effect provisions. The following provisions take effect upon ratification. First, paper-ballot voting with indelible ink and photo identification under Organic Statute 700(5) and Organic Statute 700(7). Second, all anti-corruption provisions of Organic Statute 716 (Public Integrity and Anti-Corruption Act). Third, all criminal law provisions of this Constitution and implementing statutes. Fourth, all constitutional rights guaranteed by Article 2. Fifth, the single transferable vote counting rules of Organic Statute 700, Section 7 and Section 14. Sixth, the recall procedures of Organic Statute 700, Section 11.
+(b) Immediate-effect provisions. The following provisions take effect upon ratification. First, paper-ballot voting with indelible ink and photo identification under Organic Statute 700(5) and Organic Statute 700(7). Second, all anti-corruption provisions of Organic Statute 716 (Public Integrity and Anti-Corruption Act). Third, all criminal law provisions of this Constitution and implementing statutes. Fourth, all constitutional rights guaranteed by Article 2. Fifth, the single transferable vote counting rules of Organic Statute 700(7) and Section 14. Sixth, the recall procedures of Organic Statute 700(11).
 
 (c) Phased-in provisions. The following provisions shall be implemented within five to ten years of ratification. First, Organic Statute 700(6)(f) (In-Person Pre-Validation). Second, Organic Statute 700(17)(b) (Supplementary Digital Channel). During this period, the country shall build national identity credential issuance capacity with biometric de-duplication. The country shall also build cryptographic voting infrastructure capable of independent certification. The country shall not deploy the supplementary digital channel until the Electoral Commission certifies that all prerequisites of Organic Statute 700(6)(f) are met.
 
@@ -98,7 +98,7 @@ This Annex forms part of this Constitution and has the same legal force. It may 
 
 3. Constitution, Article 4(8)(b) (Electoral Commission). The Electoral Commission is responsible for certifying tier transitions under Sections 3(d), 4(d), and 5(d). The Electoral Commission is responsible for monitoring annual milestones under Section 5(f).
 
-4. Organic Statute 700, Section 17 (Multi-Channel Voting Architecture). The infrastructure-dependent provisions of Section 17 are the principal subject of the tiered implementation path in this Annex.
+4. Organic Statute 700(17) (Multi-Channel Voting Architecture). The infrastructure-dependent provisions of Section 17 are the principal subject of the tiered implementation path in this Annex.
 
 5. Organic Statute 716 (Public Integrity and Anti-Corruption Act). The anti-corruption provisions of Organic Statute 716 take effect upon ratification in every Adoption Tier under Sections 3(b), 4(b), and 5(b).
 

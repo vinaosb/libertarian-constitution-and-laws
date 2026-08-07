@@ -701,7 +701,7 @@ A partnership entered into in violation of this subsection is void from inceptio
 
 (e) Protective measures. The court may issue a protective order under Section 10 of this Act to protect a Person at risk of forced marriage. The court may act under this subsection on the petition of the Person at risk or of any interested Person on that Person's behalf.
 
-(f) Relationship to other offenses. This Section supplements, and does not replace, the offenses of coercion and extortion in Ordinary Statute 2004, Section 5(a) and Section 5(b).
+(f) Relationship to other offenses. This Section supplements, and does not replace, the offenses of coercion and extortion in Ordinary Statute 2004(5)(a) and Section 5(b).
 
 ---
 
@@ -1519,7 +1519,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 (a) Purpose. Diversion permits the handling of suitable matters without a formal Delinquency Petition. Diversion is intended to hold the Juvenile accountable while avoiding the consequences of a formal adjudication where the offense is minor and the Juvenile is amenable to informal intervention.
 
 (b) Eligibility. A matter is eligible for Diversion where all of the following are true.
-   1. The alleged offense is a non-violent offense against Property under Ordinary Statute 2004, Section 3, or a non-violent offense against liberty under Ordinary Statute 2004, Section 5(a) or (b).
+   1. The alleged offense is a non-violent offense against Property under Ordinary Statute 2004(3), or a non-violent offense against liberty under Ordinary Statute 2004(5)(a) or (b).
    2. The Juvenile has no prior adjudication of delinquency and no prior Diversion within the preceding twelve months.
    3. The Juvenile admits responsibility for the conduct, in writing, with the assistance of Counsel.
    4. The victim has been notified of the proposed Diversion and given an opportunity to object.
@@ -1538,7 +1538,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 (f) Failure to complete. Where a Juvenile fails to complete a Diversion plan without lawful excuse, the intake officer shall refer the matter for filing of a Delinquency Petition. The admission of responsibility under subsection (b)(3) shall not be admissible in the subsequent Delinquency Proceeding.
 
-(g) No Diversion for serious offenses. No matter involving an offense against Person under Ordinary Statute 2004, Section 4, that resulted in physical injury shall be eligible for Diversion. No matter eligible for transfer under Section 21 shall be eligible for Diversion.
+(g) No Diversion for serious offenses. No matter involving an offense against Person under Ordinary Statute 2004(4), that resulted in physical injury shall be eligible for Diversion. No matter eligible for transfer under Section 21 shall be eligible for Diversion.
 
 (h) Prohibition on coercion. No prosecutor shall threaten to file a transfer motion under Section 21, to enhance charges, or to recommend a harsher disposition for the purpose of inducing a Juvenile to admit responsibility under subsection (b)(3) of this Section or to accept Diversion. No statement made by a Juvenile during Diversion negotiations may be used against the Juvenile in any subsequent proceeding, including a Transfer Hearing, if Diversion is not completed. A prosecutor who violates this subsection commits a violation of the ethical obligations of the office. The Juvenile Court shall review any transfer motion filed after a Juvenile declines Diversion for retaliatory intent.
 
@@ -1741,8 +1741,8 @@ This Act shall be reviewed by the National Council not later than five years aft
 (g) Residential Treatment. Residential Treatment may be ordered where the Juvenile Court finds, by clear and convincing evidence, that the Juvenile has a substance abuse condition or a mental health condition requiring intensive treatment and that the condition contributed to the offense.
 
 (h) Placement in a Juvenile Facility. Placement in a Juvenile Facility is the disposition of last resort. The Juvenile Court shall not order placement in a Juvenile Facility unless it makes written findings on the record that one of the following is true.
-   1. The Juvenile has been adjudicated for a serious violent offense against Person under Ordinary Statute 2004, Section 4, that resulted in physical injury or death.
-   2. The Juvenile has been adjudicated for repeated serious offenses against Property under Ordinary Statute 2004, Section 3, and has previously failed to comply with at least two less restrictive dispositions.
+   1. The Juvenile has been adjudicated for a serious violent offense against Person under Ordinary Statute 2004(4), that resulted in physical injury or death.
+   2. The Juvenile has been adjudicated for repeated serious offenses against Property under Ordinary Statute 2004(3), and has previously failed to comply with at least two less restrictive dispositions.
 
 (i) No imprisonment equivalent. No disposition under this Section shall be styled, recorded, or administered as an Adult sentence of imprisonment. Dispositions shall be styled as juvenile dispositions.
 
@@ -1750,7 +1750,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 ### Section 16: Restitution for Juveniles
 
-(a) Full restitution required. Restitution ordered against a Juvenile for an offense shall equal the full amount that would apply to an Adult for the same offense under Ordinary Statute 2004, Section 15. The full restitution requirement of Constitution, Article 7(5)(a) applies to Juvenile proceedings. The age of the Juvenile shall not reduce the restitution amount. The payment schedule in subsection (b) of this Section provides the mechanism for satisfaction of the obligation over time but does not reduce the total amount owed.
+(a) Full restitution required. Restitution ordered against a Juvenile for an offense shall equal the full amount that would apply to an Adult for the same offense under Ordinary Statute 2004(15). The full restitution requirement of Constitution, Article 7(5)(a) applies to Juvenile proceedings. The age of the Juvenile shall not reduce the restitution amount. The payment schedule in subsection (b) of this Section provides the mechanism for satisfaction of the obligation over time but does not reduce the total amount owed.
 
 (b) Schedule. Restitution shall be paid on a schedule proportionate to the Juvenile's own income and assets. The Juvenile Court shall not order a payment that exceeds twenty-five percent of the Juvenile's disposable income. Where the Juvenile has no income, the Juvenile Court may defer payment until the Juvenile attains income.
 
@@ -1764,7 +1764,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 (a) General maximum. No Juvenile shall be held in a Juvenile Facility under a disposition beyond the twenty-first birthday of the Juvenile, for any offense committed before the eighteenth birthday.
 
-(b) Homicide exception. For an offense resulting in the death of another Person, the maximum period of placement in a Juvenile Facility extends to the twenty-fifth birthday of the Juvenile. This exception applies only where the Juvenile has been adjudicated for murder or manslaughter under Ordinary Statute 2004, Section 4(c) or (d).
+(b) Homicide exception. For an offense resulting in the death of another Person, the maximum period of placement in a Juvenile Facility extends to the twenty-fifth birthday of the Juvenile. This exception applies only where the Juvenile has been adjudicated for murder or manslaughter under Ordinary Statute 2004(4)(c) or (d).
 
 (c) Transfer interaction. Where a Juvenile is transferred to Adult court under Section 21 and convicted, the maximum custodial term shall be determined under Ordinary Statute 2004, subject to the prohibitions in Sections 18 and 20 of this Act and the requirement in Constitution, Article 3, Section 1, Tier Three(c) that imprisonment not be served in an Adult Facility until the Individual reaches the age of eighteen.
 
@@ -1816,7 +1816,7 @@ This Act shall be reviewed by the National Council not later than five years aft
    1. Murder under Section 4(c).
    2. Manslaughter under Section 4(d).
    3. Kidnapping under Section 4(f).
-   4. The armed variant of theft or burglary under Section 6, where the offense resulted in serious physical injury to a Person. Serious physical injury has the meaning given in Ordinary Statute 2004, Section 4(b).
+   4. The armed variant of theft or burglary under Section 6, where the offense resulted in serious physical injury to a Person. Serious physical injury has the meaning given in Ordinary Statute 2004(4)(b).
    5. Battery under Section 4(b) that involved sexual penetration accomplished by force or threat of force and that resulted in serious physical injury to a Person.
 
 (c) Procedure. Transfer shall occur only upon the following procedure.
@@ -1843,7 +1843,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 ### Section 21A: Transfer for Heinous Offenses by Juveniles Under Sixteen
 
-(a) Exception to the age floor. Notwithstanding Section 21(a), a Juvenile who was aged twelve years or older but under sixteen years at the time of the alleged offense may be transferred to a special proceeding before the Adult court where the Juvenile is charged with murder under Ordinary Statute 2004, Section 4(c), and the alleged offense resulted in the death of a Person.
+(a) Exception to the age floor. Notwithstanding Section 21(a), a Juvenile who was aged twelve years or older but under sixteen years at the time of the alleged offense may be transferred to a special proceeding before the Adult court where the Juvenile is charged with murder under Ordinary Statute 2004(4)(c), and the alleged offense resulted in the death of a Person.
 
 (b) Purpose. The purpose of this Section is to prevent Organized Criminal Organizations from using Juveniles under the age of sixteen years to commit murder with the expectation that the Juvenile will face only juvenile consequences. The availability of transfer under this Section is intended to deter the recruitment of Juveniles by Organized Criminal Organizations for heinous offenses.
 
@@ -1853,11 +1853,11 @@ This Act shall be reviewed by the National Council not later than five years aft
 3. The right of the Juvenile to be represented by two Counsel at the hearing, one appointed at public expense where the Juvenile is indigent. The Juvenile shall have the right to present evidence, to cross-examine witnesses, and to call witnesses on the Juvenile's own behalf.
 
 (d) Findings required. The Juvenile Court shall order transfer only upon making each of the following findings on the record, supported by proof beyond a reasonable doubt.
-1. The Juvenile is charged with murder under Ordinary Statute 2004, Section 4(c), and the alleged offense resulted in the death of a Person.
+1. The Juvenile is charged with murder under Ordinary Statute 2004(4)(c), and the alleged offense resulted in the death of a Person.
 2. The Juvenile was acting under the direction, influence, or coercion of an Organized Criminal Organization as defined in Annex 1, or the Juvenile demonstrated a level of planning, sophistication, premeditation, or cruelty inconsistent with typical juvenile offending.
 3. The Juvenile is not amenable to rehabilitation within the juvenile system. This finding shall be supported by the unanimous conclusion of a three-member evaluation panel appointed under subsection (e).
 
-(e) Three-member evaluation panel. Before the Transfer Hearing, the Juvenile Court shall order a comprehensive psychological evaluation of the Juvenile by three independent qualified psychologists. One shall be appointed by the court from the roster maintained under Ordinary Statute 2004, Section 13(cm). One shall be selected by the prosecution. One shall be selected by the defense. The panel shall address the amenability of the Juvenile to rehabilitation in the juvenile system, the risk of re-offense, the presence of Dangerous Severe Personality Disorder under Ordinary Statute 2004, Section 13, and the factors in subsection (d). The unanimous conclusion of all three panel members on each finding in subsection (d)(3) is required. The evaluation shall be provided to both parties not less than fourteen days before the hearing.
+(e) Three-member evaluation panel. Before the Transfer Hearing, the Juvenile Court shall order a comprehensive psychological evaluation of the Juvenile by three independent qualified psychologists. One shall be appointed by the court from the roster maintained under Ordinary Statute 2004(13)(cm). One shall be selected by the prosecution. One shall be selected by the defense. The panel shall address the amenability of the Juvenile to rehabilitation in the juvenile system, the risk of re-offense, the presence of Dangerous Severe Personality Disorder under Ordinary Statute 2004(13), and the factors in subsection (d). The unanimous conclusion of all three panel members on each finding in subsection (d)(3) is required. The evaluation shall be provided to both parties not less than fourteen days before the hearing.
 
 (f) Burden. The burden of proof on each finding rests with the prosecution. The Juvenile shall be presumed not transferable. The presumption may be overcome only by proof beyond a reasonable doubt on each of the three findings in subsection (d).
 
@@ -1865,11 +1865,11 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 (h) Sentencing upon conviction. A Juvenile transferred under this Section who is convicted shall not be sentenced to imprisonment in an Adult Facility. The court shall impose one of the following dispositions.
 
-1. Secure Treatment Facility. Where the evaluation panel identifies Dangerous Severe Personality Disorder under Ordinary Statute 2004, Section 13, the Juvenile shall be placed in a Secure Treatment Facility designated for juveniles under Ordinary Statute 2004, Section 13. The periodic independent review provisions of that Section shall apply. No Juvenile shall be committed under this disposition for a period exceeding ten years without a new commitment hearing.
+1. Secure Treatment Facility. Where the evaluation panel identifies Dangerous Severe Personality Disorder under Ordinary Statute 2004(13), the Juvenile shall be placed in a Secure Treatment Facility designated for juveniles under Ordinary Statute 2004(13). The periodic independent review provisions of that Section shall apply. No Juvenile shall be committed under this disposition for a period exceeding ten years without a new commitment hearing.
 
 2. Enhanced juvenile supervision. Where no Dangerous Severe Personality Disorder is identified, the Juvenile Court shall retain jurisdiction for disposition under Sections 15 through 17 of this Act. The maximum custodial term shall extend to the twenty-first birthday of the Juvenile. The Juvenile shall receive intensive rehabilitation services, including mandatory counseling and education. Substance abuse treatment shall be required if a clinical assessment indicates substance dependency.
 
-(i) No life sentence. No Juvenile transferred under this Section, regardless of the severity of the offense or the number of victims, shall be sentenced to life imprisonment or to any indeterminate sentence. The sole exception is a finding of Dangerous Severe Personality Disorder, in which case the Secure Treatment Facility provisions of Ordinary Statute 2004, Section 13, shall apply with the periodic review and maximum duration limits specified in that Section.
+(i) No life sentence. No Juvenile transferred under this Section, regardless of the severity of the offense or the number of victims, shall be sentenced to life imprisonment or to any indeterminate sentence. The sole exception is a finding of Dangerous Severe Personality Disorder, in which case the Secure Treatment Facility provisions of Ordinary Statute 2004(13), shall apply with the periodic review and maximum duration limits specified in that Section.
 
 (j) No transfer for under twelve. No motion under this Section may be filed for a Juvenile who was under the age of twelve years at the time of the alleged offense. Any such motion shall be dismissed.
 
@@ -2062,7 +2062,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 (b) Tier One and Tier Two Individuals. For Individuals aged twelve through fifteen years, this Act provides the specialized procedures and sentencing framework required by Constitution, Article 3, Section 1, Tier One(d) and Constitution, Article 3(2). The diminished capacity presumptions in Constitution, Article 3, Section 1, Tier One(b) and Constitution, Article 3, Section 1, Tier Two(b) apply. This Act operationalizes those presumptions through Sections 6 through 17.
 
 (c) Tier Three Individuals. For Individuals aged sixteen and seventeen years, Constitution, Article 3, Section 1, Tier Three(c) provides that the Individual is subject to the same criminal liability as an Adult, with the exception that a sentence of imprisonment must not be served in an Adult Facility until the Individual reaches the age of eighteen. This Act implements that liability and that exception as follows.
-   1. Default disposition. As a default, a Tier Three Individual is processed in the Juvenile Court under this Act. The Adult criminal liability standard in Constitution, Article 3, Section 1, Tier Three(c) applies to the elements of the offense and to the burden of proof. The Adult sentencing ranges in Ordinary Statute 2004, Section 17 apply as the default disposition framework.
+   1. Default disposition. As a default, a Tier Three Individual is processed in the Juvenile Court under this Act. The Adult criminal liability standard in Constitution, Article 3, Section 1, Tier Three(c) applies to the elements of the offense and to the burden of proof. The Adult sentencing ranges in Ordinary Statute 2004(17) apply as the default disposition framework.
    2. Facility type. Notwithstanding the application of the Adult sentencing ranges, a sentence of imprisonment imposed on a Tier Three Individual shall be served in a Juvenile Facility until the Individual reaches the age of eighteen. Upon reaching the age of eighteen, the Individual may be transferred to an Adult Facility to serve any remaining portion of the sentence. The transfer shall be ordered by the Juvenile Court on the motion of the prosecution or on the motion of the facility, after a hearing at which the Individual is represented by Counsel.
    3. Mitigating factor. Within the Adult sentencing range applied under item 1, the Juvenile Court may consider the age and the developmental maturity of the Individual as a mitigating factor. The court may impose a term less than the maximum of the range. The mitigating factor operates within the Adult range. It does not replace the Adult range with the juvenile sentencing alternatives in Section 15 of this Act.
    4. Availability of Section 15 alternatives. The sentencing alternatives in Section 15 of this Act remain available to the Juvenile Court as alternatives to imprisonment. The alternatives do not replace the Adult sentencing range as the default framework. The maximum custodial terms in Section 17 of this Act continue to apply as an outer limit on any disposition that includes placement in a facility.
@@ -2073,7 +2073,7 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 ### Section 37: Relationship to Other Law
 
-(a) Ordinary Statute 2004 (Criminal Code). The substantive offenses, the definitions of Quantifiable Harm, Weapon, Armed, and the offense categories in Ordinary Statute 2004 apply to Delinquency Proceedings. The sentencing ranges and multipliers in Ordinary Statute 2004, Sections 6 through 9, apply to a transferred Individual under Section 21 of this Act. They do not apply to a Juvenile adjudicated in the Juvenile Court, which is governed by Sections 15 through 17 of this Act.
+(a) Ordinary Statute 2004 (Criminal Code). The substantive offenses, the definitions of Quantifiable Harm, Weapon, Armed, and the offense categories in Ordinary Statute 2004 apply to Delinquency Proceedings. The sentencing ranges and multipliers in Ordinary Statute 2004(6) through 2004(9) apply to a transferred Individual under Section 21 of this Act. They do not apply to a Juvenile adjudicated in the Juvenile Court, which is governed by Sections 15 through 17 of this Act.
 
 (b) Organic Statute 701 (Criminal Procedure Act). The procedures of Organic Statute 701 apply to Delinquency Proceedings except as modified by this Act. The modifications prescribed by this Act are authorized by Constitution, Article 3, Section 1, Tier One(d), which directs that court proceedings involving Individuals below full majority shall be conducted with accommodations appropriate to age and developmental maturity, as prescribed by statute. This Act prescribes those accommodations. Where a modification in this Act is more protective of the rights of the Juvenile than the corresponding provision in Organic Statute 701, the modification operates as an additional protection and does not conflict with the organic procedure. Where this Act provides a specialized procedure, the specialized procedure controls. The specialized procedures include the right to Counsel under Section 6, the parental presence rule under Section 7, the interrogation limits under Section 8, the detention limits under Sections 9 and 10, and the closed proceedings under Section 11.
 
@@ -2085,17 +2085,17 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 (f) Constitution, Article 7. This Act is enacted under and subject to Constitution, Article 7. No provision of this Act shall be construed to criminalize conduct protected by the Constitution.
 
-(g) Private prosecution. The private prosecution right under Ordinary Statute 2004, Section 19(b) applies to Delinquency Proceedings in the Juvenile Court. Where a private prosecution is initiated against a Juvenile, the Juvenile Court shall conduct the proceeding under this Act. The private prosecutor shall comply with all procedural requirements of this Act, including the right to Counsel under Section 6, the parental notification under Section 7, and the closed proceedings under Section 11.
+(g) Private prosecution. The private prosecution right under Ordinary Statute 2004(19)(b) applies to Delinquency Proceedings in the Juvenile Court. Where a private prosecution is initiated against a Juvenile, the Juvenile Court shall conduct the proceeding under this Act. The private prosecutor shall comply with all procedural requirements of this Act, including the right to Counsel under Section 6, the parental notification under Section 7, and the closed proceedings under Section 11.
 
 ### Section 38: Amendments to Ordinary Statute 2004
 
 (a) Amendment to Ordinary Statute 2004(1)(d). Section 1(d) of Ordinary Statute 2004 is amended to read as follows.
 
-> (d) For the purposes of this Act, an Individual who has attained the age of twelve years but who has not attained the age of eighteen years, and who is alleged to have committed an offense, shall be processed, adjudicated, and sentenced under the Juvenile Justice Act (Ordinary Statute 5012). The graduated age tiers and the diminished capacity presumptions in Constitution, Article 3 apply. For an Individual aged twelve or thirteen years, the rebuttable presumption of diminished capacity in Constitution, Article 3, Section 1, Tier One(b) applies. For an Individual aged fourteen or fifteen years, the presumption in Constitution, Article 3, Section 1, Tier Two(b) applies and may be rebutted by a preponderance of the evidence. For an Individual aged sixteen or seventeen years, the presumption does not apply under Constitution, Article 3, Section 1, Tier Three(c), and the Individual is subject to the same criminal liability standards as an Adult, subject to the procedures and sentencing framework of the Juvenile Justice Act (Ordinary Statute 5012). No Individual under the age of eighteen years shall be sentenced as an Adult except upon a Transfer Order issued under Ordinary Statute 5012, Section 21. No Individual under the age of twelve years shall be subject to a Delinquency Proceeding or to criminal prosecution under any circumstance.
+> (d) For the purposes of this Act, an Individual who has attained the age of twelve years but who has not attained the age of eighteen years, and who is alleged to have committed an offense, shall be processed, adjudicated, and sentenced under the Juvenile Justice Act (Ordinary Statute 5012). The graduated age tiers and the diminished capacity presumptions in Constitution, Article 3 apply. For an Individual aged twelve or thirteen years, the rebuttable presumption of diminished capacity in Constitution, Article 3, Section 1, Tier One(b) applies. For an Individual aged fourteen or fifteen years, the presumption in Constitution, Article 3, Section 1, Tier Two(b) applies and may be rebutted by a preponderance of the evidence. For an Individual aged sixteen or seventeen years, the presumption does not apply under Constitution, Article 3, Section 1, Tier Three(c), and the Individual is subject to the same criminal liability standards as an Adult, subject to the procedures and sentencing framework of the Juvenile Justice Act (Ordinary Statute 5012). No Individual under the age of eighteen years shall be sentenced as an Adult except upon a Transfer Order issued under Ordinary Statute 5012(21). No Individual under the age of twelve years shall be subject to a Delinquency Proceeding or to criminal prosecution under any circumstance.
 
 (b) Amendment to Ordinary Statute 2004(1)(f). Section 1(f) of Ordinary Statute 2004 is amended to read as follows.
 
-> (f) Juvenile record disposition. Records of proceedings involving an Individual who committed an offense before the age of eighteen years shall be governed by the Juvenile Justice Act (Ordinary Statute 5012), Section 11. Section 11 establishes the rules for closed proceedings, automatic sealing, access to sealed records, and expungement upon the twenty-first birthday. The provisions of this subsection are superseded by Ordinary Statute 5012, Section 11. Where a Juvenile is transferred to Adult court under Ordinary Statute 5012, Section 21 and convicted, the record follows the Individual as an Adult record under the exception in Ordinary Statute 5012, Section 11(g).
+> (f) Juvenile record disposition. Records of proceedings involving an Individual who committed an offense before the age of eighteen years shall be governed by the Juvenile Justice Act (Ordinary Statute 5012), Section 11. Section 11 establishes the rules for closed proceedings, automatic sealing, access to sealed records, and expungement upon the twenty-first birthday. The provisions of this subsection are superseded by Ordinary Statute 5012(11). Where a Juvenile is transferred to Adult court under Ordinary Statute 5012(21) and convicted, the record follows the Individual as an Adult record under the exception in Ordinary Statute 5012(11)(g).
 
 (c) Conforming note. The phrase "juvenile sentencing provisions" in the current text of Ordinary Statute 2004(1)(d) is removed. The phrase referred to no existing provision. It is replaced by the cross-reference to Ordinary Statute 5012.
 
@@ -2130,13 +2130,13 @@ This Act shall be reviewed by the National Council not later than five years aft
 
 ### Section 41: Plea Agreements in Delinquency Proceedings
 
-(a) Applicability. The plea bargaining framework in Organic Statute 701, Section 28 applies to Delinquency Proceedings with the modifications prescribed in this Section.
+(a) Applicability. The plea bargaining framework in Organic Statute 701(28) applies to Delinquency Proceedings with the modifications prescribed in this Section.
 
-(b) Sentencing discount cap. The sentencing discount cap in Organic Statute 701, Section 28(h) shall be calculated by reference to the disposition alternatives in Section 15 of this Act rather than the sentencing ranges in Ordinary Statute 2004, Section 17. The cap shall be no less than two-thirds of the minimum disposition that would apply after adjudication.
+(b) Sentencing discount cap. The sentencing discount cap in Organic Statute 701(28)(h) shall be calculated by reference to the disposition alternatives in Section 15 of this Act rather than the sentencing ranges in Ordinary Statute 2004(17). The cap shall be no less than two-thirds of the minimum disposition that would apply after adjudication.
 
-(c) Capital cases. The prohibition on plea agreements in capital cases in Organic Statute 701, Section 28(i) is redundant with Section 20 of this Act. No Delinquency Proceeding may result in a sentence of death.
+(c) Capital cases. The prohibition on plea agreements in capital cases in Organic Statute 701(28)(i) is redundant with Section 20 of this Act. No Delinquency Proceeding may result in a sentence of death.
 
-(d) Parental presence. The plea colloquy under Organic Statute 701, Section 28(l) shall be conducted with a Parent or Guardian present, as required by Section 7 of this Act.
+(d) Parental presence. The plea colloquy under Organic Statute 701(28)(l) shall be conducted with a Parent or Guardian present, as required by Section 7 of this Act.
 
 (e) Mandatory counsel. The right to Counsel under Section 6 of this Act applies to all plea proceedings. No Juvenile may waive Counsel for purposes of a plea agreement.
 

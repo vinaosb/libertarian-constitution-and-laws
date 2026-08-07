@@ -13,7 +13,7 @@
 
 (a) This Ordinance defines the tiered internal structure defaults for each density tier established by Ordinary Statute 1003.
 
-(b) This Ordinance implements the tier classification framework of Ordinary Statute 1003, Section 4, at the local level.
+(b) This Ordinance implements the tier classification framework of Ordinary Statute 1003(4), at the local level.
 
 (c) The contract city model is the core model for all tiers. A Local Authority contracts all services to private providers. No tier may directly operate any service.
 
@@ -49,7 +49,7 @@
 
 ### Section 5: Metropolitan Tier (One Hundred Thousand and Above)
 
-(a) A Metropolitan Federation is a voluntary association under Constitution, Annex 10(3)(3) and Ordinary Statute 1003, Section 9.
+(a) A Metropolitan Federation is a voluntary association under Constitution, Annex 10(3)(3) and Ordinary Statute 1003(9).
 
 (b) Member Local Authorities retain their own councils. The federation council comprises two delegates per member, appointed by member councils.
 

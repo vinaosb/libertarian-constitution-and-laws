@@ -957,7 +957,7 @@ The lesser charge must be supported by a factual basis as required by subsection
 
 3. A recommendation by the prosecution for a specific restitution arrangement.
 The restitution arrangement must be consistent with the restitution requirements of Constitution, Article 7(5).
-It must also be consistent with Ordinary Statute 2004, Section 15.
+It must also be consistent with Ordinary Statute 2004(15).
 
 4. An agreement by the accused to cooperate in the investigation or prosecution of other offenses.
 Cooperation may include providing testimony.
@@ -1044,8 +1044,8 @@ It includes any other specialized analysis.
 
 5. The calculation of the sentencing range applicable to the charges in the plea agreement.
 The calculation shall include any mandatory minimum sentence prescribed by Ordinary Statute 2004.
-It shall include any armed aggravation multiplier under Ordinary Statute 2004, Section 6.
-It shall include any organized crime multiplier under Ordinary Statute 2004, Section 7.
+It shall include any armed aggravation multiplier under Ordinary Statute 2004(6).
+It shall include any organized crime multiplier under Ordinary Statute 2004(7).
 It shall include any public official sentencing aggravator under Constitution, Article 7(1)(e).
 
 Failure of the prosecution to comply with this subsection voids the plea.
@@ -1082,7 +1082,7 @@ No plea agreement may recommend a sentence that is less than two-thirds of the m
 For purposes of this subsection, the minimum sentence is determined as follows.
 
 1. Where the offense carries a mandatory minimum sentence under Ordinary Statute 2004, the minimum sentence is the mandatory minimum.
-For example, murder under Ordinary Statute 2004, Section 17(f) carries a mandatory minimum of fifteen years of imprisonment before eligibility for release.
+For example, murder under Ordinary Statute 2004(17)(f) carries a mandatory minimum of fifteen years of imprisonment before eligibility for release.
 Two-thirds of fifteen years is ten years.
 No plea agreement for murder may recommend a sentence of less than ten years of imprisonment before eligibility for release.
 
@@ -1158,8 +1158,8 @@ The court shall not accept the plea until the accused has affirmed each item on 
 The court shall explain each element of the offense in plain language.
 
 2. The maximum possible sentence for each charge.
-The explanation shall include any armed aggravation multiplier under Ordinary Statute 2004, Section 6.
-It shall include any organized crime multiplier under Ordinary Statute 2004, Section 7.
+The explanation shall include any armed aggravation multiplier under Ordinary Statute 2004(6).
+It shall include any organized crime multiplier under Ordinary Statute 2004(7).
 It shall include any public official sentencing aggravator under Constitution, Article 7(1)(e).
 
 3. The minimum possible sentence for each charge.
@@ -1328,10 +1328,10 @@ This Section does not alter the right to confront witnesses.
 This Section does not alter the right against self-incrimination.
 This Section does not alter any other right of the accused under the Constitution.
 This Section does not alter the sentencing framework set forth in Ordinary Statute 2004.
-This Section does not alter the restitution requirements set forth in Ordinary Statute 2004, Section 15.
+This Section does not alter the restitution requirements set forth in Ordinary Statute 2004(15).
 This Section does not alter the appeal rights set forth in the appeal provisions of this Act.
 The exception is as expressly modified by subsection (o) of this Section.
-This Section does not alter the statute of limitations set forth in Ordinary Statute 2004, Section 14.
+This Section does not alter the statute of limitations set forth in Ordinary Statute 2004(14).
 
 (s) Annual reporting.
 The judiciary shall publish an annual report on the use of plea agreements in the Republic.

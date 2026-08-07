@@ -1485,7 +1485,7 @@ The Constitutional Court shall constitute the initial foreign-judge roster withi
 
 (d) The defenses and capacity procedures in Sections 9 through 13 are the exclusive mental-condition defenses available under this Act. No court shall recognize a defense, a mitigation, or a procedural bar based on mental condition that is not established in Sections 9 through 13. This exclusivity is subject to any contrary requirement of the constitution.
 
-(e) Relationship to the civil commitment procedure. Sections 9 through 13 supplement but do not replace the involuntary mental health commitment procedure established in Organic Statute 701. Where a Person who is acquitted on the ground of insanity meets the commitment standard of Organic Statute 703, Section 12, the procedures of Organic Statute 701 apply to the commitment. Section 13 of this Act may expressly modify those procedures. This Act is consistent with Organic Statute 703, Section 12. That Section requires each of the following for any involuntary commitment:
+(e) Relationship to the civil commitment procedure. Sections 9 through 13 supplement but do not replace the involuntary mental health commitment procedure established in Organic Statute 701. Where a Person who is acquitted on the ground of insanity meets the commitment standard of Organic Statute 703(12), the procedures of Organic Statute 701 apply to the commitment. Section 13 of this Act may expressly modify those procedures. This Act is consistent with Organic Statute 703(12). That Section requires each of the following for any involuntary commitment:
    1. A court order.
    2. A finding of substantial and imminent risk of serious Quantifiable Harm.
    3. The absence of a less restrictive alternative.
@@ -1517,7 +1517,7 @@ The Constitutional Court shall constitute the initial foreign-judge roster withi
 
 4. No waiver of rights. The reduced panel under this subsection does not reduce any substantive right of the defendant, including the right to counsel, the right to present evidence, and the right to challenge the evaluation.
 
-(l) "Treatment Facility" means a facility licensed to provide psychiatric assessment, psychiatric treatment, and secure accommodation for Persons committed under Sections 12 or 13 of this Act. A Treatment Facility for Persons committed under Section 12 (persons found not guilty by reason of mental disease or defect, or persons found unfit to stand trial) may be privately operated, subject to this subsection. No government entity shall be required to operate a Treatment Facility for Persons committed under Section 12, except as provided during the transition period under Organic Statute 703, Section 6. A Treatment Facility for Persons convicted of criminal offenses and committed under Section 13 (including Persons found to have Dangerous Severe Personality Disorder) shall be owned, operated, managed, and administered exclusively by the state, in accordance with Constitution, Article 2(1)(h). The state may contract with private Qualified Psychiatric Professionals and private treatment providers for medical, mental health, educational, or vocational services within a state-operated facility, to the extent permitted by Constitution, Article 2(1)(h).
+(l) "Treatment Facility" means a facility licensed to provide psychiatric assessment, psychiatric treatment, and secure accommodation for Persons committed under Sections 12 or 13 of this Act. A Treatment Facility for Persons committed under Section 12 (persons found not guilty by reason of mental disease or defect, or persons found unfit to stand trial) may be privately operated, subject to this subsection. No government entity shall be required to operate a Treatment Facility for Persons committed under Section 12, except as provided during the transition period under Organic Statute 703(6). A Treatment Facility for Persons convicted of criminal offenses and committed under Section 13 (including Persons found to have Dangerous Severe Personality Disorder) shall be owned, operated, managed, and administered exclusively by the state, in accordance with Constitution, Article 2(1)(h). The state may contract with private Qualified Psychiatric Professionals and private treatment providers for medical, mental health, educational, or vocational services within a state-operated facility, to the extent permitted by Constitution, Article 2(1)(h).
 
 (m) "Dangerous Offense" means an offense, or an offense charged in the alternative, that involved any of the following:
    1. Battery causing serious physical injury.
@@ -1660,7 +1660,7 @@ The Constitutional Court shall constitute the initial foreign-judge roster withi
    5. The Program shall include periodic assessment of Fitness by a Qualified Psychiatric Professional not less than once every ninety days.
 
 (j) Release pending restoration. A Person committed under subsection (h) shall be released from the Treatment Facility upon the occurrence of any of the following:
-   1. The court finds that the Person no longer meets the commitment standard of Organic Statute 703, Section 12.
+   1. The court finds that the Person no longer meets the commitment standard of Organic Statute 703(12).
    2. The court finds that the Person has been restored to Fitness.
    3. The maximum period of eighteen months has expired.
 A Person released pending restoration may be subject to conditions of Supervised Release reasonably necessary to secure the appearance of the Person. The conditions may be necessary to protect identified Persons from a substantial risk of serious harm.
@@ -1673,7 +1673,7 @@ A Person released pending restoration may be subject to conditions of Supervised
 
 (n) Emergency hospitalization pending determination. Where a question of Fitness is raised and the court has reason to believe that the Person poses a substantial and imminent risk of serious Quantifiable Harm to self or to others, the court may order the temporary hospitalization of the Person in a Treatment Facility. The temporary hospitalization shall last no longer than seventy-two hours. It shall last only until the Fitness Hearing can be held. The order for temporary hospitalization shall state the factual basis for the risk finding. The order is subject to the review provisions of Organic Statute 701.
 
-(o) Periodic re-examination. During any period of commitment under this Section, the Person retains all rights not expressly restricted by the commitment order. These rights include the right to communicate with counsel. They include the right to refuse electroconvulsive therapy. They include the right to refuse psychosurgery. They include the right to refuse experimental treatment. These rights are consistent with Organic Statute 703, Section 12(e).
+(o) Periodic re-examination. During any period of commitment under this Section, the Person retains all rights not expressly restricted by the commitment order. These rights include the right to communicate with counsel. They include the right to refuse electroconvulsive therapy. They include the right to refuse psychosurgery. They include the right to refuse experimental treatment. These rights are consistent with Organic Statute 703(12)(e).
 
 (p) Right to counsel at the Fitness Hearing. The Person has the right to counsel at the Fitness Hearing. The Person has the right to present evidence at the Fitness Hearing. The Person has the right to cross-examine witnesses at the Fitness Hearing. The Person has the right to compel the attendance of witnesses at the Fitness Hearing. An indigent Person is entitled to court-appointed counsel on the same terms as under Constitution, Article 7, Section 7(e).
 
@@ -1698,7 +1698,7 @@ A Person released pending restoration may be subject to conditions of Supervised
 
 (x) Re-examination. The Treatment Facility shall arrange for the re-examination of the Person by a Qualified Psychiatric Professional not less than once every ninety days during the restoration period. The Facility shall report the result of each re-examination to the court. The report shall state whether the Person has been restored to Fitness. Where the Facility forms the view that restoration is unlikely within the remaining period, it shall report that view to the court without delay.
 
-(y) Medical futility. Where the court finds, upon expert testimony from not fewer than two Qualified Psychiatric Professionals, that the Person is medically futile for restoration, the court shall dismiss the charges with prejudice. Medical futility means that there is no reasonable prospect of restoration to Fitness within the foreseeable future. A dismissal under this subsection constitutes an adjudication on the merits for purposes of double jeopardy. The court shall refer the Person for evaluation under the civil commitment procedures of Organic Statute 703, Section 12 where the commitment standard may be met. The Person retains all rights under the civil commitment framework.
+(y) Medical futility. Where the court finds, upon expert testimony from not fewer than two Qualified Psychiatric Professionals, that the Person is medically futile for restoration, the court shall dismiss the charges with prejudice. Medical futility means that there is no reasonable prospect of restoration to Fitness within the foreseeable future. A dismissal under this subsection constitutes an adjudication on the merits for purposes of double jeopardy. The court shall refer the Person for evaluation under the civil commitment procedures of Organic Statute 703(12) where the commitment standard may be met. The Person retains all rights under the civil commitment framework.
 
 ### Section 13: Psychiatric Evaluation, Disposition, and Periodic Review
 
@@ -1728,7 +1728,7 @@ A Person released pending restoration may be subject to conditions of Supervised
 (j) Standard for commitment. The court shall commit a Person found not guilty on the ground of insanity to a Treatment Facility where the court finds by clear and convincing evidence that both of the following are established:
    1. The Person, by reason of Mental Disease or Defect, poses a substantial risk of serious Quantifiable Harm to self or to others.
    2. No less restrictive alternative is available.
-This standard is consistent with the commitment standard of Organic Statute 703, Section 12(d). Where the court does not make this finding, the Person shall be released under subsection (k).
+This standard is consistent with the commitment standard of Organic Statute 703(12)(d). Where the court does not make this finding, the Person shall be released under subsection (k).
 
 (k) Non-dangerous offenders. Where the Person was found not guilty on the ground of insanity of an offense that was not a Dangerous Offense, and where the court does not find the commitment standard of subsection (j) established, the court shall release the Person. The release may be subject to conditions reasonably necessary to protect identified Persons from a substantial risk of serious harm. Such conditions may include periodic reporting, residence restrictions, and a requirement to accept voluntary treatment. The conditions shall be the least restrictive consistent with public safety. The conditions shall be reviewed every one hundred eighty days. The conditions shall terminate when the basis for them no longer exists.
 
@@ -1751,7 +1751,7 @@ This standard is consistent with the commitment standard of Organic Statute 703,
    1. The right to communicate with counsel, with the family of the Person, and with the courts, in private.
    2. The right to receive visitors, subject to reasonable conditions of security and of clinical necessity.
    3. The right to send and receive unopened correspondence, subject to inspection only for contraband.
-   4. The right to refuse electroconvulsive therapy, psychosurgery, and experimental treatment, consistent with Organic Statute 703, Section 12(e).
+   4. The right to refuse electroconvulsive therapy, psychosurgery, and experimental treatment, consistent with Organic Statute 703(12)(e).
    5. The right to humane conditions of confinement, including adequate nutrition, adequate shelter, and adequate medical care for physical conditions.
    6. The right to petition the court for review of the commitment at any time, and to be represented by counsel in any such petition.
 
@@ -1793,7 +1793,7 @@ The court shall review the conditions every one hundred eighty days. The court s
    5. The Facility shall report to the court as required by Section 12(h), Section 12(x), and Section 13(o).
    6. The Facility shall comply with the dignity and rights provisions in Section 13(r).
 
-(ae) Liability of Treatment Facilities. A Treatment Facility owes a duty of reasonable care to each Person committed to it. A Facility that breaches that duty, and thereby causes Quantifiable Harm to the Person, is liable to the Person in a civil action on the same terms as a Provider under Organic Statute 703, Section 17. A Facility that releases a Person in breach of a commitment order, and the release results in Quantifiable Harm to a third Person, is liable to the third Person where the harm was a foreseeable result of the negligent release. This subsection does not create any immunity for a Treatment Facility.
+(ae) Liability of Treatment Facilities. A Treatment Facility owes a duty of reasonable care to each Person committed to it. A Facility that breaches that duty, and thereby causes Quantifiable Harm to the Person, is liable to the Person in a civil action on the same terms as a Provider under Organic Statute 703(17). A Facility that releases a Person in breach of a commitment order, and the release results in Quantifiable Harm to a third Person, is liable to the third Person where the harm was a foreseeable result of the negligent release. This subsection does not create any immunity for a Treatment Facility.
 
 (af) Record-keeping. The Treatment Facility shall maintain a record for each Person committed under this Section. The record shall include the commitment order, the treatment plan, all Reports filed with the court, the record of medication, the record of any use of restraint or seclusion, the record of any incident of self-harm or harm to others, and the record of each periodic review. The record shall be retained for ten years after the release of the Person. The record shall be confidential. It shall be disclosed only to the court, to counsel, to the Facility, and to the Person, except as required by law.
 
@@ -1932,7 +1932,7 @@ The report shall not identify any Person. The report shall be published within s
 
 (cj) Dangerous Severe Personality Disorder: procedure. A finding under subsection (ci) may be made in the following circumstances.
 1. Upon the conviction of a Person for a violent offense under Section 4 of this Act, where the court orders an evaluation on the motion of the prosecution or on the court's own motion.
-2. Upon a Transfer Hearing under Ordinary Statute 5012, Section 21 or Section 21A.
+2. Upon a Transfer Hearing under Ordinary Statute 5012(21) or Section 21A.
 3. Upon a periodic review under this Section where the committed Person's conduct or psychological profile indicates that the criteria may be met.
 
 The evaluation panel shall consist of three Qualified Psychiatric Professionals. One shall be appointed by the court from the roster maintained under subsection (cm). One shall be selected by the prosecution. One shall be selected by the defense. All three must agree on the finding for it to be made. Where the panel does not agree, the Person shall not be found to have Dangerous Severe Personality Disorder.
@@ -2179,7 +2179,7 @@ The conduct may be considered as a sentencing aggravator in any unrelated procee
 This sentencing aggravation applies only if the accused has not been acquitted of the time-barred offense.
 An acquittal on the merits bars any use of the conduct as a sentencing aggravator.
 The expiration of the limitations period does not affect any civil claim that the victim may have against the accused.
-Civil claims are governed by the limitations periods set forth in Ordinary Statute 2001, Section 4.
+Civil claims are governed by the limitations periods set forth in Ordinary Statute 2001(4).
 
 (k) Burden of proof.
 The accused bears the initial burden of raising the statute of limitations as a defense.
@@ -2213,7 +2213,7 @@ Nothing in this Section alters the procedural requirements of Organic Statute 70
 If a conflict arises between this Section and Organic Statute 701 on the question of when prosecution is commenced, this Section controls as the more specific provision.
 
 (o) Relationship to civil limitations.
-The civil statute of limitations is set forth in Ordinary Statute 2001, Section 4.
+The civil statute of limitations is set forth in Ordinary Statute 2001(4).
 The civil limitations periods are independent of the criminal limitations periods prescribed by this Section.
 The expiration of a criminal limitations period does not cause the expiration of any civil limitations period.
 The expiration of a civil limitations period does not cause the expiration of any criminal limitations period.
@@ -2225,7 +2225,7 @@ If a prosecution results in a mistrial declared for procedural inability to comp
 The tolling ceases on the date of the mistrial declaration.
 The remaining limitations period resumes from that date.
 The Republic may re-prosecute the accused within the remaining period.
-A mistrial declared for failure to reach a verdict threshold does not result in re-prosecution under Constitution, Article 7(6)(b) and Organic Statute 701, Section 7.
+A mistrial declared for failure to reach a verdict threshold does not result in re-prosecution under Constitution, Article 7(6)(b) and Organic Statute 701(7).
 This subsection applies only to mistrials declared for juror illness, misconduct, or death.
 
 (q) Effect of vacated conviction or dismissed charge.

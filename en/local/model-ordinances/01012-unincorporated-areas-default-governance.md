@@ -11,7 +11,7 @@
 
 ### Section 1: Purpose and Authority
 
-(a) This Ordinance defines the default governance for unincorporated areas. It implements the framework established by Ordinary Statute 1003, Section 10 (National Local Governance Commissioner).
+(a) This Ordinance defines the default governance for unincorporated areas. It implements the framework established by Ordinary Statute 1003(10) (National Local Governance Commissioner).
 
 (b) Unincorporated areas receive regional coordination plus direct national minimums. No new township or county layer is created.
 
@@ -50,13 +50,13 @@
 
 (b) Enforcement shall be by the regional tier or the National Local Governance Commissioner.
 
-(c) The National Local Governance Commissioner has standing to bring civil enforcement actions under Organic Statute 717, Section 14, without demonstrating personal harm. Standing is limited to enforcement of the national minimum standards.
+(c) The National Local Governance Commissioner has standing to bring civil enforcement actions under Organic Statute 717(14), without demonstrating personal harm. Standing is limited to enforcement of the national minimum standards.
 
 (d) An affected Local Authority has standing against unincorporated-area operators regardless of whether the emission source is located within the Local Authority boundaries.
 
 ### Section 6: Incorporation Path
 
-(a) Residents of an unincorporated area may incorporate by following the procedure in Local Ordinance 01010 once they meet the national thresholds in Ordinary Statute 1003, Section 4.
+(a) Residents of an unincorporated area may incorporate by following the procedure in Local Ordinance 01010 once they meet the national thresholds in Ordinary Statute 1003(4).
 
 ### Section 7: National Local Governance Commissioner Fallback
 
@@ -64,11 +64,11 @@
 
 (b) The Commissioner has no taxing authority. The Commissioner has no regulatory authority over Persons. The role is limited to administrative coordination.
 
-(c) The Commissioner is limited to the enumerated functions in Ordinary Statute 1003, Section 10.
+(c) The Commissioner is limited to the enumerated functions in Ordinary Statute 1003(10).
 
 ### Section 8: Right-to-Farm
 
-(a) Agricultural operations in unincorporated areas retain the right-to-farm protections from Organic Statute 717, Sections 8 and 9.
+(a) Agricultural operations in unincorporated areas retain the right-to-farm protections from Organic Statute 717(8) and 717(9).
 
 ### Section 9: Review
 

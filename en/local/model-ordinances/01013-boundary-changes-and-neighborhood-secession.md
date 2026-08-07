@@ -43,7 +43,7 @@
 
 (a) Every secession petition shall include an impact assessment demonstrating that the parent Local Authority remains viable after secession.
 
-(b) The four-part viability test of Ordinary Statute 1003, Section 8(d), shall apply. The parent must meet all four conditions after secession.
+(b) The four-part viability test of Ordinary Statute 1003(8)(d), shall apply. The parent must meet all four conditions after secession.
 
 (c) If secession would drop the parent below viability, the petition must include one of the following.
 (1) A concurrent merger plan for the parent with an adjacent Local Authority.
@@ -51,7 +51,7 @@
 
 (d) The referendum cannot proceed without this assessment.
 
-(e) The seceding area must also independently pass the four-part viability test of Ordinary Statute 1003, Section 8(d), for itself.
+(e) The seceding area must also independently pass the four-part viability test of Ordinary Statute 1003(8)(d), for itself.
 
 (f) Viability assessment funding. The cost of the assessment shall be shared equally between the seceding area and the parent Local Authority. The assessment cost shall not exceed one-half of one percent of the parent Local Authority annual budget. Where the seceding area cannot fund its share, the National Local Governance Commissioner may provide a repayable loan.
 

@@ -121,7 +121,7 @@ The administering council shall not operate a school. It shall not fund a school
 
 ### Section 2. Accreditation and Standards
 
-Each private school accepting vouchers shall meet the minimum competency benchmarks under Statute 5003. Accreditation shall be granted by a private certification body recognized under Statute 5003 and accredited under Statute 3010. The accreditation decision shall be published.
+Each private school accepting vouchers shall meet the minimum competency benchmarks under Ordinary Statute 5003. Accreditation shall be granted by a private certification body recognized under Ordinary Statute 5003 and accredited under Ordinary Statute 3010. The accreditation decision shall be published.
 
 The minimum enrollment age for voucher-eligible education shall be six. Students aged below this threshold are outside the voucher system.
 
@@ -174,11 +174,11 @@ Each private emergency medical operator shall achieve an average emergency respo
 
 ### Section 5. Telehealth
 
-Practitioners located outside the jurisdiction may provide telehealth services to patients within the jurisdiction if they hold a Recognized Qualification under the Professional Qualifications Recognition Act (Statute 5006). They shall comply with the same clinical standards and liability rules that apply to in-person care.
+Practitioners located outside the jurisdiction may provide telehealth services to patients within the jurisdiction if they hold a Recognized Qualification under the Professional Qualifications Recognition Act (Ordinary Statute 5006). They shall comply with the same clinical standards and liability rules that apply to in-person care.
 
 ### Section 6. License Recognition
 
-A healthcare provider holding a Recognized Qualification under Ordinary Statute 5006 shall be permitted to practice within the jurisdiction without additional examination, subject to the reciprocal-jurisdiction designations under Statute 5006. The administering council shall rely on the reciprocal-jurisdiction designations and recognition framework established under Ordinary Statute 5006.
+A healthcare provider holding a Recognized Qualification under Ordinary Statute 5006 shall be permitted to practice within the jurisdiction without additional examination, subject to the reciprocal-jurisdiction designations under Ordinary Statute 5006. The administering council shall rely on the reciprocal-jurisdiction designations and recognition framework established under Ordinary Statute 5006.
 
 ---
 

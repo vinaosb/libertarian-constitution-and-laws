@@ -21,7 +21,7 @@
 
 (a) The incorporation process shall begin with a petition signed by registered voters residing within the proposed boundaries. The number of signatures shall be not less than twenty percent of the registered voters residing within the proposed boundaries.
 
-(b) The petition shall state the proposed name, boundaries, and requested tier classification under Ordinary Statute 1003, Section 4.
+(b) The petition shall state the proposed name, boundaries, and requested tier classification under Ordinary Statute 1003(4).
 
 (c) The petition shall be filed with the Electoral Commission. The Electoral Commission shall verify the signatures within thirty days of filing.
 
@@ -58,7 +58,7 @@
 
 (a) The Charter is adopted by the same referendum that incorporates the Local Authority. A single majority vote on the ballot question adopts both the creation and the Charter.
 
-(b) The Charter shall contain, at a minimum, the elements required by Ordinary Statute 1003, Section 7.
+(b) The Charter shall contain, at a minimum, the elements required by Ordinary Statute 1003(7).
 
 (c) The Charter shall acknowledge Organic Statute 717 as a superseding national minimum standard. The Charter shall note whether any proposed boundaries include or adjoin high-impact uses subject to that statute.
 
