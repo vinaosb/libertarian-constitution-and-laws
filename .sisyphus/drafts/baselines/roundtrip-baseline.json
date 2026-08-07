@@ -1,0 +1,30 @@
+{
+  "statutes": {
+    "bytes": 2153367,
+    "lines": 19306
+  },
+  "constitution": {
+    "bytes": 628967,
+    "lines": 4772
+  },
+  "regional": {
+    "bytes": 157212,
+    "lines": 1648
+  },
+  "local": {
+    "bytes": 177053,
+    "lines": 2437
+  },
+  "annexes": {
+    "bytes": 215670,
+    "lines": 1584
+  },
+  "treaties": {
+    "bytes": 118398,
+    "lines": 1131
+  },
+  "regulations": {
+    "bytes": 30711,
+    "lines": 577
+  }
+}
