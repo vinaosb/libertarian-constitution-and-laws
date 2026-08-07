@@ -43,6 +43,12 @@ This Act governs all national elections, referenda, and recall elections. It als
 
 (j) "Credential-Selling" means selling, renting, lending, or otherwise transferring possession of one's own Voting Credential to another Person, with intent that the other Person cast a vote on behalf of the credential holder.
 
+(k) "Indirect Vote-Buying" means offering, giving, or agreeing to give any thing of value, or offering or providing any benefit, to a Person, to a member of the Person's Nuclear Family, or to a defined group of Persons, in exchange for the vote of any Person within that group, for the non-voting of any Person within that group, or for the voting in a particular manner by any Person within that group. The benefit may be delivered through one or more intermediary Persons. The benefit may be delivered before, during, or after the election or referendum. Indirect Vote-Buying is complete upon the offer, regardless of whether the benefit is delivered or the vote is cast in the manner sought.
+
+(l) "Outcome-Conditioned Vote-Buying" means offering, giving, or agreeing to give any thing of value, the delivery of which is conditioned, in whole or in part, on the outcome of an election or referendum, where the offer is made with intent to influence the vote. Conditioning delivery of a benefit on a particular electoral outcome is, for purposes of this Act, an exchange for a vote, even where no individual voter's particular vote is tracked.
+
+(m) "Electoral Whistleblower" means a Person who reports a violation of Section 12(e), 12(f), 12(g), 12(h), or 12A of this Act, or a violation of the anti-evasion provisions of Ordinary Statute 1002(12), to the Electoral Commission, the Anti-Corruption Commission, or a law enforcement authority.
+
 ### Section 3: Voter Registration
 
 (a) The Electoral Commission shall maintain a single national voter register.
@@ -53,9 +59,19 @@ This Act governs all national elections, referenda, and recall elections. It als
 
 (d) A Citizen may update registration information at any time through a process prescribed by the Electoral Commission.
 
-(e) No voter shall be removed from the register except upon death, loss of citizenship, or written request.
+(e) No voter shall be removed from the register except upon verified death, loss of citizenship, verified duplicate registration, or written request of the voter. Removal procedures under this subsection are governed by subsections (g) through (k).
 
 (f) Biometric verification permitted. The Electoral Commission may, but shall not be required to, capture biometric data, including fingerprints and facial photographs, for the purpose of de-duplication of the voter register at the time of registration. Biometric data captured under this subsection shall be used solely for detecting duplicate registrations. Biometric data shall not be retained in the active voter roll. Biometric data shall be retained solely by the civil registry under strict access controls. Verification of voter identity at the polling station using biometric data, where the Electoral Commission has implemented such verification, shall be performed locally against a template embedded in the voter's national identity credential. No centralized biometric database shall be queried for polling-station verification. This subsection is subject to Constitution, Article 6(25). Nothing in this subsection shall be construed to authorize a centralized financial database or a centralized biometric database.
+
+(g) Proactive death-record cross-checking. The Electoral Commission shall cross-reference the voter register against the death records of the civil registry on not less than a quarterly basis. The cross-reference shall match on national identity number, full name, and date of birth.
+
+(h) Upon a verified match between the voter register and a death record, the Electoral Commission shall remove the deceased voter from the register within thirty days of the match. The Electoral Commission shall record the basis for each removal.
+
+(i) Verified duplicate registrations identified through biometric or identity-number matching under subsection (f) or this subsection shall be consolidated or removed within thirty days of identification. Where consolidation is not possible because the voter holds registrations in two Districts, the most recent registration shall be retained and the earlier registration removed.
+
+(j) The Electoral Commission shall publish, within ninety days of each cross-reference cycle, aggregate statistics on the number of removals performed, the basis for each category of removal, and the time elapsed between the triggering event and the removal.
+
+(k) Reinstatement. A Person removed in error, including a Person incorrectly matched to a death record, may apply for reinstatement to the voter register at any Electoral Commission office or accredited government facility. The Electoral Commission shall verify the Person's identity and current eligibility in person. Upon verification, the Electoral Commission shall reinstate the Person to the register within five business days. A Person reinstated under this subsection shall be entitled to cast a provisional ballot in any election or referendum held before reinstatement is completed, and that ballot shall be counted once reinstatement is confirmed.
 
 ### Section 4: Ballot Design
 
@@ -102,6 +118,18 @@ This Act governs all national elections, referenda, and recall elections. It als
 (e) Any Person who commits Credential-Account-Buying or Credential-Selling as defined in Section 2 with respect to a Voting Credential issued under this Section shall be punished under Section 12. The authentication infrastructure maintained under subsection (a) shall include technical safeguards against transfer of Voting Credentials. Those safeguards shall include, at minimum, binding credentials to individual devices, rate-limiting authentication attempts, and flagging concurrent use from multiple locations for manual review.
 
 (f) In-Person Pre-Validation. Before a voter may cast a vote through the supplementary digital channel under Section 17(b), the voter shall complete in-person pre-validation once per ten-year credential cycle. The voter shall appear in person at a designated Electoral Commission office or accredited government facility. The voter shall present identity documents issued by the civil registry. The Electoral Commission shall capture biometric data for de-duplication purposes only. Biometric data captured under this subsection shall not be retained in the active voter roll. Biometric data shall be retained solely by the civil registry under strict access controls consistent with Constitution, Article 6(25). Upon completion of pre-validation, the voter shall receive a national identity credential with an embedded cryptographic voting token. The token shall be non-exportable, non-copyable, and non-transferable. Subsequent digital voting shall require both the credential and a knowledge factor known only to the credential holder.
+
+(g) Specific cryptographic standards. The digital voting system shall implement end-to-end verifiable cryptography. The system shall publish a mathematical proof, subject to independent academic peer review, that the tally can be verified by any observer without revealing how any individual voter voted. Vote encryption shall use authenticated public key encryption with keys of a length and algorithm approved by regulation. The regulation shall be updated at least every three years to reflect the current state of the art and shall be reviewed by an independent panel of cryptographers appointed for staggered three-year terms.
+
+(h) Hardware security module mandate. The cryptographic keys used to encrypt, decrypt, or tabulate votes, and the keys used to sign official results, shall be generated, stored, and used only within certified hardware security modules. A "hardware security module" is a physical computing device certified to resist extraction or alteration of the keys it protects, validated against a recognized hardware security standard published by the Electoral Commission. Each module shall require multi-party authorization for any operation that uses the keys, with no single official able to operate the module alone. At least three of five designated custodians, drawn from different institutions and political affiliations, shall authorize each key operation. The custodians shall be appointed by the Electoral Commission for non-renewable terms not exceeding four years.
+
+(i) Key ceremony. Initial key generation, key rotation, and any emergency key operation shall be conducted in a public ceremony observed by accredited observers. A complete tamper-evident log of every key operation shall be published within twenty-four hours of the operation.
+
+(j) Vulnerability disclosure and bug bounty program. The Electoral Commission shall maintain a published vulnerability disclosure policy that guarantees a good-faith reporter of a security vulnerability a defined window, of not less than ninety days, to report and discuss the vulnerability before any enforcement action is taken against the reporter. The Commission shall operate a bug bounty program funded from its annual budget. Rewards shall be scaled to the severity of the vulnerability reported. A critical vulnerability, meaning a vulnerability that could permit alteration, deletion, or addition of votes without detection, shall carry a minimum reward set by regulation.
+
+(k) Remediation and post-election audit. A critical vulnerability validated under the bug bounty program shall be remediated within seventy-two hours of validation. The Electoral Commission shall publish a description of each critical vulnerability, the remediation applied, and the window during which the vulnerability was present, within seven days of remediation. An independent post-election security audit shall confirm that no exploited vulnerability altered, deleted, or added any vote. The audit report shall be published within thirty days of certification of the result under Section 7(j). Where the audit cannot so confirm, the disaster recovery procedures of Section 17(e) shall apply.
+
+(l) Software bill of materials. The Electoral Commission shall publish a complete software bill of materials for the digital voting system and for each component on which it depends. The bill of materials shall list every software component, its version, its upstream source, and its license. The Commission shall publish the bill of materials no later than ninety days before any election or referendum in which the system is used, and shall publish an updated bill within seventy-two hours of any material change to the system after that date.
 
 ### Section 7: Vote Counting
 
@@ -155,17 +183,45 @@ This Act governs all national elections, referenda, and recall elections. It als
 
 (e) The text of the proposed measure shall be published in full at least sixty days before the referendum date.
 
+### Section 8A: Consent Ballots and Statistical Sampling
+
+(a) Purpose. This Section reduces the operational burden of statutory referendums for large electorates while preserving the right of direct democracy. It permits the batching of non-controversial statutes and the use of statistical sampling where the electorate exceeds ten million registered voters.
+
+(b) Consent ballot designation. The legislature may designate a statute as eligible for a consent ballot by a vote of not less than four fifths of the members present and voting. A statute designated under this subsection shall be placed on the next consent ballot under subsection (c). A statute that fails to achieve the four fifths threshold shall be placed on an individual referendum ballot under Section 8.
+
+(c) Consent ballot schedule. The Electoral Commission shall conduct consent ballots not less than twice each year. Each consent ballot shall present all statutes designated under subsection (b) since the preceding consent ballot. The ballot shall present each statute as a separate yes or no question on a single ballot document. A statute passes if a majority of votes cast on that statute are in favor.
+
+(d) Individual referendum override. Any statute placed on a consent ballot under subsection (b) shall be removed from the consent ballot and placed on an individual referendum ballot if a petition signed by not less than two percent of the registered electorate is filed with the Electoral Commission not less than thirty days before the consent ballot date.
+
+(e) Statistical sampling for large electorates. Where the number of registered voters exceeds ten million, the Electoral Commission may conduct any consent ballot under this Section by statistical sampling. The sample shall consist of not fewer than one hundred thousand voters selected at random from the voter register. The sampling methodology shall be published not less than ninety days before the ballot. The result of the sample shall be binding if the margin of victory exceeds the statistical margin of error at a ninety nine percent confidence level. Where the margin of victory does not exceed the statistical margin of error, the Electoral Commission shall conduct a full referendum on the affected statute or statutes within sixty days.
+
+(f) Digital voting for consent ballots. Consent ballots under this Section shall be conducted primarily through the digital voting system established under Section 6. Paper ballots shall be available at designated polling places for voters who do not have access to the digital system. The Electoral Commission shall verify that the digital system is accessible to all voters before each consent ballot.
+
+(g) No effect on constitutional amendments. This Section applies only to ordinary statutes. Constitutional amendments shall continue to require a full referendum under Section 8 and under the amendment procedures in Constitution, Article 11.
+
+(h) Publication. The text of each statute placed on a consent ballot shall be published in full not less than sixty days before the ballot. A balanced summary of each statute shall accompany the ballot, prepared in accordance with the requirements of Section 9(d).
+
 ### Section 9: Campaign Rules
 
 (a) No limit shall be imposed on campaign spending by a candidate or campaign committee. Spending on political expression is protected under Constitution, Article 2.
 
-(b) All campaign contributions exceeding one percent of the median annual national income shall be disclosed to the Electoral Commission within forty-eight hours of receipt. The Electoral Commission shall publish contributions in a public registry within seventy-two hours of receipt.
+(b) All campaign contributions equal to or exceeding the Disclosure Threshold defined in Ordinary Statute 1002(2)(g) shall be disclosed to the Electoral Commission within seventy-two hours of receipt during the Campaign Period, and within thirty days of receipt outside the Campaign Period. The Electoral Commission shall publish each disclosed contribution in a public registry within seventy-two hours of receipt.
 
 (c) Anonymous contributions are permitted up to one-tenth of one percent of the median annual national income per donor per fiscal year. Contributions at or above that threshold shall comply with the identification and disclosure requirements of Ordinary Statute 1002(5). The right to anonymous political association below that threshold is protected. For entity donors contributing at or above the disclosure threshold of subsection (b), the Electoral Commission and the Audit Office may verify beneficial ownership through the non-public registry authorized under Constitution, Article 6(25).
 
-(d) For each referendum, the Electoral Commission shall publish a balanced information document. The document shall present arguments for and against the proposed measure. It shall be compiled from submissions by qualified parties.
+(d) For each referendum, the Electoral Commission shall publish a balanced information document. The document shall present the proposed measure in full, a plain-language summary, and arguments for and against, compiled from submissions by qualified parties. The Electoral Commission shall not verify, endorse, rate, or adjudicate the truth of any factual claim in the document. Each claim is the sole responsibility of the party that submitted it. The document shall state prominently that the Electoral Commission takes no position on the truth or falsity of any claim in the document.
 
-(e) No campaign shall publish false statements about a candidate's personal character. This prohibition applies when the campaign acts with the specific intent to cause Quantifiable Harm, as defined in Constitution, Article 1.
+(e) No campaign shall publish false statements about a candidate's personal character. This subsection is subject to the absolute protection of political speech in subsection (i). The sole remedy for false statements about a candidate's character is a civil action for defamation under the general law, where all elements of defamation are proven. No criminal or administrative penalty shall apply to any statement about a candidate's character made in the course of a campaign.
+
+(f) The disclosure requirement for issue advertisements in Ordinary Statute 1002(7)(e) supplements the contribution disclosure rules of this Section. The Electoral Commission shall enforce both.
+
+(g) No government truth panel. No government body, including the Electoral Commission, shall establish or operate a panel, office, or mechanism for the purpose of verifying, rating, adjudicating, or correcting the truth of political or campaign speech. The remedy for false or misleading political speech is counter-speech, not government censorship. This subsection does not limit the existing authority of courts to adjudicate civil claims for fraud under the general law where all elements of fraud, including specific intent to deceive and resulting Quantifiable Harm, are proven beyond a reasonable doubt in a judicial proceeding with full due process.
+
+(h) Right of reply. Any Person or organization named or described in the balanced information document may submit a reply of equal prominence for publication in the document. The Electoral Commission shall publish the reply within seventy-two hours of receipt. The Electoral Commission shall not edit, annotate, or qualify the reply. The right of reply under this subsection is the exclusive government-provided remedy for disagreement with the content of the balanced information document.
+
+(i) No penalty for political speech. No Person shall be subject to any civil penalty, criminal penalty, administrative sanction, or government-imposed consequence for any statement, claim, opinion, prediction, or communication made in the course of a referendum campaign or an election campaign, regardless of the truth or falsity of the statement. This subsection does not apply to the following, which remain subject to the general law: statements that are independently actionable as fraud under the criminal law where all elements of fraud are proven beyond a reasonable doubt; statements that constitute defamation under the civil law where all elements of defamation are proven; and statements that incite imminent violence as defined in Constitution, Article 2.
+
+(j) Foreign inauthentic behavior. No foreign Person, as defined in Ordinary Statute 1002(6), shall operate or coordinate a network of inauthentic accounts or outlets to influence a referendum or election through the false appearance of independent grassroots support or opposition. This subsection applies only to foreign Persons and to Persons acting at the direction of foreign Persons. It does not apply to the political speech of Citizens or lawful permanent residents, including anonymous or pseudonymous speech protected under Constitution, Article 2. "Inauthentic account" means an account operated by a foreign Person that conceals or misrepresents the foreign origin of the account or that is operated in coordination with other foreign-operated accounts through a common controller without disclosure of that coordination. A violation of this subsection is an offense under Section 12A(a)(2) of this Act where the elements of that Section are met.
 
 ### Section 10: Electoral Commission Operations
 
@@ -183,7 +239,7 @@ If the legislature fails to confirm a replacement within the holdover period, th
 
 (f) The Electoral Commission shall conduct voter education programs in the ninety days preceding any national election.
 
-(g) Cost-per-voter benchmark. The Electoral Commission shall publish an annual cost-per-voter report. The report shall include the total cost of the most recent national election divided by the number of valid votes cast. The target cost per voter shall not exceed two dollars for the first national election following ratification of this Constitution. The target cost per voter shall not exceed one dollar for each subsequent national election. Both targets shall be adjusted annually by the consumer price index published by the national statistics authority. The Electoral Commission shall report to the National Council within ninety days of any election in which the actual cost per voter exceeds the target. The report shall identify the causes of the exceedance and shall propose corrective action for the next election cycle. This subsection does not override the budget-floor protection of Annex 6(3)(4).
+(g) Cost-per-voter benchmark. The Electoral Commission shall publish an annual cost-per-voter report. The report shall include the total cost of the most recent national election divided by the number of valid votes cast. The target cost per voter shall not exceed one five-thousandth of the Median Annual National Income as defined in Organic Statute 702(24) for the first national election following ratification of this Constitution. The target cost per voter shall not exceed one ten-thousandth of the Median Annual National Income for each subsequent national election. Both targets shall be adjusted annually by the consumer price index published by the national statistics authority. The Electoral Commission shall report to the National Council within ninety days of any election in which the actual cost per voter exceeds the target. The report shall identify the causes of the exceedance and shall propose corrective action for the next election cycle. This subsection does not override the budget-floor protection of Annex 6(3)(4).
 
 ### Section 11: Recall Procedures
 
@@ -218,6 +274,68 @@ If the legislature fails to confirm a replacement within the holdover period, th
 (i) A voter who transfers a Voting Credential to a poll worker at a polling station for the purpose of in-person accessibility assistance does not commit Credential-Selling. This safe harbor applies only to temporary transfers made in the presence of election officials for the purpose of assisting a voter with a disability or limited mobility.
 
 (j) Any Person who attempts to remove or obscure indelible ink applied under Section 5(f) with intent to vote more than once shall be subject to imprisonment for a term of up to three years.
+
+(k) Any Person who commits Indirect Vote-Buying as defined in Section 2(k) shall be subject to imprisonment for a term of up to seven years. The penalty for Indirect Vote-Buying exceeds the penalty for direct Vote-Buying in subsection (e) because Indirect Vote-Buying typically involves multiple victims and concealment through intermediaries.
+
+(l) Any Person who commits Outcome-Conditioned Vote-Buying as defined in Section 2(l) shall be subject to imprisonment for a term of up to five years.
+
+(m) A Person who receives a benefit in exchange for the Person's vote, where the Person accepted the benefit under an immediate threat of death or serious bodily harm to the Person or to a member of the Person's Nuclear Family, does not commit Vote-Selling under subsection (f). This safe harbor applies only where the threat was immediate and credible and where the Person reported the conduct to the Electoral Commission or to a law enforcement authority within seventy-two hours of the earliest safe opportunity to do so.
+
+(n) Where a vote is recorded in the name of a Person who is subsequently verified by the civil registry to have died before the polls opened, the Electoral Commission shall refer the matter for investigation under Section 12B. A Person who casts, or who causes to be cast, a vote in the name of a deceased Person commits electoral fraud under subsection (a) and Identity Document Fraud under the applicable provisions of Ordinary Statute 2004.
+
+### Section 12A: Foreign Electoral Interference
+
+(a) This Section establishes an offense of Foreign Electoral Interference that is distinct from, and enforceable at a lower threshold than, the offense of high treason. A Person commits Foreign Electoral Interference who, being a foreign Person as defined in Ordinary Statute 1002(6)(a), or acting at the direction, request, or on behalf of such a foreign Person, knowingly does any of the following without authorization under the law of this country.
+
+(1) Makes a contribution or expenditure, of money or in-kind, intended to influence the nomination, election, or defeat of any Candidate, or the passage or defeat of any referendum measure.
+
+(2) Publishes, disseminates, or arranges for the publication or dissemination of communications, including through covert or coordinated information operations, that are materially false regarding a Candidate's personal character or regarding the legal effect of a referendum measure, with intent to influence the vote.
+
+(3) Accesses, alters, disrupts, or attempts to access, alter, or disrupt any voter registration system, ballot delivery system, vote tabulation system, or results reporting system.
+
+(4) Coerces, bribes, or intimidates any voter, election official, or system vendor.
+
+(b) For purposes of this Section, the prosecution shall prove each element beyond a reasonable doubt under Constitution, Article 7(2). Knowledge may be inferred from circumstantial evidence where the inference is reasonable.
+
+(c) Foreign Electoral Interference under subsection (a)(1) or (a)(2) is punishable by a fine equal to ten times the value of the contribution, expenditure, or communication involved, and by imprisonment for a term of one to ten years. The convicted Person shall be disqualified from any future participation in any election or referendum in this country.
+
+(d) Foreign Electoral Interference under subsection (a)(3) is punishable by imprisonment for a term of five to twenty years, together with a fine equal to ten times the cost of remediation of the affected system.
+
+(e) Foreign Electoral Interference under subsection (a)(4) is punishable by imprisonment for a term of one to ten years.
+
+(f) Where the conduct constituting Foreign Electoral Interference was conducted by, for, or on behalf of a foreign government, the prosecutor shall additionally refer the matter for review under the constitutional offense of high treason. The lower threshold of this Section permits prosecution and sanction regardless of whether the high treason threshold is met.
+
+(g) The Electoral Commission, the Anti-Corruption Commission, and the Financial Intelligence Unit established under Organic Statute 709 shall share information relevant to suspected Foreign Electoral Interference. Each body shall refer any credible evidence of conduct within this Section to the specialized anti-corruption prosecution chamber under Organic Statute 716(9).
+
+(h) This Section does not displace the protections of Constitution, Article 2 for the political speech of Citizens and lawful permanent residents. Only conduct by or on behalf of foreign Persons as defined in Ordinary Statute 1002(6)(a) is within the scope of this Section.
+
+### Section 12B: Vote-Buying Detection
+
+(a) The Electoral Commission shall operate a statistical anomaly detection program for every election and referendum. The program shall analyze voter turnout, vote distribution, and credential-use patterns across polling places and across the digital voting channel.
+
+(b) The Electoral Commission shall flag for investigation any polling place or digital voting cohort that exhibits all of the following: turnout more than two standard deviations from the mean for comparable polling places or cohorts; a vote distribution that concentrates an unusual share of votes on a single option relative to comparable units; and a pattern of credential use consistent with bulk credential acquisition. A flag under this subsection is not evidence of wrongdoing. It is a basis for further inquiry under this Section.
+
+(c) Upon a flag under subsection (b), the Electoral Commission shall conduct a targeted review. The review may include precinct-level re-interviews of a random sample of voters under oath, audit of the voter register against credential-use logs, and forensic review of the digital voting channel under Section 6.
+
+(d) The Electoral Commission shall publish anonymized aggregate statistics on flags, reviews, and referrals under this Section within ninety days of each election.
+
+### Section 12C: Electoral Whistleblower Protection and Reward
+
+(a) Any Person who provides information leading to a conviction or civil penalty under Section 12(e), 12(f), 12(g), 12(h), or 12A of this Act, or under the anti-evasion provisions of Ordinary Statute 1002(12), shall be eligible for an Electoral Whistleblower reward.
+
+(b) The reward shall equal fifteen percent of the monetary penalty recovered as a result of the information. The reward shall be capped at five times the median annual national income per case.
+
+(c) A reward shall be paid only where the monetary penalty recovered equals or exceeds one half of the median annual national income.
+
+(d) An Electoral Whistleblower who participated in the offense but did not initiate or control it shall be eligible for a reward reduced by fifty percent. An Electoral Whistleblower who initiated or controlled the offense shall not be eligible for a reward but shall retain retaliation protection under this Section where the report was made before the investigation began.
+
+(e) The identity of an Electoral Whistleblower shall be protected. Disclosure of the identity without the Whistleblower's consent is a criminal offense punishable by imprisonment for a term of up to two years.
+
+(f) No employer, contractor, or principal shall retaliate against an Electoral Whistleblower for a report made under this Section. Retaliation includes dismissal, demotion, reduction of compensation, threat, harassment, or any other adverse action. A Person who suffers retaliation may bring a civil action for reinstatement, back pay, and a penalty equal to twice the actual losses suffered.
+
+(g) The Electoral Commission shall operate an anonymous reporting channel for reports under this Section. The channel shall permit a Person to submit information and supporting evidence without disclosing the Person's identity, and shall permit the Commission to communicate with the reporting Person through a pseudonymous identifier.
+
+(h) The Electoral Commission shall administer the reward program and shall publish aggregate statistics annually.
 
 ### Section 13: Standing Committee Composition
 
@@ -292,6 +410,62 @@ If the legislature fails to confirm a replacement within the holdover period, th
 (e) Disaster Recovery Trigger. The Electoral Commission shall initiate disaster recovery procedures upon any of the following conditions: first, the digital voting system is unavailable for more than four consecutive hours during the voting period; second, the parallel paper audit reveals a discrepancy exceeding one-half of one percent between the digital count and the paper count in any sample batch; third, the Constitutional Court orders disaster recovery upon petition by any fifty Citizens. The disaster recovery response shall include extension of paper voting by twenty-four hours, a mandatory risk-limiting audit within five days under Section 7, and an automatic full hand recount if the margin between the first and second candidate is less than one-half of one percent.
 
 (f) Anti-Coercion Safeguards. No voting channel shall issue a receipt to the voter. Indelible ink shall be applied to the voter's finger immediately after in-person voting, consistent with Section 5 and the standards published under regulation. The ink shall remain visible for not less than seventy-two hours. Photography of marked ballots shall be prohibited at all polling stations. The digital voting system shall implement a coercion-resistant cryptographic protocol that prevents the voter from proving to a third party how the voter voted.
+
+### Section 18: Referendum Approval Thresholds
+
+(a) This Section prevents a measure from passing when support is concentrated in a small minority of the electorate and general turnout is suppressed. The Section supplements, and does not replace, the quorum and majority requirements otherwise applicable to referendums.
+
+(b) A proposed constitutional amendment submitted to referendum passes only if both of the following conditions are met.
+
+(1) A majority of the valid votes cast are in favor of the amendment.
+
+(2) The number of valid affirmative votes equals at least twenty-five percent of the registered electorate in the jurisdiction to which the amendment applies.
+
+(c) An ordinary referendum, whether initiated by petition or referred by the National Council, passes only if both of the following conditions are met.
+
+(1) A majority of the valid votes cast are in favor of the measure.
+
+(2) The number of valid affirmative votes equals at least twenty percent of the registered electorate in the jurisdiction to which the measure applies.
+
+(d) Recall elections governed by Section 11 of this Act are exempt from this Section. The result of a recall election is determined by a majority of the valid votes cast.
+
+(e) A referendum on the question of whether to repeal an existing statute or regulation, where the only effect of an affirmative vote is to remove law and not to enact new law, passes on a majority of valid votes cast, subject to the affirmative vote floor in subsection (c)(2) reduced to fifteen percent of the registered electorate.
+
+(f) The Electoral Commission shall publish the registered electorate figure and the applicable affirmative vote floor on the ballot and in the balanced information document for every referendum.
+
+### Section 18A: Turnout Suppression Remedies
+
+(a) Any fifty Citizens may petition the Constitutional Court to void the result of a referendum on the ground that intimidation, coercion, or obstruction prevented persons from voting to a degree that may have changed the outcome. The petition shall be filed within thirty days of certification of the result.
+
+(b) The Constitutional Court shall conduct an expedited review. The Court shall issue a written decision within forty-five days of filing.
+
+(c) If the Court finds by a preponderance of the evidence that intimidation, coercion, or obstruction reduced turnout below the level at which a free vote could be reliably ascertained, the Court shall void the result. The Electoral Commission shall conduct a fresh referendum within one hundred twenty days of the Court's decision. The fresh referendum shall be subject to the thresholds in Section 18 of this Act.
+
+(d) Persons found by the Court to have engaged in the intimidation, coercion, or obstruction shall be referred for prosecution under the applicable provisions of Section 12 of this Act and Organic Statute 716.
+
+(e) This Section does not authorize the voiding of a referendum result on the basis of lawful political advocacy, lawful campaign spending, or lawful expression protected under Constitution, Article 2.
+
+### Section 19: Referendum Question Standards
+
+(a) Every referendum question shall be drafted in neutral language. The question shall not advocate a position for or against the measure. The question shall not contain language that predicts the consequences of passage or defeat, that characterizes the measure as beneficial or harmful, or that uses terms of political approval or disapproval.
+
+(b) Every referendum question shall be presented in the form of a single, clear question answerable by yes or no. The question shall describe the legal effect of an affirmative vote and the legal effect of a negative vote in plain language understandable by a Reasonable Person.
+
+(c) A referendum question on a proposed statute or constitutional amendment shall be drafted by the legal office of the Electoral Commission, not by the proponents of the measure. The proponents may submit a proposed question. The Electoral Commission shall consider the proposal but is not bound by it.
+
+(d) The Electoral Commission shall publish the proposed referendum question no later than sixty days before the referendum date, together with a plain-language summary of the legal effect of an affirmative and a negative vote.
+
+(e) No referendum question shall be published that, in the determination of the Electoral Commission, is reasonably capable of misleading a voter as to the effect of the vote.
+
+(f) Any fifty Citizens may challenge the wording of a referendum question by petition to the Constitutional Court. The petition shall be filed within fifteen days of publication of the proposed question under subsection (d).
+
+(g) The Constitutional Court shall conduct an expedited review and shall issue a written decision within fifteen days of filing. The Court's review shall be limited to whether the question satisfies the neutrality, clarity, and non-misleading standards of this Section.
+
+(h) If the Court finds that the question violates this Section, the court shall revise the question. The revised question shall be the question placed on the ballot. The Court's revision shall preserve the intent of the measure as drafted by its proponents, while curing the violation.
+
+(i) The Electoral Commission shall publish the final question, as approved or revised by the Court, no later than thirty days before the referendum date. No further challenge to the wording shall be permitted after that publication.
+
+(j) A referendum conducted on a question that materially violated the neutrality or non-misleading standards of this Section, and that was not reviewed by the Court under this Section, may be voided by the Constitutional Court upon the petition of any fifty Citizens filed within thirty days of certification of the result. The Court shall void the result only where the violation was capable of affecting the outcome.
 
 ---
 
@@ -731,19 +905,496 @@ The Court of Appeal shall issue written findings. If the Court of Appeal finds t
 
 (k) Prohibition on expedited procedures. No provision of Annex 1 authorizing expedited criminal proceedings shall apply to the dangerousness hearing. The dangerousness hearing shall follow the full procedural safeguards of this Section in every case, including cases arising under Annex 1.
 
-### Section 27: Prohibition of Private Prisons
+### Section 27: Confinement Facility Classification and Concession Framework
 
-(a) State operation. No prison may be owned, operated, managed, or administered by any private Person, private entity, or private organization. The same applies to a jail. The same applies to a detention facility. The same applies to a work camp. The same applies to any other facility used for the confinement of Persons convicted of criminal offenses under this Act. All such facilities shall be owned, operated, managed, and administered exclusively by the state. This is required by Constitution, Article 2(1)(h).
+(a) Security tier classification. Each Person sentenced to imprisonment shall be classified into one of three security tiers by an independent classifier accredited under the national accreditation body. The classifier shall consider the nature of the offense, the sentence length, the history of violence, the risk of escape, and the risk to other Persons confined. Classification shall be reviewed not less than once every six months. A confined Person may challenge classification before the Administrative Court.
 
-(b) Prohibited contracts. No government authority shall enter into a contract with any private Person or private entity for the design, construction, financing, operation, management, or administration of a confinement facility. There is one exception. The exception is for contracts limited to architectural, engineering, or construction services. Such services must not extend to operation, management, or administration. Any contract that purports to delegate operation, management, or administration to a private entity is void from inception.
+(b) Maximum-security tier. Persons convicted of violent offenses under the principal criminal statute, Persons sentenced to imprisonment for a term exceeding ten years, Persons sentenced to life imprisonment, Persons sentenced to death, and Persons found to have Dangerous Severe Personality Disorder shall be confined in maximum-security facilities. Maximum-security facilities shall be owned, operated, managed, and administered exclusively by the state, in accordance with Constitution, Article 2(1)(h). No concession may be granted for a maximum-security facility.
 
-(c) Criminal liability. Three categories of Persons commit a criminal offense. First, a private Person who enters into a contract for the operation, management, or administration of a confinement facility in violation of subsection (b). Second, a private entity that does the same. Third, any government official who authorizes or signs such a contract. The offense is punishable by imprisonment. The term must be not less than two years and not more than ten years. The offense is also punishable by a monetary penalty. The penalty is calculated under Section 22.
+(c) Medium-security and minimum-security tiers. Persons convicted of non-violent offenses with sentences not exceeding ten years, Persons on work release, and Persons in pre-trial detention for non-violent offenses shall be confined in medium-security or minimum-security facilities. These facilities shall be owned by the state. The state may grant concessions for the management and operation of these facilities under the conditions in Constitution, Article 2(1)(h) and this Section.
 
-(d) Transition. Any existing privately operated confinement facility shall be transitioned to state operation. The transition must occur within five years from the date of enactment of this Section. The legislature shall prescribe transition procedures by regulation. Such procedures shall be promulgated within one hundred eighty days of ratification of this Section. Any transition not completed within two years of ratification shall be deemed void. The procedures must address four matters. First, the transfer of prisoners. Second, the disposition of private assets used in facility operations. Third, the assumption of state employment for qualified private-sector prison staff. Fourth, the closure of facilities that cannot be brought into compliance with state operation standards. A private entity that continues to operate a confinement facility after the transition period shall be subject to the criminal liability prescribed by subsection (c).
+(d) Concession bidding. A concession under this Section shall be awarded by competitive bidding open to any Person that meets the qualification criteria established by the National Council. The qualification criteria shall require demonstrated financial solvency, demonstrated operational capacity, clean criminal record of officers, and no affiliation with any government official. The concession fee shall be a fixed annual amount. The fee shall not vary with the number of Persons confined.
 
-(e) Medical and ancillary services. The prohibition in subsection (a) does not extend to certain contracts. These are contracts for medical, mental health, educational, or vocational services. The services must be provided within a state-operated facility. The security, custody, and discipline of prisoners must remain exclusively under state authority. A contractor that provides such services within a state-operated facility shall not exercise any custodial or disciplinary function.
+(e) Independent Prison Oversight Board. The Independent Prison Oversight Board is hereby established. The Board shall consist of five members appointed by the Constitutional Court from candidates nominated by the Fiscal Council. No member may be affiliated with any concessionaire or with the state corrections administration. A member shall serve a single term of seven years. The Board shall audit each concessioned facility annually, shall receive and investigate complaints from inmates and from staff, shall publish its findings, and may recommend revocation of a concession to the National Council.
 
-(f) Audit. The National Audit Office under the Procurement and Public Administration Act (Ordinary Statute 7001) shall conduct an annual audit of all confinement facilities. The purpose is to verify compliance with this Section. The audit shall examine certain matters. These are the ownership, operation, management, and administration of each facility. They also include the contracts for medical, mental health, educational, and vocational services. They also include the procedures for the security, custody, and discipline of prisoners. The audit report shall be published in the official legal database within sixty days of completion.
+(f) State presence in concessioned facilities. The state shall maintain a continuous presence of at least one state corrections officer per fifty confined Persons in each concessioned facility. The state corrections officer shall exercise the state authority over security, custody, and discipline. The concessionaire and its staff shall not exercise any custodial or disciplinary authority beyond what the state corrections officer authorizes in writing.
+
+(g) Incident reporting and transparency. The concessionaire shall report every incident involving physical injury to a confined Person, every use of force by staff, every escape, and every death, to the state and to the Independent Prison Oversight Board within twenty-four hours. Falsification of an incident report is a criminal offense punishable by imprisonment for a term not exceeding five years. All reports, audits, inspection findings, and concession terms shall be published in a public registry.
+
+(h) State capacity floor. The state shall maintain operational capacity for not less than fifty percent of the total inmate population in state-operated facilities at all times. The National Council shall not award concessions that would cause the concessioned population to exceed fifty percent of the total inmate population.
+
+(i) Transition. Any existing privately operated confinement facility that does not comply with Constitution, Article 2(1)(h) and this Section shall be brought into compliance within three years of the effective date of this Section. The National Council shall prescribe transition procedures within one hundred eighty days. Non-compliant facilities shall cease operation after the transition period.
+
+(j) Medical and ancillary services. Contracts for medical, mental health, educational, or vocational services provided within any confinement facility, whether state-operated or concessioned, are not subject to the concession requirements of this Section. A contractor providing such services shall not exercise any custodial or disciplinary function.
+
+(k) Criminal liability. A Person who operates a confinement facility in violation of this Section, a government official who authorizes an unlawful concession, and a concessionaire that falsifies an incident report or that violates the anti-corruption restriction in Constitution, Article 2(1)(h), commit criminal offenses punishable by imprisonment for a term not less than two years and not more than ten years, or by a monetary penalty, or by both.
+
+### Section 28: Plea Bargaining
+
+(a) Definition and authority.
+A plea agreement is an agreement between the prosecution and the accused.
+Under a plea agreement, the accused agrees to plead guilty or no contest to one or more charges.
+In exchange, the prosecution agrees to one or more of the following.
+The prosecution may agree to a sentencing recommendation to the court.
+The prosecution may agree to a reduction of the charges.
+The prosecution may agree to a recommendation for a specific restitution arrangement.
+The prosecution may agree to any combination of these terms.
+A plea agreement is voluntary.
+Neither party may be compelled to enter into a plea agreement.
+Neither party may be compelled to negotiate a plea agreement.
+The authority for plea agreements derives from the constitutional right of the accused to make voluntary decisions about the conduct of the defense.
+It also derives from the constitutional authority of the prosecution to exercise charging discretion within the limits set by Constitution, Article 7.
+
+(b) Permissible terms.
+A plea agreement may include any of the following terms.
+
+1. A recommendation by the prosecution for a specific sentence within the range prescribed by Ordinary Statute 2004 and this Act.
+The recommended sentence must comply with the sentencing discount cap in subsection (h) of this Section.
+
+2. A reduction of the charges.
+The prosecution may agree to dismiss one or more charges in exchange for a plea to a lesser charge.
+The lesser charge must be supported by a factual basis as required by subsection (g) of this Section.
+
+3. A recommendation by the prosecution for a specific restitution arrangement.
+The restitution arrangement must be consistent with the restitution requirements of Constitution, Article 7(5).
+It must also be consistent with Ordinary Statute 2004, Section 15.
+
+4. An agreement by the accused to cooperate in the investigation or prosecution of other offenses.
+Cooperation may include providing testimony.
+It may include producing documents.
+It may include assisting in the recovery of Property.
+
+5. An agreement by the accused to waive the right to appeal the conviction or the sentence.
+The appeal waiver is subject to the limitations in subsection (o) of this Section.
+
+A plea agreement may not include any of the following terms.
+Any such term is void from inception and unenforceable.
+
+6. A promise by the prosecution to recommend a sentence below the cap prescribed by subsection (h) of this Section.
+
+7. A promise that the court will impose a specific sentence.
+The sentence is determined by the court, not by the parties.
+
+8. A waiver of the right to counsel at any stage of the proceeding.
+
+9. A waiver of the right against self-incrimination for any offense other than the offense to which the accused is pleading.
+
+10. A release of any claim for restitution owed to the victim.
+Restitution is owed to the victim as a matter of right under Constitution, Article 7(5).
+The parties may not bargain it away.
+
+(c) Voluntariness of negotiation.
+The prosecution shall not use threats, coercion, or intimidation to compel the accused to accept a plea agreement.
+The defense shall not use fraud or misrepresentation to induce the prosecution to offer a plea agreement.
+A plea agreement procured by threat, coercion, intimidation, fraud, or misrepresentation is void.
+The accused may withdraw the plea.
+The case shall be restored to its prior procedural posture.
+No statement made by the accused during plea negotiations may be used against the accused in any subsequent trial on the same charges.
+
+(d) Timing of negotiations.
+A plea agreement may be negotiated at any time after the charging document is filed under Section 4 of this Act.
+A plea agreement may not be accepted by the court after the verdict has been returned.
+A plea agreement negotiated before the completion of discovery under Section 5 of this Act remains subject to the mandatory pre-plea discovery requirements of subsection (f) of this Section.
+The mandatory pre-plea discovery requirements apply regardless of when the agreement is negotiated.
+
+(e) Judicial oversight.
+The court is not bound by a plea agreement.
+Before accepting a plea agreement, the court shall independently determine each of the following three requirements.
+
+1. The plea is voluntary, knowing, and intelligent.
+The court shall confirm this through the plea colloquy in subsection (l) of this Section.
+
+2. There is a factual basis for the plea.
+The court shall confirm this through the factual basis inquiry in subsection (g) of this Section.
+
+3. The agreement does not undermine the interests of justice.
+The court shall consider whether the recommended sentence is proportionate to the offense.
+The court shall consider whether the victim has been notified and heard.
+The court shall consider whether the rights of the accused have been respected throughout the proceeding.
+
+The court shall state each finding on the record.
+If the court finds that any of the three requirements is not satisfied, the court shall refuse the plea agreement.
+The court shall state the specific reasons for refusal on the record.
+Upon refusal, the accused may withdraw the plea under subsection (m) of this Section.
+
+(f) Mandatory pre-plea discovery.
+The prosecution shall disclose to the defense each of the following items.
+The disclosure must be made not fewer than fourteen days before the court accepts the plea.
+
+1. All exculpatory evidence known to the prosecution.
+Exculpatory evidence is evidence that tends to negate the guilt of the accused.
+It also includes evidence that tends to reduce the punishment of the accused.
+The disclosure obligation extends to evidence that the prosecution could obtain through reasonable diligence.
+
+2. All witness statements in the possession of the prosecution.
+This includes statements by the victim.
+It includes statements by co-defendants.
+It includes statements by third-party witnesses.
+The statements shall be disclosed in written form, audio recording, or video recording, as maintained by the prosecution.
+
+3. All physical evidence that the prosecution intends to use at trial or that is material to the defense.
+This includes documents, recordings, objects, digital data, and any other tangible item.
+
+4. All expert reports prepared for the prosecution.
+This includes reports on forensic analysis.
+It includes reports on medical examination.
+It includes reports on financial auditing.
+It includes reports on digital examination.
+It includes any other specialized analysis.
+
+5. The calculation of the sentencing range applicable to the charges in the plea agreement.
+The calculation shall include any mandatory minimum sentence prescribed by Ordinary Statute 2004.
+It shall include any armed aggravation multiplier under Ordinary Statute 2004, Section 6.
+It shall include any organized crime multiplier under Ordinary Statute 2004, Section 7.
+It shall include any public official sentencing aggravator under Constitution, Article 7(1)(e).
+
+Failure of the prosecution to comply with this subsection voids the plea.
+The court shall allow the accused to withdraw the plea upon motion.
+The court shall restore the case to the procedural posture that existed before the plea.
+The withdrawal under this subsection is without prejudice to the accused.
+No statement made by the accused during plea negotiations or during the plea proceeding may be used against the accused in any subsequent proceeding on the same charges.
+
+(g) Factual basis.
+The court shall refuse to accept a plea of guilty or no contest if the admitted facts do not constitute each element of the offense charged.
+This requirement is derived from Constitution, Article 7(2).
+That provision requires proof of each element of a criminal offense.
+The court shall make the factual basis determination from any of the following sources.
+
+1. Statements by the accused under oath in open court.
+
+2. Statements by the prosecution on the record, based on the evidence in the possession of the prosecution.
+
+3. Witness testimony taken at the plea hearing, if the court determines that testimony is necessary to establish the factual basis.
+
+4. Physical evidence submitted to the court, including documents, recordings, objects, and digital data.
+
+5. Any presentence report prepared by the court or by a designated officer of the court.
+
+6. The charging document and any supporting affidavits filed with the court.
+
+The court shall state on the record the specific facts relied upon for the factual basis finding.
+The court shall identify each element of the offense and shall state the facts supporting that element.
+If the court cannot find a factual basis for each element, the court shall refuse the plea.
+The court shall not accept a plea to a lesser charge unless the admitted facts constitute each element of the lesser charge.
+
+(h) Sentencing discount cap.
+No plea agreement may recommend a sentence that is less than two-thirds of the minimum sentence that would apply after conviction at trial on the same charges.
+For purposes of this subsection, the minimum sentence is determined as follows.
+
+1. Where the offense carries a mandatory minimum sentence under Ordinary Statute 2004, the minimum sentence is the mandatory minimum.
+For example, murder under Ordinary Statute 2004, Section 17(f) carries a mandatory minimum of fifteen years of imprisonment before eligibility for release.
+Two-thirds of fifteen years is ten years.
+No plea agreement for murder may recommend a sentence of less than ten years of imprisonment before eligibility for release.
+
+2. Where the offense does not carry a mandatory minimum sentence, the minimum sentence is the lowest sentence in the range prescribed by Ordinary Statute 2004 for the offense.
+The calculation shall account for any armed aggravation multiplier that would apply after a trial conviction on the same charges.
+The calculation shall account for any organized crime multiplier that would apply after a trial conviction on the same charges.
+
+3. Where the offense is punishable only by restitution and community labor, the minimum sentence is restitution in full plus the minimum community labor hours prescribed for the offense.
+Two-thirds of the minimum community labor hours is the floor for any plea recommendation.
+
+A plea agreement that recommends a sentence below the cap prescribed by this subsection is unenforceable.
+The court shall refuse the agreement.
+The purpose of this cap is to prevent sentencing discounts so large that they effectively compel the accused to waive the right to trial.
+The cap preserves the meaningfulness of the right to a jury trial guaranteed by Constitution, Article 7(6) and Constitution, Article 2.
+
+(i) Capital cases.
+No plea agreement may be accepted in any case in which the potential sentence for the offense includes death.
+This subsection applies regardless of whether the prosecution seeks the death penalty in the particular case.
+This subsection applies regardless of whether the death penalty has been authorized for the offense by statute at the time of the plea.
+If the potential sentence for the offense includes death, the case must proceed to trial.
+Alternatively, the prosecution may reduce the charges to an offense that does not carry the potential for a death sentence before a plea agreement may be considered.
+This subsection protects against wrongful execution resulting from a coerced plea.
+The irreversibility of the death penalty distinguishes it from all other sentences.
+A wrongful conviction resulting from a coerced plea cannot be corrected after execution.
+This subsection is consistent with Constitution, Article 7(6)(b)(1).
+That provision requires the affirmative vote of at least ten of twelve jurors for a conviction carrying a potential sentence of death.
+
+(j) Victim notification.
+The prosecution shall provide written notice of any proposed plea agreement to the victim.
+The notice must be provided not fewer than fourteen days before the court accepts the plea.
+The notice shall include each of the following items.
+
+1. The charges to which the accused will plead guilty or no contest.
+
+2. The sentencing recommendation, if any, by the prosecution.
+
+3. The restitution arrangement proposed in the agreement.
+
+4. A statement of the right of the victim to submit a written objection to the court.
+
+5. The deadline for submitting a written objection.
+The deadline shall be not fewer than seven days before the plea acceptance hearing.
+
+The victim may submit a written objection to the court at any time before the court accepts the plea.
+The court shall consider any objection from the victim before deciding whether to accept the plea agreement.
+The court shall state on the record whether it has considered the objection of the victim.
+The court shall state the weight given to the objection.
+Failure of the prosecution to provide notice under this subsection voids the plea at the election of the victim.
+The victim may elect to void the plea by filing a written request with the court within thirty days of discovering the failure to provide notice.
+If the victim does not elect to void the plea within thirty days, the failure to provide notice does not void the plea.
+The court may impose additional sanctions on the prosecution for the failure to provide notice, including contempt of court.
+
+(k) Court acceptance or rejection.
+After completing the plea colloquy under subsection (l) of this Section, the court shall review each of the following.
+The court shall review the mandatory pre-plea discovery under subsection (f).
+The court shall determine the factual basis under subsection (g).
+The court shall verify compliance with the sentencing discount cap under subsection (h).
+The court shall verify that the case is not a capital case under subsection (i).
+The court shall consider any victim objection under subsection (j).
+The court shall then either accept or reject the plea agreement.
+
+The court shall accept the plea agreement only if all requirements of this Section are satisfied.
+The court shall reject the plea agreement if any requirement is not satisfied.
+The court shall state the reasons for acceptance or rejection on the record.
+Upon rejection, the accused may withdraw the plea under subsection (m) of this Section.
+
+(l) Required plea colloquy.
+Before accepting a plea of guilty or no contest pursuant to a plea agreement, the court shall address the accused personally in open court.
+The court shall confirm that the accused understands each of the following items.
+The court shall not accept the plea until the accused has affirmed each item on the record.
+
+1. The nature of each charge to which the accused is pleading.
+The court shall explain each element of the offense in plain language.
+
+2. The maximum possible sentence for each charge.
+The explanation shall include any armed aggravation multiplier under Ordinary Statute 2004, Section 6.
+It shall include any organized crime multiplier under Ordinary Statute 2004, Section 7.
+It shall include any public official sentencing aggravator under Constitution, Article 7(1)(e).
+
+3. The minimum possible sentence for each charge.
+The explanation shall include any mandatory minimum prescribed by Ordinary Statute 2004.
+
+4. The right to a jury trial.
+This right is guaranteed by Constitution, Article 7(6) and Constitution, Article 2.
+The court shall explain that by pleading guilty or no contest, the accused waives the right to have the prosecution prove each element of the offense beyond a reasonable doubt to a jury.
+
+5. The right to confront witnesses against the accused.
+This right is guaranteed by Constitution, Article 2.
+The court shall explain that by pleading guilty or no contest, the accused waives the right to cross-examine the witnesses of the prosecution.
+
+6. The right to compel the attendance of witnesses on behalf of the accused.
+This right is guaranteed by Constitution, Article 2.
+The court shall explain that by pleading, the accused waives the right to present witnesses in defense at trial.
+
+7. The right against self-incrimination.
+This right is guaranteed by Constitution, Article 2.
+The court shall explain that by pleading guilty, the accused admits the conduct constituting the offense.
+The court shall explain that by pleading no contest, the accused does not admit the conduct but accepts that the prosecution could prove it.
+
+8. The right to the assistance of counsel.
+This right is guaranteed by Constitution, Article 2.
+The court shall confirm that the accused has had the opportunity to consult with counsel before entering the plea.
+
+9. That the plea is voluntary.
+The plea must not be the product of force, threat, coercion, or improper pressure.
+The court shall ask the accused whether anyone has threatened, coerced, or pressured the accused to enter the plea.
+
+10. That no promises or inducements have been made to the accused other than those set forth in the plea agreement itself and confirmed on the record.
+The court shall ask the accused whether anyone has made any promise or offered any inducement not reflected in the written plea agreement.
+
+11. That the court is not bound by the plea agreement.
+The court may impose a sentence different from the sentence recommended by the prosecution.
+The court shall explain that the accused cannot withdraw the plea solely because the court imposes a harsher sentence than the one recommended.
+The exception is if the court refuses the agreement entirely under subsection (k).
+
+If the accused cannot affirm any item in this subsection, the court shall not accept the plea.
+The court shall continue the hearing to allow the accused to consult with counsel.
+
+(m) Withdrawal of plea.
+The accused may withdraw a plea of guilty or no contest under any of the following circumstances.
+
+1. The court refuses to accept the plea agreement under subsection (e), (g), (h), or (i) of this Section.
+
+2. New exculpatory evidence emerges before sentencing.
+The evidence must be such that, if known at the time of the plea, it would have materially affected the decision of the accused to plead.
+The evidence must be material.
+The evidence must not have been available to the accused at the time of the plea through the exercise of reasonable diligence.
+
+3. The prosecution breaches the plea agreement under subsection (n) of this Section.
+
+4. The accused was deprived of effective assistance of counsel during the plea negotiations or during the plea proceeding.
+Effective assistance of counsel is guaranteed by Constitution, Article 2.
+
+Upon withdrawal of the plea, the case shall be restored to the procedural posture that existed before the plea.
+No statement made by the accused during plea negotiations may be used against the accused in any subsequent trial on the same charges.
+No statement made by the accused during the plea colloquy may be used against the accused.
+No statement made by the accused during any plea proceeding may be used against the accused.
+The withdrawal is without prejudice to the accused.
+The accused may not withdraw the plea after sentencing except under item 4 of this subsection.
+The accused may also withdraw after sentencing upon a showing of manifest injustice.
+Manifest injustice means a fundamental defect in the proceeding that resulted in a complete miscarriage of justice.
+
+(n) Prosecution breach.
+If the prosecution fails to fulfill its obligations under a plea agreement, the accused may elect one of the following remedies.
+
+1. Specific performance.
+The accused may request that the court order the prosecution to fulfill the agreement as written.
+The court shall order specific performance if the terms of the agreement are clear.
+The court shall also require that the failure of the prosecution is established by a preponderance of the evidence.
+Specific performance is the preferred remedy where the agreement can still be fulfilled.
+It is also preferred where the accused received the benefit expected from the plea.
+
+2. Withdrawal.
+The accused may withdraw the plea under subsection (m)(3).
+The case shall be restored to its prior procedural posture.
+Withdrawal is the preferred remedy where the agreement can no longer be fulfilled.
+It is also preferred where specific performance would not adequately protect the rights of the accused.
+
+The accused shall elect the remedy within thirty days of discovering the breach.
+If the accused does not elect within thirty days, the right to elect is waived.
+The accused is then limited to seeking specific performance.
+A breach by the prosecution includes any failure to perform a material term of the agreement.
+This includes failure to recommend the agreed sentence.
+It includes failure to reduce the agreed charges.
+It includes failure to provide the agreed cooperation credit.
+It includes failure to disclose the mandatory pre-plea discovery under subsection (f).
+
+(o) Appeal waiver.
+An accused may waive the right to appeal the conviction or the sentence as part of a plea agreement.
+The waiver must be knowing, voluntary, and intelligent.
+The court shall confirm the waiver on the record during the plea colloquy under subsection (l).
+The court shall explain each of the rights being waived.
+The court shall confirm that the accused understands each right.
+
+The following rights are non-waivable.
+Each right survives any appeal waiver agreed to by the parties.
+
+1. The right to appeal on the ground of ineffective assistance of counsel.
+This right applies where the ineffective assistance affected the decision of the accused to enter the plea.
+It also applies where the ineffective assistance affected the trial of the accused on any charge not resolved by the plea.
+
+2. The right to appeal on the ground of newly discovered evidence of actual innocence.
+The evidence must not have been available at the time of the plea.
+The evidence must be such that it would probably produce an acquittal at a new trial.
+A claim of actual innocence is the most fundamental protection against wrongful conviction.
+It may not be waived under any circumstances.
+
+3. The right to appeal on the ground of a jurisdictional defect in the proceeding.
+This includes lack of subject matter jurisdiction over the offense.
+It includes lack of personal jurisdiction over the accused.
+A proceeding conducted without jurisdiction is void from inception.
+
+Any provision of a plea agreement that purports to waive one or more of the rights listed in items 1 through 3 of this subsection is void from inception and unenforceable.
+The remainder of the appeal waiver, if otherwise valid, survives the invalidation of the unenforceable provision.
+
+(p) Record of negotiations.
+All plea negotiations shall be conducted on the record before a judicial officer.
+Alternatively, all plea negotiations shall be conducted in a writing signed by both the prosecution and the accused.
+The record or writing shall set forth each of the following items.
+
+1. The date and location of the negotiations.
+
+2. The identity of all persons present.
+This includes the accused, counsel for the accused, the prosecuting attorney, and any other participant.
+
+3. Each offer made by either party, in the order made.
+
+4. Each counteroffer made by either party, in the order made.
+
+5. The final terms of the agreement, if any.
+
+6. Any promises, inducements, or conditions attached to the agreement.
+This includes any cooperation agreement.
+It includes any sentencing recommendation.
+It includes any charge reduction.
+
+Any promise, inducement, or term of the agreement that is not on the record or in a signed writing is unenforceable.
+No off-record promise by the prosecution may bind the court or the parties.
+No off-record promise by the defense may bind the court or the parties.
+No off-record promise by counsel may bind the court or the parties.
+No off-record promise by any third party may bind the court or the parties.
+The purpose of this subsection is to prevent disputes about the terms of the agreement.
+It also prevents the use of undisclosed promises to induce a plea.
+A judicial officer who supervises the recording of negotiations shall not participate in the subsequent trial or sentencing of the accused.
+This separation preserves the impartiality of the trial court.
+
+(q) No retaliation for refusal to negotiate.
+The prosecution may not enhance the charges against an accused who refuses to enter into plea negotiations.
+The prosecution may not increase the sentencing recommendation against an accused who rejects a plea offer.
+The prosecution may not otherwise retaliate against an accused who refuses to negotiate or who rejects an offer.
+The court shall review any charging decision made after a refusal to negotiate.
+The court shall determine whether the decision constitutes retaliation.
+Factors indicating retaliation include a significant increase in the number or severity of charges.
+They include a significant increase in the sentencing recommendation.
+They include the timing of the change relative to the refusal.
+A charging decision that constitutes retaliation is void.
+The court shall restore the charges to their pre-retaliation state.
+
+(r) Relationship to other sections.
+This Section supplements but does not replace the discovery obligations set forth in Section 5 of this Act.
+This Section does not alter the right to a jury trial guaranteed by the Constitution.
+This Section does not alter the right to confront witnesses.
+This Section does not alter the right against self-incrimination.
+This Section does not alter any other right of the accused under the Constitution.
+This Section does not alter the sentencing framework set forth in Ordinary Statute 2004.
+This Section does not alter the restitution requirements set forth in Ordinary Statute 2004, Section 15.
+This Section does not alter the appeal rights set forth in the appeal provisions of this Act.
+The exception is as expressly modified by subsection (o) of this Section.
+This Section does not alter the statute of limitations set forth in Ordinary Statute 2004, Section 14.
+
+(s) Annual reporting.
+The judiciary shall publish an annual report on the use of plea agreements in the Republic.
+The report shall include each of the following items.
+
+1. The total number of plea agreements accepted by the courts.
+
+2. The total number of plea agreements rejected by the courts.
+
+3. The distribution of sentencing discounts granted through plea agreements.
+The distribution shall be presented as a comparison with sentences imposed after trial conviction for the same categories of offense.
+
+4. The number of pleas withdrawn and the reasons for each withdrawal.
+The reasons shall be categorized by the applicable subsection of subsection (m).
+
+5. The number of prosecutions for breach of plea agreements.
+The prosecutions shall be categorized by the type of breach.
+
+6. The number of cases in which the court found that the prosecution had retaliated against an accused under subsection (q).
+
+The annual report shall not identify any individual accused, victim, or witness.
+The purpose of the report is to enable public oversight of the plea bargaining system.
+It also enables detection of patterns of abuse, coercion, or excessive sentencing discounts.
+
+(t) Plea by legal entities.
+A legal entity may enter into a plea agreement through its authorized representative.
+The authorized representative must have the authority to bind the entity.
+The court shall verify the authority of the representative before accepting the plea.
+The factual basis requirement of subsection (g) applies to pleas by legal entities.
+The court shall find a factual basis for each element of the offense charged against the entity.
+The sentencing discount cap of subsection (h) applies to pleas by legal entities.
+The entity may not plead to an offense that carries the potential for a death sentence, because a legal entity cannot be sentenced to death.
+Restitution obligations apply in full to pleas by legal entities.
+A plea by a legal entity does not constitute a plea by any officer, employee, or agent of the entity.
+Each individual who participated in the offense must enter a separate plea or proceed to trial.
+
+(u) No-contest pleas.
+A plea of no contest has the same procedural requirements as a plea of guilty.
+The accused who pleads no contest accepts that the prosecution could prove the offense but does not admit the conduct.
+The court shall find a factual basis for a no-contest plea under the same standard as for a guilty plea.
+A no-contest plea may not be used as an admission in any subsequent civil proceeding.
+A no-contest plea may not be used as an admission in any subsequent criminal proceeding against the same accused.
+A no-contest plea has the same effect as a guilty plea for purposes of sentencing.
+A no-contest plea has the same effect as a guilty plea for purposes of restitution.
+
+(v) Prohibition on judicial participation in negotiations.
+No judge shall participate in plea negotiations between the prosecution and the accused.
+The role of the court is to review and accept or reject the agreement, not to negotiate its terms.
+A judge who has participated in plea negotiations shall recuse from the case.
+Upon recusal, the case shall be reassigned to a different judge.
+The different judge shall conduct the plea colloquy and the acceptance or rejection determination.
+Any plea accepted by a judge who participated in the negotiations is void.
+The accused may withdraw the plea.
+The case shall be restored to its prior procedural posture.
+
+(w) Use of plea statements in other proceedings.
+No statement made by the accused during plea negotiations may be used as evidence in any civil proceeding.
+No statement made by the accused during plea negotiations may be used as evidence in any criminal proceeding against a different accused.
+This rule applies regardless of whether the plea was accepted, rejected, or withdrawn.
+This rule does not apply to statements made by the accused under a cooperation agreement.
+Statements made under a cooperation agreement may be used as evidence in proceedings against other persons, as provided in the cooperation agreement.
+This rule does not apply to perjury committed by the accused during the plea proceeding.
+A false statement made under oath during a plea proceeding constitutes perjury and may be prosecuted.
 
 ---
 
@@ -797,7 +1448,7 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 (c) The net consumption tax liability of a registered seller for a reporting period shall be the consumption tax collected on sales during the period. It shall be reduced by the input credits for the period as provided in Section 5.
 
-(d) A seller shall file a consumption tax return and remit the net liability monthly. The Tax Authority shall apply a quarterly filing cycle to sellers whose annual gross receipts do not exceed fifty thousand dollars. The threshold shall be indexed annually to inflation.
+(d) A seller shall file a consumption tax return and remit the net liability monthly. The Tax Authority shall apply a quarterly filing cycle to sellers whose annual gross receipts do not exceed two times the Median Annual National Income as defined in Organic Statute 702(24). The threshold shall be indexed annually to inflation.
 
 (e) No exemption, reduced rate, or zero rate shall apply to any category of goods, services, Person, industry, or region. The consumption tax base shall not be narrowed by classification, definition, or administrative practice.
 
@@ -862,6 +1513,14 @@ This Act is enacted pursuant to certain constitutional authorities. These are Ar
 
 (d) This Section shall not apply to certain entities. First, entities whose principal activity is the holding of securities on behalf of unrelated investors. The holding must be pursuant to a license under the Authorization and Market Access Act (Organic Statute 707). Second, entities in their first five fiscal years of operation.
 
+(e) Accumulation by entities with passive investment income. The rule in subsection (a) shall also apply to a legal entity in which more than fifty percent of the gross income for the fiscal year consists of passive investment income. This applies regardless of the number of owners. Passive investment income means interest, dividends, rents, royalties, and gains from the sale of investment property. Passive investment income does not include income from the active conduct of a trade or business by employees of the entity.
+
+(f) Controlled foreign corporation inclusion. A resident Person that controls, directly or indirectly, fifty percent or more of the voting power or value of a foreign entity shall include in distributed profits the resident Person's proportional share of the foreign entity's passive income for the fiscal year. The inclusion applies to the extent that the foreign entity is subject to an effective tax rate of less than one-half of the flat income tax rate on that income. Control means ownership of fifty percent or more. Ownership is measured by reference to the direct and indirect holdings of the resident Person and of related Persons.
+
+(g) Substance exception. Subsection (f) shall not apply to the proportional share of passive income of a foreign entity that maintains a genuine business establishment in its jurisdiction of incorporation. A genuine business establishment requires full-time employees who are not resident Persons and who conduct substantial operational activities in the jurisdiction. A genuine business establishment also requires physical premises adequate for those activities.
+
+(h) Coordination and credit. The inclusion under subsection (f) is in addition to the treatment of distributed profits under Section 8. No double taxation shall result. Tax paid to the foreign jurisdiction on the included income shall be creditable against the tax due under this Act, up to the flat income tax rate.
+
 ### Section 10: General Anti-Avoidance Rule and Transfer Pricing
 
 (a) Substance over form. The Tax Authority shall apply a substance-over-form doctrine to any arrangement. Where the form of an arrangement differs from its substance, the Tax Authority shall tax the arrangement according to its substance. For related-party transactions, the burden of proving that the form reflects the substance rests on the taxpayer. For transactions between unrelated parties at arm's length, the form shall be presumed to reflect the substance.
@@ -887,6 +1546,34 @@ For related-party transactions, the Tax Authority shall bear the burden of provi
 
 (i) Consolidation. Entities with more than fifty percent common beneficial ownership shall be treated as a single taxpayer for all tax purposes. Mandatory consolidated reporting shall apply to any group of entities under common beneficial ownership of more than twenty-five percent.
 
+(j) Transfer pricing documentation. A resident entity with related-party transactions exceeding five hundred times the median annual national income in a fiscal year shall maintain contemporaneous documentation. The documentation shall establish that the terms of each category of related-party transaction are consistent with the arm's length principle. The documentation shall be maintained for seven years. The documentation shall be provided to the Tax Authority within ninety days of a written request.
+
+(k) Burden of proof. Where an entity maintains documentation that is complete and that is provided in a timely manner under subsection (j), the Tax Authority shall bear the burden of establishing that the arm's length principle was not satisfied. Where an entity fails to maintain documentation, fails to provide it within the ninety-day period, or provides documentation that is materially incomplete, the burden of proof shall shift to the entity.
+
+(l) Estimate authority. Where the burden of proof has shifted to the entity under subsection (k), the Tax Authority may determine the arm's length price using a statistical method. The Authority may also use a method based on comparable transactions. The Authority may use any other reasonable method. The determination shall be subject to administrative appeal and to judicial review.
+
+(m) Procedure for requests. The Tax Authority shall not require a judicial warrant to issue a written request under subsection (j). The request shall be issued in connection with a tax examination of the entity. The request shall describe the categories of related-party transactions for which documentation is required. The request shall be limited to transactions within the seven-year retention period.
+
+(n) Back-to-back loans. A loan shall be treated as debt from a related party for purposes of subsection (e) where two conditions are met. First, a third party advances funds to the entity. Second, a related party of the entity guarantees the loan, deposits collateral for the loan, or funds the third party in whole or in part. The guarantee, the collateral, or the funding by the related party causes the loan to be treated as related-party debt.
+
+(o) Hybrid instruments and hybrid mismatches. An instrument shall be treated as debt for purposes of subsection (e) where, based on its economic substance, it confers a right to a substantially fixed return that ranks in priority to the equity claims of the issuer. This applies regardless of the contractual label of the instrument under the law of any jurisdiction. An instrument that is treated as debt in one jurisdiction and as equity in another is a hybrid mismatch. The instrument shall be characterized for the purposes of this Act by its economic substance. A deduction for a payment on a hybrid instrument shall be denied to the extent that the corresponding receipt is not taxed as ordinary income in the hands of the recipient under the law of its jurisdiction.
+
+### Section 10B: Reporting by Custodial Virtual Asset Service Providers
+
+(a) Definition. A "custodial virtual asset service provider" means a Person that, in the ordinary course of business, holds virtual assets on behalf of customers, executes orders in virtual assets on behalf of customers, or converts between virtual assets and fiat currency on behalf of customers. "Virtual asset" means a digital representation of value that can be digitally traded or transferred and that is used or accepted for payment or for investment. Virtual asset does not include a Security under Ordinary Statute 4003.
+
+(b) Information reporting. A custodial virtual asset service provider shall provide each customer, by the last day of February each year, a statement of the customer's virtual asset transactions for the preceding calendar year. The statement shall show, for each disposal of a virtual asset, the proceeds, the cost basis, and the resulting gain or loss.
+
+(c) Basis tracking. The service provider shall track cost basis using the first-in-first-out method. The customer may elect a specific-identification method in writing before the disposal. Where the service provider cannot determine the cost basis for a virtual asset acquired before the customer became a customer of the provider, the customer shall supply the basis. Where the customer does not supply the basis, the basis shall be treated as zero.
+
+(d) Custodial-only scope. This Section applies only to custodial service providers. Self-custody wallets, non-custodial platforms, peer-to-peer transfers between identified parties without an intermediary, and transactions in which no service provider holds customer assets shall be exempt from the reporting requirement of this Section. This subsection conforms to Organic Statute 709(2)(e) and Organic Statute 709(2)(i).
+
+(e) Customer identity verification. A custodial virtual asset service provider shall verify the identity of each customer before providing services. Verification shall follow the standard in Organic Statute 709(3).
+
+(f) Enhanced-record-keeping instruments. A custodial virtual asset service provider that offers transactions in instruments designed to obscure the public transaction ledger shall retain sufficient records to comply with subsection (b). The records shall enable reconstruction of the proceeds and the cost basis for each customer. This subsection applies only to the custodial provider. It does not apply to self-custody of any virtual asset.
+
+(g) No licensing. No license shall be required to operate a custodial virtual asset service provider. Registration for information reporting under this Section and customer identity verification under subsection (e) are the only requirements.
+
 ### Section 11: Tax Stabilization Locks
 
 (a) A qualifying investment may apply for a tax stabilization lock that fixes the applicable tax rate for the period of the lock. The lock shall apply only to the qualifying investor's specific investment project.
@@ -898,6 +1585,14 @@ For related-party transactions, the Tax Authority shall bear the burden of provi
 (d) The maximum number of active stabilization locks at any time shall be fifty or one-tenth of one percent of registered business entities, whichever is greater.
 
 (e) Locks shall terminate upon any change of more than fifty percent beneficial ownership of the qualifying entity. Locks shall not be transferable.
+
+(f) Greenfield investment only. A stabilization lock under this Section shall be available only for a new productive investment that creates new productive capacity and that did not previously exist in the Republic. A stabilization lock shall not be available for the acquisition of an existing business, an existing asset, or an equity interest in an existing entity. The exception is where the acquisition is directly and exclusively financed by new productive investment that meets the criteria of this subsection.
+
+(g) Uniform mechanism. The stabilization lock shall be a uniform mechanism available to every Person that meets the published criteria. No stabilization lock shall be enacted, granted, or administered on the basis of industry, sector, region, nationality of investor, or category of income. Any law granting a tax preference that departs from the uniform flat rate established by Section 3(b) is void. The only exceptions are the consumption tax credit under Section 7 and the stabilization lock under this Section. This subsection prevails over any inconsistent provision of ordinary statute or regulation.
+
+(h) Economic substance for financial instruments. A financial instrument shall be characterized for the purposes of this Act by its economic substance and not by its contractual label. An instrument that is functionally equivalent to interest-bearing debt shall be taxed as debt. An instrument that is functionally equivalent to equity shall be taxed as equity. No instrument, contract, or arrangement shall receive tax treatment different from a functionally equivalent instrument solely by reason of the religious, cultural, or commercial designation given to it. This subsection prevails over any inconsistent provision of ordinary statute or regulation.
+
+(i) Annual report on lock usage. The Fiscal Council shall publish, within sixty days of the end of each fiscal year, a report on all stabilization locks granted, active, and terminated during the year. The report shall state the number of locks, the aggregate investment covered, and confirmation that each lock meets the criteria of this Section. The report shall identify any lock granted in breach of the uniform-mechanism requirement of subsection (g).
 
 ### Section 12: Land Value Fee Assessment
 
@@ -1033,6 +1728,18 @@ For related-party transactions, the Tax Authority shall bear the burden of provi
 
 (g) Any dispute as to whether an instrument qualifies for treatment under this Section shall be determined by the Tax Authority. The determination shall be based on published objective criteria. A Person aggrieved by the determination may appeal to the Administrative Court.
 
+### Section 24: Median Annual National Income
+
+(a) Definition. The Median Annual National Income is the median annual gross income of all full-time Adult workers in the Republic in the calendar year preceding the year of publication. Gross income includes wages, salaries, self-employment income, and business income of sole proprietors. Gross income excludes investment income, pension income, transfers from government, and irregular bonuses.
+
+(b) Publication. The Fiscal Council shall publish the Median Annual National Income not later than sixty days after the end of each calendar year. The publication shall include the methodology, the data source, the sample size, and the calculated value. The publication shall be in the official language of the Republic and shall be freely available to the public.
+
+(c) Use as the sole monetary reference unit. The Median Annual National Income is the sole monetary reference unit of the Republic. Where any statute, regulation, ordinance, or provision of the Constitution expresses a monetary amount as a multiple of median income, whether by the term "median annual income," "median annual national income," "national median annual income," "national median income," or any variant thereof, that amount shall be calculated by multiplying the stated multiple by the Median Annual National Income most recently published under subsection (b) at the time the obligation arises, the penalty is assessed, or the threshold is applied. No other definition of median income shall be used for any purpose of the law of the Republic. Any separate definition of median income in any other statute is superseded by this Section and shall be read as referring to the Median Annual National Income defined here.
+
+(d) No delay in publication. Where the Fiscal Council has not published the Median Annual National Income for the preceding calendar year by the deadline in subsection (b), the most recently published Median Annual National Income shall remain in effect until the new value is published.
+
+(e) First publication. The first publication of the Median Annual National Income shall occur not later than one hundred twenty days after the first full calendar year of operation under this Act.
+
 ---
 
 ## Organic Statute 703: Healthcare Act
@@ -1090,6 +1797,14 @@ All components of this Act are subject to the opt-out guarantee in Constitution,
 (f) The government may not seize or redirect a medical savings account. The government may not regulate investment allocation beyond the limits in Constitution, Article 5(11)(f).
 
 (g) Account administration, contribution collection, portability, and withdrawal rules shall be governed by Regional Act 01002 as authorized under this Act. The regional framework shall be subordinate to this Act and to the Constitution.
+
+(h) "Informal worker" means a Person who derives income from economic activity conducted without a continuous employer-employee relationship and without regular payroll withholding. The term includes day laborers, casual workers, street vendors, subsistence farmers, and independent service providers whose income is irregular, paid in cash, or not verified through payroll records. A Person shall not be classified as an informal worker if the Person is engaged in an employer-employee relationship with regular payroll for any portion of the year exceeding six months. For that portion of the year, subsection (a) default enrollment shall apply.
+
+(i) An informal worker shall not be enrolled by default in a medical savings account under subsection (a). Default enrollment under subsection (a) applies only to a Person engaged in an employer-employee relationship with regular payroll at the time the Compensation is paid.
+
+(j) An informal worker may voluntarily establish a medical savings account. The account shall be the Property of the account holder under the same terms as an account established under subsection (a). Contributions shall be made at the frequency and in the amount chosen by the account holder. No minimum periodic contribution shall be required. The account holder may suspend contributions and resume contributions at any time without penalty.
+
+(k) An informal worker who has never been enrolled by default under subsection (a) and who has not voluntarily established an account shall remain eligible for last-resort assistance under Section 5, subject to the means test in Section 5(b). The exclusion in Section 5(d) shall not apply to such a Person. The exclusion in Section 5(d) shall apply only to a Person who was enrolled by default and who affirmatively opted out under subsection (c).
 
 ### Section 4: Catastrophic Health Insurance
 
@@ -1317,11 +2032,11 @@ All components of this Act are subject to the opt-out guarantee in Constitution,
    2. Non-economic damages include physical pain, emotional distress, loss of enjoyment of life, and loss of consortium.
    3. Punitive damages may be awarded where the defendant Provider's conduct was willful, malicious, or grossly reckless.
 
-(d) Non-economic damages in a medical malpractice action shall not exceed two hundred fifty thousand dollars per claimant, regardless of the number of defendants. The cap shall be adjusted annually for inflation using the consumer price index published by the Statistical Authority.
+(d) Non-economic damages in a medical malpractice action shall not exceed ten times the Median Annual National Income as defined in Organic Statute 702(24) per claimant, regardless of the number of defendants. The cap shall be adjusted annually for inflation using the consumer price index published by the Statistical Authority.
 
-(e) Punitive damages shall not exceed three times the amount of economic damages awarded in the same action, or two hundred fifty thousand dollars, whichever is greater.
+(e) Punitive damages shall not exceed three times the amount of economic damages awarded in the same action, or ten times the Median Annual National Income as defined in Organic Statute 702(24), whichever is greater.
 
-(f) Every Provider shall maintain medical malpractice insurance or demonstrate equivalent financial responsibility. The minimum coverage amount shall be set by the regulatory authority and shall not be less than five hundred thousand dollars per occurrence. A Provider that fails to maintain coverage shall be suspended from the register under Section 7.
+(f) Every Provider shall maintain medical malpractice insurance or demonstrate equivalent financial responsibility. The minimum coverage amount shall be set by the regulatory authority and shall be not less than the verified estimated maximum harm per occurrence, as assessed by a certifier accredited under Ordinary Statute 3010. The assessment shall consider the severity of potential patient harm, the cost of ongoing medical care for typical adverse outcomes in the specialty, the cost of rehabilitation, and the loss of earning capacity of the patient. The assessment shall be updated every thirty-six months. A Provider that fails to maintain coverage shall be suspended from the register under Section 7.
 
 (g) Before a Patient may file a medical malpractice action in court, the Patient and the Provider shall submit the claim to non-binding arbitration under the procedures of Ordinary Statute 2001. The arbitration shall be conducted by a qualified arbitrator selected by the parties. If the parties cannot agree on an arbitrator, the regulatory authority shall appoint one from a published list. The arbitration shall conclude within one hundred twenty days of the arbitrator's appointment. Either party may reject the arbitration award and proceed to court. The arbitration award shall be admissible in any subsequent court proceeding.
 
@@ -1445,6 +2160,8 @@ This Act is enacted pursuant to Constitution, Article 5(11)(c). That provision a
 
 (i) Self-employed Persons may establish a Pillar B account under the terms in Section 21.
 
+(j) Default enrollment under subsection (a) applies only to a Person engaged in an employer-employee relationship with regular payroll at the time the Compensation is paid. An informal worker, as defined in Organic Statute 703 Section 3(h), shall not be enrolled by default in a Pillar B account. An informal worker may voluntarily establish a Pillar B account under Section 21.
+
 ### Section 5: Default Annuity Restrictions
 
 (a) The default annuity product shall not invest in domestic government debt instruments of any maturity or type.
@@ -1491,7 +2208,7 @@ This Act is enacted pursuant to Constitution, Article 5(11)(c). That provision a
 
 (g) Fund managers shall hold all account assets in segregated custody accounts. The fund manager shall not commingle account assets with the proprietary assets of the fund manager or with the assets of any other Person. The custody account shall be maintained with an independent custodian that is not an affiliate of the fund manager.
 
-(h) Every fund manager shall maintain minimum capital equal to the greater of two hundred thousand dollars or one half of one percent of assets under management. A fund manager whose capital falls below this minimum shall restore compliance within thirty days. Failure to restore shall trigger the supervisory action under Section 14.
+(h) Every fund manager shall maintain minimum capital equal to the greater of one half of one percent of assets under management or two times the Median Annual National Income as defined in Organic Statute 702(24). A fund manager whose capital falls below this minimum shall restore compliance within thirty days. Failure to restore shall trigger the supervisory action under Section 14.
 
 ### Section 9: Vesting and Portability
 
@@ -1557,7 +2274,7 @@ This Act is enacted pursuant to Constitution, Article 5(11)(c). That provision a
 
 (e) An account holder may purchase an annuity from any competing insurer authorized under the ordinary statutes governing insurance. No fund manager shall require the account holder to purchase the annuity from an affiliated insurer. The fund manager shall transfer the lump sum to the chosen insurer within five business days of the account holder's instructions.
 
-(f) Early withdrawals before age sixty shall be subject to a penalty equal to ten percent of the withdrawn amount, except in the following cases: (1) the account holder has been determined totally or severely disabled under Section 10; (2) the account holder has been certified by a licensed physician as having a terminal illness with life expectancy of less than twelve months; or (3) the withdrawal is used to pay overdue medical expenses of the account holder or of a dependent, documented by receipts and not exceeding twenty-five thousand dollars in any twelve-month period. The penalty under this subsection shall be paid into the account.
+(f) Early withdrawals before age sixty shall be subject to a penalty equal to ten percent of the withdrawn amount, except in the following cases: (1) the account holder has been determined totally or severely disabled under Section 10; (2) the account holder has been certified by a licensed physician as having a terminal illness with life expectancy of less than twelve months; or (3) the withdrawal is used to pay overdue medical expenses of the account holder or of a dependent, documented by receipts and not exceeding one times the Median Annual National Income as defined in Organic Statute 702(24) in any twelve-month period. The penalty under this subsection shall be paid into the account.
 
 (g) The early withdrawal penalty under subsection (f) shall not apply to Pillar A assistance. Pillar A assistance shall be paid in monthly installments and may not be accelerated, commuted, or assigned.
 
@@ -1569,7 +2286,7 @@ This Act is enacted pursuant to Constitution, Article 5(11)(c). That provision a
 
 (c) The board shall include an audit committee composed entirely of independent directors. The audit committee shall oversee the annual independent audit under subsection (e), the internal control system, and the risk management function.
 
-(d) The minimum capital of a fund manager shall be the greater of two hundred thousand dollars or one half of one percent of assets under management, as also required by Section 8(h). A fund manager shall maintain a separate reserve account for the benefit of account holders. The reserve account shall equal two tenths of one percent of assets under management. The reserve account shall not be used for the operating expenses of the fund manager.
+(d) The minimum capital of a fund manager shall be the greater of one half of one percent of assets under management or two times the Median Annual National Income as defined in Organic Statute 702(24), as also required by Section 8(h). A fund manager shall maintain a separate reserve account for the benefit of account holders. The reserve account shall equal two tenths of one percent of assets under management. The reserve account shall not be used for the operating expenses of the fund manager.
 
 (e) Every fund manager shall engage an independent external auditor to audit the financial statements of the fund manager and the accounts under management annually. The auditor shall be rotated at least every seven years. The audit opinion shall be published in the public registry within ninety days of the fiscal year end.
 
@@ -1583,7 +2300,7 @@ This Act is enacted pursuant to Constitution, Article 5(11)(c). That provision a
 
 (b) The Audit Office shall publish a code of practice for fund managers. The code shall address custody arrangements, segregation of assets, valuation methods, conflicts of interest, advertising, and complaint handling.
 
-(c) Where the Audit Office determines that a fund manager has violated this Act or the code of practice, the Audit Office may take one or more of the following enforcement actions: (1) issue a direction requiring remediation within a specified period; (2) impose a fine not exceeding five hundred thousand dollars per violation; (3) require the fund manager to transfer the affected accounts to another fund manager; (4) require the dismissal of any executive or senior manager found responsible for the violation; or (5) revoke the eligibility of the fund manager to manage National Prosperity Fund accounts.
+(c) Where the Audit Office determines that a fund manager has violated this Act or the code of practice, the Audit Office may take one or more of the following enforcement actions: (1) issue a direction requiring remediation within a specified period; (2) impose a fine not exceeding twenty times the Median Annual National Income as defined in Organic Statute 702(24) per violation; (3) require the fund manager to transfer the affected accounts to another fund manager; (4) require the dismissal of any executive or senior manager found responsible for the violation; or (5) revoke the eligibility of the fund manager to manage National Prosperity Fund accounts.
 
 (d) Before taking any enforcement action under subsection (c), the Audit Office shall give the fund manager written notice of the alleged violation. The fund manager shall have twenty business days to respond in writing. The Audit Office shall consider the response before issuing a final decision.
 
@@ -1593,15 +2310,15 @@ This Act is enacted pursuant to Constitution, Article 5(11)(c). That provision a
 
 ### Section 15: Fraud Prevention and Account Holder Remedies
 
-(a) Every fund manager shall maintain a fidelity bond covering its officers, employees, and agents. The bond shall be in an amount not less than the greater of one million dollars or one percent of assets under management. The bond shall remain in force at all times.
+(a) Every fund manager shall maintain a fidelity bond covering its officers, employees, and agents. The bond shall be in an amount not less than the greater of one percent of assets under management or two times the Median Annual National Income as defined in Organic Statute 702(24). The bond shall remain in force at all times.
 
-(b) Every fund manager shall maintain errors and omissions insurance in an amount not less than the greater of five hundred thousand dollars or one half of one percent of assets under management.
+(b) Every fund manager shall maintain errors and omissions insurance in an amount not less than the greater of one half of one percent of assets under management or one time the Median Annual National Income as defined in Organic Statute 702(24).
 
 (c) A fund manager who embezzles, misappropriates, or fraudulently converts any portion of an account balance shall be guilty of an offense. The offense shall be punishable under the criminal law on fraud. The maximum penalty shall be imprisonment for fifteen years. In addition, the convicted Person shall make full restitution to the affected account holders.
 
 (d) An account holder who suffers a loss arising from fraud, misappropriation, or gross negligence by a fund manager may file a claim with the Audit Office. The Audit Office shall determine the claim within ninety days. A claim approved by the Audit Office shall be paid from the Pension Account Compensation Scheme established under subsection (e).
 
-(e) The Pension Account Compensation Scheme is established. The Scheme shall be financed by an annual levy on all fund managers. The levy shall be set by ordinary statute at a rate sufficient to maintain the Scheme balance at the greater of one percent of total Pillar B and Pillar C account balances or five million dollars. The Scheme shall pay approved claims up to a maximum of one hundred thousand dollars per account holder per fund manager failure. The Scheme shall not cover losses arising from ordinary investment performance.
+(e) The Pension Account Compensation Scheme is established. The Scheme shall be financed by an annual levy on all fund managers. The levy shall be set by ordinary statute at a rate sufficient to maintain the Scheme balance at not less than one percent of total Pillar B and Pillar C account balances. The Scheme shall pay approved claims up to a maximum of four times the Median Annual National Income as defined in Organic Statute 702(24) per account holder per fund manager failure. The Scheme shall not cover losses arising from ordinary investment performance.
 
 (f) An account holder aggrieved by a decision of the Audit Office under subsection (d) may appeal to the Administrative Court within thirty days.
 
@@ -1669,7 +2386,7 @@ This Act is enacted pursuant to Constitution, Article 5(11)(c). That provision a
 
 (b) Every fund manager shall provide an annual statement to each account holder. The annual statement shall include the account balance at the end of the year, the annual investment return, the fees paid during the year, a projection of the account balance at the age of sixty-five years under three scenarios (conservative, moderate, and growth), and a comparison of the fund manager's fees with the published median of all fund managers.
 
-(c) The Audit Office shall publish a standardized fee disclosure template. Every fund manager shall complete the template annually. The template shall express all fees in basis points of the account balance and in absolute monetary units based on a model account of ten thousand dollars, twenty-five thousand dollars, fifty thousand dollars, and one hundred thousand dollars.
+(c) The Audit Office shall publish a standardized fee disclosure template. Every fund manager shall complete the template annually. The template shall express all fees in basis points of the account balance and in absolute monetary units based on a model account of one quarter, one, two, and four times the Median Annual National Income as defined in Organic Statute 702(24).
 
 (d) Every fund manager shall disclose, for each investment option offered, the asset allocation, the ten largest holdings, the risk classification, the historical annual return for the past one year, three years, five years, and ten years, and the benchmark index against which performance is measured.
 
@@ -1692,6 +2409,16 @@ This Act is enacted pursuant to Constitution, Article 5(11)(c). That provision a
 (f) A non-resident account holder may repatriate the account balance to a qualifying foreign pension arrangement that meets the standards published by the Audit Office. The repatriation shall be made at zero cost to the account holder, on the same basis as in Section 9(f).
 
 (g) A non-resident Person who has never been resident in the Republic may not establish a Pillar B or Pillar C account under this Act.
+
+(h) "Informal worker" has the meaning given in Organic Statute 703 Section 3(h).
+
+(i) An informal worker may voluntarily establish a Pillar B account. Contributions shall be made at the frequency and in the amount chosen by the account holder. No minimum periodic contribution shall be required. The account holder may suspend contributions and resume contributions at any time without penalty.
+
+(j) Net income for an informal worker, for the purposes of contribution and eligibility computation, shall be computed as gross receipts from informal economic activity minus the direct costs of that activity. The computation shall be verified by receipt, ledger entry, bank deposit record, or a declaration made under penalty of perjury.
+
+(k) An informal worker who contributes to a Pillar B account for any year shall be subject to the same Pillar A eligibility rules as a self-employed Person under subsection (c).
+
+(l) An informal worker who has never been enrolled by default under Section 4(a) and who has not voluntarily established a Pillar B account shall not be barred from Pillar A assistance under Section 3(d). The bar in Section 3(d) shall apply only to a Person who was enrolled by default and who affirmatively opted out under Section 4(e).
 
 ### Section 22: Audit Office Review
 
@@ -1765,7 +2492,7 @@ This Act is enacted pursuant to Constitution, Article 5(11)(c). That provision a
 
 (f) Civil Liability for Breach. A fiduciary who breaches any duty imposed by this Section shall be personally liable to restore to the affected account or accounts all losses resulting from the breach. The fiduciary shall also be liable to restore any profits made by the fiduciary or by any related party through use of account assets. Where the breach is found to be in reckless disregard of the duties under this Section, the court may impose additional liability not exceeding three times the amount of the losses. A fiduciary found liable under this subsection shall also be liable for the reasonable costs and fees of the prevailing account holder, including reasonable attorney fees.
 
-(g) Criminal Penalty for Knowing and Intentional Breach. A fiduciary who knowingly and intentionally breaches any duty imposed by this Section, with intent to obtain a financial benefit for the fiduciary or for any related party, or with intent to defraud an account holder, shall be guilty of an offense. The offense shall be punishable by imprisonment for a term of up to five years. The court may also impose a fine not exceeding the greater of two hundred fifty thousand dollars or three times the financial benefit obtained. A conviction under this subsection shall not discharge any civil liability under subsection (f) or any restitution obligation under the criminal law.
+(g) Criminal Penalty for Knowing and Intentional Breach. A fiduciary who knowingly and intentionally breaches any duty imposed by this Section, with intent to obtain a financial benefit for the fiduciary or for any related party, or with intent to defraud an account holder, shall be guilty of an offense. The offense shall be punishable by imprisonment for a term of up to five years. The court may also impose a fine not exceeding the greater of ten times the Median Annual National Income as defined in Organic Statute 702(24) or three times the financial benefit obtained. A conviction under this subsection shall not discharge any civil liability under subsection (f) or any restitution obligation under the criminal law.
 
 (h) Standing and Limitation Period. An action to enforce this Section may be brought by an affected account holder, by a Beneficiary acting on behalf of an account holder, by the Audit Office in its supervisory capacity, or by the prosecutor of competent jurisdiction. The Audit Office shall have authority to bring a representative civil action on behalf of all affected account holders. A civil action under subsection (f) shall be commenced within six years after the date on which the breach was discovered or reasonably should have been discovered. A criminal prosecution under subsection (g) shall be commenced within ten years after the date of the breach.
 
@@ -1811,7 +2538,21 @@ This Act is enacted pursuant to the authority of Constitution, Article 8. Articl
 
 (c) No quota, cap, or numerical limit shall be imposed on naturalization applications.
 
-(d) Citizenship obtained through naturalization may be revoked only upon a final judicial determination that the applicant committed fraud in the naturalization process. No other ground for revocation shall be permitted.
+(d) Revocation of naturalized citizenship. Citizenship obtained through naturalization may be revoked only upon a final judicial determination that the applicant committed fraud in the naturalization process. No other ground for revocation shall be permitted. The following procedural requirements apply to every revocation proceeding under this subsection.
+
+   1. Initiation. Revocation proceedings may be initiated only by the public prosecutor. The prosecutor shall file a written petition with the Administrative Court. The petition shall state the specific fraudulent act alleged. The petition shall state the evidence supporting the allegation. The petition shall state the relief sought.
+
+   2. Notice. The naturalized Citizen shall receive written notice of the revocation proceeding not less than sixty days before the hearing. The notice shall include the specific allegations. The notice shall include a copy of the evidence relied upon by the prosecution. The notice shall state the right of the Citizen to be represented by counsel. The notice shall state the right of the Citizen to present evidence and witnesses. The notice shall also state the right of the Citizen to confront adverse witnesses.
+
+   3. Burden of proof. The prosecution bears the burden of proving fraud by clear and convincing evidence. The standard of proof does not shift to the Citizen at any stage of the proceeding. The Citizen shall be presumed to have obtained citizenship lawfully throughout the proceeding.
+
+   4. Statute of limitations. No revocation proceeding shall be initiated more than ten years after the date of naturalization. After ten years, the naturalized status of the Citizen is conclusive. The citizenship of the Citizen may not be challenged on any ground after the ten year period has elapsed.
+
+   5. Appeal. A decision to revoke citizenship may be appealed to the Court of Appeal within thirty days of the decision. The filing of the appeal shall stay the revocation pending the outcome of the appeal.
+
+   6. Effect of revocation. A revocation that becomes final renders the Person a non-Citizen as of the date of the fraudulent naturalization. The Person shall not be rendered stateless by the revocation. If the court finds that the Person would be rendered stateless by the revocation, the court shall instead impose a lesser sanction proportional to the fraud. The lesser sanction may include a fine not exceeding the equivalent of two years of the median annual national income. The lesser sanction may also include community service not exceeding one thousand hours. The court may impose a fine and community service in combination, provided that the combined sanction does not exceed either maximum.
+
+   7. Children. Revocation of the citizenship of a parent shall not affect the citizenship status of any child who derived citizenship from that parent. The child shall retain citizenship regardless of the revocation entered against the parent. The child shall retain citizenship regardless of the ground on which the revocation was entered.
 
 ### Section 4: Digital Registration
 
@@ -1884,6 +2625,15 @@ The ninety-day period shall be tolled under three circumstances. First, during t
 
 (d) No Person shall be deported to a certain jurisdiction. The jurisdiction must be one where rights protected by this Constitution would be violated. The deporting authority shall obtain a judicial certification before any deportation. The certification must state certain facts. The receiving jurisdiction provides protections. The protections must be equivalent to those guaranteed by this Constitution.
 
+(e) Strong-connection test for long-term residents.
+   1. General protection. No Person who has been lawfully resident in the territory for ten years or more shall be deported under subsection (a)(1) of this Section unless the criminal conviction meets at least one of three criteria. First, the conviction is for an offense involving violence against the Person of another. Second, the conviction is for an offense involving sexual contact without consent. Third, the conviction carries a mandatory minimum sentence of five years or more.
+
+   2. Factors for the court. In any deportation proceeding under this Section, the court shall consider the following factors before ordering deportation. The court shall consider the length of residence of the Person in the territory. The court shall consider the family ties of the Person in the territory. The court shall consider the employment history of the Person. The court shall consider the age of the Person at the time of the offense. The court shall consider the overall contribution of the Person to the community. The court shall make written findings describing the weight given to each factor.
+
+   3. Protection for Persons who entered the territory as minors. A Person who entered the territory as a minor shall not be deported under subsection (a)(1) of this Section for any offense committed after the Person attained the age of eighteen years. This protection applies unless the offense meets at least one of the three criteria set out in subparagraph 1 of this subsection.
+
+   4. Definition of lawful residence. For purposes of this subsection, lawful residence includes residence established through registration under Section 4 of this Act. It includes residence established through a pending or granted asylum claim under Section 6 of this Act. It includes residence established through family reunification under Section 11 of this Act. It includes residence established through a Stateless Person application under Section 10 of this Act.
+
 ### Section 8: Employer Verification
 
 (a) An employer shall verify the registration status of any employee for whom registration is a prerequisite under this Act.
@@ -1901,6 +2651,56 @@ The ninety-day period shall be tolled under three circumstances. First, during t
 (b) Registration records shall be deleted five years after the last confirmed departure from the territory. The records may also be deleted upon request of the registered Person. The earlier event controls. Retention may be extended beyond five years under two conditions. First, a court order authorizes extended retention for an active investigation. Second, the data is required by tax law for a period not exceeding seven years.
 
 (c) No registration record shall be used as a basis for certain actions. These are surveillance. They also include investigation. They also include enforcement action. The action must be unrelated to the purposes specified in this Act.
+
+### Section 10: Stateless Persons Naturalization
+
+(a) Constitutional authorization and scope. This Section is enacted pursuant to Constitution, Article 8, which governs citizenship, immigration, and borders. This Section establishes a simplified pathway to naturalization for Stateless Persons. This Section supplements the general naturalization pathway in Section 3 of this Act. This Section creates no positive obligation on the state to naturalize any Person. This Section creates no entitlement to naturalization services enforceable against any other Person.
+
+(b) Definition of Stateless Person. A "Stateless Person" means a Person who is not considered as a national by any state under the law of that state. A Person who claims Stateless Person status bears the burden of proving the absence of any nationality by a preponderance of the evidence. A Person who holds any nationality, however acquired, is not a Stateless Person for purposes of this Section.
+
+(c) Reduced residence requirement. A Stateless Person who applies for naturalization under this Section shall demonstrate continuous residence in the territory for not fewer than three years. Absences during the three year period shall total not more than nine months. The continuous residence requirement of Section 3 of this Act is reduced for Stateless Persons only as provided in this subsection. All other residence rules in Section 3 of this Act shall apply to applications under this Section.
+
+(d) Identity documentation. The naturalization authority shall accept alternative evidence of identity and residence from a Stateless Person who cannot produce standard identity documents. Alternative evidence includes sworn testimony from two witnesses. The witnesses must be able to attest to the identity and residence of the applicant. Alternative evidence also includes photographs, employment records, school records, and medical records. Alternative evidence also includes any other credible evidence of identity and residence. The naturalization authority shall not reject an application solely because standard identity documents are unavailable.
+
+(e) Language and civic knowledge requirements. A Stateless Person who applies under this Section shall meet the same language proficiency required of general applicants under Section 3 of this Act. The applicant shall also meet the same civic knowledge required of general applicants under Section 3 of this Act. No reduction in these requirements shall apply.
+
+(f) Other requirements. The prohibition in Section 3 of this Act on outstanding criminal proceedings for offenses carrying more than one year shall apply. The prohibition on convictions for violations of the non-aggression principle during the residence period shall also apply. No reduction in these requirements shall apply.
+
+(g) Concurrent determination of Stateless Person status. The naturalization authority shall make a determination of Stateless Person status concurrently with the naturalization application. The determination shall be in writing. The determination shall state the factual basis for the finding. The finding must be that the applicant is not considered as a national by any state. The determination may be appealed to the Administrative Court within thirty days. The Administrative Court shall review the determination on the record. The court may receive additional evidence.
+
+(h) Non-refoulement protection pending determination. No Person who has applied for naturalization under this Section shall be deported to any country pending the determination of Stateless Person status. The prohibition in this subsection applies regardless of any other ground for deportation under Section 7 of this Act. The prohibition shall terminate upon a final determination that the applicant is not a Stateless Person.
+
+(i) Relationship to Section 3 of this Act. This Section provides an alternative pathway to naturalization. A Stateless Person may apply for naturalization under Section 3 of this Act or under this Section. The applicant shall elect which pathway to use at the time of application. An applicant who is denied naturalization under one pathway may apply under the other pathway if the requirements of that pathway are met.
+
+(j) Decision deadline. The naturalization authority shall issue a decision on an application under this Section within one hundred twenty days of a complete application. The one hundred twenty day period reflects the additional time required for the concurrent determination of Stateless Person status. Failure to act within one hundred twenty days is treated as approval.
+
+(k) No numerical limit. No quota, cap, or numerical limit shall be imposed on applications under this Section.
+
+### Section 11: Family Reunification for Citizens
+
+(a) Constitutional authorization and scope. This Section is enacted pursuant to Constitution, Article 8, which governs citizenship, immigration, and borders. This Section is also enacted pursuant to Constitution, Article 2, which protects freedom of association and family life. This Section establishes the right of Family Members of Citizens to register as residents. This Section establishes an expedited pathway to naturalization for Family Members of Citizens. This Section creates no positive obligation on any other Citizen. This Section creates no entitlement to any service, benefit, or transfer payment enforceable against any other Person.
+
+(b) Definition of Family Member. A "Family Member" of a Citizen means any of the following Persons.
+   1. The spouse of the Citizen.
+   2. A minor child of the Citizen. A minor child is a child who has not attained the age of eighteen years.
+   3. A parent of the Citizen who has attained the age of sixty-five years.
+   4. An Adult child of the Citizen who has a documented disability that prevents the Adult child from supporting the Adult child's own living expenses.
+
+(c) Right to residency. A Family Member of a Citizen shall be entitled to register as a resident upon proof of the family relationship under subsection (f) of this Section and upon proof of the citizenship status of the Citizen. No numerical quota, cap, or waiting period shall apply. The registration authority shall process a complete application within forty-eight hours of submission. If the registration authority fails to process a complete application within forty-eight hours, the Family Member shall receive a provisional registration number valid for ninety days under Section 4(f) of this Act.
+
+(d) Expedited naturalization for spouses and minor children. A Family Member who is the spouse of a Citizen, or a Family Member who is a minor child of a Citizen, may apply for naturalization after three years of continuous residence in the territory. Absences during the three year period shall total not more than nine months. All other requirements of Section 3 of this Act shall apply without reduction. These requirements include language proficiency and civic knowledge. They also include the absence of outstanding criminal proceedings for offenses carrying more than one year. They also include the absence of any conviction for a violation of the non-aggression principle during the residence period.
+
+(e) Expedited naturalization for parents and disabled Adult children. A Family Member who is a parent of a Citizen, or a Family Member who is a disabled Adult child of a Citizen, may apply for naturalization after five years of continuous residence in the territory. All other requirements of Section 3 of this Act shall apply to applications under this subsection without reduction.
+
+(f) Proof of relationship. The proof required to establish a family relationship under this Section is as follows.
+   1. For a spouse, a registered partnership certificate issued under the law of the Republic. A foreign registration of a partnership of equivalent legal effect shall also be accepted.
+   2. For a minor child, a birth certificate naming the Citizen as a parent. A court order establishing parentage shall also be accepted. An adoption order entered by a court of competent jurisdiction shall also be accepted.
+   3. For a parent, a birth certificate of the Citizen naming the parent.
+   4. For a disabled Adult child, a birth certificate naming the Citizen as a parent, together with medical certification of the disability from a licensed physician. The medical certification shall describe the nature of the disability. The medical certification shall state that the disability prevents the Adult child from supporting the Adult child's own living expenses.
+
+(g) Fraud prevention. A family relationship established solely for the purpose of obtaining residency or naturalization benefits under this Section, without genuine family ties, shall be treated as fraud in the naturalization process within the meaning of Section 3 of this Act. The same conduct shall also constitute fraud in the registration process within the meaning of Section 7(a)(2) of this Act. A finding of fraud under this subsection shall be made by the Administrative Court after notice and an opportunity to be heard. A finding of fraud shall result in the voiding of any registration or naturalization obtained on the basis of the fraudulent relationship. The Person shall also be subject to deportation under Section 7 of this Act and to criminal prosecution for fraud under applicable law.
+
+(h) No financial requirement. No income threshold, sponsorship bond, or financial guarantee shall be required as a condition of family reunification under this Section. No Citizen shall be required to demonstrate financial capacity as a condition of a Family Member's residency or naturalization under this Section. No Family Member shall be required to demonstrate financial capacity as a condition of residency or naturalization under this Section.
 
 ---
 
@@ -2003,17 +2803,44 @@ This Act is enacted pursuant to the authority of Constitution, Article 5. It is 
 
 ### Section 9: Rules of Engagement
 
-(a) The National Council shall publish rules of engagement governing the use of force by armed forces in all operational contexts.
+(a) Publication. The National Council shall publish rules of engagement governing the use of force by armed forces in all operational contexts. The rules of engagement shall be available to the public. Operational details whose disclosure would endanger ongoing military operations may be classified. The general principles, the use of force thresholds, and the accountability mechanisms shall not be classified.
 
-(b) Rules of engagement shall be consistent with the non-aggression principle. Armed forces shall use no more force than necessary to achieve a legitimate military objective.
+(b) Non-aggression principle consistency. Rules of engagement shall be consistent with the non-aggression principle. Armed forces shall use no more force than necessary to achieve a legitimate military objective.
 
-(c) Rules of engagement shall prohibit the following:
+(c) Prohibited conduct. Rules of engagement shall prohibit the following.
+
    1. Targeting civilians.
    2. Attacking civilian infrastructure absent a verified military necessity.
    3. Using weapons that cause unnecessary suffering.
    4. Conducting operations without positive identification of the target.
 
-(d) Any deviation from published rules of engagement shall be investigated by an independent body and reported to the legislature.
+(d) Enforcement authority. A Military Conduct Review Office is established within the Audit Office. The Office shall investigate all alleged violations of the rules of engagement. The Office shall perform pattern analysis on use of force incidents. The Office shall publish findings. The Office shall refer cases for prosecution when the investigation establishes probable cause that a violation occurred. The Office shall accept complaints from any Person. Complaints may be submitted anonymously. The Office shall conduct a preliminary review of each complaint within fifteen days of intake. Complaints that do not allege specific, articulable misconduct shall be dismissed with a written rationale. All other complaints shall be fully investigated. The Office shall publish the disposition of each complaint in the public registry within ninety days of intake.
+
+(e) Independence of the enforcement authority. The head of the Military Conduct Review Office shall be appointed by the Constitutional Court for a non-renewable term of seven years. The head may be removed only by the Constitutional Court for demonstrated misconduct. The Office shall not direct operational military decisions. The authority of the Office is investigative and referential only. The Office may refer findings to the military justice authority for disciplinary action. The Office may refer findings to the public prosecutor for criminal prosecution. The Office may refer findings to the specialized anti-corruption prosecutor under Organic Statute 716(9) where corruption is indicated. The budget of the Office shall be protected in the same manner as the Audit Office budget under Constitution, Article 4. No reduction in the Office budget shall be made without a published justification approved by the legislature.
+
+(f) Investigative powers. The Office shall have the power to compel testimony, documents, and physical evidence relevant to any investigation under this Section. The Office may issue subpoenas enforceable in the Administrative Court. Non-compliance with a subpoena shall constitute contempt of court. The Office may enter military facilities and access records, equipment, and evidence without prior notice during active investigations. The Office shall have access to classified information necessary for the investigation, subject to the classification framework of Annex 3(5). The Office shall handle classified information in accordance with Annex 3.
+
+(g) Mandatory reporting of deviations. Any deviation from published rules of engagement shall be reported to the Military Conduct Review Office within twenty-four hours of the incident. The report shall be made by the commanding officer of the unit involved. Failure to report a deviation shall constitute a criminal offense. The offense is punishable by imprisonment for a term of not less than one year and not more than ten years. Every armed forces member who observes a deviation shall report it to the Office. A member who fails to report an observed deviation commits a criminal offense. The offense is punishable by imprisonment for a term of not less than six months and not more than five years. No Person shall retaliate against a member who reports a deviation. Retaliation shall carry a penalty of dismissal and disqualification from armed forces service for life.
+
+(h) Jurisdiction over violations. The following jurisdictional rules govern the prosecution of rules of engagement violations.
+
+   1. Serious violations. A violation that results in the death of, or serious bodily harm to, any Person shall be prosecuted in the civilian criminal courts. The military justice code shall have no jurisdiction over such violations. The civilian courts shall apply the Criminal Code (Ordinary Statute 2004) and the criminal procedure established in Ordinary Statute 2001.
+
+   2. Minor violations. A violation that does not result in death or serious bodily harm, and that constitutes a breach of military discipline rather than a criminal offense against Persons, shall be prosecuted under the military justice code established in Section 8 of this Act. The military justice code shall prescribe punishments appropriate to military discipline.
+
+   3. Determination of category. The Military Conduct Review Office shall make a preliminary determination of whether a violation is serious or minor within thirty days of completing its investigation. The determination shall be in writing. The determination shall state the factual basis. A Person charged with a serious violation may challenge the determination in the Administrative Court within thirty days. The Administrative Court shall issue a decision within thirty days.
+
+(i) Penalties. A Person convicted of a serious violation of the rules of engagement in a civilian court shall be punished according to the penalty prescribed for the underlying offense in the Criminal Code (Ordinary Statute 2004). A sentence for a violation that results in the death of a civilian shall not be less than the minimum prescribed for homicide under Ordinary Statute 2004. A sentence for a violation that results in serious bodily harm shall not be less than the minimum prescribed for aggravated assault under Ordinary Statute 2004. A Person convicted of a serious violation shall be dishonorably discharged from the armed forces. The discharge shall be in addition to any criminal penalty. A Person convicted of a serious violation shall be permanently prohibited from possessing any weapon under Annex 2(9)(4). A Person convicted of a minor violation under the military justice code shall be punished according to the military justice code.
+
+(j) Civil remedies for victims. Any Person who suffers Quantifiable Harm as a result of a violation of the rules of engagement shall have a right of civil action against the Person who committed the violation and against the Republic. The civil action shall be brought in the civilian courts. The right of civil action under this subsection is in addition to any criminal prosecution. A civil action against the Republic shall be governed by the Government Claims Division procedures of the Administrative Court. The Republic shall be liable for Quantifiable Harm caused by a violation committed by a member of the armed forces acting within the scope of duty. The Republic may seek contribution from the individual who committed the violation. The statute of limitations for a civil action under this subsection shall be three years from the date the harm was discovered or reasonably should have been discovered. A judgment against the Republic shall be paid from the defense budget. A foreign national who suffers harm outside the territory of the Republic shall have the same right of civil action as a Citizen. No sovereign immunity shall bar a civil action under this subsection.
+
+(k) No immunity. No member of the armed forces shall enjoy any form of immunity for a violation of the rules of engagement. The defenses available to a member of the armed forces in a civil or criminal case arising from a rules of engagement violation are the same defenses available to any private Person. No extra defense of official immunity shall be recognized. An order from a superior shall not constitute a complete defense to a serious violation. An order from a superior may be considered as a mitigating factor in sentencing. The duty to refuse unlawful orders established in Constitution, Article 5(3)(d) applies to all orders that would result in a violation of the rules of engagement.
+
+(l) Reporting to the legislature. The Military Conduct Review Office shall report all deviations and dispositions to the legislature on a quarterly basis. The report shall include the number of complaints received, the number investigated, the number referred for prosecution, and the outcomes. The report shall be published in the public registry. The National Council shall report to the legislature within seven days of any deployment. The report shall cover the scope of the deployment, the duration, the objectives, and the rules of engagement applicable to the deployed forces.
+
+(m) Annual report. The Military Conduct Review Office shall publish an annual report. The annual report shall include complaint volume, investigation outcomes, pattern findings, prosecution referrals, and civil actions filed. The annual report shall be submitted to the legislature and published in the public registry.
+
+(n) Relationship to existing provisions. This Section supplements the rules of engagement framework established in Annex 2(4). This Section does not amend Annex 2. The military justice provisions of Section 8 of this Act apply to minor violations under this Section. The weapon custody rules of Annex 2(9) apply to any Person convicted under this Section.
 
 ### Section 10: Deployment Authorization
 
@@ -2239,17 +3066,35 @@ This Act is enacted pursuant to the authority of Constitution, Article 5. It is 
 
 (j) Attack unmanned systems shall incorporate fail-safe mechanisms. The fail-safe mechanisms shall include the following. First, if communication with the operator is lost, the system shall abort any attack and return to a designated recovery point. Second, the system shall not autonomously engage targets upon communication loss. Third, the system shall include a mechanism that renders the weapon payload inert if recovery is not possible within twenty-four hours.
 
-### Section 24: Private Contractor Logistics
+### Section 24: Private Military and Security Contractor Liability
 
-(a) Non-combat logistics functions of the Security forces may be contracted to private firms. Non-combat logistics functions include equipment maintenance, base operations, catering, construction, medical services, and transport. Combat functions shall remain government-exclusive. No private contractor may participate in direct combat operations.
+(a) Constitutional authorization and scope. This Section is enacted pursuant to Constitution, Article 5(2), which establishes national defense as an exclusive constitutional function, and Annex 2(8), which authorizes the Defense Act. This Section governs the conduct, liability, and accountability of private firms and their personnel performing services for or on behalf of the Security forces or any other government entity. This Section applies to all such firms and personnel whether operating within or outside the territory of the Republic. This Section supplements the private security company provisions of Organic Statute 701 and does not replace them.
 
-(b) All logistics contracts shall comply with the procurement procedures of Ordinary Statute 7001(4). All logistics contracts shall comply with the anti-corruption rules of Organic Statute 716(3) and (4).
+(b) Definition of private military and security contractor. A "private military and security contractor" means any private firm and its employees and subcontractors. The firm must provide any of the following services for or on behalf of any government entity of the Republic. First, equipment maintenance, base operations, catering, construction, medical services, transport, or other logistics functions. Second, security services, including static guard duty, convoy escort, close protection, and facility security. Third, intelligence support, including analysis, translation, and technical collection assistance. Fourth, training of military, police, or security forces. A private military and security contractor does not include a licensed private security company providing services to private clients under Organic Statute 701. The exclusion applies unless that company also holds a government contract.
 
-(c) Each logistics contract shall include performance standards with monetary penalties for non-performance. The performance standards shall be prescribed by regulation.
+(c) Combat operations remain government-exclusive. No private military and security contractor may participate in direct combat operations. Direct combat operations include the offensive use of force against an identified enemy. Direct combat operations also include the defensive use of force when integrated into a military unit engaged in active combat. The following activities are not direct combat operations. First, the provision of security at a fixed facility. Second, the escort of convoys. Third, the protection of Persons. These activities are not direct combat operations only if the use of force is limited to self-defense. The force must also be limited to the defense of the Persons and Property under protection. A private military and security contractor who uses force beyond these limits commits a criminal offense under subsection (h).
 
-(d) The transition from government-operated logistics to contractor-operated logistics shall be governed by a timeline established by ordinary statute. The timeline shall provide for orderly transition. No service member shall be involuntarily separated during the transition period.
+(d) Strict liability for harm. Every private military and security contractor shall be strictly liable for all Quantifiable Harm caused by its operations. The strict liability extends to harm caused to any Person, including foreign nationals outside the territory of the Republic. The contractor shall demonstrate financial capability to satisfy claims through insurance, self-insurance, a bond, or another financial arrangement. No law shall require a single form of financial assurance where an equivalent form is demonstrated. The minimum financial assurance for any contractor performing services outside the territory of the Republic shall be not less than the equivalent of ten times the median annual national income per deployed contractor personnel. The minimum financial assurance for any contractor performing services within the territory of the Republic shall be not less than the equivalent of five times the median annual national income per assigned contractor personnel.
 
-(e) Service members whose military occupational specialty is eliminated by contractor transition shall be offered retraining at government expense. Affected service members shall be offered priority hiring with the incoming contractor. The priority hiring right shall last for twenty-four months following the transition.
+(e) No qualified immunity. No employee, agent, or subcontractor of a private military and security contractor shall enjoy any form of official immunity for acts committed in the course of duty. Every individual shall be personally liable for unlawful acts committed in the course of duty. The defenses available to a contractor employee in a civil or criminal case are the same defenses available to any private Person. No extra defense of official immunity shall be recognized.
+
+(f) Extraterritorial jurisdiction. The criminal law of the Republic shall apply to all acts committed by contractor personnel performing services under a government contract. This applies regardless of where the acts occur. The term contractor personnel includes employees, agents, and subcontractors of a private military and security contractor. The courts of the Republic shall have jurisdiction over any criminal offense committed by such Persons outside the territory. The courts of the Republic shall also have jurisdiction over any civil claim arising from such acts. A contractor employee outside the territory may be tried while absent only as provided in the Criminal Procedure Act (Ordinary Statute 2001). A contractor employee who returns to the territory shall be subject to prosecution for any offense charged.
+
+(g) Registration and reporting. Every private military and security contractor holding a government contract shall register with the authorization authority established under Organic Statute 707. The registration shall state the names of all principals. It shall state the number of personnel deployed. It shall state the location of operations. It shall state the categories of services provided. The contractor shall update the registration within thirty days of any material change. Every contractor holding a government contract shall publish an annual report. The report shall state the total number of personnel. It shall state the number of use-of-force incidents. It shall state the number of complaints received. It shall state the number of disciplinary actions taken. No single contractor shall hold government security contracts above a total value. The value shall not exceed ten percent of the total value of all government security contracts in any fiscal year.
+
+(h) Criminal offenses. A private military and security contractor, or any employee, agent, or subcontractor thereof, who commits any of the following acts commits a criminal offense.
+
+   1. Participating in direct combat operations in violation of subsection (c). The offense is punishable by imprisonment for a term of not less than two years and not more than fifteen years.
+
+   2. Committing an act of Aggression against the Person of another in the course of duty. The offense is punishable under the Criminal Code (Ordinary Statute 2004) as if the act had been committed within the territory of the Republic.
+
+   3. Committing an act that would constitute a war crime under applicable treaties ratified under Constitution, Article 11. The offense is punishable by imprisonment for a term of not less than ten years and not more than life.
+
+   4. Falsifying reports, concealing evidence, or obstructing an investigation into contractor conduct. The offense is punishable by imprisonment for a term of not less than one year and not more than ten years.
+
+(i) Oversight. The Police Conduct Review Office established under Section 26 of this Act shall have jurisdiction to investigate complaints against contractors holding government contracts. The Audit Office shall conduct an annual review of all government contracts with private military and security contractors. The Inspector-General established under Annex 3(2) shall have access to all contractor operations, records, and personnel. The purpose of the access is to verify compliance with this Section. Any violation of law discovered during oversight shall be referred to the public prosecutor for criminal prosecution.
+
+(j) Transition. The transition from government-operated logistics to contractor-operated logistics shall be governed by a timeline established by ordinary statute. The timeline shall provide for orderly transition. No service member shall be involuntarily separated during the transition period. Service members whose military occupational specialty is eliminated by contractor transition shall be offered retraining at government expense. Affected service members shall be offered priority hiring with the incoming contractor. The priority hiring right shall last for twenty-four months following the transition.
 
 ### Section 25: Police Use of Force
 
@@ -2277,7 +3122,7 @@ This Act is enacted pursuant to the authority of Constitution, Article 5. It is 
 
 ### Section 26: Independent Police Oversight
 
-(a) A Police Conduct Review Office is established within the Audit Office. The Office shall investigate police misconduct complaints. The Office shall perform pattern analysis on use of force incidents. The Office shall publish findings. The Office shall refer cases for prosecution where warranted.
+(a) A Police Conduct Review Office is established within the Audit Office. The Office shall investigate police misconduct complaints. The Office shall perform pattern analysis on use of force incidents. The Office shall publish findings. The Office shall refer cases for prosecution when the investigation establishes probable cause that a violation occurred.
 
 (b) The head of the Police Conduct Review Office shall be appointed by the Constitutional Court for a non-renewable term of seven years. The head may be removed only by the Constitutional Court for demonstrated misconduct.
 
@@ -2343,9 +3188,118 @@ This Act is enacted pursuant to the authority of Constitution, Article 5. It is 
 
 (x) The career force may procure unmanned surface vessels for water-borne surveillance, mine clearance assistance, and waterway patrol. Unmanned surface vessels shall be integrated with the water-borne patrol and defense systems established under subsections (l) and (q). Unmanned surface vessels may be procured only above Threshold A. Unmanned surface vessels shall comply with the autonomous lethal engagement prohibition in Section 23(h).
 
+### Section 28: Strategic Weapons and Weapons of Mass Destruction Policy
+
+(a) Constitutional authorization and scope. This Section is enacted pursuant to Constitution, Article 5(2), which authorizes national defense against foreign armed threats as an exclusive constitutional function. This Section establishes the policy governing strategic weapons and weapons of mass destruction. This Section applies to possession, development, acquisition, transfer, use, command, control, and disposal of nuclear, chemical, biological, and radiological weapons. The space payload restrictions in Ordinary Statute 7012 remain in full force. This Section governs terrestrial strategic weapons policy.
+
+(b) Definitions. For purposes of this Section, the following definitions apply.
+
+   1. "Nuclear weapon" means a weapon whose destructive power derives from nuclear fission, nuclear fusion, or a combination of both.
+   2. "Chemical weapon" means a weapon whose primary destructive effect is produced by the toxic properties of a chemical substance causing death, injury, or incapacitation through chemical action on life processes.
+   3. "Biological weapon" means a weapon whose primary destructive effect is produced by a pathogen, toxin, or other biological agent causing disease, death, or incapacitation in humans, animals, or plants.
+   4. "Radiological weapon" means a weapon whose primary destructive effect is produced by the dispersal of radioactive material without nuclear detonation.
+   5. "Strategic weapon" means a weapon system designed to deliver a nuclear payload against a target of military or strategic significance.
+
+(c) Nuclear weapons permitted for self-defense deterrence. The Republic may possess, develop, acquire, maintain, and modernize nuclear weapons for the sole purpose of self-defense deterrence against existential threats. The possession of nuclear weapons by the Republic is a lawful exercise of the self-defense authority established in Constitution, Article 5(2) and the inherent right of self-defense recognized in Constitution, Article 1(2). The Republic shall not be required to disarm its nuclear capability under any international obligation unless the Republic voluntarily undertakes that obligation by treaty ratified under Constitution, Article 11.
+
+(d) Prohibition on chemical, biological, and radiological weapons. No Person shall possess, develop, acquire, transfer, or use any chemical weapon, biological weapon, or radiological weapon. These weapons are inherently indiscriminate. Their effects cannot be directed at a specific military target without imposing unacceptable Quantifiable Harm on civilians and peaceful Persons. Their possession and use are inconsistent with the non-aggression principle. A Person who violates this subsection commits a criminal offense punishable by imprisonment for a term of not less than twenty years and not more than life. The offense is classified as Aggression against the Person under Constitution, Article 7. The government shall destroy any existing chemical, biological, or radiological weapons stockpiles within five years of the effective date of this Section. The destruction shall be verified by the Audit Office and published in the public registry.
+
+(e) Reconciliation of nuclear deterrence with the indiscriminate-weapon prohibition. Nuclear weapons possessed under subsection (c) are exempt from the prohibition in subsection (d) for the following reasons. First, the sole purpose of nuclear weapons under this Act is strategic deterrence against existential threats to the Republic, not tactical or offensive battlefield use. Second, the Republic adopts a defensive deterrence doctrine under which nuclear weapons shall not be used against civilian populations as a matter of first resort, and shall be employed only where no conventional means can adequately prevent an existential threat to the survival of the Republic. Third, chemical, biological, and radiological weapons are prohibited absolutely because they possess tactical offensive utility that makes their use feasible in ordinary military operations, whereas nuclear weapons possess only strategic deterrent utility that constrains their use to the most extreme circumstance of national survival. Fourth, the Republic shall maintain its nuclear weapons under strict civilian custody, permissive action links, and fail-safe procedures that prevent unauthorized or accidental use. These safeguards shall be verified by the Audit Office in a classified report submitted annually to the National Council and to the Constitutional Court.
+
+(e) No first use of nuclear weapons against civilians. The Republic shall not use nuclear weapons against civilian populations as an act of aggression or as a first strike. Any use of nuclear weapons shall comply with the rules of engagement established in Section 9 of this Act and with Annex 2(4). The Republic adopts a defensive deterrence doctrine. The sole lawful purpose of nuclear weapons is to deter a nuclear attack against the Republic or to respond to a nuclear attack that has occurred. The Republic shall not threaten the first use of nuclear weapons against a non-nuclear state that is not party to a nuclear attack against the Republic.
+
+(f) Lawful use of nuclear weapons. Nuclear weapons may be used only under all of the following conditions. First, the Republic has suffered a nuclear attack, or the National Council determines on the basis of verified intelligence that a nuclear attack against the Republic is imminent and unavoidable. Second, no conventional alternative exists that can neutralize the threat. Third, the use complies with the proportionality and necessity requirements of the non-aggression principle and the rules of engagement in Section 9 of this Act. Fourth, the authorization procedures of subsection (g) have been satisfied. Any use of nuclear weapons shall be directed at military targets or strategic infrastructure supporting an ongoing armed attack. Use against civilian populations not directly supporting an armed attack is prohibited.
+
+(g) Command and control. The following command and control procedures govern all nuclear weapons.
+
+   1. Custody. Nuclear weapons shall remain under the custody of the regular armed forces at all times. No reserve force member, militia member, private contractor, or private Person shall have access to nuclear weapons or nuclear weapon components.
+
+   2. Two-person rule. No single individual shall have the technical capability to arm or launch a nuclear weapon. The arming and launch of any nuclear weapon shall require the simultaneous authenticated action of at least two authorized officers. Each officer shall hold a security clearance at the Top Secret level. Each officer shall be personally designated in writing by the head of the armed forces.
+
+   3. Authorization chain. The authority to order the use of nuclear weapons resides exclusively in the National Council. The order shall require a three-fifths vote of the National Council. The order shall be authenticated in writing. The order shall specify the military objective, the target, and the legal basis under subsection (f). No individual military officer may order the use of nuclear weapons under any circumstance.
+
+   4. Legislative notification. The National Council shall notify the legislature of any order to use nuclear weapons within twelve hours of issuing the order. The notification shall state the circumstances justifying the use. The legislature shall convene in emergency session within forty-eight hours of notification to review the order.
+
+   5. Permissive action links. Every nuclear weapon shall be equipped with a permissive action link. The permissive action link shall prevent unauthorized arming or detonation. The permissive action link shall require an authorization code generated under subsection (3). No nuclear weapon may be armed, transferred, or deployed without an active permissive action link.
+
+   6. Physical security. Nuclear weapons shall be stored in hardened, secured facilities. Access shall be limited to designated personnel with Top Secret clearance. Facilities shall be protected by armed guard forces under the command of the regular armed forces. The Audit Office shall inspect nuclear weapons facilities annually. The Audit Office shall publish a summary of each inspection in the public registry. Operational details shall remain classified.
+
+(h) Voluntary treaty-based denuclearization. The Republic may, by treaty ratified under Constitution, Article 11, undertake a binding obligation not to develop, acquire, or possess nuclear weapons. Such a treaty is a valid exercise of sovereign authority. The decision to undertake a denuclearization obligation shall be made by the Republic of its own free will. No external power may compel the Republic to denuclearize. No treaty shall require the Republic to denuclearize as a condition of peace, trade, or diplomatic recognition unless the Republic voluntarily accepts that condition. A treaty undertaking a denuclearization obligation may reserve the right to withdraw from the obligation if the Republic determines that an existential threat has emerged that requires the restoration of nuclear deterrent capability. The withdrawal right shall be exercised in accordance with the terms of the treaty and with Constitution, Article 11.
+
+(i) Non-proliferation. The Republic shall not transfer nuclear weapons, nuclear weapons technology, or nuclear weapons components to any foreign state, entity, or Person. The Republic shall not assist any foreign state in the development of nuclear weapons. This subsection does not prohibit cooperation with a mutual defense treaty partner on civilian nuclear technology. Civilian nuclear cooperation shall comply with all applicable treaties and with Ordinary Statute 6012 (Energy Market Act) and Ordinary Statute 6015 (Nuclear Operations Liability and Assurance Act). Civilian nuclear cooperation shall be subject to international safeguards verification.
+
+(j) Safety and security assurance. The head of the armed forces shall certify annually to the legislature that all nuclear weapons are secure, that all permissive action links are functional, and that all custody procedures are being followed. The certification shall be published in summary form in the public registry. Operational details shall remain classified. The Inspector-General established under Annex 3(2) shall have full access to all nuclear weapons facilities, records, and personnel for the purpose of verifying compliance with this Section.
+
+(k) Reporting. The National Council shall publish an unclassified annual report describing the following. The report shall state the number of nuclear weapons in the stockpile, expressed as a range. The report shall state the general categories of delivery systems. The report shall state the status of the deterrent force. The report shall state the results of safety and security inspections. The report shall not disclose operational details, target plans, or technical specifications. The report shall be submitted to the legislature and published in the public registry.
+
+(l) Relationship to existing provisions. This Section supplements the defensive force posture established in Section 27 of this Act. Nuclear weapons are strategic weapons and are not subject to the cost-asymmetric principle in Section 27(b). Nuclear weapons are not subject to the caliber limitations in Section 27(c). The prohibition on nuclear-powered submarines in Section 27(v) is not affected by this Section. This Section does not authorize any weapon prohibited by subsection (d).
+
+### Section 29: Arms Export Authorization
+
+(a) Constitutional authorization and scope. This Section is enacted pursuant to Constitution, Article 5(2), which authorizes national defense, and Constitution, Article 11, which governs treaties and foreign relations. This Section establishes the framework governing the export of arms, military equipment, and dual-use items with military application from the territory of the Republic to foreign states, entities, and Persons. This Section recognizes that the Republic may serve as a reliable supplier of defense materiel to states exercising their inherent right of self-defense. This Section creates no positive obligation on any domestic manufacturer to export any item. This Section creates no entitlement enforceable against any foreign Person.
+
+(b) Definitions. For purposes of this Section, the following definitions apply.
+
+   1. "Arms export" means the transfer of arms, ammunition, military equipment, or dual-use items with military application from the territory of the Republic to any foreign state, foreign entity, or foreign Person, whether by sale, lease, gift, or other transfer.
+   2. "Defense materiel" means arms, ammunition, military vehicles, military aircraft, military vessels, weapons systems, components thereof, and dual-use items with primary military application.
+   3. "Dual-use item" means an item that has both civilian and military applications, where the military application is significant.
+   4. "Aggressor state" means a state that is engaged in an ongoing armed attack against another state in violation of the non-aggression principle, as determined by a published assessment of the National Council under subsection (g).
+   5. "Defending partner" means a state that is resisting an armed attack against its territory, sovereignty, or population, where the resistance is consistent with the inherent right of self-defense recognized under international law.
+   6. "End-use verification" means the process of confirming that exported defense materiel is being used only for the purposes authorized in the export approval and has not been diverted to unauthorized users or unauthorized uses.
+
+(c) Right to export. Domestic manufacturers and entities may export defense materiel subject to the authorization framework established in this Section. No general prohibition on arms exports shall be imposed. The Republic shall maintain its credibility as a reliable supplier of defense materiel to states exercising their right of self-defense. The authorization framework shall be administered so as to avoid unreasonable delay in the supply of defense materiel to defending partners.
+
+(d) Mandatory approval for exports to defending partners. An application to export defense materiel to a defending partner shall be approved. The approval shall be issued within fifteen business days of a complete application. The only grounds on which an export to a defending partner may be denied are as follows. First, the export would violate a binding treaty obligation of the Republic. Second, the export would directly and materially impair the defense capability of the Republic, as certified by the head of the armed forces. Third, the defending partner has failed to provide the end-use verification undertakings required under subsection (f). No denial on any other ground shall be permitted. A denial under this subsection shall state the specific ground in writing. The denial may be appealed to the Administrative Court within thirty days. The Administrative Court shall issue a decision within thirty days of the appeal.
+
+(e) Permissive approval for other exports. An application to export defense materiel to a state that is not a defending partner and is not an aggressor state shall be evaluated on the following criteria. The criteria are eligibility criteria, not automatic prohibitions. First, the end-use of the defense materiel shall be consistent with the non-aggression principle. Second, the recipient state shall provide the end-use verification undertakings required under subsection (f). Third, the export shall not violate a binding treaty obligation of the Republic. Fourth, the export shall not directly and materially impair the defense capability of the Republic. An application under this subsection shall be decided within thirty business days of a complete application. Failure to decide within thirty business days is treated as approval.
+
+(f) End-use verification. Every arms export approval shall include an end-use verification undertaking by the recipient. The undertaking shall be in writing. The undertaking shall commit the recipient to use the defense materiel only for the authorized purpose. The undertaking shall commit the recipient not to transfer the defense materiel to any third party without prior written consent of the Republic. The undertaking shall commit the recipient to permit post-delivery inspection by a representative designated by the Republic. The post-delivery inspection shall verify the location, condition, and use of the exported materiel. The first inspection shall occur within twelve months of delivery. Subsequent inspections shall occur at intervals not exceeding thirty-six months. The cost of inspection shall be borne by the Republic. A recipient that fails to honor the end-use verification undertaking shall be ineligible for further arms exports until the failure is remedied.
+
+(g) Prohibition on exports to aggressor states. No arms export shall be approved to an aggressor state. An aggressor state is a state that the National Council has determined, by a published assessment, is engaged in an ongoing armed attack against another state in violation of the non-aggression principle. The assessment shall state the factual basis for the determination. The assessment shall be reviewed at intervals not exceeding twelve months. A state ceases to be an aggressor state when the armed attack has ceased and the National Council publishes a revised assessment so stating. The prohibition under this subsection also applies to exports to any Person acting as a procurement agent for an aggressor state. A Person who knowingly exports defense materiel to an aggressor state in violation of this subsection commits a criminal offense punishable by imprisonment for a term of not less than five years and not more than twenty years, plus a fine equal to three times the value of the export.
+
+(h) Prohibition on exports to persons engaged in genocide or crimes against humanity. No arms export shall be approved to any Person or entity that the National Council has determined, on the basis of verified evidence, is engaged in genocide or crimes against humanity. The determination shall be published with a summary of the evidence. The determination shall be reviewed at intervals not exceeding twelve months. The prohibition under this subsection applies regardless of whether the recipient is a state.
+
+(i) Authorization authority. The National Council member holding the Foreign Affairs portfolio, in consultation with the member holding the Security portfolio, shall administer the arms export authorization framework. The authorization authority shall maintain a public registry of all arms export approvals. The registry shall state the recipient state or entity, the category of defense materiel, the value of the export, and the end-use undertaking. The registry shall not disclose operational technical specifications or intelligence sources. The registry shall be updated within thirty days of each approval.
+
+(j) Annual report. The authorization authority shall publish an annual report on arms exports. The report shall state the total value of defense materiel exported. The report shall state the number of export applications received, approved, and denied. The report shall state the states and categories of materiel involved. The report shall state the results of end-use verification inspections. The report shall state any violations identified and the enforcement actions taken. The report shall be submitted to the legislature and published in the public registry.
+
+(k) Relationship to existing provisions. This Section does not amend the weapon custody rules in Annex 2(9). This Section does not amend the space payload restrictions in Ordinary Statute 7012. This Section does not authorize the export of items prohibited under the non-proliferation provisions of Section 28(i) of this Act. The export of chemical, biological, and radiological weapons is prohibited under Section 28(d) of this Act. No provision of this Section shall be construed to prohibit the export of conventional defense materiel to a defending partner.
+
+(l) No restriction on personal arms. This Section governs the export of defense materiel. This Section does not restrict the right of any Person to transport personal defense arms across international borders. The transport of personal defense arms across international borders shall be governed by the customs and border provisions of Ordinary Statute 4005 and by the laws of the destination jurisdiction.
+
+### Section 30: Covert Operations Constraints
+
+(a) Constitutional authorization and scope. This Section is enacted pursuant to Constitution, Article 5(2), which authorizes national defense. It is also enacted pursuant to Annex 3, which governs intelligence and surveillance oversight. This Section establishes constraints on covert operations. The constraints apply to any covert operation conducted by any intelligence agency, security agency, or armed forces unit of the Republic. This Section supplements the surveillance warrant framework of Annex 3(1). It also supplements the oversight framework of Annex 3(2) and Annex 3(3). This Section does not amend any protected annex. It operationalizes the warrant, oversight, and reporting requirements of Annex 3 as they apply to covert operations.
+
+(b) Definitions. For purposes of this Section, the following definitions apply.
+
+   1. "Covert operation" means an operation conducted by an intelligence agency, security agency, or armed forces unit of the Republic. In a covert operation, the role of the Republic is concealed from the Persons affected. The role may also be concealed from foreign governments. The role may also be concealed from the public.
+   2. "Domestic covert operation" means a covert operation conducted within the territory of the Republic.
+   3. "Foreign covert operation" means a covert operation conducted outside the territory of the Republic.
+   4. "Lethal covert action" means a covert operation that is intended to result in the death of a specific individual.
+   5. "Foreign influence operation" means a covert operation intended to affect the political processes, public opinion, or governance of a foreign state.
+
+(c) Warrant requirement for domestic covert operations. No domestic covert operation may be conducted without a prior judicial warrant issued by a judge of the General Judiciary. The warrant requirement applies to the following activities when conducted covertly. First, infiltration of any domestic organization, association, or group. Second, the use of undercover agents or informants to gather information about any Person within the territory. Third, any operation intended to influence political processes, public opinion, or lawful activity within the territory. The warrant shall be issued upon a finding of probable cause. The probable cause must show that the target is engaged in a serious criminal offense. The probable cause may also show that the target poses a threat to National Security as defined in Constitution, Article 1(1)(h). The warrant application shall specify the target, the methods, the duration, the information sought, and the legal basis. General or open-ended warrants shall not be issued. The exception for imminent threats to life in Annex 3(1)(4) applies to domestic covert operations. The post-hoc review procedures of Annex 3(1)(4) and Annex 3(1)(5) shall apply to any domestic covert operation conducted without a prior warrant.
+
+(d) Prohibition on domestic political infiltration. No intelligence agency, security agency, or armed forces unit shall infiltrate, surveil, or disrupt any political party. The prohibition also applies to advocacy organizations, journalists, and media outlets. The prohibition applies when the basis is lawful political activity, lawful advocacy, or lawful journalism. National Security as defined in Constitution, Article 1(1)(h) does not include political dissent. It does not include journalism. It does not include lawful opposition. It does not include embarrassing information about officials. A warrant for domestic covert operations targeting a political organization shall require a specific factual basis. The factual basis must show that the organization is engaged in criminal activity beyond lawful political advocacy. The warrant shall not be issued on the basis of political viewpoint alone.
+
+(e) Authorization for foreign covert operations. A foreign covert operation shall require written authorization from the head of the intelligence agency conducting the operation. The authorization shall state the objective, the methods, the expected duration, the legal basis, and the assessment of risk. The authorization shall be reported to the intelligence coordinator established under Section 6(c) of this Act within seventy-two hours. The intelligence coordinator shall report the operation to the parliamentary intelligence committee established under Annex 3(3) within thirty days. The report shall be classified. The report shall not disclose operational sources or methods that would endanger ongoing operations. The parliamentary intelligence committee shall review each reported operation. The committee may refer any operation that it determines exceeds legal authority to the Inspector-General for investigation.
+
+(f) Lethal covert action. A lethal covert action shall require all of the following authorizations. First, a written finding by the National Council that the target poses an imminent threat of death or serious bodily harm to Citizens of the Republic. The finding must also state that the threat cannot be neutralized by lawful arrest, extradition, or conventional military operation. Second, a prior judicial warrant issued by a panel of three judges of the Constitutional Court. The warrant shall be issued upon a finding of probable cause. The probable cause must show that the target is engaged in an ongoing armed attack against the Republic. The probable cause may also show that the target is planning an imminent armed attack. Third, compliance with the rules of engagement established in Section 9 of this Act and Annex 2(4). No lethal covert action shall be authorized against a Person within the territory of the Republic. Operations against a Person within the territory shall be conducted exclusively by law enforcement under the criminal procedure framework. No lethal covert action shall be authorized against a Person whose identity has not been verified. The identity must be verified through reliable intelligence assessed by at least two independent sources. The threat status must also be so verified.
+
+(g) Foreign influence operations. A foreign influence operation shall require written authorization from the head of the intelligence agency conducting the operation. The operation shall be reported to the parliamentary intelligence committee within thirty days. No foreign influence operation shall target the electoral process, democratic institutions, or constitutionally protected rights of the population of any state that is a party to a mutual defense treaty with the Republic. No foreign influence operation shall disseminate disinformation intended to cause mass civilian harm. This subsection does not prohibit operations intended to counter foreign disinformation directed at the Republic.
+
+(h) Prohibited methods. No covert operation shall employ any of the following methods. First, torture or cruel, inhuman, or degrading treatment, as defined in applicable treaties ratified under Constitution, Article 11. Second, the targeting of civilians not directly participating in hostilities. Third, the use of chemical, biological, or radiological weapons prohibited under Section 28(d) of this Act. Fourth, the violation of the non-aggression principle against any peaceful Person. A Person who authorizes or conducts a covert operation using a prohibited method commits a criminal offense. The offense is punishable by imprisonment for a term of not less than ten years and not more than life.
+
+(i) Oversight. The Inspector-General established under Annex 3(2) shall have real-time access to all covert operations, authorizations, and records. The Inspector-General shall report any violation of this Section to the parliamentary intelligence committee. The Inspector-General shall refer any criminal violation to the public prosecutor for prosecution. The parliamentary intelligence committee shall conduct a classified annual review of all covert operations. The committee shall publish a redacted summary of its findings. The Inspector-General shall review the redactions for necessity.
+
+(j) Whistleblower protection. Any intelligence, security, or armed forces personnel who report a planned or ongoing violation of this Section shall be immune from retaliation. The report may be made to the Inspector-General, the parliamentary intelligence committee, the Constitutional Court, or the public. The immunity covers disciplinary, criminal, and administrative retaliation. The Constitutional Court shall have exclusive jurisdiction over whistleblower protection claims under this subsection. This subsection supplements the whistleblower protection established in Constitution, Article 5(3)(i).
+
+(k) Relationship to existing provisions. This Section supplements the surveillance warrant framework of Annex 3(1). This Section does not amend any protected annex. This Section does not authorize any activity that would be unlawful if conducted openly. The rules of engagement in Section 9 of this Act and Annex 2(4) apply to all covert operations that involve the use of force.
+
 ---
 
-## Organic Statute 707: Authorization & Market Access Act
+## Organic Statute 707: Authorization and Market Access Act
 
 ### Section 1: Constitutional Authorization and Scope
 
@@ -3807,7 +4761,7 @@ The petition shall also include certification that the territory is geographical
 
 (d) The Electoral Commission is the named Respondent in every electoral dispute. Any candidate or political party with an interest in the outcome may intervene as Intervener.
 
-(e) The Court shall apply the admissibility filter in Section 10. The Court shall expedite proceedings to permit a decision before the certification of the final results where possible.
+(e) The Court shall apply the admissibility filter in Section 10. The Court shall issue a decision within thirty days of filing. If the Court cannot decide before certification of the final results, the Court shall issue an injunction delaying certification until the decision is issued.
 
 (f) The Court shall render a decision within sixty days of the filing date. Where the challenge concerns an election that has already been certified, the elected candidate shall continue to hold office during the proceeding.
 
@@ -3989,7 +4943,7 @@ The petition shall also include certification that the territory is geographical
 
 (f) "Donor" means any Person who makes a Campaign Contribution to any Candidate, Political Party, or Political Committee.
 
-(g) "Disclosure Threshold" means two percent of the median annual national income per calendar year per recipient, above which disclosure is required under Section 4 of this Act.
+(g) "Disclosure Threshold" means one quarter of one percent of the median annual national income per calendar year per recipient, at or above which disclosure is required under Section 4 of this Act. The threshold shall be certified annually by the Fiscal Council.
 
 (h) "Beneficial Owner" means any Person who, directly or indirectly, owns more than twenty-five percent of an entity or exercises substantial control over an entity.
 
@@ -4015,6 +4969,8 @@ The petition shall also include certification that the territory is geographical
 
 (e) The Electoral Commission shall audit disclosure reports on a random basis. The Commission shall audit at least ten percent of all reports filed each calendar year.
 
+(f) The Disclosure Threshold in Section 2(g) of this Act supersedes any higher figure that appears in any other statute. Where another statute refers to a disclosure threshold for campaign contributions expressed as a percentage of median annual national income and that figure exceeds one quarter of one percent, the figure in Section 2(g) of this Act shall control.
+
 ### Section 5: Anonymous Contributions
 
 (a) No Person shall make an anonymous Campaign Contribution above one-tenth of one percent of the median annual national income to any Candidate, Political Party, or Political Committee. This subsection implements the anonymous contribution limit established in Organic Statute 700(9)(c).
@@ -4027,13 +4983,17 @@ The petition shall also include certification that the territory is geographical
 
 ### Section 6: Foreign Contributions
 
-(a) No contributions shall be accepted from foreign governments, foreign political parties, or non-resident foreign nationals.
+(a) No contribution, direct or indirect, shall be accepted from any of the following: a foreign government or any agency, instrumentality, or official thereof; a foreign political party; a foreign national who is not a Citizen and not lawfully admitted for permanent residence; a corporation or other entity organized under the laws of a foreign jurisdiction; or any entity of which a foreign Person described in this subsection holds, directly or indirectly, twenty-five percent or more of the ownership or control.
 
-(b) Domestic entities that have any foreign Beneficial Owner holding more than twenty-five percent ownership shall disclose the identity of that Beneficial Owner before making any Campaign Contribution.
+(b) No contribution shall be accepted from any domestic entity that has received funds from a source described in subsection (a) within the twelve months preceding the contribution, to the extent of those funds. The burden of demonstrating that a contribution is not derived from foreign sources rests on the recipient.
 
-(c) A violation of this Section is a criminal offense under Ordinary Statute 2004 (Criminal Code).
+(c) The prohibition in subsection (a) applies to contributions of money and to contributions of in-kind value, including but not limited to the provision of personnel, office space, polling, advertising placement, software, data, or analytical services.
 
-(d) The Electoral Commission shall maintain a public list of all entities that have submitted Beneficial Owner disclosures under this Section.
+(d) Every domestic entity that makes a contribution equal to or exceeding the Disclosure Threshold shall certify, at the time of the contribution, that the contribution is not derived, directly or indirectly, from a source prohibited under subsection (a). The certification shall be filed with the Electoral Commission and published in the public registry.
+
+(e) A violation of this Section is a criminal offense under Ordinary Statute 2004 and, where the elements are met, an offense of Foreign Electoral Interference under Section 12A of Organic Statute 700.
+
+(f) The Electoral Commission shall maintain a public list of all entities that have submitted the certification required by subsection (d) and of any entity found to have made a contribution in violation of this Section.
 
 ### Section 7: Independent Expenditures
 
@@ -4044,6 +5004,8 @@ The petition shall also include certification that the territory is geographical
 (c) Any expenditure that is coordinated with a Candidate or Political Party shall be treated as a Campaign Contribution and shall be subject to the disclosure requirements of Section 4 of this Act.
 
 (d) The Electoral Commission shall publish standards defining what constitutes coordination. Those standards shall include: (1) any communication between the spender and the Candidate or Political Party regarding the expenditure; (2) any sharing of campaign strategy or internal polling data; and (3) any direction or request by the Candidate or Political Party regarding the content, timing, or placement of the expenditure.
+
+(e) Issue advertisement disclosure. Any Person who makes an Independent Expenditure equal to or exceeding the Disclosure Threshold for a public communication that refers to a clearly identified Candidate, a clearly identified referendum measure, or a clearly identified issue that is the subject of a pending referendum in the ninety days before an election or referendum shall, at the time the communication is published, disclose in the communication itself the full legal names of the three largest funders of the communication. "Public communication" means any broadcast, cable, satellite, digital, print, or outdoor communication placed or promoted for a fee. The disclosure shall be presented in a manner that is legible, audible, and of sufficient duration to be understood by a Reasonable Person. Purely personal political speech published without payment for placement is exempt. This subsection shall not be construed to limit the content of any communication.
 
 ### Section 8: Political Party Finance
 
@@ -4126,6 +5088,28 @@ The petition shall also include certification that the territory is geographical
 (c) The National Council shall publish the results of each review. The published results shall include any proposed adjustments to the thresholds or procedures of this Act.
 
 (d) No amendment resulting from a review shall reduce the disclosure requirements or weaken the foreign contribution prohibitions of this Act without a vote of two-thirds of all members of the National Council.
+
+### Section 16: Source-of-Funds Tracing
+
+(a) This Section closes the channel through which a contribution to a Candidate, Political Party, or Political Committee is made through one or more intermediary entities in a manner that conceals the original human source of the funds. The right to anonymous political association below the threshold in Section 5 of this Act is preserved. This Section applies only to contributions equal to or exceeding the Disclosure Threshold.
+
+(b) "Intermediary Entity" means any corporation, limited liability company, partnership, trust, nonprofit organization, association, or other legal entity that is not a natural Person and that transfers funds to a Candidate, Political Party, or Political Committee, or that transfers funds to another entity that in turn makes such a transfer.
+
+(c) "Ultimate Human Source" means each natural Person who provided the funds transferred by an Intermediary Entity, directly or through one or more further intermediary entities, where the natural Person's cumulative contribution to the Intermediary Entity in the relevant calendar year equals or exceeds the Disclosure Threshold.
+
+(d) Every Intermediary Entity that makes a contribution equal to or exceeding the Disclosure Threshold shall, at the time of the contribution, file a Source-of-Funds Statement with the Electoral Commission. The statement shall identify each Ultimate Human Source by full legal name and contribution amount. The statement shall cover each natural Person whose funds, in aggregate, account for the contribution. The statement shall trace the funds through every layer of intermediary entity until the Ultimate Human Source or sources are identified.
+
+(e) Where an Intermediary Entity receives funds from one or more further intermediary entities, each such further entity in the chain shall furnish Source-of-Funds information to the contributing entity upon request. Failure to furnish the information within ten business days of a written request is a violation of this Section.
+
+(f) The anonymous contribution allowance in Section 5 of this Act applies to natural Persons only. No Intermediary Entity may make an anonymous contribution of any amount.
+
+(g) No Intermediary Entity shall accept funds from a foreign source as defined in Section 6 of this Act and in Section 17 of Organic Statute 700 and transfer those funds, in whole or in part, to a Candidate, Political Party, or Political Committee.
+
+(h) A Candidate, Political Party, or Political Committee that receives a contribution from an Intermediary Entity equal to or exceeding the Disclosure Threshold shall not deposit or spend the contribution until the Source-of-Funds Statement has been received. If the statement is not received within ten business days, the contribution shall be returned. If it cannot be returned, it shall be forfeited to the general treasury.
+
+(i) Any Person who knowingly files a Source-of-Funds Statement that omits a material Ultimate Human Source, or that identifies a Person as a source who did not in fact provide the funds, commits an offense punishable under Ordinary Statute 2004 and, where the elements are met, under Organic Statute 716(3)(h).
+
+(j) The Electoral Commission shall publish each Source-of-Funds Statement in the public registry within seventy-two hours of receipt, in machine-readable format, linked to the contribution it traces.
 
 ---
 
