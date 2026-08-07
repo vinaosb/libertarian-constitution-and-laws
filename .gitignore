@@ -1,4 +1,8 @@
-.sisyphus/
+# Sisyphus working infrastructure: track provenance, ignore scratch
+.sisyphus/boulder.json
+.sisyphus/evidence/
+.sisyphus/drafts/mappings/
+.sisyphus/reports/
 .audit/
 build/
 output/
