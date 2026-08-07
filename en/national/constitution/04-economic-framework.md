@@ -123,7 +123,7 @@ No law may require use of a specific arbitration provider.
 
 **(h) Five-year reconfirmation.** The consumption tax rate and the flat income tax rate set by statute shall each be subject to a five-year reconfirmation requirement. Failure to reconfirm by the end of a five-year cycle shall not alter the rate. The previously confirmed rate shall continue in force until the legislature reconfirms or changes it by statute.
 
-**(i) Returns and filing.** Returns shall be prefilled by the state to the extent feasible. Machine-to-machine filing is authorized by statute.
+**(i) Returns and filing.** Returns shall be prefilled by the state using data available from employers, financial institutions, and prior filings. The taxpayer shall verify and supplement the prefilled return. Machine-to-machine filing is authorized by statute.
 
 **(j) Anti-avoidance authority.** The legislature may by statute treat artificially retained earnings, transfer-pricing shifts to related foreign entities, and comparable avoidance arrangements as distributed or realized for tax purposes, provided that the trigger conditions are objective and published. This subsection is an exception to the zero-rate principle in subsection (b), which applies to genuine retained or reinvested earnings.
 
