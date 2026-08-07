@@ -260,7 +260,7 @@ This Annex forms part of this Constitution and has the same legal force. It may 
 
 1. This Section provides indicative tiers for an adopting country. The tiers describe the level of specification that may be economically justified at different levels of gross domestic product per person. The tiers are recommendations, not compulsion. They describe pragmatic defaults. An adopting country may choose any tier for any infrastructure type. The tiers are Starter, Standard, and Premium.
 
-2. The Starter tier applies where gross domestic product per person is below five thousand dollars per year. The Standard tier applies where it is between five thousand and twenty thousand dollars per year. The Premium tier applies where it exceeds twenty thousand dollars per year.
+2. The Starter tier applies where gross domestic product per person is below one fifth of the Median Annual National Income as defined in Organic Statute 702(24). The Standard tier applies where it is between one fifth and one times the Median Annual National Income. The Premium tier applies where it exceeds one times the Median Annual National Income.
 
 3. Indicative electricity tier specifications are as follows. Starter builds a two hundred thirty kilovolt backbone with one hundred thirty-two kilovolt sub-transmission and eleven kilovolt distribution. Standard builds a four hundred kilovolt backbone with two hundred twenty kilovolt sub-transmission and thirty-two kilovolt urban distribution. Premium builds a seven hundred sixty-five kilovolt backbone for long-distance bulk transfer with four hundred kilovolt regional transmission.
 

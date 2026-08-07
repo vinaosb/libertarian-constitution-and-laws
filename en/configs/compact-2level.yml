@@ -39,16 +39,16 @@ include_floor: true
 
 services:
   # Education
-  curriculum_minimum_standards: "the minimum competency benchmarks under Statute 5003"
-  certification_body: "a private certification body recognized under Statute 5003 and accredited under Statute 3010"
+  curriculum_minimum_standards: "the minimum competency benchmarks under Ordinary Statute 5003"
+  certification_body: "a private certification body recognized under Ordinary Statute 5003 and accredited under Ordinary Statute 3010"
   minimum_enrollment_age: six
   education_delivery_hours: nine hundred
   parental_notification_days: thirty
   # Healthcare
   preventive_care_coverage: "basic preventive services"
   emergency_response_time_minutes: thirty
-  telehealth_permit: "a Recognized Qualification under the Professional Qualifications Recognition Act (Statute 5006)"
-  license_recognition_threshold: "the reciprocal-jurisdiction designations under Statute 5006"
+  telehealth_permit: "a Recognized Qualification under the Professional Qualifications Recognition Act (Ordinary Statute 5006)"
+  license_recognition_threshold: "the reciprocal-jurisdiction designations under Ordinary Statute 5006"
   # Water
   water_quality_standard: "national drinking water standards"
   testing_frequency: "monthly"

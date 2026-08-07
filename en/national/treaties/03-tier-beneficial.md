@@ -123,7 +123,7 @@ See table below.
 | Scope | The Convention controls the supply, trade, application, and emissions of mercury. It focapplications on phasing out mercury application in artisanal and small-scale gold mining. |
 | What it requires domestically | restriction of mercury application in specified products and processes. It additionally requires phase-out of mercury application in artisanal mining. It requires control of mercury emissions from major sources. It additionally requires environmentally sound storage and disposal of mercury waste. |
 | Current framework status | The Chemicals, Pesticides, and Toxics Act (Ordinary Statute 6005(6)(c)), restricts the application of mercury in specified processes and products in accordance with the Convention. The Mining, Extractive Industries, and Reclamation Act (Ordinary Statute 6004(9)(d)), requires the phase-out of mercury application in artisanal mining. Mercury waste is managed as hazardous waste under the Waste Management and Circular Economy Act (Ordinary Statute 6006). |
-| Implementation path | Accede. Domestic restrictions are operationalized through Statutes 45, 46, and 47. The National Accreditation Body under Ordinary Statute 3010 accredits assessors for mercury monitoring. |
+| Implementation path | Accede. Domestic restrictions are operationalized through Ordinary Statutes 6005, 6004, and 6006. The National Accreditation Body under Ordinary Statute 3010 accredits assessors for mercury monitoring. |
 | Ratification tier | Tier Two. |
 | Priority | Important for public health and for the integrity of artisanal mining provision. |
 

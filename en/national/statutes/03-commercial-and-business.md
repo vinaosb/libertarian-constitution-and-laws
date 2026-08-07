@@ -445,6 +445,92 @@ This Act provides several things. It provides remedies for consumer fraud. It ma
 
 (d) This Section does not limit criminal prosecution under Organic Statute 701.
 
+### Section 11: General Unconscionability
+
+(a) Definitions. For purposes of this Section:
+
+1. "Contract term" means any provision of a contract, including a default rule, a fee schedule, a limitation of liability, an indemnity, a dispute resolution clause, a renewal or auto-renewal provision, and a termination provision.
+
+2. "Sophisticated party" means a Person that, in the regular course of its business, engages in transactions of the kind involved in the contract, and that has access to professional legal or financial advice. A Person shall be presumed to be a sophisticated party if the Person is a merchant, a financial institution, an insurer, or an entity with annual revenue exceeding ten times the median annual individual income.
+
+(b) General rule. A contract term is voidable at the option of the aggrieved party if the aggrieved party proves by clear and convincing evidence both of the following:
+
+1. Procedural unfairness. The term was imposed without a meaningful opportunity to review, understand, or negotiate the term. Procedural unfairness exists where the term was presented in fine print, was placed in a manner designed to obscure it, was incorporated by reference to a document not made available before contract formation, was buried among unrelated terms, or was presented on a take-it-or-leave-it basis to a party who lacked a practical ability to obtain the equivalent good or service on better terms from another source.
+
+2. Substantive oppression. The term is so one-sided that no Reasonable Person would have agreed to it had the term been known and understood at the time of formation. Substantive oppression exists where the term denies all meaningful remedy for the other party's breach, imposes charges grossly disproportionate to the value exchanged, transfers risk to the weaker party in a manner that bears no reasonable relation to the transaction, or operates as a penalty far exceeding any demonstrable loss of the drafting party.
+
+(c) Burden and standard. The burden of proof shall rest on the party seeking to void the term. The standard of proof shall be clear and convincing evidence. A term shall not be voided under this Section on the ground of substantive oppression alone or procedural unfairness alone. Both elements must be established.
+
+(d) Severance. Where a court finds a contract term unconscionable under this Section, the court shall sever the unconscionable term and enforce the remainder of the contract. The court may refuse to enforce the remainder only where the unconscionable term is so central to the bargain that the contract cannot operate fairly without it, and the court states its reasons in writing.
+
+(e) Remedy. A party who succeeds in voiding a term under this Section shall be entitled to recovery of any amounts paid under the voided term, together with interest at the statutory rate from the date of payment. The court may award reasonable attorney fees to a party who succeeds on a claim under this Section where the drafting party acted in bad faith.
+
+(f) Sophisticated parties. This Section shall not apply to a contract term agreed between two sophisticated parties negotiating at arm's length. A term agreed between sophisticated parties shall not be voidable under this Section regardless of its economic effect, except where the term was obtained by fraud actionable under Constitution, Article 7.
+
+(g) Relationship to existing provisions. This Section supplements, and does not replace, the unconscionability rule for prenuptial agreements in Ordinary Statute 5004 Section 4(b)(3), and the unconscionability rule for fiduciary duty modifications in Ordinary Statute 3008 Section 10(d). Where a more specific unconscionability rule applies, the more specific rule shall control.
+
+(h) No application to negotiated terms. A term that was actually negotiated between the parties, evidenced by a record of exchange such as revised drafts, correspondence, or a documented counteroffer, shall not be voidable under this Section on procedural unfairness grounds.
+
+### Section 12: Standard Form and Adhesion Contracts
+
+(a) Definitions. For purposes of this Section:
+
+1. "Standard form contract" means a contract, or a set of contract terms, that meets all of the following conditions: (i) the terms were drafted by one party in advance; (ii) the terms were not subject to meaningful negotiation between the parties; and (iii) the terms were presented to the other party on a basis that permitted only acceptance or rejection of the whole, without a practical opportunity to alter any material term.
+
+2. "Hidden charge" means any fee, surcharge, add-on cost, or recurring charge that is imposed under a standard form contract and that was not disclosed in accordance with subsection (b).
+
+3. "Material term" means any term that a Reasonable Person would consider relevant to the decision to enter the contract, including the total price, the scope of goods or services, cancellation and refund rights, renewal and auto-renewal terms, dispute resolution clauses, limitation of liability, and any right of the drafting party to alter terms after formation.
+
+(b) Conspicuous disclosure of material terms. Before a consumer becomes bound by a standard form contract, the drafting party shall disclose each material term in a conspicuous manner. A term is conspicuous if it is presented in a font size not smaller than the body text, in a color that contrasts with the background, and in a location where a reasonable consumer would be expected to see it before agreeing. A term disclosed only by hyperlink, only in an attached document not displayed before agreement, or only in a footer, shall not be treated as conspicuous.
+
+(c) Plain language. Each material term of a standard form contract offered to a consumer shall be written in plain language. Plain language means short sentences, everyday words, active voice, and the minimum legal and technical jargon necessary for precision. A term that cannot be understood by a Reasonable Person of ordinary literacy on a single reading shall be presumed not to satisfy this subsection.
+
+(d) Prohibition on hidden charges. No drafting party shall impose a charge under a standard form contract that was not disclosed as a material term under subsection (b). A charge imposed in violation of this subsection is void and unenforceable. The consumer shall be entitled to a refund of any amount paid under a void charge, together with interest at the statutory rate from the date of payment.
+
+(e) Post-formation changes. A drafting party that reserves the right to alter the terms of a standard form contract after formation shall provide the consumer with written notice of any proposed material change not less than thirty days before the change takes effect. The notice shall state the change, the effective date, and the consumer's right to terminate the contract without penalty before the effective date. A material change imposed without the notice required by this subsection shall be void and unenforceable against the consumer.
+
+(f) No restriction on the form itself. This Section shall not be construed to prohibit the use of standard form contracts. A standard form contract that complies with subsections (b) through (e) shall be fully enforceable according to its terms. The freedom of a party to offer goods or services on a take-it-or-leave-it basis is preserved, provided the material terms are conspicuously disclosed in plain language before agreement.
+
+(g) Relationship to unconscionability. A material term of a standard form contract that fails the disclosure requirements of this Section may, in addition to being void as a hidden charge under subsection (d), be voided as unconscionable under Section 11 of this Act. Failure to comply with this Section shall establish procedural unfairness for the purposes of Section 11(b)(1), unless the drafting party rebuts the inference.
+
+(h) Remedies. A consumer may bring an action under this Section in accordance with the dispute resolution framework of Section 8 of this Act. The remedies of Section 3(b) of this Act, including the penalty for knowing or reckless violation, shall apply to a violation of this Section.
+
+### Section 13: Algorithmic Content Recommendation Transparency and Liability
+
+(a) Definitions. For purposes of this Section:
+
+1. "Content platform" means a person that operates an electronic service that displays, hosts, indexes, transmits, or makes accessible content contributed by users who are not the operator.
+
+2. "Algorithmic content recommendation" means the selection, ranking, prioritization, amplification, or promotion of content for display to a user by means of an automated process. The process uses signals other than, or in addition to, certain baseline signals. The baseline signals are the user's express request for that specific content, the user's explicit subscription to a named source, and a simple reverse-chronological ordering of content from sources the user has subscribed to.
+
+3. "Passive hosting" means the display, hosting, indexing, transmission, or making accessible of content without algorithmic content recommendation. Passive hosting includes display in response to a specific search query that matches the user's own express terms. Passive hosting includes display of content from sources to which the user has explicitly subscribed in reverse-chronological order. Passive hosting includes storage at the direction of the user without promotion to other users.
+
+4. "User threshold" means one million monthly active users resident in the Republic, or, where the platform does not measure Republic-resident users separately, one million monthly active users globally.
+
+5. "Chronological default" means a display mode where content from sources the user has explicitly subscribed to is shown in reverse-chronological order without algorithmic ranking, prioritization, or amplification, and where the user is offered this mode at account creation and at each session login as the standard display option.
+
+(b) General immunity. A content platform is immune from civil liability for content contributed by users that the platform passively hosts. This immunity applies regardless of the size of the platform, regardless of whether the platform also offers algorithmic content recommendation to users who voluntarily elect to use it, and regardless of the nature of the content. This immunity is the default rule. It may be overcome only under the conditions in subsection (d) and only against platforms that exceed the user threshold and that do not offer a chronological default.
+
+(c) Safe harbor for algorithmic choice. A content platform that offers a chronological default to all users shall be immune from liability under this Section for any content displayed through algorithmic content recommendation. Where a user has been offered a chronological default and has voluntarily elected to use algorithmic content recommendation instead, the user assumes the risk of any content displayed through the algorithmic recommendation. No platform that offers a chronological default shall be treated as a publisher, speaker, or distributor of content amplified by its algorithmic recommendation system. This safe harbor is absolute and may not be overcome by any showing of harm, knowledge, fault, or negligence.
+
+(d) Limited liability for large platforms without algorithmic choice. A content platform that exceeds the user threshold and that does not offer a chronological default to all users may be held liable for content amplified by its algorithmic content recommendation system only where the plaintiff proves by a preponderance of the evidence all of the following:
+
+1. The platform employed algorithmic content recommendation that materially amplified the reach, prominence, or frequency of display of the content beyond the reach, prominence, or frequency the content would have received under passive hosting.
+
+2. The amplified content caused Quantifiable Harm to the plaintiff or to a class of which the plaintiff is a member.
+
+3. The platform received actual written notice identifying the specific amplified content and the specific harm alleged, delivered to the platform's designated agent for such notices, and the platform failed to disable algorithmic amplification of that specific content within a reasonable period after receipt. A reasonable period shall be seventy-two hours where the notice alleges content creating an imminent risk of physical harm to an identified Person, and thirty days in all other cases. "Actual written notice" means a notice that identifies the content with sufficient specificity to locate it, describes the harm with sufficient specificity to evaluate the claim, and is delivered to an address or electronic interface designated by the platform for receipt of such notices.
+
+(e) Damages. Damages awarded under subsection (d) shall be compensatory only. The court shall not award punitive damages, treble damages, or any multiplier of compensatory damages. The court may award reasonable attorney fees to the prevailing plaintiff where the platform acted in bad faith, defined as having received actual notice under subsection (d)(3) of the same or substantially similar content on three or more occasions within a twelve-month period and having failed to act within the reasonable period on each occasion.
+
+(f) Voluntary transparency. A content platform may, at its option, publish information about the categories of input signal its algorithmic content recommendation system uses. A platform that voluntarily publishes such information shall be entitled to a rebuttable presumption of good faith in any proceeding under subsection (d). No law, regulation, or administrative order shall compel a content platform to disclose its algorithmic content recommendation signals, weighting factors, source code, or internal configuration to any government body, researcher, or member of the public. This subsection does not limit the authority of a court, in a judicial proceeding under subsection (d) where the platform is a defendant, to order discovery of relevant evidence that is not available from other sources, subject to a protective order that protects against unauthorized disclosure beyond the parties to the proceeding.
+
+(g) Small platform immunity. No content platform that does not exceed the user threshold shall be subject to any liability under this Section for algorithmic content recommendation. A platform below the user threshold retains the general immunity in subsection (b) regardless of whether it employs algorithmic content recommendation, regardless of whether it offers a chronological default, and regardless of the nature of any content amplified by its algorithmic systems. This immunity may not be overcome by any theory of liability, including aiding and abetting, conspiracy, incitement, or vicarious liability.
+
+(h) No content mandate. Nothing in this Section requires a content platform to remove, demote, label, or refuse to host any category of lawful content. Nothing in this Section prohibits a content platform from hosting any lawful content. Nothing in this Section establishes a government body to review, supervise, or direct the content decisions of any platform. The Section operates only through private civil liability under the limited conditions in subsection (d) and only against platforms that exceed the user threshold and that do not offer a chronological default.
+
+(i) Relationship to other law. This Section supplements, and does not replace, existing tort law, contract law, and fraud law. The general immunity in subsection (b) and the safe harbor in subsection (c) apply notwithstanding any other provision of law that might otherwise impose liability on a content platform for user-contributed content. Where a claim is actionable under both this Section and another provision, the plaintiff may elect the provision under which to proceed.
+
 ---
 
 ## Statute 3004: Data Protection and Privacy Act
@@ -1787,3 +1873,43 @@ This Act does not create a regulatory body. It does not create an electronic com
 ### Section 12: Review
 
 The National Council shall review this Act every five years. The Council shall publish a report on its operation.
+
+### Section 13: Decentralized Autonomous Organizations
+
+(a) Definitions. For purposes of this Section:
+
+1. "Decentralized autonomous organization" means an association of persons whose governance is conducted, in whole or in material part, by execution of a self-executing digital program on one or more distributed ledgers. The self-executing digital program is a smart contract. The membership of the organization is evidenced by holdings of a digital token, a digital credential, or a record on a distributed ledger.
+
+2. "Member" means a person who holds the membership token, credential, or ledger record of a decentralized autonomous organization.
+
+3. "Smart contract" means a self-executing digital program that initiates, executes, or records transactions on a distributed ledger in accordance with its code.
+
+4. "Distributed ledger" means a digital record of transactions that is maintained across multiple nodes and that is not controlled by any single person.
+
+(b) Optional registration. A decentralized autonomous organization may register as a legal entity under this Section. Registration is optional. A decentralized autonomous organization that does not register under this Section remains subject to ordinary principles of contract, tort, partnership, and agency law as applied to its members and to persons acting on its behalf.
+
+(c) Registration procedure. To register under this Section, the decentralized autonomous organization shall file with the registrar a statement that includes:
+
+1. The name of the organization, which shall include the words "decentralized autonomous organization" or an equivalent plain-language identifier.
+
+2. The address for service of process in the Republic, which may be the address of a registered agent.
+
+3. The public address on the distributed ledger at which the governance smart contract is deployed, together with a cryptographic proof that the smart contract is the governance contract of the organization.
+
+4. The rules for admitting new members, for removing members, for transferring membership, and for dissolving the organization, as those rules are expressed in the governance smart contract or in any off-chain documents referenced in the filing.
+
+5. The name and address of at least one natural person resident in the Republic who is designated to receive notices on behalf of the organization.
+
+(d) Limited liability. A decentralized autonomous organization registered under this Section is a legal person separate from its members. The liability of a member for the obligations of the organization shall be limited to the amount the member has contributed or has agreed to contribute to the organization. A member shall be personally liable in four cases. First, the member has personally guaranteed an obligation. Second, the member has personally committed a tort. Third, the member has personally committed fraud. Fourth, the member has incurred liability as a controller or operator of the governance smart contract.
+
+(e) Liability of controllers. A natural person who designs, deploys, or materially modifies the governance smart contract of a registered decentralized autonomous organization shall be liable for harm caused by a defect in the smart contract. The person shall be liable where the person knew of the defect, or in the exercise of reasonable care should have known of the defect, at the time of design, deployment, or modification. Liability under this subsection is subject to ordinary principles of causation and damages. A controller who discloses the smart contract source code in a publicly accessible repository prior to deployment shall be entitled to a rebuttable presumption of reasonable care. The presumption requires the controller to offer a reasonable public bug-bounty or responsible-disclosure program.
+
+(f) Jurisdiction. A decentralized autonomous organization registered under this Section shall be deemed to have consented to the jurisdiction of the courts of the Republic. The consent applies to any claim arising out of or relating to the activities of the organization. Service of process on the registered agent or on the natural person designated under subsection (c)(5) shall be effective service on the organization.
+
+(g) Default governance rules. The governance smart contract, together with any off-chain documents referenced in the filing under subsection (c)(4), shall govern the internal affairs of the organization. Where the governance documents are silent on a matter, the default rules of partnership law shall apply, modified to the extent necessary to give effect to the smart contract. A member may apply to the court for resolution of an internal dispute that cannot be resolved through the governance mechanism.
+
+(h) Dissolution. A registered decentralized autonomous organization may dissolve under the procedure in its governance documents, or, where the governance documents do not provide for dissolution, by a vote of a majority of members recorded on the distributed ledger. On dissolution, the assets of the organization shall be distributed in accordance with the governance documents or, where silent, pro rata to the members. The registrar shall be notified of dissolution not later than thirty days after the effective date.
+
+(i) No special safety rules. Nothing in this Section imposes product-safety rules, capital requirements, prudential requirements, or content rules on a decentralized autonomous organization by reason of its registration. Registration establishes legal personhood, limited liability, and jurisdiction. All substantive obligations of the organization and of its members arise under the ordinary law applicable to the activities the organization conducts. A decentralized autonomous organization that conducts financial activity remains subject to Ordinary Statute 4001, Ordinary Statute 4003, and any other statute applicable to that activity.
+
+(j) Relationship to data protection and cybersecurity. A decentralized autonomous organization that processes personal data shall comply with Ordinary Statute 3004. A decentralized autonomous organization that operates critical information infrastructure shall comply with Ordinary Statute 4008.

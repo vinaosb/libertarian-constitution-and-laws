@@ -5,7 +5,7 @@
 <!--
   Code Level: Statute
   Volume: 4
-  Statutes: 4001-4010
+  Statutes: 4001-4012
   Language: en
   File: en/national/statutes/04-financial-regulation.md
   Source: statutes-draft.md (split)
@@ -111,6 +111,20 @@ This Act establishes certain things. These are the resolution framework for fina
 
 (c) The Currency Board shall publish a report on all emergency liquidity operations within thirty days of the end of each quarter, including the identity of the borrowing bank, the amount and term of the loan, the collateral pledged, and the interest rate charged.
 
+### Section 8A: Liquidity Resilience and Systemic Liquidity Events
+
+(a) Liquidity coverage for cross-border outflows. Every bank shall maintain liquid assets sufficient to cover projected net cash outflows over a thirty-day period of stress. The projection shall include outflows arising from cross-border deposit transfers. The Currency Board shall publish the methodology for calculating net cash outflows. The methodology shall distinguish stable deposits from volatile deposits. Liquid assets shall consist of cash, deposits with the Currency Board, and instruments rated double-A minus or higher with remaining maturity not exceeding ninety days.
+
+(b) Pre-positioned collateral. Every bank shall pre-position collateral with the Currency Board sufficient to support emergency liquidity equal to not less than twenty percent of its deposit base. Pre-positioned collateral shall meet the quality standard in Section 8(a)(1). A bank that fails to maintain pre-positioned collateral shall be subject to the graduated restrictions in Organic Statute 709(9)(b).
+
+(c) Systemic liquidity event. Upon a joint certification by the Resolution Authority and the Currency Board, the Resolution Authority may impose a temporary, bank-specific liquidity preservation measure. A systemic liquidity event means a sudden, coordinated withdrawal of deposits from three or more banks. It also means withdrawals from banks holding in aggregate more than twenty percent of total system deposits, where the withdrawals threaten the solvency of solvent banks.
+
+(d) Scope of a liquidity preservation measure. A liquidity preservation measure may consist only of a daily withdrawal limit applied to demand deposits at a named bank. The limit shall not be less than ten percent of the median annual national income per depositor per day. The measure shall apply for an initial period not exceeding ten business days.
+
+(e) Safeguards. A liquidity preservation measure shall terminate immediately when the systemic liquidity event ceases. The Resolution Authority shall publish the factual basis for the measure. The Authority shall renew the measure only upon a fresh certification that the event persists. No liquidity preservation measure shall restrict the transfer of deposits between accounts at the same bank. No measure shall restrict the payment of wages or the settlement of securities transactions. The Administrative Court shall have jurisdiction to set aside a measure that is not supported by the certification required by subsection (c).
+
+(f) No general capital controls. Nothing in this Section authorizes any restriction on the movement of capital across the border of the Republic. Nothing in this Section authorizes any restriction on the holding, the acquisition, or the transfer of foreign currency, precious metals, cryptocurrency, or any other store of value.
+
 ### Section 9: Prohibition on Taxpayer Bailouts
 
 (a) No expenditure for deposit insurance or bank resolution under this Act shall be made from general revenue of the Republic. The operating budget of the Resolution Authority shall be appropriated annually by the legislature from the general fund. The Banking Resolution Fund shall be funded exclusively by bank levies as set forth in Sections 4 and 7.
@@ -128,6 +142,42 @@ This Act establishes certain things. These are the resolution framework for fina
 (c) The Resolution Authority shall notify the legislature immediately upon determining certain facts. The fact is that either fund has fallen below one percent of total insured deposits. The Authority shall also notify the public immediately. The notification shall include two things. First, a remediation plan. Second, a timeline for restoring the fund to its target level.
 
 (d) The Fiscal Council shall include certain things in its quarterly fiscal reports. These are the status of the Banking Resolution Fund. They also include the status of the Deposit Insurance Fund. The reports go to the legislature.
+
+### Section 11: Tokenized Claims on Reserve Currency
+
+(a) Definitions. For purposes of this Section:
+
+1. "Reserve currency" means currency issued by the Currency Board of the Republic under Constitution, Article 6(5), currency issued by the central bank or treasury of a foreign state, or any currency in which a published spot price is broadly available.
+2. "Tokenized claim" means a digital token, coin, credit, balance, or instrument that the issuer represents, markets, offers, or sells as being redeemable, exchangeable, or convertible for a fixed quantity of reserve currency, or as being backed by, pegged to, or stabilized against reserve currency.
+3. "Issuer" means the person that creates, redeems, or maintains the reserve assets supporting a tokenized claim.
+4. "Reserve assets" means cash denominated in the reserve currency and direct obligations of the government issuing the reserve currency with a remaining maturity not exceeding ninety days.
+5. "High-quality liquid asset" means an asset qualifying as a reserve asset under subsection (a)(4), or any other asset designated as a high-quality liquid asset by the Currency Board by published regulation, provided that the asset is readily marketable, has a stable value against the reserve currency, and has a remaining maturity not exceeding ninety days.
+
+(b) Application. This Section applies to any issuer that issues, redeems, or maintains a tokenized claim and that is resident, domiciled, organized, or operating in the Republic. This Section applies regardless of whether the issuer is also licensed as a bank under this Act or under any other statute. This Section does not apply to a token that is not represented as redeemable for, exchangeable for, backed by, pegged to, or stabilized against reserve currency, including a token that functions solely as a utility token, a governance token, or a self-custodied digital asset the value of which is determined solely by market trading.
+
+(c) One hundred percent reserve requirement. An issuer shall hold reserve assets equal to not less than one hundred percent of the aggregate face value of all outstanding tokenized claims issued by the issuer. The reserve assets shall be denominated in the same currency in which the tokenized claims are represented as redeemable.
+
+(d) Composition of reserves. The reserve assets shall consist exclusively of high-quality liquid assets. The issuer shall not lend, pledge, re-pledge, repo, hypothecate, or otherwise encumber the reserve assets. The issuer shall not commingle reserve assets with the operating assets of the issuer. The reserve assets shall be held in a bankruptcy-remote trust, segregated account, or custody arrangement with a custodian that is independent of the issuer and that is itself a regulated depository institution.
+
+(e) Independent audit. The issuer shall procure, not less frequently than monthly, an attestation by an independent auditor. The auditor shall verify the composition and quantity of the reserve assets as of a stated date. The auditor shall verify that the reserve assets equal or exceed one hundred percent of the aggregate face value of outstanding tokenized claims as of the same date. The attestation shall be published within five business days of the stated date, in electronic and paper form, on a publicly accessible channel.
+
+(f) Redemption right. The issuer shall redeem each tokenized claim at face value in reserve currency on demand of the holder. The issuer shall process a redemption request not later than one business day after receipt. The issuer may charge a redemption fee not exceeding the documented cost of processing the redemption. The issuer may impose a waiting period not exceeding five business days where the redemption request exceeds a published threshold, provided that the threshold and the waiting period are published in advance and applied uniformly.
+
+(g) Disclosure. The issuer shall publish, and shall keep current, the following information:
+
+1. The identity of the issuer, including the jurisdiction of organization and the address of the principal place of business.
+2. The identity of the custodian holding the reserve assets.
+3. The criteria under which reserve assets qualify as high-quality liquid assets under subsection (a)(5).
+4. The redemption procedure, including the redemption fee schedule and any waiting period under subsection (f).
+5. The terms under which the issuer may suspend redemption, which shall be limited to a published orderly-wind-down procedure.
+
+(h) Suspension of redemption. The issuer may suspend redemption only upon a filing with the Resolution Authority stating that the issuer has commenced, or intends to commence within five business days, an orderly wind-down of the tokenized claim. During the wind-down, the issuer shall liquidate reserve assets at fair market value and shall distribute the proceeds pro rata to holders of outstanding tokenized claims. The wind-down shall be completed within ninety days of the filing, subject to extension by the Resolution Authority for good cause shown.
+
+(i) Civil liability. An issuer that fails to maintain reserves as required by this Section, that misrepresents the composition or quantity of its reserves, that refuses a valid redemption request, or that encumbers reserve assets in violation of subsection (d) shall be liable to each holder of an affected tokenized claim for the face value of the holder's tokenized claims, together with interest at the statutory rate from the date of the violation, together with reasonable attorney fees. Liability under this subsection is in addition to liability for fraud under Ordinary Statute 2004 and liability under the securities laws at Ordinary Statute 4003 where applicable.
+
+(j) Relationship to cryptocurrency self-custody. This Section does not restrict the right of any person to self-custody any digital asset, including a tokenized claim, under Ordinary Statute 1001. This Section does not restrict the right of any person to engage in voluntary consensual transactions in any digital asset. This Section regulates only the issuer of a tokenized claim, and only to the extent that the issuer represents the claim as redeemable for reserve currency.
+
+(k) No price control. Nothing in this Section fixes the price at which a tokenized claim may trade on the secondary market. Nothing in this Section requires an issuer to maintain a particular market price for a tokenized claim. The one hundred percent reserve requirement supports redemption at face value on demand. The market price of a tokenized claim between redemption requests is determined by voluntary exchange between willing parties.
 
 ---
 
@@ -226,7 +276,7 @@ A Person aggrieved by a decision of the Authority may appeal to the Administrati
 ### Section 13: Transitional Provisions
 The Authority shall establish the single window and publish its initial rules of origin, fee schedule, and procedures within one year of the effective date of this Act.
 
-### Section 9: Intellectual Property Border Measures
+### Section 14: Intellectual Property Border Measures
 
 (a) Application by right holder. A Person who holds an intellectual property right registered under the Intellectual Property Act (Ordinary Statute 3001) may apply to the customs authority to suspend the release of goods suspected of infringing that right. The application shall provide adequate evidence of the right and shall describe the suspected goods with sufficient specificity to allow customs to identify them.
 
@@ -272,6 +322,8 @@ This Act is enacted pursuant to the authority of Constitution, Article 6. Its pu
 (i) "Insider" means a Person who, by reason of a position of trust or a relationship of confidence with an Issuer, possesses material non-public information relating to the Issuer. Includes any Person who receives such information from such a Person.
 
 (j) "Material non-public information" means information that a reasonable investor would consider important in deciding whether to buy or sell a Security. That is not generally available to the public.
+
+(k) "Temporary insider" means a Person who receives material non-public information in the course of a professional or business relationship with an Issuer. The term includes an underwriter, an auditor, a legal adviser, a consultant, and an investment adviser. The relationship lasts for so long as the information remains material and non-public.
 
 ### Section 3: Securities Registration
 
@@ -353,12 +405,42 @@ This Act is enacted pursuant to the authority of Constitution, Article 6. Its pu
    2. Entering orders without the intention to execute them, in order to disrupt the orderly functioning of the market or to mislead other participants as to supply or demand.
    3. Conduct, alone or with others, intended to corner or squeeze the supply of a Security so as to control its price.
    4. Disseminating information that the Person knew, or reasonably should have known, to be false or misleading, where the dissemination is likely to affect the price of a Security and the Person acted for profit or to injure others.
+   5. A Person enters multiple orders at different price levels on one side of the market. The orders create a false impression of depth of interest. The Person cancels the orders before execution. The purpose is to induce other participants to trade at a price they would not otherwise have accepted. This conduct is layering.
+   6. A Person enters a high volume of orders or order modifications. The volume exceeds the technical capacity of the trading system. The purpose is to disrupt the orderly functioning of the market. The purpose may also be to gain an advantage from the latency of the system.
+   7. A Person operates an alternative trading system. The system executes orders away from the publicly displayed best price. The Person fails to disclose that practice to its participants.
 
 (d) No restriction is imposed on short selling, on the trading of derivatives. On any other trading strategy, save that any such activity undertaken in a manner described in subsection (c) remains actionable.
 
 (e) The remedies available under this Section shall be civil, and shall include damages, rescission, and injunctive relief. Where the conduct was willful, the court may award damages up to three times the loss suffered or the gain made, whichever is greater.
 
 (f) Nothing in this Section creates a criminal offense separate from fraud as defined by the general law and the Criminal Procedure Act (Organic Statute 701).
+
+(g) Temporary insiders. A Temporary insider who purchases or sells a Security while in possession of material non-public information obtained in the course of the relationship described in Section 2(k) commits fraud against the Persons injured by the transaction. The Temporary insider shall be liable under subsection (e) in the same manner as an Insider.
+
+(h) Misappropriation. A Person who purchases or sells a Security while in possession of material non-public information obtained in breach of a duty owed to the source of the information commits fraud against the Persons injured by the transaction. The duty arises from a relationship of trust and confidence. This subsection applies whether or not the Person owes a duty to the Issuer. A Person who receives such information, knowing of the breach, shall be jointly and severally liable with the Person who traded.
+
+(i) Mandatory disclosure of insider transactions. Every director, every officer, and every Person holding more than ten percent of any class of Securities of an Issuer shall report to the Registrar any purchase or sale of Securities of that Issuer. The Issuer must be one whose Securities are held by more than one hundred Persons. The report shall be filed within five business days of the transaction. The report shall state the date, the price, and the quantity of the transaction. The Registrar shall publish the report in the public securities registry within two business days of receipt.
+
+(j) Alternative trading systems. A Person that operates an alternative trading system shall disclose to its participants, before they commence trading, the manner in which orders are matched. The Person shall also disclose the basis on which prices are determined. The Person shall disclose any preference or priority given to any category of order. A participant that suffers Quantifiable Harm as a result of a material failure to disclose under this subsection shall have a right of action for damages against the operator.
+
+(k) Position limits for delivery-constrained commodities. The National Council may set position limits for derivatives on physical commodities where physical delivery is constrained by storage capacity or by production capacity. A position limit shall be set by ordinance. The limit shall apply equally to all Persons. No position limit shall be set for derivatives on financial instruments, on indices, or on commodities that are readily storable and deliverable.
+
+### Section 7A: Counterparty Risk for Over the Counter Derivatives
+
+(a) Definitions. For the purposes of this Section:
+1. "Over the counter derivative" means a derivative contract that is not executed on an Exchange and that is not cleared by a central counterparty.
+2. "Central counterparty" means a Person that interposes itself between the parties to a derivative contract. The Person becomes the buyer to every seller and the seller to every buyer. The Person mutualizes the default risk of its participants through a default fund.
+3. "Systemically significant position" means an aggregate net exposure under over the counter derivative contracts, owed by a single Person to one counterparty, that exceeds one thousand times the median annual national income.
+
+(b) Margin for systemically significant positions. A Person that enters into an over the counter derivative creating a systemically significant position shall post initial margin and variation margin. Margin shall be posted to the counterparty or to an independent custodian for the benefit of the counterparty. Initial margin shall not be less than ten percent of the notional value of the position. Variation margin shall be settled on each business day. Margin shall be held in segregated accounts. Margin shall not form part of the estate of the posting party in any insolvency.
+
+(c) Reporting of large positions. A Person whose aggregate net exposure under over the counter derivatives exceeds five thousand times the median annual national income shall file a quarterly position report with the Registrar. The report shall state the aggregate notional value, the net exposure, the concentration by counterparty, and the margin posted. The report shall be confidential. The Registrar shall not publish the report in a manner that identifies any counterparty.
+
+(d) Strict liability for default. A Person that creates a systemically significant position without posting the margin required by subsection (b) shall be strictly liable for any Quantifiable Harm caused to third parties by its default on the position. This liability is in addition to any liability under Section 7.
+
+(e) Freedom of trading. Nothing in this Section restricts the right to enter into, to trade, or to hold over the counter derivatives. The requirements of this Section are limited to margin posting, to confidential reporting, and to liability for systemically significant positions.
+
+(f) Freedom of clearing. No Person shall be compelled to clear a derivative through any central counterparty. A central counterparty may operate without a license. A central counterparty shall segregate the margins of its participants. A central counterparty shall maintain a default fund. A central counterparty that fails to maintain segregation shall be strictly liable to its participants for any resulting loss.
 
 ### Section 8: Cross-border Offerings
 
@@ -777,6 +859,10 @@ Consumer protection in telecommunications is governed by the Consumer Protection
 
 The National Council shall coordinate with the International Telecommunication Union. The coordination is on certain matters. These are cross-border frequency use. They also include satellite orbit assignments. They also include interference resolution with adjacent jurisdictions.
 
+---
+
+## Statute 4012: Foreign Judgments Recognition and Cross-Border Cooperation Act
+
 ### Section 1: Purpose
 
 This Act establishes the framework for several matters. These are the recognition and enforcement of foreign court judgments. They also include the conduct of mediation. They also include conciliation as alternatives to arbitration. They also include the coordination of cross-border insolvency proceedings. This Act complements the Civil Procedure Act (Ordinary Statute 2001). That Act governs arbitration. Arbitration is the primary dispute resolution mechanism.
@@ -935,7 +1021,7 @@ In this Act:
 
 (d) "Entity" means any natural Person or legal Person, including sole proprietors, partnerships, corporations, trusts, and nonprofit organizations.
 
-(e) "Major Incident" means a Cybersecurity Incident that affects more than ten thousand Persons, that disrupts a critical national function for more than twenty-four hours, or that causes Quantifiable Harm exceeding five million dollars.
+(e) "Major Incident" means a Cybersecurity Incident that affects more than ten thousand Persons, that disrupts a critical national function for more than twenty-four hours, or that causes Quantifiable Harm exceeding two hundred times the Median Annual National Income as defined in Organic Statute 702(24).
 
 (f) "Catastrophic Incident" means a Cybersecurity Incident that presents an ongoing threat to human life, National Security, or the integrity of the financial system.
 
@@ -1081,7 +1167,7 @@ In this Act:
 
 (a) A Person harmed by a violation of this Act may bring a civil action in the courts of general jurisdiction. The action may seek damages, declaratory relief, and injunctive relief.
 
-(b) An Operator that fails to report a reportable Cybersecurity Incident under Section 6 or Section 7 shall be liable to a civil penalty payable to the aggrieved Persons. The civil penalty shall not exceed one million dollars for each unreported incident.
+(b) An Operator that fails to report a reportable Cybersecurity Incident under Section 6 or Section 7 shall be liable to a civil penalty payable to the aggrieved Persons. The civil penalty shall not exceed forty times the Median Annual National Income as defined in Organic Statute 702(24) for each unreported incident.
 
 (c) A Person who advertises certification under Section 4 that the Person does not hold shall be liable under the Consumer Protection Act (Ordinary Statute 3003) and shall additionally be liable to any Person who relied on the false certification to the Person's detriment.
 
@@ -1476,3 +1562,76 @@ This Act shall be reviewed by the National Council not later than five years aft
 4. The timeliness of customs procedures for international Mail and Parcels.
 
 The National Council shall publish a review report.
+
+---
+
+## Statute 4011: Non-Bank Credit Intermediation Act
+
+### Section 1: Constitutional Authorization and Scope
+
+This Act is enacted pursuant to Constitution, Article 6. The Act applies the non-aggression principle to non-bank credit intermediation by preventing fraud, by protecting funds held for the public, and by requiring truthful labeling. No Person shall be required to obtain a license to accept funds from the public, to issue short-term debt instruments, or to sponsor a structured finance vehicle. The only requirements are the segregation, the liquidity, the disclosure, and the truth-in-labeling obligations set out in this Act.
+
+### Section 2: Definitions
+
+(a) "Non-bank credit intermediary" means a Person, other than a bank licensed under the Banking Resolution and Deposit Insurance Act (Ordinary Statute 4001), that in the ordinary course of its business does one or more of the following:
+1. Accepts funds from the public on the basis of a promise to repay.
+2. Issues short-term debt instruments payable on demand or within ninety days.
+3. Sponsors a vehicle whose primary purpose is to hold assets financed by short-term liabilities issued to the public.
+
+(b) "Short-term liability" means an obligation payable on demand or within ninety days of issuance.
+
+(c) The term "non-bank credit intermediary" includes a money market fund, a finance company that borrows from the public, and a sponsor of a structured finance vehicle. The term does not include an Insurer under Ordinary Statute 4004, a Payment system operator under Ordinary Statute 4005, or an investment fund whose units are held by fewer than one hundred Persons.
+
+### Section 3: Segregation of Assets Backing Short-Term Liabilities
+
+(a) A non-bank credit intermediary shall hold assets backing its short-term liabilities to the public in segregated accounts. The accounts shall be held with an independent custodian. The custodian must be a bank under Ordinary Statute 4001 or a trust company under Ordinary Statute 3007.
+
+(b) The segregated assets shall at all times be not less in value than the short-term liabilities they back. The assets shall consist only of cash, deposits with a solvent bank, negotiable instruments under Ordinary Statute 4005, government bonds, and readily marketable securities.
+
+(c) The segregated assets shall be trust Property for the benefit of the holders of the short-term liabilities. The assets shall not form part of the estate of an insolvent non-bank credit intermediary. The assets shall be distributed to the holders in priority to all other creditors.
+
+(d) The non-bank credit intermediary shall publish, within thirty days of the end of each calendar quarter, a statement of the balance and the composition of the segregated accounts.
+
+### Section 4: Liquidity Buffer
+
+(a) This Section applies to a non-bank credit intermediary. The intermediary must have short-term liabilities to the public. Those liabilities must exceed one thousand times the median annual national income.
+
+(b) An intermediary described in subsection (a) shall maintain a liquidity buffer. The buffer shall consist of liquid assets. The buffer shall equal not less than fifteen percent of the short-term liabilities to the public.
+
+(c) Liquid assets for the purposes of this Section are cash. They also include deposits with a solvent bank. They also include instruments rated double-A minus or higher. The instruments must have remaining maturity not exceeding ninety days.
+
+### Section 5: Truth in Labeling
+
+(a) No non-bank credit intermediary shall use the term "deposit", "deposit account", "savings account", or any equivalent term. The prohibition applies to its marketing materials, its contracts, and its communications with customers.
+
+(b) A non-bank credit intermediary shall disclose three facts prominently. The disclosure shall appear in every offering document. It shall also appear in every periodic statement to a customer. First, its liabilities are not deposits. Second, its liabilities are not insured by the Deposit Insurance Fund established under Ordinary Statute 4001. Third, its liabilities are subject to investment risk.
+
+(c) Some non-bank credit intermediaries hold assets that back a class of short-term liabilities on a fixed value basis. Such an intermediary shall disclose the basis of valuation. It shall also disclose the circumstances in which the valuation may depart from par.
+
+### Section 6: Relationship to Other Law
+
+(a) Trust accounts and segregated assets under this Act shall be governed as trusts by the Trust Act (Ordinary Statute 3007).
+
+(b) Fraudulent statements and unfair terms in the marketing of non-bank credit products shall be actionable under the Consumer Protection Act (Ordinary Statute 3003).
+
+(c) The beneficial ownership of a non-bank credit intermediary shall be governed by the Financial Integrity Act (Organic Statute 709).
+
+(d) The insolvency of a non-bank credit intermediary shall be governed by the Bankruptcy and Insolvency Act (Ordinary Statute 3002), subject to the priority and the exclusion from the estate provided by Section 3 of this Act.
+
+(e) Anti-competitive conduct in non-bank credit markets shall be governed by the Competition Act (Ordinary Statute 3005).
+
+(f) Nothing in this Act overrides any right guaranteed by Constitution, Article 2.
+
+### Section 7: Penalties
+
+(a) A non-bank credit intermediary that fails to segregate assets as required by Section 3 shall be liable to a civil penalty. The penalty equals the median annual national income for each day of continued failure. The penalty is in addition to the restoration of the funds.
+
+(b) A Person who misappropriates segregated assets held under this Act commits an offense. The Person is liable on conviction to imprisonment for a term not exceeding ten years. The Person is also liable to civil liability for the full amount misappropriated.
+
+(c) A non-bank credit intermediary that uses a prohibited term in breach of Section 5(a) shall be liable to a civil penalty. The penalty equals the median annual national income for each day of continued failure.
+
+(d) Penalties under this Section are in addition to civil liability for Quantifiable Harm under Constitution, Article 1.
+
+### Section 8: Review
+
+This Act shall be reviewed by the National Council not later than five years after its effective date. The National Council shall publish a review report.

@@ -110,7 +110,7 @@
 
 4. If the legislature proceeds to ratify a treaty at a lower tier despite an adverse classification opinion from the Constitutional Court, any Person may challenge the ratification. The challenge shall be filed in the Constitutional Court within ninety days of the treaty's entry into force. The Court shall review the ratification anew. The Court may invalidate the ratification. This applies if the treaty should have been ratified at a higher tier.
 
-5. The pre-ratification classification opinion shall be published and made available to the public. Any classified National Security information contained in the treaty shall be summarized. The summary shall be to the extent possible without disclosing the classified content. The legislature shall not vote on ratification until at least seven days after publication of the classification opinion. This allows for public review and debate.
+5. The pre-ratification classification opinion shall be published and made available to the public. Any classified National Security information contained in the treaty shall be summarized. The summary shall omit operational details, intelligence sources, and intelligence methods. The summary shall include the subject matter, obligations, and duration of the treaty. The legislature shall not vote on ratification until at least seven days after publication of the classification opinion. This allows for public review and debate.
 
 ### Section 4: Treaty Supremacy and Non-Importation.
 

@@ -5,7 +5,7 @@
 <!--
   Code Level: Statute
   Volume: 7
-  Statutes: 1001, 6401, 7001-7014
+  Statutes: 1001, 6401, 7001-7007, 7010-7014
   Language: en
   File: en/national/statutes/07-Property-transport-admin.md
   Source: statutes-draft.md (split)
@@ -461,7 +461,7 @@ No law shall require one mode to the exclusion of the other. No law shall grant 
 
 (a) Nature. This Section supplies a contractual tool. The tool is a concession maintenance covenant. The covenant may be added to any interoperability covenant under Section 3. The covenant may be added to any access easement under Section 4. The covenant may also stand alone as a recorded encumbrance under Ordinary Statute 7004(2)(d). This Section creates no state mandate on private property. It creates no supervision office. It creates no commission.
 
-(b) Threshold. The tool in this Section is designed for concessions above five million dollars in capital value. Below that threshold, the tool remains available. The transaction cost may exceed the benefit for small concessions. The parties decide.
+(b) Threshold. The tool in this Section is designed for concessions above two hundred times the Median Annual National Income as defined in Organic Statute 702(24) in capital value. Below that threshold, the tool remains available. The transaction cost may exceed the benefit for small concessions. The parties decide.
 
 (c) Public tenders. Where a concession is awarded through the competitive electronic procurement system under Ordinary Statute 7001, the tender documents shall require the concession maintenance covenant in this Section. The requirement is a contractual condition of tender. It is not a state mandate. A bidder accepts the condition by submitting a bid.
 
@@ -677,7 +677,7 @@ This Act is enacted pursuant to the authority of Constitution, Article 4. It is 
 
 (a) All elected officials, appointed officials, and senior civil servants shall file annual asset and interest declarations with the Audit Office. Declarations shall be published within five business days of filing.
 
-(b) The beneficial ownership registry shall be publicly accessible and searchable. Every corporation shall update its beneficial ownership disclosure annually.
+(b) The beneficial ownership registry established under Organic Statute 709(3)(d) shall be a secure, non-public registry. Public access shall be limited to the legal name, the registered office, and the registration number of each entity. Beneficial ownership information shall not be published. Access to beneficial ownership information shall be granted only as provided in Organic Statute 709(3)(d). That provision requires a prior judicial warrant. The warrant shall be issued on a showing of probable cause. Every corporation shall update its beneficial ownership disclosure annually with the Financial Intelligence Unit. This subsection conforms to the prohibition in Constitution, Article 6(25). That Article prohibits mandatory public beneficial ownership registries.
 
 (c) All meetings between government officials and certain Persons shall be recorded. The Persons are those seeking to influence government policy. They also include those seeking to influence legislation. They also include those seeking to influence procurement decisions. The recording is in the lobby meeting registry. The registry shall include certain things. These are the names of participants. They also include the date of the meeting. They also include the duration of the meeting. They also include the subject matter discussed. They also include any documents exchanged.
 
@@ -1222,6 +1222,53 @@ This Act establishes a Torrens-style system of land title registration and provi
 
 (g) No rent control. No law shall impose rent control on commercial leases. The rent shall be determined by agreement between the parties.
 
+### Section 12: Customary Occupation Recording
+
+(a) Purpose and basis. This Section establishes a parallel deed-based recording pathway. The pathway allows a Person who has occupied a parcel under a customary tenure arrangement to obtain an individual certificate of title without first producing a written chain of title. This Section implements the individual-rights property framework in Constitution, Article 2. This Section does not create collective title. This Section does not recognize collective property rights. The certificate issued under this Section is held by an individual Person. The certificate confers the same indefeasible title as a certificate issued under Section 3.
+
+(b) Definitions. For purposes of this Section:
+
+1. "Customary tenure arrangement" means a pattern of land occupation, cultivation, residence, grazing, gathering, or other continuous productive use, established by the practice of a community, by family tradition, or by long occupancy, and not evidenced by a registered deed or certificate of title issued under Section 3.
+2. "Community attestation" means a written declaration signed by not fewer than three adult Persons resident in the locality of the parcel, each declaring under penalty of perjury that the petitioner has occupied the parcel in the manner and for the period claimed.
+3. "Customary occupation recording" means the procedure under this Section by which a customary occupant obtains an individual certificate of title.
+
+(c) Eligibility. A Person may petition the court for a customary occupation recording where all of the following conditions are met:
+
+1. The Person has occupied a defined parcel continuously for not fewer than five years immediately preceding the petition.
+2. The occupation has been open, visible, and peaceable.
+3. The occupation has been the primary means by which the Person, or the Person's household, has derived shelter, livelihood, or subsistence for the same five-year period.
+4. The parcel is not the subject of a current certificate of title issued under Section 3 to a different Person, or, if such a certificate exists, the registered owner has acquiesced in the occupation for the five-year period and has taken no step to evict the occupant.
+5. The Person has paid, or undertakes in the petition to pay, all applicable land value fees accrued for the five-year period.
+
+(d) Petition contents. The petition shall state the metes and bounds of the parcel, or identify the parcel by reference to a sketch, aerial image, or community map. The petition need not be supported by a prior deed. The petition shall be accompanied by:
+
+1. Community attestation meeting the standard in subsection (b)(2).
+2. A declaration by the petitioner describing the nature, dates, and continuity of the occupation.
+3. Any available corroborating evidence, including receipts for improvements, photographs, utility connections, tax receipts, crop records, or witness statements.
+
+(e) Notice. The court shall cause notice of the petition to be posted at the office of the Local Authority nearest to the parcel, to be published once in a newspaper of general circulation in the locality or, where no newspaper circulates, to be announced by the Local Authority at a public gathering on not fewer than two occasions not less than fourteen days apart, and to be served personally on any Person who appears on the registry as holding an interest in the parcel. The notice shall state that any Person with a competing claim may file a response within ninety days.
+
+(f) Hearing and determination. The court shall hold a hearing not earlier than ninety days and not later than one hundred eighty days after the date of the first notice. The court shall receive oral testimony, community attestation, and documentary evidence. The court shall apply a preponderance of the evidence standard. The petitioner bears the burden of proving each element in subsection (c).
+
+(g) Compensation. Where the parcel is the subject of a current certificate of title issued under Section 3 to a different Person, and the court finds that the petitioner has met the conditions in subsection (c), the court shall determine compensation owed to the registered owner. Compensation shall be the lower of:
+
+1. The market value of the parcel as determined by an independent valuer appointed under subsection (h), with no premium of the kind applied under Section 5(d).
+2. The documented amount the registered owner or the owner's predecessors paid to acquire the parcel, adjusted for inflation, minus the documented value of any improvements made by the petitioner or the petitioner's household.
+
+Where the parcel is not the subject of a current certificate of title under Section 3, no compensation shall be owed to any Person.
+
+(h) Valuation. The court shall appoint an independent valuer. The valuer shall be a Person recognized by the Local Authority as competent in local land values, or, where no such Person is available, a Person recognized by the Local Authority of an adjacent locality. The valuer's determination shall be admissible as evidence and shall be given presumptive weight, subject to rebuttal by clear and convincing evidence.
+
+(i) Recording. Upon payment of any compensation owed under subsection (g), or upon a finding that no compensation is owed, the court shall order the registrar to issue a new certificate of title in the name of the petitioner. The new certificate shall be indefeasible on the same terms as a certificate issued under Section 3, subject only to the fraud and registry-error exceptions in Section 3(b).
+
+(j) Title insurance. The title guarantee fund under Section 3(e) shall extend to certificates issued under this Section on the same terms as certificates issued under Section 3. A private title insurance market may operate alongside the title guarantee fund. Nothing in this subsection requires a customary occupation recorder to purchase private title insurance.
+
+(k) Relationship to compensated quiet-title procedure. This Section provides an alternative pathway to the compensated quiet-title procedure in Section 5. A petitioner who has occupied a parcel for fewer than five years, or who cannot meet the community-attestation standard, may proceed under Section 5 if the conditions of Section 5 are met. A petitioner who has occupied a parcel for fifteen years or more may elect either Section 5 or this Section. The election shall be made in the petition and may not be changed after the first notice is given.
+
+(l) No collective title. Nothing in this Section authorizes the issuance of a certificate of title in the name of a community, a clan, a tribe, an ethnic group, a religious body, or any collective entity. Every certificate issued under this Section shall name one or more individual Persons as the owner or owners. Co-ownership by identified individuals is permitted. Collective or communal title is prohibited.
+
+(m) Transition. A Person who, on the effective date of this Section, occupies a parcel under a customary tenure arrangement may apply under this Section regardless of when the occupation began. The five-year period in subsection (c)(1) shall be computed backward from the date of the petition.
+
 ---
 
 ## Statute 7005: Transport, Maritime and Aviation Act
@@ -1229,6 +1276,8 @@ This Act establishes a Torrens-style system of land title registration and provi
 ### Section 1: Constitutional Authorization and Scope
 
 This Act is enacted pursuant to several constitutional authorities. These are Article 5 (Collective Functions), Article 6 (Economic Framework), and Article 7 (Criminal Justice). They also include Annex 11. This Act establishes the regulatory framework for maritime transport and vessel registration. It also covers civil aviation and airport operation. It also covers road transport and road infrastructure. Finally, it covers rail transport, cross-border transport, and accident liability for all transport modes.
+
+(k) Capacity-graduated timelines. Any timeline for the performance of an act under this Act by a government authority, a Local Authority acting under a road maintenance contract, or a port or airport operator acting under a build-operate-transfer arrangement with a government authority shall be subject to the capacity adjustment rule in Ordinary Statute 2001 Section 14. The rule shall apply in addition to, and not in substitution for, the contractual performance standards agreed between a Local Authority and a private contractor.
 
 ### Section 2: Definitions
 
@@ -1266,7 +1315,7 @@ This Act is enacted pursuant to several constitutional authorities. These are Ar
 
 (d) Airports shall be operated under certain arrangements. These are build-operate-transfer arrangements. Alternatively, they may be operated by private operators. The arrangements must be consistent with the Authorization and Market Access Act. No airport shall be operated as a government enterprise. Airport operators shall set certain charges. These are charges for landing, parking, and terminal use. The charges must be on a commercial basis. The charges are subject to the non-discrimination requirements of Article 6.
 
-(e) Air traffic control shall be operated by liability-bearing private operators certified by the National Council under the Authorization and Market Access Act (Ordinary Statute 7005). No exclusive franchise shall be granted. Operators shall maintain minimum insurance coverage of one hundred million dollars per incident. Operators shall coordinate through published interoperability standards to ensure seamless handoff between control zones. The National Council shall not operate air traffic control except as a transitional measure during privatization, which shall be completed within five years of the commencement of this Section.
+(e) Air traffic control shall be operated by liability-bearing private operators certified by the National Council under the Authorization and Market Access Act (Ordinary Statute 7005). No exclusive franchise shall be granted. Operators shall maintain minimum insurance coverage equal to the verified estimated maximum harm per incident, as assessed by a certifier accredited under Ordinary Statute 3010. The assessment shall consider the number of persons potentially affected by an air traffic control failure in the operator's airspace, the typical cost of aircraft loss, the cost of ground damage, and the cost of emergency response. The assessment shall be updated every twenty-four months. Operators shall coordinate through published interoperability standards to ensure seamless handoff between control zones. The National Council shall not operate air traffic control except as a transitional measure during privatization, which shall be completed within five years of the commencement of this Section.
 
 ### Section 5: Road Transport
 
@@ -1313,6 +1362,29 @@ This Act is enacted pursuant to several constitutional authorities. These are Ar
 (b) Any operator of a common carrier whose negligence causes death or serious injury shall be subject to criminal prosecution in addition to civil liability.
 
 (c) All existing transport authorizations, concessions, and licenses shall be reviewed and reformed within five years of the effective date of this Act, consistent with the transition provisions of the Authorization and Market Access Act (Organic Statute 707).
+
+### Section 10: Autonomous Vehicle Driver Monitoring
+
+(a) Definitions. For purposes of this Section:
+
+1. "Autonomous vehicle" means a motor vehicle equipped with a system that can exercise control over the steering, acceleration, or braking of the vehicle without continuous input from a human driver.
+2. "Level two system" means an autonomous vehicle system that can exercise control over steering, acceleration, and braking simultaneously. The system requires a licensed human driver to monitor the road at all times. The driver shall be ready to take control immediately.
+3. "Level three system" means an autonomous vehicle system that can exercise control over steering, acceleration, and braking without human monitoring within defined operational conditions. The system requires a licensed human driver to take control upon request of the system.
+4. "Driver monitoring system" means a system that uses eye tracking, head position tracking, steering-input monitoring, or any combination of these or equivalent signals to assess whether the human driver is attentive to the road.
+
+(b) Driver monitoring requirement. A manufacturer of a level two or level three autonomous vehicle offered for sale, lease, or operation in the Republic shall equip the vehicle with a driver monitoring system. The system shall:
+
+1. Continuously assess whether the human driver is directing attention to the road while the autonomous vehicle system is engaged.
+2. Issue an escalating series of warnings to the driver when the system detects that the driver's attention has lapsed.
+3. Initiate a controlled disengagement of the autonomous vehicle system if the driver fails to respond to the warnings within a defined period, including by slowing the vehicle to a safe stop, activating hazard lights, and summoning emergency services where the vehicle is equipped to do so.
+
+(c) Operational design domain disclosure. A manufacturer of an autonomous vehicle offered for sale, lease, or operation in the Republic shall publish, and shall disclose in the operator manual delivered with each vehicle, the operational design domain within which the autonomous vehicle system is designed to function. The disclosure shall state, at a minimum, the road types, the speed range, the lighting conditions, and the weather conditions for which the system has been validated. The disclosure shall also state the geographic areas for which the system has been validated. The disclosure shall state the conditions under which the system will request the driver to take control or will initiate a controlled disengagement.
+
+(d) No pre-market approval. Nothing in this Section requires a manufacturer to obtain pre-market approval from any government authority for an autonomous vehicle or for an autonomous vehicle system. Compliance with this Section is established by certification by competing private certification bodies accredited under Ordinary Statute 3010. The certification bodies shall publish objective technical standards for driver monitoring performance. A certification body that publishes unsafe standards shall lose recognition under the mutual-recognition framework of Constitution, Article 6(12).
+
+(e) Liability preserved. Nothing in this Section limits, displaces, or pre-empts the application of ordinary product liability law, ordinary tort law, or the strict liability of common carriers under Section 8 of this Act where applicable. A manufacturer that complies with this Section may still be liable for harm caused by a defect in its vehicle or system under ordinary principles of liability. A driver who fails to monitor the road as required by the manufacturer's disclosed operational design domain may be liable for harm caused by that failure under ordinary principles of driver liability.
+
+(f) Level four and level five systems. This Section does not apply to a level four or level five autonomous vehicle system that does not require any human driver monitoring during its operational design domain. The driver monitoring requirement in subsection (b) applies only to systems that require a human driver to monitor or to be ready to take control.
 
 ---
 
@@ -1410,7 +1482,7 @@ The Coast Guard shall coordinate search and rescue operations within the territo
 
 ### Section 7: Relationship to Other Law
 
-(a) This Act complements Organic Statute 706 (defense), Ordinary Statute 7005 (maritime safety), Ordinary Statute 6001 (wildlife and fisheries). Ordinary Statute 6007 (coastal and marine ecosystems).
+(a) This Act complements the Defense Act (Organic Statute 706). It also complements the Transport, Maritime and Aviation Act (Ordinary Statute 7005) for maritime safety. It also complements the Wildlife, Endangered Species, and Invasive Species Act (Ordinary Statute 6001). It also complements the Coastal and Marine Ecosystems Act (Ordinary Statute 6007).
 
 (b) Maritime commercial law is governed by the Maritime Commercial Law Act (Ordinary Statute 3011).
 
@@ -1419,8 +1491,6 @@ The Coast Guard shall coordinate search and rescue operations within the territo
 This Act shall be reviewed by the National Council not later than five years after its effective date. The National Council shall publish a review report.
 
 ---
-
-> Note: Numbers 7008 and 7009 are reserved for future ordinary statutes within the property, transport, and general administration range.
 
 ## Statute 7010: Immigration and Visa Act
 
@@ -1556,7 +1626,7 @@ In this Act:
 
 ### Section 14: Relationship to Other Law
 
-This Act shall be read together with the Citizenship Act (Organic Statute 705), the Infectious Disease Prevention and Response Act (Ordinary Statute 5005), the Asylum and Refugee Protection Act (Ordinary Statute 5011), Annex 1, and Constitution, Article 8. In the event of a conflict with a treaty obligation, the treaty shall prevail.
+This Act shall be read together with several other laws. These are the Citizenship Act (Organic Statute 705). They also include the Infectious Disease Prevention and Response Act (Ordinary Statute 5005). They also include the Asylum and Refugee Protection Act (Ordinary Statute 5011). They also include Annex 1 and Constitution, Article 8. In the event of a conflict with a treaty obligation, the treaty shall prevail.
 
 ### Section 15: Review
 
@@ -1672,7 +1742,7 @@ In this Act:
 
 ### Section 12: Relationship to Other Law
 
-This Act shall be read together with the Telecommunications Regulation Act (Ordinary Statute 4006) for satellite communications services, the Cybersecurity Act (Ordinary Statute 4008) for the security of space-based information systems, Treaty 245 (Outer Space Treaty), and Constitution, Article 6.
+This Act shall be read together with several other laws. For satellite communications services, the Telecommunications Regulation Act (Ordinary Statute 4006) applies. For the security of space-based information systems, the Cybersecurity Act (Ordinary Statute 4008) applies. Treaty 245 (Outer Space Treaty) also applies. Constitution, Article 6 also applies.
 
 ### Section 13: Review
 
@@ -1798,7 +1868,7 @@ In this Act:
 
 ### Section 13: Relationship to Other Law
 
-This Act shall be read together with the Infectious Disease Prevention and Response Act (Ordinary Statute 5005), Constitution, Article 9, the Cybersecurity Act (Ordinary Statute 4008) for critical information infrastructure, and the Defense Innovation Act (Ordinary Statute 7003) for dual-use technologies in disaster response.
+This Act shall be read together with several other laws. These are the Infectious Disease Prevention and Response Act (Ordinary Statute 5005). They also include Constitution, Article 9. For critical information infrastructure, the Cybersecurity Act (Ordinary Statute 4008) applies. For dual-use technologies in disaster response, the Defense Innovation Act (Ordinary Statute 7003) applies.
 
 ### Section 14: Review
 
@@ -1878,7 +1948,7 @@ In this Act:
 
 (b) Methodologies, sampling frames, and quality assessments shall be published alongside all Official Statistics.
 
-(c) Where possible, De-identified raw data shall be published to enable independent analysis. The Statistical Authority shall assess the re-identification risk before publishing raw data and shall apply safeguards against re-identification risk.
+(c) De-identified raw data shall be published to enable independent analysis. The Statistical Authority shall assess the re-identification risk before publishing raw data and shall apply safeguards against re-identification risk. Data shall not be published if re-identification risk cannot be mitigated to a probability of less than five percent per record.
 
 ### Section 9: Quality Standards
 
@@ -1890,11 +1960,30 @@ In this Act:
 
 ### Section 10: Relationship to Other Law
 
-This Act shall be read together with the Personal Data Protection Act (Ordinary Statute 3004), the Scientific Research Authority Act (Ordinary Statute 5007) where scientific evidence is needed to support statistical methodology, and Constitution, Article 2 regarding privacy.
+This Act shall be read together with several other laws. These are the Personal Data Protection Act (Ordinary Statute 3004). They also include the Scientific Research Authority Act (Ordinary Statute 5007) for statistical methodology. They also include Constitution, Article 2 regarding privacy.
 
 ### Section 11: Review
 
 This Act shall be reviewed by the National Council not later than five years after its effective date. The National Council shall assess the adequacy of privacy protections, the quality of Official Statistics, and the effectiveness of the open data framework. The National Council shall publish a review report.
+
+### Section 12: Infrastructure and Capacity Index
+
+(a) Publication. The Statistical Authority shall publish, not less than once each calendar year, an Infrastructure and Capacity Index covering every Local Authority area in the Republic. The Index shall be published in electronic and paper form and shall be freely accessible to the public.
+
+(b) Indicators. The Index shall consist of objective, measurable indicators, including:
+
+1. Population density, expressed as persons per square kilometer.
+2. The proportion of the population resident within a defined distance of an all-weather road.
+3. The proportion of the population resident within a defined distance of a functioning court of first instance.
+4. The proportion of the population with access to reliable electricity.
+5. The proportion of the population with access to mobile or fixed broadband service of a defined minimum speed.
+6. The number of licensed medical practitioners, licensed surveyors, licensed valuers, accredited private certification bodies, and competing private arbitration bodies operating in the area.
+
+(c) Tiering. For each indicator, the Index shall assign each Local Authority area to a tier. Tier one shall reflect the highest capacity. Tier four shall reflect the lowest capacity. The threshold for each tier shall be published in advance and shall not be altered without a published reason.
+
+(d) Capacity adjustment factor. Based on the tiering in subsection (c), the Statistical Authority shall publish, for each Local Authority area, a capacity adjustment factor expressed as a percentage by which timelines specified in statute, regulation, regional law, or local ordinance may be extended under the rule in Ordinary Statute 2001 Section 14.
+
+(e) Reliability caveat. Where the Statistical Authority cannot produce the Index, or cannot produce it for a particular Local Authority area, with a reasonable degree of reliability, the Statistical Authority shall publish that fact. In any area for which the Index is not published, the default capacity adjustment factor shall apply as provided in Ordinary Statute 2001 Section 14(b).
 
 ---
 
@@ -1992,7 +2081,7 @@ In this Act:
 
 ### Section 11: Relationship to Other Law
 
-This Act shall be read together with the Mining, Minerals, and Geological Survey Act (Ordinary Statute 6004), Constitution, Article 6, the Revenue and Funding Act (Organic Statute 702), and the National Prosperity Fund Act (Organic Statute 710). In the event of a conflict between this Act and Ordinary Statute 6004 regarding environmental regulation, Ordinary Statute 6004 shall prevail.
+This Act shall be read together with several other laws. These are the Mining, Minerals, and Geological Survey Act (Ordinary Statute 6004). They also include Constitution, Article 6. They also include the Revenue and Funding Act (Organic Statute 702). They also include the National Prosperity Fund Act (Organic Statute 710). In the event of a conflict between this Act and Ordinary Statute 6004 regarding environmental regulation, Ordinary Statute 6004 shall prevail.
 
 ### Section 12: Review
 
