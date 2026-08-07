@@ -87,7 +87,7 @@ In this Act:
 
 (a) Establishment. There is hereby established the Wildlife Scientific Authority as an independent body.
 
-(b) Composition. The Scientific Authority shall consist of seven members appointed by the National Council from candidates accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010), with demonstrated expertise in population biology, ecology, fisheries science, or wildlife management.
+(b) Composition. The Scientific Authority shall consist of seven members. Five members shall be appointed by the National Council from candidates accredited by the National Accreditation Body under the Conformity Assessment and Accreditation Act (Ordinary Statute 3010), with demonstrated expertise in population biology, ecology, fisheries science, or wildlife management. Two members shall be appointed by the Constitutional Court from candidates nominated by an independent scientific academy or by an international scientific body recognized by the Constitutional Court. The two Constitutional Court appointed members shall not be Citizens of the Republic and shall not hold any financial interest in any entity that holds or that seeks Use Rights, permits, or concessions under any statute of the Republic. The purpose of the two Constitutional Court appointed members is to provide independent scientific judgment resistant to domestic political pressure and to serve as a safeguard against capture of the Scientific Authority by any domestic interest group.
 
 (c) Terms. Members shall serve staggered terms of five years and may be reappointed once.
 
@@ -613,6 +613,16 @@ In this Act:
 
 (f) Perpetual care trust. Where the Scientific Authority determines that a site will require water treatment or monitoring for a period exceeding fifty years after closure, the operator shall establish a perpetual care trust funded in an amount sufficient to generate revenue adequate to cover the treatment and monitoring in perpetuity. The trust shall be independent of the operator and shall be managed by a trustee approved by the National Council.
 
+(g) Alternative financial assurance for jurisdictions with limited domestic markets. Where the National Council certifies that no domestic surety bond market or accredited certifier market exists sufficient to support the bond requirement in subsection (a), the operator may satisfy the financial assurance requirement through any of the following alternative mechanisms, subject to approval by the Fiscal Council.
+
+1. International reinsurance. The operator may obtain a reclamation bond from an international insurer or reinsurer admitted in a jurisdiction recognized by the Fiscal Council. The bond shall be denominated in the reserve currency of the Republic or in an equivalent reserve asset. The Fiscal Council shall verify the solvency of the international insurer annually.
+
+2. Sovereign escrow. The operator may deposit assets into an escrow account held by the Fiscal Council. The assets may include physical assets, mineral reserves, or other verified collateral. The Fiscal Council shall determine the haircut applied to non-cash collateral, not to exceed thirty percent. The escrow shall be released only upon completion of reclamation verified under subsection (d).
+
+3. Government guarantee as interim measure. The National Council may, as a transitional measure with a mandatory sunset, provide a government guarantee for reclamation obligations where no private market exists. The guarantee shall sunset not later than ten years after the effective date. The National Council shall publish an annual transition plan describing the steps being taken to develop domestic private bonding markets. Any guarantee issued under this paragraph shall be limited to operators that demonstrate financial solvency and operational capacity.
+
+The alternative mechanisms in this subsection are transitional. The National Council shall develop domestic bonding and certifier markets within ten years of the effective date. After the ten year period, the standard bond requirement in subsection (a) shall apply to all operators.
+
 ### Section 6: Tailings and Waste Rock Management
 
 (a) Design review. A tailings storage facility shall be designed by an engineer accredited by the National Accreditation Body under Ordinary Statute 3010, and the design shall be subject to independent review by a second accredited engineer before construction.
@@ -765,7 +775,7 @@ In this Act:
 
 (b) Safety data sheet. A producer shall provide a safety data sheet to any Person to whom the substance or mixture is supplied. The producer shall update the sheet whenever new hazard information becomes available.
 
-(c) Language. The label and safety data sheet shall be provided in the official language of the Republic. Where the substance is intended for export, they shall also be provided in the language of the destination country. This shall be done as reasonably practicable.
+(c) Language. The label and safety data sheet shall be provided in the official language of the Republic. Where the substance is intended for export, the producer shall also provide the label and sheet in the official language of the destination country before the first shipment to that country.
 
 (d) Advertising. Advertising for a chemical substance or mixture shall not omit information material to the hazard assessment. It shall not make claims that contradict the label.
 
@@ -1518,6 +1528,28 @@ This Act shall be reviewed by the National Council not later than five years aft
 (c) Regulations issued under this Section shall be subject to the sunset requirement of Constitution, Article 7(11). Each regulation shall be reviewed by the National Council not later than five years after issuance and shall be reissued, amended, or allowed to expire. Failure to reissue shall cause the regulation to expire.
 
 (d) Nothing in this Section or in any regulation issued under it shall limit the tort remedies available under Annex 11 or under Constitution, Article 1. Compliance with a regulatory threshold shall not constitute a defense to a tort action where the actual harm caused exceeds the regulatory threshold.
+
+### Section 12: Non-Aggression Principle Reconciliation
+
+(a) Property foundation. This Act operates within the property framework established by Ordinary Statute 6014. The Atmospheric Trust holds legal title to the ambient atmosphere above the territory of the Republic. Each emission allowance issued under this Act is a Use Right within the meaning of Ordinary Statute 6014, Section 2(e). The holder of an emission allowance holds a Property right authorizing the discharge of one metric tonne of carbon dioxide equivalent into Atmospheric Trust Property.
+
+(b) Auction as trust revenue. The auction of emission allowances under Section 5 of this Act is the principal mechanism by which the Atmospheric Trust monetizes its Property for the benefit of its Beneficiaries. Auction revenue shall be administered by the Atmospheric Trust in accordance with Ordinary Statute 6014, Section 9. The per-capita rebate required under Section 7(b)(iv) of this Act is satisfied by the per-capita dividend required under Ordinary Statute 6014, Section 9(b).
+
+(c) Surrender obligation as trespass avoidance. The surrender obligation under Section 4(c) of this Act is the mechanism by which a covered facility establishes that its emissions did not constitute trespass against Atmospheric Trust Property. A covered facility that fails to surrender sufficient allowances and credits commits trespass against the Atmospheric Trust and against each Beneficiary.
+
+(d) Excess emissions as trespass. Emissions in excess of surrendered allowances and credits constitute trespass against Atmospheric Trust Property. The Atmospheric Trust, or any Beneficiary through a derivative action under Ordinary Statute 6014, Section 5(d), may bring an action in tort against the covered facility to recover damages and to enjoin further excess emissions.
+
+(e) Penalty as damages floor. The penalty under Section 8(b) of this Act is the minimum damages recoverable by the Atmospheric Trust for trespass under subsection (d) of this Section. The Atmospheric Trust may recover additional damages, including the cost of restoration of Atmospheric Trust Property and punitive damages where the excess emissions were willful.
+
+(f) No safe harbor. Compliance with this Act, including the timely surrender of allowances and credits, does not constitute a defense to a tort action for personal harm, for property damage, or for environmental restoration caused by greenhouse gas emissions. The tort remedies established in Annex 11 and in Constitution, Article 1 remain available to any Person who suffers such harm, regardless of the compliance of the covered facility with this Act.
+
+(g) Coordination with the uniform emissions fee. If the National Council establishes a uniform emissions fee under Annex 11(8), item 6, for greenhouse gas emissions, the cap-and-trade system under this Act shall be reconciled as follows. First, the cap shall be adjusted downward by an amount equal to the emissions reduction projected from the uniform emissions fee, to avoid double pricing. Second, revenue from the uniform emissions fee shall be administered by the Atmospheric Trust as trust revenue. Third, the National Council may, after five years of concurrent operation of the two mechanisms, elect by ordinary statute to convert the cap-and-trade system into a uniform emissions fee system, in which case the cap-and-trade system is wound down over a transition period of three years.
+
+(h) Sunset of the cap-and-trade system if the Atmospheric Trust is not constituted. The cap-and-trade system under this Act shall cease operation on the date falling ten years after the effective date of this Section if the Atmospheric Trust established under Ordinary Statute 6014 has not been constituted and operational by that date. The cap-and-trade system cannot operate coherently without the property foundation provided by the Atmospheric Trust.
+
+(i) Coherence with the non-aggression principle. The reconciliation effected by this Section removes the incoherence between the cap-and-trade system and the non-aggression principle. The cap-and-trade system is no longer an exception to the non-aggression principle framework. The system is the operational implementation of the non-aggression principle for greenhouse gas emissions, made possible by the establishment of the Atmospheric Trust as a Property owner for the ambient atmosphere.
+
+(j) Extension to other commons problems. The property-based reconciliation effected by this Section for greenhouse gas emissions extends, through Ordinary Statute 6014, to other atmospheric pollutants, to marine discharges, and to marine takings. The fix is not limited to climate change. The Atmospheric Trust and the Marine Commons Trust established under Ordinary Statute 6014 apply the same property theory to all categories of commons harm within their respective jurisdictions.
 
 ## Statute 6012: Energy Market Act
 
